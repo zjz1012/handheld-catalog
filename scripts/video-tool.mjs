@@ -97,9 +97,43 @@ function guessTitleFromVideo(videoTitle) {
     .slice(0, 36);
 }
 
+const newBatchPath = path.join(root, "content/new-batch.json");
+
+function recordNewBatch(kind, slug) {
+  const batch = fs.existsSync(newBatchPath)
+    ? JSON.parse(fs.readFileSync(newBatchPath, "utf8"))
+    : { ports: [], hans: [] };
+  const key = kind === "port" ? "ports" : "hans";
+  const set = new Set(batch[key] ?? []);
+  set.add(slug);
+  batch[key] = [...set];
+  fs.writeFileSync(newBatchPath, `${JSON.stringify(batch, null, 2)}\n`);
+}
+
+function cmdPromote() {
+  const batch = fs.existsSync(newBatchPath)
+    ? JSON.parse(fs.readFileSync(newBatchPath, "utf8"))
+    : { ports: [], hans: [] };
+  const pCount = (batch.ports ?? []).length;
+  const hCount = (batch.hans ?? []).length;
+  fs.writeFileSync(newBatchPath, `${JSON.stringify({ ports: [], hans: [] }, null, 2)}\n`);
+  console.log(`✅ 已将本批新增（${pCount} 条移植 + ${hCount} 条汉化）合并回总表，content/new-batch.json 已清空，可开始下一轮新增。`);
+}
+
+async function getBilibiliCookie() {
+  try {
+    const home = await fetch("https://www.bilibili.com/", { headers: HEADERS });
+    const setCookies = home.headers.getSetCookie?.() ?? [];
+    return setCookies.map((c) => c.split(";")[0]).join("; ");
+  } catch {
+    return "";
+  }
+}
+
 async function fetchBilibiliVideo(bvid) {
+  const cookie = await getBilibiliCookie();
   const url = `https://api.bilibili.com/x/web-interface/view?bvid=${encodeURIComponent(bvid)}`;
-  const resp = await fetch(url, { headers: HEADERS });
+  const resp = await fetch(url, { headers: cookie ? { ...HEADERS, Cookie: cookie } : HEADERS });
   if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
   const json = await resp.json();
   if (json.code !== 0 || !json.data) {
@@ -271,7 +305,8 @@ async function cmdAdd(args) {
       updated: video.published,
     };
     fs.writeFileSync(outPath, `${JSON.stringify(entry, null, 2)}\n`);
-    console.log(`✅ 已生成汉化条目：${path.relative(root, outPath)}`);
+    recordNewBatch("hans", slug);
+    console.log(`✅ 已生成汉化条目并加入独立新增批次：${path.relative(root, outPath)}`);
   } else {
     const isAndroid = /安卓|android|手机移植/i.test(video.title);
     const isPortMaster = /portmaster/i.test(video.title);
@@ -306,7 +341,8 @@ async function cmdAdd(args) {
       updated: video.published,
     };
     fs.writeFileSync(outPath, `${JSON.stringify(entry, null, 2)}\n`);
-    console.log(`✅ 已生成移植条目：${path.relative(root, outPath)}`);
+    recordNewBatch("port", slug);
+    console.log(`✅ 已生成移植条目并加入独立新增批次：${path.relative(root, outPath)}`);
   }
   console.log("提示：执行 npm run toy:pack 即可重新打包生效。");
 }
@@ -378,6 +414,8 @@ if (cmd === "check") {
   await cmdAdd(rest);
 } else if (cmd === "search") {
   await cmdSearch(rest);
+} else if (cmd === "promote") {
+  cmdPromote();
 } else {
   console.log(`掌机巷本地视频查询与更新工具
 

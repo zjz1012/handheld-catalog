@@ -1,0 +1,30 @@
+{
+  "ports": [
+    "yuxue-port",
+    "fallout2-handheld",
+    "borderlands2-h700",
+    "dmc3-ports",
+    "shotgun-king-port",
+    "links-awakening-hd-port",
+    "evoland-1-2-port",
+    "crypt-of-the-necrodancer-port",
+    "nuclear-blaze-port",
+    "nfs6-recomp",
+    "fallout3-android-recomp",
+    "sonic-heroes-linux-port",
+    "mhgu-linux-port",
+    "gravity-rush-1-2-port",
+    "bayonetta-trilogy-port"
+  ],
+  "hans": [
+    "3ds-momotaro-2017",
+    "3ds-dementium-remastered",
+    "nds-mini4wd-ds",
+    "nds-rosario-vampire",
+    "gba-fe-black-demon",
+    "gba-haoxiangzhuan",
+    "psp-fifa-street-2",
+    "psp-marl-kingdom-2",
+    "ps2-g-breaker-3"
+  ]
+}

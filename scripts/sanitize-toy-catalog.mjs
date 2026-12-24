@@ -99,34 +99,43 @@ function sanitizeEntry(entry) {
 fs.mkdirSync(outDir, { recursive: true });
 
 const ports = readJson("ports.json");
+const newPortsRaw = fs.existsSync(path.join(sourceDir, "new-ports.json")) ? readJson("new-ports.json") : [];
 const hansEntries = readJson("hans-entries.json");
+const newHansRaw = fs.existsSync(path.join(sourceDir, "new-hans.json")) ? readJson("new-hans.json") : [];
 const hansGroups = readJson("hans-groups.json");
 const devices = readJson("devices.json");
 const meta = readJson("meta.json");
 
 const keptPorts = ports.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
+const keptNewPorts = newPortsRaw.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
 const keptHans = hansEntries.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
+const keptNewHans = newHansRaw.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
 
 writeJson("ports.json", keptPorts);
+writeJson("new-ports.json", keptNewPorts);
 writeJson("hans-entries.json", keptHans);
+writeJson("new-hans.json", keptNewHans);
 writeJson("hans-groups.json", hansGroups.map(sanitizeEntry));
 writeJson("devices.json", devices.map(sanitizeEntry));
 writeJson("meta.json", sanitizeEntry(meta));
+
+const allKeptPorts = [...keptNewPorts, ...keptPorts];
+const allKeptHans = [...keptNewHans, ...keptHans];
 
 const cleanGroups = hansGroups.map(sanitizeEntry);
 const groupNameMap = new Map(cleanGroups.map((g) => [g.slug, g.name]));
 const coverOfPort = (p) => p.coverUrl || p.videos?.[0]?.coverUrl || "";
 const coverOfHans = (h) => h.videos?.[0]?.coverUrl || "";
 
-const spotlightEntry = keptHans.find((h) => h.slug === "bananaos-zh-cn") || keptHans[0];
+const spotlightEntry = allKeptHans.find((h) => h.slug === "bananaos-zh-cn") || allKeptHans[0];
 const pickedPorts = [
-  ...keptPorts.filter((p) => p.kind === "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
-  ...keptPorts.filter((p) => p.kind !== "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
+  ...allKeptPorts.filter((p) => p.kind === "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
+  ...allKeptPorts.filter((p) => p.kind !== "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
 ];
-const pickedHans = keptHans.filter((h) => coverOfHans(h)).slice(0, 8);
-const dualPorts = keptPorts.filter((p) => p.dualScreenRelevant).slice(0, 8);
-const dualHans = keptHans.filter((h) => h.dualScreenRelevant).slice(0, 8);
-const recent = [...keptPorts, ...keptHans]
+const pickedHans = allKeptHans.filter((h) => coverOfHans(h)).slice(0, 8);
+const dualPorts = allKeptPorts.filter((p) => p.dualScreenRelevant).slice(0, 8);
+const dualHans = allKeptHans.filter((h) => h.dualScreenRelevant).slice(0, 8);
+const recent = [...allKeptPorts, ...allKeptHans]
   .sort((a, b) => (b.updated || "").localeCompare(a.updated || ""))
   .slice(0, 8)
   .map((item) => ({
@@ -137,15 +146,15 @@ const recent = [...keptPorts, ...keptHans]
   }));
 
 const videoSet = new Set();
-for (const p of keptPorts) for (const v of p.videos ?? []) videoSet.add(v.bvid);
-for (const h of keptHans) for (const v of h.videos ?? []) videoSet.add(v.bvid);
+for (const p of allKeptPorts) for (const v of p.videos ?? []) videoSet.add(v.bvid);
+for (const h of allKeptHans) for (const v of h.videos ?? []) videoSet.add(v.bvid);
 for (const v of meta.backgroundVideos ?? []) videoSet.add(v.bvid);
 
 writeJson("home-summary.json", {
   counts: {
-    ports: keptPorts.length,
+    ports: allKeptPorts.length,
     hansGroups: cleanGroups.length,
-    hansEntries: keptHans.length,
+    hansEntries: allKeptHans.length,
     devices: devices.length,
     videos: videoSet.size,
   },

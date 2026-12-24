@@ -1,8 +1,10 @@
 import devicesJson from "./generated/devices.json";
 import hansEntriesJson from "./generated/hans-entries.json";
+import newHansJson from "./generated/new-hans.json";
 import hansGroupsJson from "./generated/hans-groups.json";
 import metaJson from "./generated/meta.json";
 import portsJson from "./generated/ports.json";
+import newPortsJson from "./generated/new-ports.json";
 import type { Device, HansEntry, HansGroup, PortEntry, SearchHit, VideoRef } from "./types";
 
 export type {
@@ -22,9 +24,9 @@ export type {
 } from "./types";
 
 export const devices = devicesJson as Device[];
-export const hansEntries = hansEntriesJson as HansEntry[];
+export const hansEntries = [...(newHansJson as HansEntry[]), ...(hansEntriesJson as HansEntry[])];
 export const hansGroups = hansGroupsJson as HansGroup[];
-export const ports = portsJson as PortEntry[];
+export const ports = [...(newPortsJson as PortEntry[]), ...(portsJson as PortEntry[])];
 
 export const collectedOn = metaJson.collectedOn;
 

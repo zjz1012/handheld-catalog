@@ -1,0 +1,41 @@
+{
+  "slug": "gba-fe-black-demon",
+  "title": "火焰纹章：黑魔王与光明少女",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GBA 作品《火焰纹章：黑魔王与光明少女》的汉化发布或演示。视频作者为 小丑の梦。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "notes": [
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1k5S4zHEAG",
+      "title": "【火焰纹章 年末经典改版】黑魔王与光明少女完全汉化版发布！在战争中成长，在抉择中战胜黑暗~",
+      "author": "小丑の梦",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1k5S4zHEAG/",
+      "why": "公开标题记录了《火焰纹章：黑魔王与光明少女》的掌机实测或发布情况。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

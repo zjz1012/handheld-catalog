@@ -1,0 +1,44 @@
+{
+  "slug": "dmc3-ports",
+  "title": "鬼泣3",
+  "originalTitle": "鬼泣3",
+  "kind": "PortMaster 移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "数码疯狂测",
+  "summary": "B 站公开视频记录了《鬼泣3》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "r36s",
+    "rg34xx-sp"
+  ],
+  "systems": [
+    "Linux 开源掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uYUDzYEop",
+      "title": "迷你龙Ports移植游戏分享-鬼泣3",
+      "author": "数码疯狂测",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1uYUDzYEop/",
+      "why": "公开标题记录了《鬼泣3》的掌机实测或发布情况。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

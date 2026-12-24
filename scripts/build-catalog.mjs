@@ -121,7 +121,14 @@ function normalizeDevice(device) {
 
 fs.mkdirSync(outDir, { recursive: true });
 
-const ports = readDir("content/ports").map((entry) => ({
+const newBatchPath = path.join(root, "content/new-batch.json");
+const newBatch = fs.existsSync(newBatchPath)
+  ? JSON.parse(fs.readFileSync(newBatchPath, "utf8"))
+  : { ports: [], hans: [] };
+const newPortSlugs = new Set(newBatch.ports ?? []);
+const newHansSlugs = new Set(newBatch.hans ?? []);
+
+const allPorts = readDir("content/ports").map((entry) => ({
   ...entry,
   status: normalizePortStatus(entry),
   deviceSlugs: expandPortDeviceSlugs(entry),
@@ -130,22 +137,29 @@ const ports = readDir("content/ports").map((entry) => ({
 const hansGroups = readDir("content/groups").filter((group) => !group.slug.startsWith("author-"));
 const validGroupSlugs = new Set(hansGroups.map((g) => g.slug));
 
-const hansEntries = readDir("content/hans").map((entry) => ({
+const allHansEntries = readDir("content/hans").map((entry) => ({
   ...entry,
   groupSlug: validGroupSlugs.has(entry.groupSlug) ? entry.groupSlug : "public-release",
   status: normalizeHansStatus(entry),
   deviceSlugs: expandHansDeviceSlugs(entry),
 }));
 
+const ports = allPorts.filter((p) => !newPortSlugs.has(p.slug));
+const newPorts = allPorts.filter((p) => newPortSlugs.has(p.slug));
+const hansEntries = allHansEntries.filter((h) => !newHansSlugs.has(h.slug));
+const newHansEntries = allHansEntries.filter((h) => newHansSlugs.has(h.slug));
+
 const devices = readDir("content/devices").map(normalizeDevice);
 const meta = JSON.parse(fs.readFileSync(path.join(root, "content/meta.json"), "utf8"));
 
 writeJson("ports.json", ports);
+writeJson("new-ports.json", newPorts);
 writeJson("hans-entries.json", hansEntries);
+writeJson("new-hans.json", newHansEntries);
 writeJson("hans-groups.json", hansGroups);
 writeJson("devices.json", devices);
 writeJson("meta.json", meta);
 
 console.log(
-  `catalog built: ${ports.length} ports, ${hansEntries.length} hans, ${hansGroups.length} groups, ${devices.length} devices`,
+  `catalog built: ${ports.length} ports (+${newPorts.length} new), ${hansEntries.length} hans (+${newHansEntries.length} new), ${hansGroups.length} groups, ${devices.length} devices`,
 );

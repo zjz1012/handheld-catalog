@@ -30,5 +30,17 @@ export default defineConfig({
     outDir: path.resolve(__dirname, "dist"),
     emptyOutDir: true,
     assetsDir: "assets",
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            {
+              name: "catalog-new",
+              test: /generated\/new-(ports|hans)\.json$/,
+            },
+          ],
+        },
+      },
+    },
   },
 });
