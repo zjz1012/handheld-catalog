@@ -1,0 +1,54 @@
+{
+  "slug": "heroes",
+  "title": "Heroes",
+  "originalTitle": "Heroes",
+  "kind": "PortMaster 移植",
+  "status": "可玩",
+  "fileNeed": "开源可直接运行",
+  "porter": "Cebion",
+  "summary": "PortMaster 公开条目《Heroes》。公开页标明可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源作品可按公开移植页直接运行。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ev4y1a7A1",
+      "title": "3DS经典3d暗黑类作品《毁灭英雄》Steam Deck模拟游玩#heroes of ruin",
+      "author": "子辰Spenda",
+      "published": "2023-02-27",
+      "url": "https://www.bilibili.com/video/BV1Ev4y1a7A1/",
+      "why": "公开标题同时提到《Heroes》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4676f82117fe459e96f00ad34747c2247fe536c8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Heroes，Ready to run，更新于 2024-12-27。"
+    }
+  ],
+  "updated": "2023-02-27",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/heroes/screenshot.png"
+}

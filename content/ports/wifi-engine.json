@@ -1,0 +1,51 @@
+{
+  "slug": "wifi-engine",
+  "title": "和wifi串流，可玩性太高了",
+  "originalTitle": "和wifi串流，可玩性太高了",
+  "kind": "开源引擎移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "星晴数码",
+  "summary": "B 站公开视频记录了《和wifi串流，可玩性太高了》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Wvgke5EfZ",
+      "title": "TRIMUI开源掌机畅玩30多款模拟器游戏，还有移植游戏和wifi串流，可玩性太高了。",
+      "author": "星晴数码",
+      "published": "2024-06-20",
+      "url": "https://www.bilibili.com/video/BV1Wvgke5EfZ/",
+      "why": "公开标题记录了《和wifi串流，可玩性太高了》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d79087c6f3279a56896c679d35111d7d8a2a0194.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2024-06-20"
+}

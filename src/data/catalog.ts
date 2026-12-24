@@ -1,8 +1,9 @@
-import { portShots, videoCovers } from "./covers";
-import { devices } from "./devices";
-import { hansEntries, hansGroups } from "./hans";
-import { ports } from "./ports";
-import type { Device, HansEntry, PortEntry, SearchHit, VideoRef } from "./types";
+import devicesJson from "./generated/devices.json";
+import hansEntriesJson from "./generated/hans-entries.json";
+import hansGroupsJson from "./generated/hans-groups.json";
+import metaJson from "./generated/meta.json";
+import portsJson from "./generated/ports.json";
+import type { Device, HansEntry, HansGroup, PortEntry, SearchHit, VideoRef } from "./types";
 
 export type {
   Device,
@@ -20,29 +21,14 @@ export type {
   VideoRef,
 } from "./types";
 
-export { devices, hansEntries, hansGroups, ports };
-export { portShots, videoCovers };
+export const devices = devicesJson as Device[];
+export const hansEntries = hansEntriesJson as HansEntry[];
+export const hansGroups = hansGroupsJson as HansGroup[];
+export const ports = portsJson as PortEntry[];
 
-export const collectedOn = "2026-12-24";
+export const collectedOn = metaJson.collectedOn;
 
-const backgroundVideos: VideoRef[] = [
-  {
-    bvid: "BV1WD1FzMEhh",
-    title: "Switch 2原生移植大爆发！12个项目大盘点！",
-    author: "知喵~",
-    published: "2026-11-25",
-    url: "https://www.bilibili.com/video/BV1WD1FzMEhh/",
-    why: "盘点 Switch 2 跨平台运行项目，作为移植区的背景资料。",
-  },
-  {
-    bvid: "BV1V2yizXES2",
-    title: "买开源掌机总纠结？我给659台掌机做了个选机工具箱，十一月大更新！",
-    author: "知喵~",
-    published: "2026-11-26",
-    url: "https://www.bilibili.com/video/BV1V2yizXES2/",
-    why: "掌机选机背景资料，可和机型库对照。",
-  },
-];
+const backgroundVideos = metaJson.backgroundVideos as VideoRef[];
 
 export const videos: VideoRef[] = dedupeVideos([
   ...ports.flatMap((port) => port.videos),
@@ -122,19 +108,21 @@ export function deviceTags(device: Device) {
 }
 
 export function videoCover(bvid: string) {
-  return videoCovers[bvid];
+  for (const video of videos) {
+    if (video.bvid === bvid) return video.coverUrl;
+  }
+  return undefined;
 }
 
 export function firstVideoCover(items: VideoRef[]) {
   for (const item of items) {
-    const cover = videoCovers[item.bvid];
-    if (cover) return cover;
+    if (item.coverUrl) return item.coverUrl;
   }
   return undefined;
 }
 
 export function portCover(port: PortEntry) {
-  return portShots[port.slug] ?? firstVideoCover(port.videos);
+  return port.coverUrl ?? firstVideoCover(port.videos);
 }
 
 export function hansCover(entry: HansEntry) {

@@ -1,0 +1,50 @@
+{
+  "slug": "ss-2-2",
+  "title": "托尔传说2：精灵王纪传",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SS 作品《托尔传说2：精灵王纪传》的汉化发布或演示。视频作者为 中古黑孖。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：SS《托尔传说2：精灵王纪传》全收集中文版剧情通关流程 光之继承者2完全汉化版世嘉土星单机游戏【中古黑孖】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PK411H7uB",
+      "title": "SS《托尔传说2：精灵王纪传》全收集中文版剧情通关流程 光之继承者2完全汉化版世嘉土星单机游戏【中古黑孖】",
+      "author": "中古黑孖",
+      "published": "2020-06-28",
+      "url": "https://www.bilibili.com/video/BV1PK411H7uB/",
+      "why": "公开标题可核对 SS《托尔传说2：精灵王纪传》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1f38f937864b952358c1f8c214eba5497f3e5600.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2020-06-28"
+}

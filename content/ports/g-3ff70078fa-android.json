@@ -1,0 +1,49 @@
+{
+  "slug": "g-3ff70078fa-android",
+  "title": "暗黑地牢",
+  "originalTitle": "暗黑地牢",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "hlyjshwdzo608",
+  "summary": "B 站公开视频记录了《暗黑地牢》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12BUDzFEzw",
+      "title": "《暗黑地牢》v2.2.2最新原生安卓版手机版独家优化！解锁帧数丝滑流畅运行！#暗黑地牢matp",
+      "author": "hlyjshwdzo608",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV12BUDzFEzw/",
+      "why": "公开标题记录了《暗黑地牢》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c0e4274490198ecb66dec84e9960c1963172bcab.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

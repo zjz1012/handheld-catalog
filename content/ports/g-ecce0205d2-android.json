@@ -1,0 +1,49 @@
+{
+  "slug": "g-ecce0205d2-android",
+  "title": "憎恨之心",
+  "originalTitle": "憎恨之心",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "A悟大圣",
+  "summary": "B 站公开视频记录了《憎恨之心》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xzHV6zELy",
+      "title": "R36S开源掌机poets移植游戏《憎恨之心》一款重型的安卓游戏不知道是不是你们喜欢的类型",
+      "author": "A悟大圣",
+      "published": "2026-10-25",
+      "url": "https://www.bilibili.com/video/BV1xzHV6zELy/",
+      "why": "公开标题记录了《憎恨之心》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2bd5ae608bf09ccfb3b56fb413e6e6bf218fd63b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-25"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "dc-id-1001",
+  "title": "新·玲音实验 ID : 1001 - >",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《新·玲音实验 ID : 1001 - >》的汉化发布或演示。视频作者为 羽音个人汉化。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：新·玲音实验游戏汉化ID : Dc1001 - >",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1weeb6GEyw",
+      "title": "新·玲音实验游戏汉化ID : Dc1001 - >",
+      "author": "羽音个人汉化",
+      "published": "2026-09-19",
+      "url": "https://www.bilibili.com/video/BV1weeb6GEyw/",
+      "why": "公开标题可核对 DC《新·玲音实验 ID : 1001 - >》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f68bf95aa9e1d9927afeee109c6614f0a2315bed.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-19"
+}

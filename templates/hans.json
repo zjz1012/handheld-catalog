@@ -1,0 +1,35 @@
+{
+  "slug": "example-hans",
+  "title": "作品名",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "用一两句话说明这是哪款作品的汉化，以及公开视频能核对到什么。",
+  "requirements": [
+    "写清适用平台。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "只记录公开视频里能核对的作品名、平台和作者。"
+  ],
+  "deviceSlugs": [],
+  "systems": ["GBA"],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xxxxxxxxx",
+      "title": "公开视频标题",
+      "author": "作者名",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1xxxxxxxxx/",
+      "why": "说明这条视频为什么能作为出处。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题能核对作品名和平台。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

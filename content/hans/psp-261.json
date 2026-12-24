@@ -1,0 +1,50 @@
+{
+  "slug": "psp-261",
+  "title": "实机",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《实机》的汉化发布或演示。视频作者为 酷尔船长-帝凯哆。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSP汉化版泽诺尼亚1【实机】完美-可用修复",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Lwad6wELh",
+      "title": "PSP汉化版泽诺尼亚1【实机】完美-可用修复",
+      "author": "酷尔船长-帝凯哆",
+      "published": "2026-09-30",
+      "url": "https://www.bilibili.com/video/BV1Lwad6wELh/",
+      "why": "公开标题可核对 PSP《实机》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c50995785649dbed4f27c0ba589713347ad9c1d2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-30"
+}

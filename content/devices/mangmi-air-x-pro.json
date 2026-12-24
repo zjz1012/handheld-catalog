@@ -1,0 +1,21 @@
+{
+  "slug": "mangmi-air-x-pro",
+  "name": "芒米 Air X Pro",
+  "brand": "Mangmi",
+  "group": "hardware",
+  "os": [
+    "Android"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreen": false,
+  "chip": "骁龙 865",
+  "ram": "公开视频未完整列出",
+  "display": "Android 掌机",
+  "summary": "公开视频在这台骁龙 865 掌机上连测多款移植游戏，并提到移植游戏对内存的要求低于部分模拟器场景。",
+  "notes": [
+    "视频作者建议移植游戏准备约 8G 空间。",
+    "驱动建议来自公开视频简介。"
+  ]
+}

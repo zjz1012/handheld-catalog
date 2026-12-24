@@ -1,0 +1,10 @@
+{
+  "slug": "tgb",
+  "name": "TGB汉化",
+  "focus": "Switch 等平台汉化发布",
+  "summary": "根据 B 站公开视频整理的「TGB汉化」相关汉化条目。只记录作品名、平台和视频出处，不提供补丁或游戏文件。",
+  "platforms": [
+    "Switch",
+    "PSV"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "wsc-21",
+  "title": "玛莉&艾莉 ～两个人的炼金工房～ 全剧情",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 WSC 作品《玛莉&艾莉 ～两个人的炼金工房～ 全剧情》的汉化发布或演示。视频作者为 吉祥瑞星。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 WSC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：[WSC汉化发布]玛莉&艾莉 ～两个人的炼金工房～ 全剧情中文",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "WSC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1r3na6mEyS",
+      "title": "[WSC汉化发布]玛莉&艾莉 ～两个人的炼金工房～ 全剧情中文",
+      "author": "吉祥瑞星",
+      "published": "2026-10-24",
+      "url": "https://www.bilibili.com/video/BV1r3na6mEyS/",
+      "why": "公开标题可核对 WSC《玛莉&艾莉 ～两个人的炼金工房～ 全剧情》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8d6f130a8e64fb3e6aa0fb32dcd6865a906a0b31.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-24"
+}

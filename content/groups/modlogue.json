@@ -1,0 +1,14 @@
+{
+  "slug": "modlogue",
+  "name": "猫多乐-Modlogue汉化组",
+  "focus": "GBC 等平台汉化发布",
+  "summary": "根据 B 站公开视频整理的「猫多乐-Modlogue汉化组」相关汉化条目。只记录作品名、平台和视频出处，不提供补丁或游戏文件。",
+  "platforms": [
+    "GBC",
+    "SFC",
+    "GBA",
+    "DC",
+    "GB",
+    "Switch"
+  ]
+}

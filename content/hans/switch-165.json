@@ -1,0 +1,50 @@
+{
+  "slug": "switch-165",
+  "title": "静谧田园",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《静谧田园》的汉化发布或演示。视频作者为 卿酌游戏君。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【静谧田园】最新v1.06中文版（PC+Switch）双端可玩｜已测试完美运行，喜欢的朋友可以试试啦！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1o48q65Eeb",
+      "title": "【静谧田园】最新v1.06中文版（PC+Switch）双端可玩｜已测试完美运行，喜欢的朋友可以试试啦！",
+      "author": "卿酌游戏君",
+      "published": "2026-08-21",
+      "url": "https://www.bilibili.com/video/BV1o48q65Eeb/",
+      "why": "公开标题可核对 Switch《静谧田园》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4431af43fe1c80371281425daf6cd6b036cc2e63.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-08-21"
+}

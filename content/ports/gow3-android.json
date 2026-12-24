@@ -1,0 +1,50 @@
+{
+  "slug": "gow3-android",
+  "title": "战神3",
+  "originalTitle": "God of War III",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "安卓游戏窝",
+  "summary": "B 站公开视频记录了《战神3》的安卓原生移植、重编译或本地运行。安卓中文移植演示。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1E7UXzHExn",
+      "title": "战神3安卓中文移植版 God of War III",
+      "author": "安卓游戏窝",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1E7UXzHExn/",
+      "why": "安卓中文移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f8eba7815f522ea1b0f052835eaebce4992d24ee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "house-of-the-dead-android",
+  "title": "死亡之屋",
+  "originalTitle": "The House of the Dead",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "泽以",
+  "summary": "B 站公开视频记录了《死亡之屋》的安卓原生移植、重编译或本地运行。官方移植安卓的公开演示。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1iLUNz7EUv",
+      "title": "经典光枪游戏 《死亡之屋 1 》官方移植安卓",
+      "author": "泽以",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1iLUNz7EUv/",
+      "why": "官方移植安卓的公开演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/efb67e4bc52958a5814e32634d076131373a55ab.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-15"
+}

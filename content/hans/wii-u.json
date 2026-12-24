@@ -1,0 +1,50 @@
+{
+  "slug": "wii-u",
+  "title": "U完美",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Wii 作品《U完美》的汉化发布或演示。视频作者为 花姐丶是个女杀手。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Wii。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：花姐-【零の濡鸦巫女】-Wii U完美汉化",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Wii"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ct411X737",
+      "title": "花姐-【零の濡鸦巫女】-Wii U完美汉化",
+      "author": "花姐丶是个女杀手",
+      "published": "2018-12-01",
+      "url": "https://www.bilibili.com/video/BV1Ct411X737/",
+      "why": "公开标题可核对 Wii《U完美》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/097d86d12480382b9c0da3ef8bda3cd1c9ec8c30.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2018-12-01"
+}

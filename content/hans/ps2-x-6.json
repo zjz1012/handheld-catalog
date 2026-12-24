@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-x-6",
+  "title": "X档案：反抗或服从",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《X档案：反抗或服从》的汉化发布或演示。视频作者为 Michael景宁的游戏频道。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【粤语全剧情】PS2《X档案：反抗或服从》繁中汉化V1.3 第七集 7X99｜莫霍斯线 第三章第五、六幕 通古斯与修道院",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1S4Uxz8Esr",
+      "title": "【粤语全剧情】PS2《X档案：反抗或服从》繁中汉化V1.3 第七集 7X99｜莫霍斯线 第三章第五、六幕 通古斯与修道院",
+      "author": "Michael景宁的游戏频道",
+      "published": "2026-12-20",
+      "url": "https://www.bilibili.com/video/BV1S4Uxz8Esr/",
+      "why": "公开标题可核对 PS2《X档案：反抗或服从》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b6479f928e231ff19f4a7d762377ba3d437e8f5e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-20"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "bug-android",
+  "title": "稳定无BUG丝之歌悲恸之海全新",
+  "originalTitle": "稳定无BUG丝之歌悲恸之海全新",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Switch移植呢",
+  "summary": "B 站公开视频记录了《稳定无BUG丝之歌悲恸之海全新》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JSSnzPEVV",
+      "title": "稳定无BUG丝之歌悲恸之海全新手机移植版 #空洞骑士丝之歌 #丝之歌dlc #悲恸之海 #steam移植手游",
+      "author": "Switch移植呢",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1JSSnzPEVV/",
+      "why": "公开标题记录了《稳定无BUG丝之歌悲恸之海全新》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9680c120cb96d5b8b5db3ab7e787258f454db89b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

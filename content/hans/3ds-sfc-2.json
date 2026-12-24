@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-sfc-2",
+  "title": "SFC战斗机器人烈传，战略应用",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《SFC战斗机器人烈传，战略应用》的汉化发布或演示。视频作者为 围炉Go官方。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【25年汉化】SFC战斗机器人烈传，战略应用完全攻略本+3DS版本",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1fHbkzuEGf",
+      "title": "【25年汉化】SFC战斗机器人烈传，战略应用完全攻略本+3DS版本",
+      "author": "围炉Go官方",
+      "published": "2025-08-14",
+      "url": "https://www.bilibili.com/video/BV1fHbkzuEGf/",
+      "why": "公开标题可核对 3DS《SFC战斗机器人烈传，战略应用》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/218c0d92f4f697fbbe55a1a1b061fd21f0cf7241.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-08-14"
+}

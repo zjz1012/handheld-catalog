@@ -1,0 +1,50 @@
+{
+  "slug": "switch-32",
+  "title": "生者的残香",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 Switch 作品《生者的残香》的汉化发布或演示。视频作者为 今天在此间开幕。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化发布】“生者残留的香气...我听到蝴蝶的振翅声”| Switch版《生者的残香》DistortedCode汉化补丁发布！悬疑视觉小说乙女向",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1be1rzcExo",
+      "title": "【汉化发布】“生者残留的香气...我听到蝴蝶的振翅声”| Switch版《生者的残香》DistortedCode汉化补丁发布！悬疑视觉小说乙女向",
+      "author": "今天在此间开幕",
+      "published": "2026-12-02",
+      "url": "https://www.bilibili.com/video/BV1be1rzcExo/",
+      "why": "公开标题可核对 Switch《生者的残香》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/670c223550c9ef5e5d0f7a670c8409788c6b07a2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-02"
+}

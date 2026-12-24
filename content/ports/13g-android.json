@@ -1,0 +1,49 @@
+{
+  "slug": "13g-android",
+  "title": "仅13g",
+  "originalTitle": "仅13g",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "过期君",
+  "summary": "B 站公开视频记录了《仅13g》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JWkbzBE4W",
+      "title": "仅13g安卓移植版Gta5！最离谱版本 画质高甚至有线上模式，天玑8300平板体验,低配渣机真能爽玩",
+      "author": "过期君",
+      "published": "2026-12-04",
+      "url": "https://www.bilibili.com/video/BV1JWkbzBE4W/",
+      "why": "公开标题记录了《仅13g》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/17f900ae4b09970327ad7d47dce9d66123bb8b9d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-04"
+}

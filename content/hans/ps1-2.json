@@ -1,0 +1,48 @@
+{
+  "slug": "ps1-2",
+  "title": "小公主～玛鲁王国的人形姬2～",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS1 作品《小公主～玛鲁王国的人形姬2～》的汉化发布或演示。视频作者为 laguna2026。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【PS1汉化版发布】261224版更新👑 时隔27年！经典童话RPG《小公主～玛鲁王国的人形姬2～》重现中文魅力！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1MWC3zBEAo",
+      "title": "【PS1汉化版发布】261224版更新👑 时隔27年！经典童话RPG《小公主～玛鲁王国的人形姬2～》重现中文魅力！",
+      "author": "laguna2026",
+      "published": "2026-12-06",
+      "url": "https://www.bilibili.com/video/BV1MWC3zBEAo/",
+      "why": "公开标题可核对 PS1《小公主～玛鲁王国的人形姬2～》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f019416857b79db94d63d7fd055ab82c93326c25.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-06"
+}

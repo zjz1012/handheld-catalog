@@ -1,0 +1,48 @@
+{
+  "slug": "wsc-25",
+  "title": "圣斗士星矢：黄金传说篇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 WSC 作品《圣斗士星矢：黄金传说篇》的汉化发布或演示。视频作者为 充满游戏君。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 WSC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化】稀有掌机上的稀有汉化游戏-WSC《圣斗士星矢：黄金传说篇》",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "WSC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1N3Y2zMEbE",
+      "title": "【汉化】稀有掌机上的稀有汉化游戏-WSC《圣斗士星矢：黄金传说篇》",
+      "author": "充满游戏君",
+      "published": "2025-08-17",
+      "url": "https://www.bilibili.com/video/BV1N3Y2zMEbE/",
+      "why": "公开标题可核对 WSC《圣斗士星矢：黄金传说篇》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c473d61a7c567351e1144fd44828f5aa9324bc7e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-08-17"
+}

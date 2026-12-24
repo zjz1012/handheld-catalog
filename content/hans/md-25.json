@@ -1,0 +1,48 @@
+{
+  "slug": "md-25",
+  "title": "魂斗罗 铁血军团",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 MD 作品《魂斗罗 铁血军团》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化游戏推荐】MD 魂斗罗 铁血军团 汉化重译版 发布中！相当经典的魂斗罗（BY 阿刃，B级小鬼混）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1G6eC6eEZz",
+      "title": "【汉化游戏推荐】MD 魂斗罗 铁血军团 汉化重译版 发布中！相当经典的魂斗罗（BY 阿刃，B级小鬼混）",
+      "author": "雪之舞神",
+      "published": "2026-09-18",
+      "url": "https://www.bilibili.com/video/BV1G6eC6eEZz/",
+      "why": "公开标题可核对 MD《魂斗罗 铁血军团》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6b000313d2fa51751ff1293ea0a93d3ca3a2e772.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-18"
+}

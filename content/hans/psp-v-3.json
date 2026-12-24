@@ -1,0 +1,50 @@
+{
+  "slug": "psp-v-3",
+  "title": "基连的野望 阿克西斯的威胁V",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSP 作品《基连的野望 阿克西斯的威胁V》的汉化发布或演示。视频作者为 小黑叔叔的游戏屋。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【委托代传】PSP 基连的野望 阿克西斯的威胁V 完全汉化版 第三方MOD补丁使用介绍+具体演示",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1r11Tz9E4a",
+      "title": "【委托代传】PSP 基连的野望 阿克西斯的威胁V 完全汉化版 第三方MOD补丁使用介绍+具体演示",
+      "author": "小黑叔叔的游戏屋",
+      "published": "2026-11-28",
+      "url": "https://www.bilibili.com/video/BV1r11Tz9E4a/",
+      "why": "公开标题可核对 PSP《基连的野望 阿克西斯的威胁V》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3cc174bb492e3d76d13b0a052c5356f2979e4aee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-28"
+}

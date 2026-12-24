@@ -1,0 +1,49 @@
+{
+  "slug": "nds-2-14",
+  "title": "舞空烈传2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《舞空烈传2》的汉化发布或演示。视频作者为 Mr小阿七。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS舞空烈传2中文版暴走悟空布罗利沙鲁",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1o7ae66EEB",
+      "title": "NDS舞空烈传2中文版暴走悟空布罗利沙鲁",
+      "author": "Mr小阿七",
+      "published": "2026-09-27",
+      "url": "https://www.bilibili.com/video/BV1o7ae66EEB/",
+      "why": "公开标题可核对 NDS《舞空烈传2》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/18a7b51d6e40004b5a0880dda6aa161d23a91981.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-27"
+}

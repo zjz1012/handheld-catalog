@@ -1,0 +1,51 @@
+{
+  "slug": "g-3cdcd526cf-engine",
+  "title": "汪达与巨像 重制版",
+  "originalTitle": "汪达与巨像 重制版",
+  "kind": "开源引擎移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Deck_HQ",
+  "summary": "B 站公开视频记录了《汪达与巨像 重制版》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kBJ66MEqe",
+      "title": "《汪达与巨像 重制版》PC 移植版 Steam Deck 抢先看：全方位性能实测",
+      "author": "Deck_HQ",
+      "published": "2026-10-15",
+      "url": "https://www.bilibili.com/video/BV1kBJ66MEqe/",
+      "why": "公开标题记录了《汪达与巨像 重制版》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/47ac1960dc169a4ba88a2a8093b1ea9dc02d63d5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-15"
+}

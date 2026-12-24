@@ -1,0 +1,20 @@
+{
+  "slug": "ayaneo-pocket-s",
+  "name": "AYANEO Pocket S",
+  "brand": "AYANEO",
+  "group": "hardware",
+  "os": [
+    "Android"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreen": false,
+  "chip": "公开评测常见骁龙 G3x Gen 2",
+  "ram": "公开评测未单列",
+  "display": "Android 掌机",
+  "summary": "常见的 AYANEO 安卓掌机，用来对照单屏安卓移植和模拟表现。",
+  "notes": [
+    "和 Pocket DS 的双屏形态分开收录。"
+  ]
+}

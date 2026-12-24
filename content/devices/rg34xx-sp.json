@@ -1,0 +1,23 @@
+{
+  "slug": "rg34xx-sp",
+  "name": "RG34XX SP",
+  "brand": "Anbernic",
+  "group": "opensource",
+  "os": [
+    "Linux"
+  ],
+  "systems": [
+    "muOS",
+    "Knulli",
+    "ROCKNIX"
+  ],
+  "dualScreen": false,
+  "chip": "H700",
+  "ram": "2.0GB",
+  "display": "720x480",
+  "summary": "Anbernic RG34XX SP 收录于 PortMaster 公开设备信息，常见系统包括 muOS、Knulli、ROCKNIX。",
+  "notes": [
+    "规格来自 PortMaster-Info 公开 device_info。",
+    "具体可运行移植还要看内存、架构和系统版本。"
+  ]
+}

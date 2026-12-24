@@ -1,0 +1,49 @@
+{
+  "slug": "nds-85-2",
+  "title": "第七龙神/七龙战记 85%",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《第七龙神/七龙战记 85%》的汉化发布或演示。视频作者为 冷雨伞热奶茶。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【奶茶君】NDS 第七龙神/七龙战记 85%汉化测试版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV134411X7FS",
+      "title": "【奶茶君】NDS 第七龙神/七龙战记 85%汉化测试版",
+      "author": "冷雨伞热奶茶",
+      "published": "2019-08-09",
+      "url": "https://www.bilibili.com/video/BV134411X7FS/",
+      "why": "公开标题可核对 NDS《第七龙神/七龙战记 85%》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/19037db5614bb91c26228dd8ebd330c76159b81c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2019-08-09"
+}

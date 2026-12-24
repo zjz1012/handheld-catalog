@@ -1,0 +1,50 @@
+{
+  "slug": "psp-109",
+  "title": "少女爱上姐姐 携带版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSP 作品《少女爱上姐姐 携带版》的汉化发布或演示。视频作者为 木下萌子。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSP游戏《少女爱上姐姐 携带版》完全汉化版发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1K14N6wEED",
+      "title": "PSP游戏《少女爱上姐姐 携带版》完全汉化版发布",
+      "author": "木下萌子",
+      "published": "2026-11-02",
+      "url": "https://www.bilibili.com/video/BV1K14N6wEED/",
+      "why": "公开标题可核对 PSP《少女爱上姐姐 携带版》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/cbfe207bc10cf3d1bdf3b28ef4755598e0851133.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-02"
+}

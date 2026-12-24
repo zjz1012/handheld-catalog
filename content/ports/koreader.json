@@ -1,0 +1,54 @@
+{
+  "slug": "koreader",
+  "title": "KOReader",
+  "originalTitle": "KOReader",
+  "kind": "PortMaster 移植",
+  "status": "可玩",
+  "fileNeed": "开源可直接运行",
+  "porter": "Dia",
+  "summary": "PortMaster 公开条目《KOReader》。公开页标明可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源作品可按公开移植页直接运行。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ptkYzHETw",
+      "title": "r36s 掌机可以看番茄小说和微信读书了（用的墨水屏圈里的 KOReader 加微信番茄插件）",
+      "author": "淡淡忧伤丿淡淡愁",
+      "published": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV1ptkYzHETw/",
+      "why": "公开标题同时提到《KOReader》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/017a77871a85dcfc31a4fbbdaf5723fc6eb0a303.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "KOReader，Ready to run，更新于 2025-08-21。"
+    }
+  ],
+  "updated": "2026-12-05",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/koreader/screenshot.png"
+}

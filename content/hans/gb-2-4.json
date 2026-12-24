@@ -1,0 +1,48 @@
+{
+  "slug": "gb-2-4",
+  "title": "桃太郎電劇2 繁/簡體",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GB 作品《桃太郎電劇2 繁/簡體》的汉化发布或演示。视频作者为 kaqhahk。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GB 桃太郎電劇2 繁/簡體中文漢化【發布】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DS436QEDd",
+      "title": "GB 桃太郎電劇2 繁/簡體中文漢化【發布】",
+      "author": "kaqhahk",
+      "published": "2026-11-03",
+      "url": "https://www.bilibili.com/video/BV1DS436QEDd/",
+      "why": "公开标题可核对 GB《桃太郎電劇2 繁/簡體》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7258d13ef343c8a7d03ba10fe249cd176ec3385c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-03"
+}

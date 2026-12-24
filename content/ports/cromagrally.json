@@ -1,0 +1,54 @@
+{
+  "slug": "cromagrally",
+  "title": "Cro-Mag Rally",
+  "originalTitle": "Cro-Mag Rally",
+  "kind": "开源引擎移植",
+  "status": "可玩",
+  "fileNeed": "开源可直接运行",
+  "porter": "Cebion、brooksytech",
+  "summary": "PortMaster 公开条目《Cro-Mag Rally》。该移植标为 Ready to Run，安装后可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源可直接运行，图鉴不提供游戏文件。",
+    "公开架构：aarch64、x86_64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oP7v6MEZ8",
+      "title": "《Cro-Mag Rally》（原始人拉力赛）网页移植版",
+      "author": "黑雨D",
+      "published": "2026-06-25",
+      "url": "https://www.bilibili.com/video/BV1oP7v6MEZ8/",
+      "why": "公开标题同时提到《Cro-Mag Rally》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/43160abf7e23bb024c4c7d58ae4ab5e617a86224.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Cro-Mag Rally，Ready to Run，更新于 2025-08-14。"
+    }
+  ],
+  "updated": "2025-08-14",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/cromagrally/screenshot.jpg"
+}

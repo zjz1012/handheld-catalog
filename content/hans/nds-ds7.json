@@ -1,0 +1,49 @@
+{
+  "slug": "nds-ds7",
+  "title": "简单DS系列7，绘图方块与数独",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《简单DS系列7，绘图方块与数独》的汉化发布或演示。视频作者为 fciq。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS 简单DS系列7，绘图方块与数独 汉化版来啦，2025",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV13V9cYaEUU",
+      "title": "NDS 简单DS系列7，绘图方块与数独 汉化版来啦，2025",
+      "author": "fciq",
+      "published": "2025-02-27",
+      "url": "https://www.bilibili.com/video/BV13V9cYaEUU/",
+      "why": "公开标题可核对 NDS《简单DS系列7，绘图方块与数独》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c61097bab38067e9739bcd8a07fb6019d3cec754.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-02-27"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "minecraftjava",
+  "title": "我的世界 Java 版",
+  "originalTitle": "Minecraft - Java Edition",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Dia",
+  "summary": "PortMaster 公开条目《Minecraft - Java Edition》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：以 PortMaster 条目为准。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1cQKD6AE1R",
+      "title": "R36S 运行基岩版我的世界 (Ports最新移植)",
+      "author": "Xiao_Meow",
+      "published": "2026-06-29",
+      "url": "https://www.bilibili.com/video/BV1cQKD6AE1R/",
+      "why": "公开标题同时提到《我的世界 Java 版》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0b4a855de79a2a8289905cd45624d1fe4d451b34.jpg"
+    },
+    {
+      "bvid": "BV1nA6JBWENN",
+      "title": "开源掌机玩我的世界1.20并联机（没想到能带动）",
+      "author": "FevetI",
+      "published": "2026-01-28",
+      "url": "https://www.bilibili.com/video/BV1nA6JBWENN/",
+      "why": "公开标题同时提到《我的世界 Java 版》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/80ac511926800dd5818d64cec6bd903cb7abb3e7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Minecraft - Java Edition，Files Required，更新于 2025-10-22。"
+    }
+  ],
+  "updated": "2025-10-22",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/minecraftjava/screenshot.png"
+}

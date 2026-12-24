@@ -1,0 +1,20 @@
+{
+  "slug": "retroid-pocket-4-pro",
+  "name": "Retroid Pocket 4 Pro",
+  "brand": "Retroid",
+  "group": "hardware",
+  "os": [
+    "Android"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreen": false,
+  "chip": "天玑 1100",
+  "ram": "公开规格常见 8GB",
+  "display": "Android 掌机",
+  "summary": "常见的 Retroid 安卓掌机，适合对照中高负载安卓移植和模拟。",
+  "notes": [
+    "PortMaster 公开列表同时收录了更新的 Pocket 5 与 Pocket Mini。"
+  ]
+}

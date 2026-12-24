@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-11",
+  "title": "三国志11威力加强版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《三国志11威力加强版》的汉化发布或演示。视频作者为 编号46-。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS2《三国志11威力加强版》日版简体中文汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CanH6pER7",
+      "title": "PS2《三国志11威力加强版》日版简体中文汉化发布",
+      "author": "编号46-",
+      "published": "2026-10-22",
+      "url": "https://www.bilibili.com/video/BV1CanH6pER7/",
+      "why": "公开标题可核对 PS2《三国志11威力加强版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f3a5a483b7e750edb2561b37dc489cf50dbb0379.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-22"
+}

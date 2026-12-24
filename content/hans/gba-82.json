@@ -1,0 +1,48 @@
+{
+  "slug": "gba-82",
+  "title": "牧场物语 矿石镇的伙伴们",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《牧场物语 矿石镇的伙伴们》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBA游戏《牧场物语 矿石镇的伙伴们》2021年汉化更新",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16f4y1K7cK",
+      "title": "GBA游戏《牧场物语 矿石镇的伙伴们》2021年汉化更新",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-11-26",
+      "url": "https://www.bilibili.com/video/BV16f4y1K7cK/",
+      "why": "公开标题可核对 GBA《牧场物语 矿石镇的伙伴们》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7f018ce3586d9b040b3f351b941098cb8b8f414d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-11-26"
+}

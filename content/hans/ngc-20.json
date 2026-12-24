@@ -1,0 +1,50 @@
+{
+  "slug": "ngc-20",
+  "title": "塞尔达传说：黄昏公主",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NGC 作品《塞尔达传说：黄昏公主》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NGC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：任天堂NGC游戏《塞尔达传说：黄昏公主》神盾版官中文本汉化移植+高清纹理包，高清边框滤镜效果演示",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "NGC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Pi4y1675m",
+      "title": "任天堂NGC游戏《塞尔达传说：黄昏公主》神盾版官中文本汉化移植+高清纹理包，高清边框滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2024-01-08",
+      "url": "https://www.bilibili.com/video/BV1Pi4y1675m/",
+      "why": "公开标题可核对 NGC《塞尔达传说：黄昏公主》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/de163c2760ed6288f71ff27d38fde680d3cf1b63.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-01-08"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-96",
+  "title": "解密佳作！冒险时代活剧",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《解密佳作！冒险时代活剧》的汉化发布或演示。视频作者为 She39站在月球上。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：冷门小众PS2解密佳作！冒险时代活剧汉化+PC反编译发布！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15FUPzzEu5",
+      "title": "冷门小众PS2解密佳作！冒险时代活剧汉化+PC反编译发布！",
+      "author": "She39站在月球上",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV15FUPzzEu5/",
+      "why": "公开标题可核对 PS2《解密佳作！冒险时代活剧》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/29130560aa640b974e2e4d010b78c66bb876ff12.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-15"
+}

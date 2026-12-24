@@ -1,0 +1,10 @@
+{
+  "slug": "author-ppp",
+  "name": "迷雾ppp",
+  "focus": "3DS 等平台汉化发布",
+  "summary": "根据 B 站公开视频整理的「迷雾ppp」相关汉化条目。只记录作品名、平台和视频出处，不提供补丁或游戏文件。",
+  "platforms": [
+    "3DS",
+    "NDS"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "half-life",
+  "title": "半条命",
+  "originalTitle": "Half-Life",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "kloptops",
+  "summary": "PortMaster 公开条目《Half-Life》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64、armhf。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FJxeeJEPm",
+      "title": "PSV超经典FPS游戏“半条命”完美移植",
+      "author": "玩機社",
+      "published": "2024-10-01",
+      "url": "https://www.bilibili.com/video/BV1FJxeeJEPm/",
+      "why": "公开标题同时提到《半条命》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d6400d5b9c99239937fbb7130e43fbdad6125dfe.jpg"
+    },
+    {
+      "bvid": "BV1ujCCzYEkR",
+      "title": "打开即玩，移植到哔哩哔哩的半条命死亡竞赛。",
+      "author": "76David-Martinez",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1ujCCzYEkR/",
+      "why": "公开标题同时提到《半条命》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ca3e54aed56b96b3c2ee444fa673368218f8a6b0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Half-Life，Files Required，更新于 2025-10-04。"
+    }
+  ],
+  "updated": "2025-10-04",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/half-life/screenshot.jpg"
+}

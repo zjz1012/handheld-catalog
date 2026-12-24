@@ -1,0 +1,49 @@
+{
+  "slug": "g-01fd28e3c5-android",
+  "title": "唐老鸭历险记：高清重制版",
+  "originalTitle": "唐老鸭历险记：高清重制版",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "苏沫不爱早起",
+  "summary": "B 站公开视频记录了《唐老鸭历险记：高清重制版》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kha26nEoP",
+      "title": "《唐老鸭历险记：高清重制版》(DuckTales: Remastered) （安卓官中移植)简体中文汉化包",
+      "author": "苏沫不爱早起",
+      "published": "2026-10-02",
+      "url": "https://www.bilibili.com/video/BV1kha26nEoP/",
+      "why": "公开标题记录了《唐老鸭历险记：高清重制版》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c8588a2dfb981a599d7d4dc5c53180e823ea368e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-02"
+}

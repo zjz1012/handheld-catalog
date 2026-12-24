@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-2026-2",
+  "title": "2026年 整理分流",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《2026年 整理分流》的汉化发布或演示。视频作者为 全部资源在签名。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2026年汉化3DS游戏整理分流",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV15dc4z9E9Z",
+      "title": "2026年汉化3DS游戏整理分流",
+      "author": "全部资源在签名",
+      "published": "2026-02-11",
+      "url": "https://www.bilibili.com/video/BV15dc4z9E9Z/",
+      "why": "公开标题可核对 3DS《2026年 整理分流》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/80f6d7a05b7da509033f7d140037e96af50da8ac.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-02-11"
+}

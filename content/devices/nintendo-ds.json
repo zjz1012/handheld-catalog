@@ -1,0 +1,20 @@
+{
+  "slug": "nintendo-ds",
+  "name": "Nintendo DS / DS Lite",
+  "brand": "Nintendo",
+  "group": "hardware",
+  "os": [
+    "原厂系统"
+  ],
+  "systems": [
+    "Nintendo DS"
+  ],
+  "dualScreen": true,
+  "chip": "原厂双屏掌机",
+  "ram": "原厂规格",
+  "display": "上下双屏",
+  "summary": "NDS 汉化作品的原厂对照机，方便和开源掌机、安卓双屏掌机上的模拟体验分开看。",
+  "notes": [
+    "图鉴不提供 ROM 或补丁。"
+  ]
+}

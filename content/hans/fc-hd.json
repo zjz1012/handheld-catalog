@@ -1,0 +1,48 @@
+{
+  "slug": "fc-hd",
+  "title": "HD包和拉格朗日点",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《HD包和拉格朗日点》的汉化发布或演示。视频作者为 长不大的叔叔。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：想要FC游戏HD包和拉格朗日点汉化补丁的进来",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1St411c7V7",
+      "title": "想要FC游戏HD包和拉格朗日点汉化补丁的进来",
+      "author": "长不大的叔叔",
+      "published": "2019-07-30",
+      "url": "https://www.bilibili.com/video/BV1St411c7V7/",
+      "why": "公开标题可核对 FC《HD包和拉格朗日点》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0b97c8467582e96f55813d4a3fb26d699c01d7f4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2019-07-30"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-2-5",
+  "title": "信长之野望2烈风传",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 3DS 作品《信长之野望2烈风传》的汉化发布或演示。视频作者为 牧云foo。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：［汉化发布］3DS《信长之野望2烈风传》汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV11nJC6jEuL",
+      "title": "［汉化发布］3DS《信长之野望2烈风传》汉化发布",
+      "author": "牧云foo",
+      "published": "2026-10-15",
+      "url": "https://www.bilibili.com/video/BV11nJC6jEuL/",
+      "why": "公开标题可核对 3DS《信长之野望2烈风传》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b14666e2d89694c723845d86f9c3939a8ed8ae87.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-15"
+}

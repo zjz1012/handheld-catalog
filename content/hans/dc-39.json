@@ -1,0 +1,50 @@
+{
+  "slug": "dc-39",
+  "title": "银色幻想 版 - 版",
+  "groupSlug": "modlogue",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《银色幻想 版 - 版》的汉化发布或演示。视频作者为 猫多乐-Modlogue汉化组。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：银色幻想 DC版 - 简体中文版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uPWR6aEf2",
+      "title": "银色幻想 DC版 - 简体中文版",
+      "author": "猫多乐-Modlogue汉化组",
+      "published": "2026-11-12",
+      "url": "https://www.bilibili.com/video/BV1uPWR6aEf2/",
+      "why": "公开标题可核对 DC《银色幻想 版 - 版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fe7afff0c1e1ed3e2f5dcdb055b765bf5806cc0d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-12"
+}

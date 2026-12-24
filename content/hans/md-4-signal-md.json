@@ -1,0 +1,48 @@
+{
+  "slug": "md-4-signal-md",
+  "title": "4月/绊爱/霸权社&SIGNAL.MD",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 MD 作品《4月/绊爱/霸权社&SIGNAL.MD》的汉化发布或演示。视频作者为 夏日幻听MCE。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【4月/绊爱/霸权社&SIGNAL.MD】绊之 Allele PV2【MCE汉化组】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1as4y187Gz",
+      "title": "【4月/绊爱/霸权社&SIGNAL.MD】绊之 Allele PV2【MCE汉化组】",
+      "author": "夏日幻听MCE",
+      "published": "2023-02-24",
+      "url": "https://www.bilibili.com/video/BV1as4y187Gz/",
+      "why": "公开标题可核对 MD《4月/绊爱/霸权社&SIGNAL.MD》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/516a16c65a16e0b13da7ccaa6d231699da7fc51a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-02-24"
+}

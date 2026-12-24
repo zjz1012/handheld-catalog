@@ -1,0 +1,48 @@
+{
+  "slug": "md-4-2",
+  "title": "梦幻之星4",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 MD 作品《梦幻之星4》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：SEGA MD《梦幻之星4》意志中文版V1.4 真机花屏修正 发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hq4y1y7fY",
+      "title": "SEGA MD《梦幻之星4》意志中文版V1.4 真机花屏修正 发布",
+      "author": "白金丶星",
+      "published": "2022-01-12",
+      "url": "https://www.bilibili.com/video/BV1hq4y1y7fY/",
+      "why": "公开标题可核对 MD《梦幻之星4》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e6373e4eebc3858735eb1f171a2cca03983bfa92.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-01-12"
+}

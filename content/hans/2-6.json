@@ -1,0 +1,50 @@
+{
+  "slug": "2-6",
+  "title": "系列三国志2亚洲版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 街机 作品《系列三国志2亚洲版》的汉化发布或演示。视频作者为 背锅侠菲锅。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：街机汉化系列三国志2亚洲版汉化 补丁已分享",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16LJtzyED4",
+      "title": "街机汉化系列三国志2亚洲版汉化 补丁已分享",
+      "author": "背锅侠菲锅",
+      "published": "2025-05-20",
+      "url": "https://www.bilibili.com/video/BV16LJtzyED4/",
+      "why": "公开标题可核对 街机《系列三国志2亚洲版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e274d2044613b2c9c3e324c54cdc546b256ccc83.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-05-20"
+}

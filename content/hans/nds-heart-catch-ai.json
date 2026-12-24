@@ -1,0 +1,49 @@
+{
+  "slug": "nds-heart-catch-ai",
+  "title": "Heart Catch 光之美少女！时尚收藏 （AI",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《Heart Catch 光之美少女！时尚收藏 （AI》的汉化发布或演示。视频作者为 CureDovahkiin。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【NDS汉化】Heart Catch 光之美少女！时尚收藏 （AI汉化）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1qPxC6SEjf",
+      "title": "【NDS汉化】Heart Catch 光之美少女！时尚收藏 （AI汉化）",
+      "author": "CureDovahkiin",
+      "published": "2026-10-31",
+      "url": "https://www.bilibili.com/video/BV1qPxC6SEjf/",
+      "why": "公开标题可核对 NDS《Heart Catch 光之美少女！时尚收藏 （AI》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4a3abb410f3c3ae7e73027239594af6c0c95fda4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-31"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "wii-wii-3",
+  "title": "Wii 版超级纸片玛利欧",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Wii 作品《Wii 版超级纸片玛利欧》的汉化发布或演示。视频作者为 Jefflau柳仔频道。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Wii。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【Wii 版超级纸片玛利欧】Super Paper Mario 中文汉化版#3：剧情短片 + 1-1 冒险启程 HD 60FPS",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Wii"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1c44y1B7hj",
+      "title": "【Wii 版超级纸片玛利欧】Super Paper Mario 中文汉化版#3：剧情短片 + 1-1 冒险启程 HD 60FPS",
+      "author": "Jefflau柳仔频道",
+      "published": "2021-07-12",
+      "url": "https://www.bilibili.com/video/BV1c44y1B7hj/",
+      "why": "公开标题可核对 Wii《Wii 版超级纸片玛利欧》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1905e476cf585c02f64ae07d12471ad977912798.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-07-12"
+}

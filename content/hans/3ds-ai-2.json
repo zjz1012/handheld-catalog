@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-ai-2",
+  "title": "船新版本卡片战斗!!先导者 锁定胜利 第二作AI",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《船新版本卡片战斗!!先导者 锁定胜利 第二作AI》的汉化发布或演示。视频作者为 越來雨。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【3DS汉化更新】船新版本卡片战斗!!先导者 锁定胜利 3DS第二作AI汉化",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1YrUmz8EVM",
+      "title": "【3DS汉化更新】船新版本卡片战斗!!先导者 锁定胜利 3DS第二作AI汉化",
+      "author": "越來雨",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1YrUmz8EVM/",
+      "why": "公开标题可核对 3DS《船新版本卡片战斗!!先导者 锁定胜利 第二作AI》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/acab0b0bda327c0b569d37614343a0d3de97172f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

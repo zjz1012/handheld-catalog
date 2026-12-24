@@ -1,0 +1,50 @@
+{
+  "slug": "ss-39",
+  "title": "苍穹红莲队 御德用版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SS 作品《苍穹红莲队 御德用版》的汉化发布或演示。视频作者为 滨崎步迷宫。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：幸福来得太突然，以前汉化玩不过来，现在汉化下不过来！【世嘉土星SS正版游戏收藏赏析231】《苍穹红莲队 御德用版》语音版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FJCyznEkY",
+      "title": "幸福来得太突然，以前汉化玩不过来，现在汉化下不过来！【世嘉土星SS正版游戏收藏赏析231】《苍穹红莲队 御德用版》语音版",
+      "author": "滨崎步迷宫",
+      "published": "2026-12-14",
+      "url": "https://www.bilibili.com/video/BV1FJCyznEkY/",
+      "why": "公开标题可核对 SS《苍穹红莲队 御德用版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d67be274fcd5743d34ec040f9a34703d6116bdea.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-14"
+}

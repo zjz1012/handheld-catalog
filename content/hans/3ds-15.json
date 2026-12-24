@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-15",
+  "title": "停产了，但是还有新的",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《停产了，但是还有新的》的汉化发布或演示。视频作者为 充满游戏君。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：3DS停产了，但是还有新的汉化游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1RD4y1o7ks",
+      "title": "3DS停产了，但是还有新的汉化游戏",
+      "author": "充满游戏君",
+      "published": "2020-09-20",
+      "url": "https://www.bilibili.com/video/BV1RD4y1o7ks/",
+      "why": "公开标题可核对 3DS《停产了，但是还有新的》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d944448e37e2eb9b083ba0c7a3f33954f823c698.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2020-09-20"
+}

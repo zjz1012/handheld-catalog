@@ -1,0 +1,50 @@
+{
+  "slug": "n64-pc",
+  "title": "射击游戏神作，PC移植",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 N64 作品《射击游戏神作，PC移植》的汉化发布或演示。视频作者为 快乐游戏世界。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 N64。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：N64射击游戏神作，PC移植汉化了，无人在意！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "N64"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BDsE67Eq1",
+      "title": "N64射击游戏神作，PC移植汉化了，无人在意！",
+      "author": "快乐游戏世界",
+      "published": "2026-11-15",
+      "url": "https://www.bilibili.com/video/BV1BDsE67Eq1/",
+      "why": "公开标题可核对 N64《射击游戏神作，PC移植》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cade104e95535c5d7c502244eea089a37be27cdf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-15"
+}

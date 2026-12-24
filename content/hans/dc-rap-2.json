@@ -1,0 +1,50 @@
+{
+  "slug": "dc-rap-2",
+  "title": "小丑rap(致命玩笑",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《小丑rap(致命玩笑》的汉化发布或演示。视频作者为 账号已注销。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【个人汉化】DC小丑rap(致命玩笑)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Uk4y1M7nQ",
+      "title": "【个人汉化】DC小丑rap(致命玩笑)",
+      "author": "账号已注销",
+      "published": "2023-06-20",
+      "url": "https://www.bilibili.com/video/BV1Uk4y1M7nQ/",
+      "why": "公开标题可核对 DC《小丑rap(致命玩笑》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1db7cd8c109b0c77d8b709f3adbfbf557fb42a30.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-06-20"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-20-2",
+  "title": "独占漫改游戏 时隔20年 终于可以借助外挂器 实时翻译",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《独占漫改游戏 时隔20年 终于可以借助外挂器 实时翻译》的汉化发布或演示。视频作者为 随缘聊聊。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：桂正和 童年青春期启蒙神作 IS PS2独占漫改游戏 时隔20年 终于可以借助外挂器 实时翻译汉化 更可以选择和除了伊织外的其他女角色 最终走到一起 真圆梦童年",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Gb1azkEzt",
+      "title": "桂正和 童年青春期启蒙神作 IS PS2独占漫改游戏 时隔20年 终于可以借助外挂器 实时翻译汉化 更可以选择和除了伊织外的其他女角色 最终走到一起 真圆梦童年",
+      "author": "随缘聊聊",
+      "published": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1Gb1azkEzt/",
+      "why": "公开标题可核对 PS2《独占漫改游戏 时隔20年 终于可以借助外挂器 实时翻译》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/99540283924515c029e75001d9662ad469597a10.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-01"
+}

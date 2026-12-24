@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-dc3-1-1",
+  "title": "DC战争篇3.1.1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SFC 作品《DC战争篇3.1.1》的汉化发布或演示。视频作者为 魔改的Aniki。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【DC战争篇3.1.1】AI汉化测试发布 SFC 第三次超级机器人大战大惨事ReMix4 第1话 暗云（机体和机师数量均不得超过64）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Jwx16fENZ",
+      "title": "【DC战争篇3.1.1】AI汉化测试发布 SFC 第三次超级机器人大战大惨事ReMix4 第1话 暗云（机体和机师数量均不得超过64）",
+      "author": "魔改的Aniki",
+      "published": "2026-10-31",
+      "url": "https://www.bilibili.com/video/BV1Jwx16fENZ/",
+      "why": "公开标题可核对 SFC《DC战争篇3.1.1》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/849e35d4cb3dd7049830d1efebf6eccb0131b700.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-31"
+}

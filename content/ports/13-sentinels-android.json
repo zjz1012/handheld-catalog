@@ -1,0 +1,50 @@
+{
+  "slug": "13-sentinels-android",
+  "title": "十三机兵防卫圈",
+  "originalTitle": "13 Sentinels: Aegis Rim",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "游械师",
+  "summary": "B 站公开视频记录了《十三机兵防卫圈》的安卓原生移植、重编译或本地运行。安卓掌机上的移植演示。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15MUkzmE7W",
+      "title": "安卓掌机玩十三机兵防卫圈安卓移植版演示",
+      "author": "游械师",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV15MUkzmE7W/",
+      "why": "安卓掌机上的移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5ce2d348b719e91ad4085693a8690b926f6a8c55.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

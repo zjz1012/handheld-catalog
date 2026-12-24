@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-117",
+  "title": "平成新鬼岛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SFC 作品《平成新鬼岛》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2026年SFC汉化游戏《平成新鬼岛》AI汉化版，山内溥+宫本茂+近藤浩治等等豪华阵容，中元节推荐游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15c4R6LE8f",
+      "title": "2026年SFC汉化游戏《平成新鬼岛》AI汉化版，山内溥+宫本茂+近藤浩治等等豪华阵容，中元节推荐游戏",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-08-27",
+      "url": "https://www.bilibili.com/video/BV15c4R6LE8f/",
+      "why": "公开标题可核对 SFC《平成新鬼岛》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6b84374b0dcce4e7f0687dbed0fd0dc3ebf3a375.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-08-27"
+}

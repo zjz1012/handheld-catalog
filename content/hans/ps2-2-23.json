@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-2-23",
+  "title": "玛那学园2 ～没落学园与炼金术士们～",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《玛那学园2 ～没落学园与炼金术士们～》的汉化发布或演示。视频作者为 吉祥瑞星。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：[PS2汉化发布]玛那学园2 ～没落学园与炼金术士们～",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV171W96yEi3",
+      "title": "[PS2汉化发布]玛那学园2 ～没落学园与炼金术士们～",
+      "author": "吉祥瑞星",
+      "published": "2026-11-12",
+      "url": "https://www.bilibili.com/video/BV171W96yEi3/",
+      "why": "公开标题可核对 PS2《玛那学园2 ～没落学园与炼金术士们～》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6c054ad6e18b3199874b18a4bc1bd8c2f4f6b145.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-12"
+}

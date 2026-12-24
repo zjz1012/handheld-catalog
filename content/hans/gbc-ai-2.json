@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-ai-2",
+  "title": "徽章机器人 AI 初版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBC 作品《徽章机器人 AI 初版》的汉化发布或演示。视频作者为 DR龙且。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBC徽章机器人 AI汉化初版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TNJt6GE6U",
+      "title": "GBC徽章机器人 AI汉化初版",
+      "author": "DR龙且",
+      "published": "2026-10-16",
+      "url": "https://www.bilibili.com/video/BV1TNJt6GE6U/",
+      "why": "公开标题可核对 GBC《徽章机器人 AI 初版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a94ea29bddbe7b4226a3055c4bb7bf72efafd7f9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-16"
+}

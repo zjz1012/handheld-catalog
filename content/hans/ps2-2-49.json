@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-2-49",
+  "title": "高达无双2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《高达无双2》的汉化发布或演示。视频作者为 hkx1987。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS2《高达无双2》机械狗Officialh汉化版 修复实机死机 20261115",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GksJ6kEaW",
+      "title": "PS2《高达无双2》机械狗Officialh汉化版 修复实机死机 20261115",
+      "author": "hkx1987",
+      "published": "2026-11-15",
+      "url": "https://www.bilibili.com/video/BV1GksJ6kEaW/",
+      "why": "公开标题可核对 PS2《高达无双2》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6b568cfdcf35bb3d3d6dedfa4060f735c8160ccd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-15"
+}

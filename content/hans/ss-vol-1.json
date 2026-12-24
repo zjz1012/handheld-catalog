@@ -1,0 +1,50 @@
+{
+  "slug": "ss-vol-1",
+  "title": "心跳回忆剧场系列 Vol.1 虹色青春",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SS 作品《心跳回忆剧场系列 Vol.1 虹色青春》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：分享2026年世嘉土星和PS双版本新汉化游戏：心跳回忆剧场系列 Vol.1 虹色青春。感谢汉化作者。喜欢的千万不要错过。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1k14c6yE55",
+      "title": "分享2026年世嘉土星和PS双版本新汉化游戏：心跳回忆剧场系列 Vol.1 虹色青春。感谢汉化作者。喜欢的千万不要错过。",
+      "author": "什么都不会的傻强",
+      "published": "2026-11-02",
+      "url": "https://www.bilibili.com/video/BV1k14c6yE55/",
+      "why": "公开标题可核对 SS《心跳回忆剧场系列 Vol.1 虹色青春》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/fe6d67fe6a8c492e3363a7aaabae55920a7d7561.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-02"
+}

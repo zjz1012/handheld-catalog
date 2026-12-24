@@ -1,0 +1,62 @@
+{
+  "slug": "fnv-android",
+  "title": "辐射：新维加斯",
+  "originalTitle": "Fallout: New Vegas",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "leonfs666",
+  "summary": "B 站公开视频记录了《辐射：新维加斯》的安卓原生移植、重编译或本地运行。安卓原生移植演示；另有视频提到单屏和双屏安卓掌机都能玩。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro",
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1SU17zaEB3",
+      "title": "安卓原生移植新维加斯它来啦，文字语音全汉化！！！TTW加入",
+      "author": "leonfs666",
+      "published": "2026-11-26",
+      "url": "https://www.bilibili.com/video/BV1SU17zaEB3/",
+      "why": "安卓原生移植演示；另有视频提到单屏和双屏安卓掌机都能玩。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fc93c69a203a68a2f45ef6eaef3021cc819fca47.jpg"
+    },
+    {
+      "bvid": "BV1smUrzwEfa",
+      "title": "辐射：新维加斯重编译版，单屏/双屏安卓掌机都能玩",
+      "author": "知喵~",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1smUrzwEfa/",
+      "why": "安卓原生移植演示；另有视频提到单屏和双屏安卓掌机都能玩。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ca3c6895e1a49c0cffacf07af22d1ce94462e905.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-11-26"
+}

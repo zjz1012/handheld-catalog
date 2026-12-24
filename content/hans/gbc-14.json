@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-14",
+  "title": "钢魄核心:无瑕",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GBC 作品《钢魄核心:无瑕》的汉化发布或演示。视频作者为 黑蛇独游。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBC汉化游戏发布 - 【钢魄核心:无瑕】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CBmMBLEwH",
+      "title": "GBC汉化游戏发布 - 【钢魄核心:无瑕】",
+      "author": "黑蛇独游",
+      "published": "2025-12-11",
+      "url": "https://www.bilibili.com/video/BV1CBmMBLEwH/",
+      "why": "公开标题可核对 GBC《钢魄核心:无瑕》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bf69f5b634891c5c33d2db8339376bbbb51de780.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-12-11"
+}

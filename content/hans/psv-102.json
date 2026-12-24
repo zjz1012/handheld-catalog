@@ -1,0 +1,50 @@
+{
+  "slug": "psv-102",
+  "title": "空洞骑士",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSV 作品《空洞骑士》的汉化发布或演示。视频作者为 围炉Go官方。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【25年汉化】PSV空洞骑士 中文正式版 演示，移植游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15FHAziEDv",
+      "title": "【25年汉化】PSV空洞骑士 中文正式版 演示，移植游戏",
+      "author": "围炉Go官方",
+      "published": "2025-10-02",
+      "url": "https://www.bilibili.com/video/BV15FHAziEDv/",
+      "why": "公开标题可核对 PSV《空洞骑士》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ae9a4e690137bd2e247bd5a7e95e47b965167c5c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-10-02"
+}

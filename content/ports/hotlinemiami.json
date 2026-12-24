@@ -1,0 +1,54 @@
+{
+  "slug": "hotlinemiami",
+  "title": "迈阿密热线",
+  "originalTitle": "Hotline Miami",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Knifethrower",
+  "summary": "PortMaster 公开条目《Hotline Miami》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV152YE68ENN",
+      "title": "【汉化】迈阿密热线/Hotline Miami官中移植补丁发布",
+      "author": "西部苦力怕",
+      "published": "2026-09-08",
+      "url": "https://www.bilibili.com/video/BV152YE68ENN/",
+      "why": "公开标题同时提到《迈阿密热线》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/22b4c2ed3b9f017ad849498e9528f6270fe2b626.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Hotline Miami，Files Required，更新于 2026-12-19。"
+    }
+  ],
+  "updated": "2026-12-19",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/hotlinemiami/screenshot.png"
+}

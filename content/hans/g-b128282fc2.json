@@ -1,0 +1,50 @@
+{
+  "slug": "g-b128282fc2",
+  "title": "燃烧飞车：末日浩劫 街机",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 街机 作品《燃烧飞车：末日浩劫 街机》的汉化发布或演示。视频作者为 兰德里奥_HaoJun0823。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：《燃烧飞车：末日浩劫 街机》（Hard Truck Apocalypse ARCADE）简体中文汉化 发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sRH96DE6q",
+      "title": "《燃烧飞车：末日浩劫 街机》（Hard Truck Apocalypse ARCADE）简体中文汉化 发布",
+      "author": "兰德里奥_HaoJun0823",
+      "published": "2026-10-08",
+      "url": "https://www.bilibili.com/video/BV1sRH96DE6q/",
+      "why": "公开标题可核对 街机《燃烧飞车：末日浩劫 街机》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0513986c8571962b55f1cd8c20c2c3976ea76310.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-08"
+}

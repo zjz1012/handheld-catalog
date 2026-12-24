@@ -1,0 +1,49 @@
+{
+  "slug": "nds-61",
+  "title": "寒蝉鸣泣之时绊:第四卷·绊",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《寒蝉鸣泣之时绊:第四卷·绊》的汉化发布或演示。视频作者为 芙兰几木露。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化发布】NDS《寒蝉鸣泣之时绊:第四卷·绊》AI汉化测试版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1s3CdzsEvM",
+      "title": "【汉化发布】NDS《寒蝉鸣泣之时绊:第四卷·绊》AI汉化测试版",
+      "author": "芙兰几木露",
+      "published": "2026-12-11",
+      "url": "https://www.bilibili.com/video/BV1s3CdzsEvM/",
+      "why": "公开标题可核对 NDS《寒蝉鸣泣之时绊:第四卷·绊》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7ce9a6269a62bfc4ee20354f7ace9ce75705323e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-11"
+}

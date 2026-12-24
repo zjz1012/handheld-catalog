@@ -1,0 +1,48 @@
+{
+  "slug": "gb-ai-2",
+  "title": "AI 飞龙之拳外传 坑一定能填完",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GB 作品《AI 飞龙之拳外传 坑一定能填完》的汉化发布或演示。视频作者为 兴趣使然的瞎研究者。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：AI汉化 gb飞龙之拳外传 坑一定能填完！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FU1DzkE4z",
+      "title": "AI汉化 gb飞龙之拳外传 坑一定能填完！",
+      "author": "兴趣使然的瞎研究者",
+      "published": "2026-11-30",
+      "url": "https://www.bilibili.com/video/BV1FU1DzkE4z/",
+      "why": "公开标题可核对 GB《AI 飞龙之拳外传 坑一定能填完》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f20a588db1a035f93c68fbbd0db8812c9b24bde4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-30"
+}

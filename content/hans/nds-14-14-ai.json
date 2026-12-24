@@ -1,0 +1,49 @@
+{
+  "slug": "nds-14-14-ai",
+  "title": "口袋力量棒球14/实况口袋棒球14 AI",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《口袋力量棒球14/实况口袋棒球14 AI》的汉化发布或演示。视频作者为 我看见海浪的声音。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS汉化 口袋力量棒球14/实况口袋棒球14 AI中文显示v2.4",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV15msW6REyR",
+      "title": "NDS汉化 口袋力量棒球14/实况口袋棒球14 AI中文显示v2.4",
+      "author": "我看见海浪的声音",
+      "published": "2026-11-16",
+      "url": "https://www.bilibili.com/video/BV15msW6REyR/",
+      "why": "公开标题可核对 NDS《口袋力量棒球14/实况口袋棒球14 AI》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5477f8bafd41eba918ded873ef24b9872a2c92e2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-16"
+}

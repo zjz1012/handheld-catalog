@@ -1,0 +1,50 @@
+{
+  "slug": "psv-twin-edition",
+  "title": "约会大作战 Twin Edition 凛绪轮回",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《约会大作战 Twin Edition 凛绪轮回》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSVITA游戏《约会大作战 Twin Edition 凛绪轮回》汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pC411G7C2",
+      "title": "PSVITA游戏《约会大作战 Twin Edition 凛绪轮回》汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2024-04-09",
+      "url": "https://www.bilibili.com/video/BV1pC411G7C2/",
+      "why": "公开标题可核对 PSV《约会大作战 Twin Edition 凛绪轮回》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dab1bad17944884d6650225f593871615f8d4a00.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-04-09"
+}

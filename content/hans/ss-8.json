@@ -1,0 +1,50 @@
+{
+  "slug": "ss-8",
+  "title": "万兽之王：新世纪",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SS 作品《万兽之王：新世纪》的汉化发布或演示。视频作者为 逍遥卡哥。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：[SS]1996 世嘉土星经典战棋《万兽之王：新世纪》简体中文汉化版发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1MASKzuEz8",
+      "title": "[SS]1996 世嘉土星经典战棋《万兽之王：新世纪》简体中文汉化版发布",
+      "author": "逍遥卡哥",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1MASKzuEz8/",
+      "why": "公开标题可核对 SS《万兽之王：新世纪》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/186a3112d48f5a194a3be8a9f3f429297e182721.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

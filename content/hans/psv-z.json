@@ -1,0 +1,50 @@
+{
+  "slug": "psv-z",
+  "title": "第三次超级机器人大战Z：天狱篇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《第三次超级机器人大战Z：天狱篇》的汉化发布或演示。视频作者为 SFの隆盛君。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【SFの隆盛君】Z系列最终章 PSV《第三次超级机器人大战Z：天狱篇（汉化版）》 二周目流程（完结）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TANA6iE5z",
+      "title": "【SFの隆盛君】Z系列最终章 PSV《第三次超级机器人大战Z：天狱篇（汉化版）》 二周目流程（完结）",
+      "author": "SFの隆盛君",
+      "published": "2026-07-14",
+      "url": "https://www.bilibili.com/video/BV1TANA6iE5z/",
+      "why": "公开标题可核对 PSV《第三次超级机器人大战Z：天狱篇》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9978c2377590f00a3b4d27a1a4642b7bb5c4cfc0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-07-14"
+}

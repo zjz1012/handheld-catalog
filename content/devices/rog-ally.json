@@ -1,0 +1,20 @@
+{
+  "slug": "rog-ally",
+  "name": "ROG Ally",
+  "brand": "ASUS",
+  "group": "hardware",
+  "os": [
+    "Windows"
+  ],
+  "systems": [
+    "Windows"
+  ],
+  "dualScreen": false,
+  "chip": "AMD Z1 系列",
+  "ram": "公开规格常见 16GB",
+  "display": "1080p Windows 掌机",
+  "summary": "常见的 Windows 掌机，用来对照 PC 原生游戏、民间移植和模拟器场景。",
+  "notes": [
+    "和 Linux 开源掌机的 PortMaster 路径不同。"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "md-3000-2",
+  "title": "3000+完整收录，原版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 MD 作品《3000+完整收录，原版》的汉化发布或演示。视频作者为 惊蛰xy。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：收藏党必入的硬货，世嘉MD游戏3000+完整收录，原版汉化魔改全都有，不用到处找资源！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV152UMz9EJx",
+      "title": "收藏党必入的硬货，世嘉MD游戏3000+完整收录，原版汉化魔改全都有，不用到处找资源！",
+      "author": "惊蛰xy",
+      "published": "2026-12-18",
+      "url": "https://www.bilibili.com/video/BV152UMz9EJx/",
+      "why": "公开标题可核对 MD《3000+完整收录，原版》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/587ba6ef385c004d44cb402dc87559b9e221e893.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-18"
+}

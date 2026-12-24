@@ -1,0 +1,50 @@
+{
+  "slug": "ss-ss-2",
+  "title": "土星SS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SS 作品《土星SS》的汉化发布或演示。视频作者为 艾罗斯尼欧。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【土星SS汉化】[SS]金田一少年事件簿 星见岛 悲哀的复仇鬼汉化整合版v1.0",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18Fnp6PEUR",
+      "title": "【土星SS汉化】[SS]金田一少年事件簿 星见岛 悲哀的复仇鬼汉化整合版v1.0",
+      "author": "艾罗斯尼欧",
+      "published": "2026-10-22",
+      "url": "https://www.bilibili.com/video/BV18Fnp6PEUR/",
+      "why": "公开标题可核对 SS《土星SS》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d8e434bf9733f5e2918b3fdc89a13624fda3d368.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-22"
+}

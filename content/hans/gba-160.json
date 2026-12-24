@@ -1,0 +1,48 @@
+{
+  "slug": "gba-160",
+  "title": "公主同盟",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《公主同盟》的汉化发布或演示。视频作者为 存储无限1080p。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：gba公主同盟中文版6小时通关，嫌慢你加快速度看完",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rG12YnEw4",
+      "title": "gba公主同盟中文版6小时通关，嫌慢你加快速度看完",
+      "author": "存储无限1080p",
+      "published": "2024-10-07",
+      "url": "https://www.bilibili.com/video/BV1rG12YnEw4/",
+      "why": "公开标题可核对 GBA《公主同盟》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e483a86bf3f597d56b525c8fa3d9bed67e3b45ef.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-10-07"
+}

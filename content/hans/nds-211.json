@@ -1,0 +1,49 @@
+{
+  "slug": "nds-211",
+  "title": "数码宝贝物语：失落的进化：只在日本发售，",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《数码宝贝物语：失落的进化：只在日本发售，》的汉化发布或演示。视频作者为 疯狂小岳岳。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【NDS】数码宝贝物语：失落的进化：只在日本发售，汉化组等了它十五年",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1zVUTz4Ea5",
+      "title": "【NDS】数码宝贝物语：失落的进化：只在日本发售，汉化组等了它十五年",
+      "author": "疯狂小岳岳",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1zVUTz4Ea5/",
+      "why": "公开标题可核对 NDS《数码宝贝物语：失落的进化：只在日本发售，》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5b91d601654b055e9bd091a35351db13b7156b7b.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-15"
+}

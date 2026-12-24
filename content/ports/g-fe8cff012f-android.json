@@ -1,0 +1,49 @@
+{
+  "slug": "g-fe8cff012f-android",
+  "title": "城堡幻想曲-外传-阿里哈特战记",
+  "originalTitle": "城堡幻想曲-外传-阿里哈特战记",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "破灭陨空",
+  "summary": "B 站公开视频记录了《城堡幻想曲-外传-阿里哈特战记》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QGU9zCE49",
+      "title": "【破陨频道】尝试AI移植游戏，安卓版本的《城堡幻想曲-外传-阿里哈特战记》",
+      "author": "破灭陨空",
+      "published": "2026-12-20",
+      "url": "https://www.bilibili.com/video/BV1QGU9zCE49/",
+      "why": "公开标题记录了《城堡幻想曲-外传-阿里哈特战记》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/33c7db8a583e98f7d012bdb5046e7d99a5838699.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-20"
+}

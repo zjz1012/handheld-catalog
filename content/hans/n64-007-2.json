@@ -1,0 +1,50 @@
+{
+  "slug": "n64-007-2",
+  "title": "007黄金眼代入剧情向",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 N64 作品《007黄金眼代入剧情向》的汉化发布或演示。视频作者为 专业black客。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 N64。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【N64版】007黄金眼代入剧情向中文翻译汉化实况攻略解说（第一期：庞贝科斯大坝）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "N64"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1S2gK6hEyg",
+      "title": "【N64版】007黄金眼代入剧情向中文翻译汉化实况攻略解说（第一期：庞贝科斯大坝）",
+      "author": "专业black客",
+      "published": "2026-08-14",
+      "url": "https://www.bilibili.com/video/BV1S2gK6hEyg/",
+      "why": "公开标题可核对 N64《007黄金眼代入剧情向》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7b6e13ac320d085343a45f19fae6b35bbd4c003f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-08-14"
+}

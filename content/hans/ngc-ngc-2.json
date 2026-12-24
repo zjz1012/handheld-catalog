@@ -1,0 +1,50 @@
+{
+  "slug": "ngc-ngc-2",
+  "title": "NGC×彩监",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NGC 作品《NGC×彩监》的汉化发布或演示。视频作者为 巍巍巍巍Way。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NGC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【NGC×彩监】生化危机-代号维罗妮卡（中文版）实机全剧情娱乐流程",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "NGC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nS4y177yc",
+      "title": "【NGC×彩监】生化危机-代号维罗妮卡（中文版）实机全剧情娱乐流程",
+      "author": "巍巍巍巍Way",
+      "published": "2022-07-16",
+      "url": "https://www.bilibili.com/video/BV1nS4y177yc/",
+      "why": "公开标题可核对 NGC《NGC×彩监》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bbc64a677072fb2f5983aeba9e96991ba69c55a7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-07-16"
+}

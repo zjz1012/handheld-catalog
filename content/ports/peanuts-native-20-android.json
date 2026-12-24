@@ -1,0 +1,49 @@
+{
+  "slug": "peanuts-native-20-android",
+  "title": "新版Peanuts Native- 测试 20 款",
+  "originalTitle": "新版Peanuts Native- 测试 20 款",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "梵天之美梦",
+  "summary": "B 站公开视频记录了《新版Peanuts Native- 测试 20 款》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GmCTziEmf",
+      "title": "新版Peanuts Native- 测试 20 款移植到安卓平台的NS游戏 | 骁龙 8 Gen3 优化逆天，帧稳还不烫！",
+      "author": "梵天之美梦",
+      "published": "2026-12-06",
+      "url": "https://www.bilibili.com/video/BV1GmCTziEmf/",
+      "why": "公开标题记录了《新版Peanuts Native- 测试 20 款》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1f3bd758b9b64fc5df5aa37344f17a3cb83a82c2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-06"
+}

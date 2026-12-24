@@ -1,0 +1,63 @@
+{
+  "slug": "deadcells",
+  "title": "死亡细胞",
+  "originalTitle": "Dead Cells",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "bmdhacks",
+  "summary": "PortMaster 公开条目《Dead Cells》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV171Paz2E8d",
+      "title": "R36S也能玩死亡细胞/重生细胞（Dead Cells）了！",
+      "author": "君情六处",
+      "published": "2026-03-07",
+      "url": "https://www.bilibili.com/video/BV171Paz2E8d/",
+      "why": "公开标题同时提到《死亡细胞》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1b957ca1f0d7d5fab7f6ac544b832f51517ca1cc.jpg"
+    },
+    {
+      "bvid": "BV1SW4y1c7ZV",
+      "title": "ROG掌机游玩《死亡细胞》游戏，这游戏感觉处理器都懒得动一下。",
+      "author": "TheLongDarkNight",
+      "published": "2024-01-15",
+      "url": "https://www.bilibili.com/video/BV1SW4y1c7ZV/",
+      "why": "公开标题同时提到《死亡细胞》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/54920952ad6970d16965b292e3a37581a3961030.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Dead Cells，Files Required，更新于 2026-08-19。"
+    }
+  ],
+  "updated": "2026-08-19",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/deadcells/screenshot.png"
+}

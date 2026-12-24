@@ -1,0 +1,50 @@
+{
+  "slug": "dc-dc2",
+  "title": "世嘉DC真·德比赛马2 重生",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《世嘉DC真·德比赛马2 重生》的汉化发布或演示。视频作者为 师傅被妖怪掳走了。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：25年后，那个养马的梦终于能用中文继续了｜《世嘉DC真·德比赛马2 重生》汉化与中文播音",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZwsZ6WE1b",
+      "title": "25年后，那个养马的梦终于能用中文继续了｜《世嘉DC真·德比赛马2 重生》汉化与中文播音",
+      "author": "师傅被妖怪掳走了",
+      "published": "2026-10-29",
+      "url": "https://www.bilibili.com/video/BV1ZwsZ6WE1b/",
+      "why": "公开标题可核对 DC《世嘉DC真·德比赛马2 重生》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6db19b2a5825f24f0ebedc787d41b44b160da387.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-29"
+}

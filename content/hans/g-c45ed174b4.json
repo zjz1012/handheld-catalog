@@ -1,0 +1,50 @@
+{
+  "slug": "g-c45ed174b4",
+  "title": "恐龙快打",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 街机 作品《恐龙快打》的汉化发布或演示。视频作者为 墨岚聚游侠。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【恐龙快打 汉化】ARCADE 怀旧街机经典游戏永久高清收藏版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1184y1M7ea",
+      "title": "【恐龙快打 汉化】ARCADE 怀旧街机经典游戏永久高清收藏版",
+      "author": "墨岚聚游侠",
+      "published": "2023-04-13",
+      "url": "https://www.bilibili.com/video/BV1184y1M7ea/",
+      "why": "公开标题可核对 街机《恐龙快打》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b05d272479cdf466d184fa16104e9277b09557ee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-04-13"
+}

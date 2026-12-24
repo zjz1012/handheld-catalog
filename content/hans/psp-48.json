@@ -1,0 +1,50 @@
+{
+  "slug": "psp-48",
+  "title": "黑客时空：链接",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSP 作品《黑客时空：链接》的汉化发布或演示。视频作者为 psp之魂。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSP《黑客时空：链接》汉化版发布！网游世界的爽快\"网球\"战斗",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GkyezmEbT",
+      "title": "PSP《黑客时空：链接》汉化版发布！网游世界的爽快\"网球\"战斗",
+      "author": "psp之魂",
+      "published": "2026-11-21",
+      "url": "https://www.bilibili.com/video/BV1GkyezmEbT/",
+      "why": "公开标题可核对 PSP《黑客时空：链接》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a3dcc67e0271d1c83278fd758cfb103df9873f41.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-21"
+}

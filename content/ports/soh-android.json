@@ -1,0 +1,59 @@
+{
+  "slug": "soh-android",
+  "title": "时之笛 安卓移植",
+  "originalTitle": "Ship of Harkinian Android",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "林瓶鱼",
+  "summary": "B 站公开视频记录了《时之笛 安卓移植》的安卓原生移植、重编译或本地运行。时之笛移植版的安卓或手机演示。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14B4y1R788",
+      "title": "ship of harkinian（时之笛移植版）安卓版本来啦！",
+      "author": "林瓶鱼",
+      "published": "2023-10-25",
+      "url": "https://www.bilibili.com/video/BV14B4y1R788/",
+      "why": "时之笛移植版的安卓或手机演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9aaaaf6b3f0f0fd8e14491f000490b1848ebd63a.jpg"
+    },
+    {
+      "bvid": "BV1btU5zcEoP",
+      "title": "时之笛最新手机移植版60帧流畅运行",
+      "author": "时光游戏分享站",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1btU5zcEoP/",
+      "why": "时之笛移植版的安卓或手机演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/632d00aeae1628787365ef5af973ffef213f8fb5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2023-10-25"
+}

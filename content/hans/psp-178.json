@@ -1,0 +1,50 @@
+{
+  "slug": "psp-178",
+  "title": "绝对英雄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《绝对英雄》的汉化发布或演示。视频作者为 Csen3221。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSP 日本一《绝对英雄》汉化版 简繁体高清中文字体纹理(2026/11/12更新)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1KNKr6kEwj",
+      "title": "PSP 日本一《绝对英雄》汉化版 简繁体高清中文字体纹理(2026/11/12更新)",
+      "author": "Csen3221",
+      "published": "2026-07-19",
+      "url": "https://www.bilibili.com/video/BV1KNKr6kEwj/",
+      "why": "公开标题可核对 PSP《绝对英雄》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b086b764febc875a517ad0ddb8c36ec7c70fc881.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-07-19"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "psp-242",
+  "title": "格式 热力公园",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《格式 热力公园》的汉化发布或演示。视频作者为 我迪迦在东北い。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS1转PSP格式 热力公园 汉化版 射击名作",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QvCczJE2K",
+      "title": "PS1转PSP格式 热力公园 汉化版 射击名作",
+      "author": "我迪迦在东北い",
+      "published": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV1QvCczJE2K/",
+      "why": "公开标题可核对 PSP《格式 热力公园》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/de0457ffffe1cf0335f4370e81d71b424777c3c5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-09"
+}

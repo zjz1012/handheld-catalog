@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-98um",
+  "title": "拳皇98UM终极之战",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《拳皇98UM终极之战》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：分享2026年PS2新汉化游戏：拳皇98UM终极之战。经典中的经典。感谢汉化作者",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15nUjzCEAg",
+      "title": "分享2026年PS2新汉化游戏：拳皇98UM终极之战。经典中的经典。感谢汉化作者",
+      "author": "什么都不会的傻强",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV15nUjzCEAg/",
+      "why": "公开标题可核对 PS2《拳皇98UM终极之战》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0b41ca4e753142095c8c26f52dfc00bb0ef665e5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

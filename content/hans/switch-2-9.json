@@ -1,0 +1,50 @@
+{
+  "slug": "switch-2-9",
+  "title": "合金装备2自由之子",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《合金装备2自由之子》的汉化发布或演示。视频作者为 哈士奇狸克。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：SWITCH合金装备2自由之子汉化版+60FPS补丁",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uobx6wETM",
+      "title": "SWITCH合金装备2自由之子汉化版+60FPS补丁",
+      "author": "哈士奇狸克",
+      "published": "2026-09-06",
+      "url": "https://www.bilibili.com/video/BV1uobx6wETM/",
+      "why": "公开标题可核对 Switch《合金装备2自由之子》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dbf8c691586ca6d82c8e34181f0aff2d9bb3b541.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-06"
+}

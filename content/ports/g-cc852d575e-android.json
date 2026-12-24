@@ -1,0 +1,49 @@
+{
+  "slug": "g-cc852d575e-android",
+  "title": "刺客信条幻景",
+  "originalTitle": "刺客信条幻景",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "秋叶夏末",
+  "summary": "B 站公开视频记录了《刺客信条幻景》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vfSFziEeF",
+      "title": "（免费资源分享）iOS 版逆向移植安卓！《刺客信条幻景》骁龙 8 至尊实测，最高画质 + 55 分辨率实机体验✨",
+      "author": "秋叶夏末",
+      "published": "2026-12-21",
+      "url": "https://www.bilibili.com/video/BV1vfSFziEeF/",
+      "why": "公开标题记录了《刺客信条幻景》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/efe4a37240495a69b293c7bc259d042e8e84eb87.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-21"
+}

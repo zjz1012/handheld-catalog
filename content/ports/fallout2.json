@@ -1,0 +1,63 @@
+{
+  "slug": "fallout2",
+  "title": "辐射 2",
+  "originalTitle": "Fallout 2",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Orson",
+  "summary": "PortMaster 公开条目《Fallout 2》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aiCyzBEQi",
+      "title": "这才是老式CRPG掌机该有的样子！《辐射2》5.5寸1080p全手柄爆改版实机演示",
+      "author": "woden3702",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1aiCyzBEQi/",
+      "why": "公开标题同时提到《辐射 2》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0ea85c3c96f841e4b4533bd38330ce02996cb91f.jpg"
+    },
+    {
+      "bvid": "BV1RoU2z8ELC",
+      "title": "从 v1.2.0 连肝四版到 v1.3.2！《辐射2》掌机版大进化：Pip-Boy复古绿/60帧跟拍/自动战斗/Mod管理器/Y700真机通关",
+      "author": "woden3702",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1RoU2z8ELC/",
+      "why": "公开标题同时提到《辐射 2》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e8debb0a6929b1c47b1ed3900a9c3c2fb63c7f69.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Fallout 2，Files Required，更新于 2025-10-04。"
+    }
+  ],
+  "updated": "2025-10-04",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/fallout2/screenshot.jpg"
+}

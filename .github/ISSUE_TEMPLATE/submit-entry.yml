@@ -1,0 +1,38 @@
+name: 投稿条目
+description: 不会提 Pull Request 时，用这个表提交移植、汉化或机型资料
+title: "投稿："
+labels: ["submission"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 投稿类型
+      options:
+        - 移植
+        - 汉化作品
+        - 汉化组
+        - 机型
+        - 修正已有条目
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 名称
+      description: 作品名、汉化组名或机型名
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 公开出处
+      description: B 站视频、PortMaster 条目或其他能公开核对的页面。不要贴网盘、ROM 或补丁链接。
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 已知情况
+      description: 平台、系统、是否双屏、是否需要自备正版文件、目前看到的运行情况。
+    validations:
+      required: true

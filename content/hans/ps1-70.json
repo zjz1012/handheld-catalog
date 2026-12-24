@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-70",
+  "title": "北斗神拳",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《北斗神拳》的汉化发布或演示。视频作者为 留住我的时光。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【完结共8P】PS1 北斗神拳中文版 流程体验",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1j5A8zKEdV",
+      "title": "【完结共8P】PS1 北斗神拳中文版 流程体验",
+      "author": "留住我的时光",
+      "published": "2026-02-28",
+      "url": "https://www.bilibili.com/video/BV1j5A8zKEdV/",
+      "why": "公开标题可核对 PS1《北斗神拳》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4011769f8d33ae25cab9ea963690efbee53c8a8a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-02-28"
+}

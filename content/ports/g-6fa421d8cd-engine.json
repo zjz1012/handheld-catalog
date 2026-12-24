@@ -1,0 +1,51 @@
+{
+  "slug": "g-6fa421d8cd-engine",
+  "title": "再见了双开",
+  "originalTitle": "再见了双开",
+  "kind": "开源引擎移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "ztf147",
+  "summary": "B 站公开视频记录了《再见了双开》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hvyDz4Ebt",
+      "title": "【再见了双开】ib无需再渲染lm! 减负后掌机彻底实现原生1080p",
+      "author": "ztf147",
+      "published": "2026-11-23",
+      "url": "https://www.bilibili.com/video/BV1hvyDz4Ebt/",
+      "why": "公开标题记录了《再见了双开》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b4148973773f5acdaae8bc6ac2200cc3ddad042d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-23"
+}

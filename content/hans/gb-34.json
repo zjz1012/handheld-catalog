@@ -1,0 +1,48 @@
+{
+  "slug": "gb-34",
+  "title": "光神话",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GB 作品《光神话》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2025年GB汉化游戏《光神话》",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sa9ZY1E3r",
+      "title": "2025年GB汉化游戏《光神话》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2025-03-05",
+      "url": "https://www.bilibili.com/video/BV1sa9ZY1E3r/",
+      "why": "公开标题可核对 GB《光神话》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e1db3bc96ccc730a92902b579e8025a9d6e71dfc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-03-05"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "n64-64-ai",
+  "title": "超级机器人大战64 AI",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 N64 作品《超级机器人大战64 AI》的汉化发布或演示。视频作者为 wing0079_1。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 N64。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：N64 超级机器人大战64 AI汉化版 LEONDIY汉化版 半语音版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "N64"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QUsh6TE32",
+      "title": "N64 超级机器人大战64 AI汉化版 LEONDIY汉化版 半语音版",
+      "author": "wing0079_1",
+      "published": "2026-11-19",
+      "url": "https://www.bilibili.com/video/BV1QUsh6TE32/",
+      "why": "公开标题可核对 N64《超级机器人大战64 AI》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f07e1abaa2092be6027695e0624167a50e8c24b4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-19"
+}

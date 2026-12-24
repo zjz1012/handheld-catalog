@@ -1,0 +1,50 @@
+{
+  "slug": "psp-177",
+  "title": "我的世界",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《我的世界》的汉化发布或演示。视频作者为 EZzYxc。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSP版我的世界汉化",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vA6wB8EJU",
+      "title": "PSP版我的世界汉化",
+      "author": "EZzYxc",
+      "published": "2026-01-29",
+      "url": "https://www.bilibili.com/video/BV1vA6wB8EJU/",
+      "why": "公开标题可核对 PSP《我的世界》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f29457953b22b4963ee913b365df12ec17c43804.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-01-29"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "pvz-portable",
+  "title": "植物大战僵尸",
+  "originalTitle": "Plants Vs Zombies Portable",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "gama97",
+  "summary": "PortMaster 公开条目《Plants Vs Zombies Portable》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ikw4zxEtz",
+      "title": "爽快无比！开源掌机运行植物大战僵尸！",
+      "author": "布莱恩搞机",
+      "published": "2026-03-14",
+      "url": "https://www.bilibili.com/video/BV1ikw4zxEtz/",
+      "why": "公开标题同时提到《植物大战僵尸》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/490ada937fb362bae885e72d1c2d35acdf80fe86.jpg"
+    },
+    {
+      "bvid": "BV1ApKS6AEZE",
+      "title": "『PSP 游戏』 植物大战僵尸psp移植版 游戏试玩+资源分享（阉割、测试、非完整版）",
+      "author": "-酱油soySauce",
+      "published": "2026-06-29",
+      "url": "https://www.bilibili.com/video/BV1ApKS6AEZE/",
+      "why": "公开标题同时提到《植物大战僵尸》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dcd5df3622982e84363812336da2f527f769ecbf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Plants Vs Zombies Portable，Files Required，更新于 2026-12-19。"
+    }
+  ],
+  "updated": "2026-12-19",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/pvz_portable/screenshot.png"
+}

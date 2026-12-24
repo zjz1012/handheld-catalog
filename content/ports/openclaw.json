@@ -1,0 +1,54 @@
+{
+  "slug": "openclaw",
+  "title": "OpenClaw",
+  "originalTitle": "OpenClaw",
+  "kind": "PortMaster 移植",
+  "status": "可玩",
+  "fileNeed": "开源可直接运行",
+  "porter": "Cebion",
+  "summary": "PortMaster 公开条目《OpenClaw》。公开页标明可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源作品可按公开移植页直接运行。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15JRdBJEHb",
+      "title": "用 Steam Deck 部署 OpenClaw，太香了",
+      "author": "晓凡Ivan",
+      "published": "2026-05-09",
+      "url": "https://www.bilibili.com/video/BV15JRdBJEHb/",
+      "why": "公开标题同时提到《OpenClaw》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/44d0b3b74179144daccd3a143415b0c2eb26a26a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "OpenClaw，Ready to run，更新于 2025-10-04。"
+    }
+  ],
+  "updated": "2026-05-09",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/openclaw/screenshot.jpg"
+}

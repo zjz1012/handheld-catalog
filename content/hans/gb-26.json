@@ -1,0 +1,48 @@
+{
+  "slug": "gb-26",
+  "title": "最新 回归？",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GB 作品《最新 回归？》的汉化发布或演示。视频作者为 一群花海酱哇。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GB最新汉化回归？",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Bb5k6WE1h",
+      "title": "GB最新汉化回归？",
+      "author": "一群花海酱哇",
+      "published": "2026-05-16",
+      "url": "https://www.bilibili.com/video/BV1Bb5k6WE1h/",
+      "why": "公开标题可核对 GB《最新 回归？》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f1fd3112dcc6491d5170fa02c60b180020e032dd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-05-16"
+}

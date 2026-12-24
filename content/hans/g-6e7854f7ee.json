@@ -1,0 +1,50 @@
+{
+  "slug": "g-6e7854f7ee",
+  "title": "电子天使",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 街机 作品《电子天使》的汉化发布或演示。视频作者为 光宇之幻P。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：初音在游戏里唱中文了 - 歌姬计划街机版汉化测试【电子天使】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Gt411373E",
+      "title": "初音在游戏里唱中文了 - 歌姬计划街机版汉化测试【电子天使】",
+      "author": "光宇之幻P",
+      "published": "2019-07-18",
+      "url": "https://www.bilibili.com/video/BV1Gt411373E/",
+      "why": "公开标题可核对 街机《电子天使》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/53cfe94db2822fa8c56ef68c3ddcb23c751ed4ff.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2019-07-18"
+}

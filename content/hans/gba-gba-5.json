@@ -1,0 +1,48 @@
+{
+  "slug": "gba-gba-5",
+  "title": "GBA长篇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《GBA长篇》的汉化发布或演示。视频作者为 copaa。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：《GBA长篇》宝可梦不可思议的迷宫 赤之救助队（汉化版）剧情全流程",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nZ4y1j7zC",
+      "title": "《GBA长篇》宝可梦不可思议的迷宫 赤之救助队（汉化版）剧情全流程",
+      "author": "copaa",
+      "published": "2020-03-30",
+      "url": "https://www.bilibili.com/video/BV1nZ4y1j7zC/",
+      "why": "公开标题可核对 GBA《GBA长篇》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7fd6e34c34b13b448ca2b927ec15c7ad6e86ddf6.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2020-03-30"
+}

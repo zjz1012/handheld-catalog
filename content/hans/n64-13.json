@@ -1,0 +1,50 @@
+{
+  "slug": "n64-13",
+  "title": "动物之森神游",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 N64 作品《动物之森神游》的汉化发布或演示。视频作者为 桦叶木枫。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 N64。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：N64版动物之森神游汉化版 01搬家打工",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "N64"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mV4y1q7fs",
+      "title": "N64版动物之森神游汉化版 01搬家打工",
+      "author": "桦叶木枫",
+      "published": "2023-07-26",
+      "url": "https://www.bilibili.com/video/BV1mV4y1q7fs/",
+      "why": "公开标题可核对 N64《动物之森神游》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/de1a5f4f1321b519a1692f76e9ab71fd2f2f7da5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-07-26"
+}

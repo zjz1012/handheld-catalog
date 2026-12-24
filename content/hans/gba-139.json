@@ -1,0 +1,48 @@
+{
+  "slug": "gba-139",
+  "title": "去吧伊布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《去吧伊布》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2020年GBA改版游戏《去吧伊布》5.0汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Qt4y1q7Nh",
+      "title": "2020年GBA改版游戏《去吧伊布》5.0汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2020-10-04",
+      "url": "https://www.bilibili.com/video/BV1Qt4y1q7Nh/",
+      "why": "公开标题可核对 GBA《去吧伊布》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f44e0929d3d64f404b384e6e870fe57da159f358.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2020-10-04"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "kikai",
+  "title": "Kikai",
+  "originalTitle": "Kikai",
+  "kind": "PortMaster 移植",
+  "status": "可玩",
+  "fileNeed": "开源可直接运行",
+  "porter": "Zehmaluco",
+  "summary": "PortMaster 公开条目《Kikai》。公开页标明可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源作品可按公开移植页直接运行。",
+    "公开架构：armhf。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1M94y1N7XY",
+      "title": "【超级马里奥64】早期版本和晚期版本（振动包对应版的区别+每个版本的差异）【要素·任天堂N64·VC·Wii·NSO·移植·搬运·合集·kikai】",
+      "author": "明日之风吹拂的卡比酱",
+      "published": "2023-12-12",
+      "url": "https://www.bilibili.com/video/BV1M94y1N7XY/",
+      "why": "公开标题同时提到《Kikai》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7da55debb1c2b69694b5cb7730755a41c6d45986.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Kikai，Ready to run，更新于 2024-08-30。"
+    }
+  ],
+  "updated": "2023-12-12",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/kikai/screenshot.png"
+}

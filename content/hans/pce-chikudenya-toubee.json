@@ -1,0 +1,48 @@
+{
+  "slug": "pce-chikudenya-toubee",
+  "title": "Chikudenya Toubee",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PCE 作品《Chikudenya Toubee》的汉化发布或演示。视频作者为 爱玩游戏的老诚。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PCE。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：北斗神拳画风的古装探案游戏？PCE平台的《Chikudenya Toubee》像素绘图非常精细，漫画感十足，碍于没汉化可能难以感受其乐趣。为填补空缺还是录个视频",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "PCE"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1WFeqzmEiq",
+      "title": "北斗神拳画风的古装探案游戏？PCE平台的《Chikudenya Toubee》像素绘图非常精细，漫画感十足，碍于没汉化可能难以感受其乐趣。为填补空缺还是录个视频",
+      "author": "爱玩游戏的老诚",
+      "published": "2025-08-23",
+      "url": "https://www.bilibili.com/video/BV1WFeqzmEiq/",
+      "why": "公开标题可核对 PCE《Chikudenya Toubee》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7255e39397644db90a7cd41511cc34a851333f9a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-08-23"
+}

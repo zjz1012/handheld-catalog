@@ -1,0 +1,50 @@
+{
+  "slug": "ss-26",
+  "title": "闪亮银枪",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SS 作品《闪亮银枪》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：3D加速高清化的世嘉土星版《闪亮银枪》汉化版，，反射边框滤镜演示",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rQ4y1G7RC",
+      "title": "3D加速高清化的世嘉土星版《闪亮银枪》汉化版，，反射边框滤镜演示",
+      "author": "白金丶星",
+      "published": "2023-12-16",
+      "url": "https://www.bilibili.com/video/BV1rQ4y1G7RC/",
+      "why": "公开标题可核对 SS《闪亮银枪》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f24834a3acda1c1ddbd7d06b605d768c23ef7da9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-12-16"
+}

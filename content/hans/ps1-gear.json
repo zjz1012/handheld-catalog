@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-gear",
+  "title": "经典游戏-GEAR战士电童",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《经典游戏-GEAR战士电童》的汉化发布或演示。视频作者为 黑麻麻打游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：ps1经典游戏-GEAR战士电童中文版，支持电脑或安卓玩#gear战士电童 #ps1游戏 #经典游戏 #游戏日常分享",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12b1xzEEW3",
+      "title": "ps1经典游戏-GEAR战士电童中文版，支持电脑或安卓玩#gear战士电童 #ps1游戏 #经典游戏 #游戏日常分享",
+      "author": "黑麻麻打游戏",
+      "published": "2026-11-27",
+      "url": "https://www.bilibili.com/video/BV12b1xzEEW3/",
+      "why": "公开标题可核对 PS1《经典游戏-GEAR战士电童》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cb2c2bc2b80c3ecc6001bd2ee4d0a5b2f2cd6359.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-27"
+}

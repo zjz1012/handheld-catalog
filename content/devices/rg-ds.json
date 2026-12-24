@@ -1,0 +1,24 @@
+{
+  "slug": "rg-ds",
+  "name": "RG DS / RG DS Plus",
+  "brand": "Anbernic",
+  "group": "opensource",
+  "os": [
+    "Linux",
+    "Android"
+  ],
+  "systems": [
+    "Android 14",
+    "BananaOS",
+    "Linux"
+  ],
+  "dualScreen": true,
+  "chip": "RK3568",
+  "ram": "RG DS 3GB / RG DS Plus 1GB",
+  "display": "双屏翻盖",
+  "summary": "开源双屏掌机。BananaOS 专为这两台机器做双屏 Linux 系统，公开视频记录了简体中文维护版。",
+  "notes": [
+    "双屏形态适合对照 3DS / NDS 体验。",
+    "系统汉化和游戏汉化分开看更清楚。"
+  ]
+}

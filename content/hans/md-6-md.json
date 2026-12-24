@@ -1,0 +1,48 @@
+{
+  "slug": "md-6-md",
+  "title": "第6期 世嘉MD灌篮高手 高手正面的对决",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 MD 作品《第6期 世嘉MD灌篮高手 高手正面的对决》的汉化发布或演示。视频作者为 喵喵奶茶怀旧游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：世嘉MD游戏第6期 世嘉MD灌篮高手 高手正面的对决中文汉化版通关流程熊组汉化02 下集。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13h4y1Z7FB",
+      "title": "世嘉MD游戏第6期 世嘉MD灌篮高手 高手正面的对决中文汉化版通关流程熊组汉化02 下集。",
+      "author": "喵喵奶茶怀旧游戏",
+      "published": "2023-05-26",
+      "url": "https://www.bilibili.com/video/BV13h4y1Z7FB/",
+      "why": "公开标题可核对 MD《第6期 世嘉MD灌篮高手 高手正面的对决》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e6c50ae9f550d26b51c8579488a50fc9de285e09.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-05-26"
+}

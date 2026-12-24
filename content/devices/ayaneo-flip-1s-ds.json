@@ -1,0 +1,20 @@
+{
+  "slug": "ayaneo-flip-1s-ds",
+  "name": "AYANEO Flip 1S DS",
+  "brand": "AYANEO",
+  "group": "hardware",
+  "os": [
+    "Windows"
+  ],
+  "systems": [
+    "Windows"
+  ],
+  "dualScreen": true,
+  "chip": "Ryzen AI 9 HX 370",
+  "ram": "公开资料未单列",
+  "display": "7 英寸主屏 + 4.5 英寸副屏",
+  "summary": "Windows 翻盖双屏掌机。官方介绍强调副屏可作扩展屏，公开评测常把它和 3DS 双屏体验放在一起讨论。",
+  "notes": [
+    "副屏是 Windows 扩展屏，用法和安卓双屏模拟器布局不同。"
+  ]
+}

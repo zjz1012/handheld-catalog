@@ -1,0 +1,48 @@
+{
+  "slug": "gba-177",
+  "title": "口袋妖怪 心灵之金",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《口袋妖怪 心灵之金》的汉化发布或演示。视频作者为 宝可梦星之海。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【神坡农二】GBA掌机怀旧游戏《口袋妖怪 心灵之金中文版》实况解说GBA怀旧经典口袋妖怪心金/魂银剧情流程攻略（一周目+二周目）打到白银山小赤通关完结篇",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Pt3j6EEeJ",
+      "title": "【神坡农二】GBA掌机怀旧游戏《口袋妖怪 心灵之金中文版》实况解说GBA怀旧经典口袋妖怪心金/魂银剧情流程攻略（一周目+二周目）打到白银山小赤通关完结篇",
+      "author": "宝可梦星之海",
+      "published": "2026-07-26",
+      "url": "https://www.bilibili.com/video/BV1Pt3j6EEeJ/",
+      "why": "公开标题可核对 GBA《口袋妖怪 心灵之金》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/cfa2aa229eb117dc5500a0f4cc0973bfc5380c6a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-07-26"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "soh",
+  "title": "时之笛 Ship of Harkinian",
+  "originalTitle": "Ship of Harkinian",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Jeod、beniamino、monkeyx-net",
+  "summary": "PortMaster 公开条目《Ship of Harkinian》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64、x86_64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14B4y1R788",
+      "title": "ship of harkinian（时之笛移植版）安卓版本来啦！",
+      "author": "林瓶鱼",
+      "published": "2023-10-25",
+      "url": "https://www.bilibili.com/video/BV14B4y1R788/",
+      "why": "公开标题同时提到《时之笛 Ship of Harkinian》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9aaaaf6b3f0f0fd8e14491f000490b1848ebd63a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Ship of Harkinian，Files Required，更新于 2026-11-30。"
+    }
+  ],
+  "updated": "2026-11-30",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster-MV/PortMaster-MV-New/refs/heads/main/ports/soh/screenshot.png"
+}

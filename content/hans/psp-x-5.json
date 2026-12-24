@@ -1,0 +1,50 @@
+{
+  "slug": "psp-x-5",
+  "title": "恶魔城X 历代记",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《恶魔城X 历代记》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：分享攻氪KPA玩2026年PSP新汉化游戏：恶魔城X 历代记 。包含了pce版本跟月下的版本跟存档。全都汉化了。倒入存档打开旧的游戏就行。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kS4A6SENq",
+      "title": "分享攻氪KPA玩2026年PSP新汉化游戏：恶魔城X 历代记 。包含了pce版本跟月下的版本跟存档。全都汉化了。倒入存档打开旧的游戏就行。",
+      "author": "什么都不会的傻强",
+      "published": "2026-11-02",
+      "url": "https://www.bilibili.com/video/BV1kS4A6SENq/",
+      "why": "公开标题可核对 PSP《恶魔城X 历代记》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a5fe732d7605a552bc40eb834a373ec179553e1e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-02"
+}

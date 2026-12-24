@@ -1,0 +1,69 @@
+{
+  "slug": "fallout2-handheld",
+  "title": "辐射 2 掌机版",
+  "originalTitle": "Fallout 2 handheld build",
+  "kind": "开源引擎移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "社区移植与公开评测",
+  "summary": "根据 B 站公开视频整理的《辐射 2 掌机版》掌机移植或双屏体验条目。只记录公开标题、作者和日期，不提供游戏文件。",
+  "requirements": [
+    "先确认目标掌机系统和内存是否匹配视频里的环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动和系统更新后需要复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Linux",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aiCyzBEQi",
+      "title": "这才是老式CRPG掌机该有的样子！《辐射2》5.5寸1080p全手柄爆改版实机演示",
+      "author": "woden3702",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1aiCyzBEQi/",
+      "why": "公开标题同时提到《辐射 2 掌机版》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0ea85c3c96f841e4b4533bd38330ce02996cb91f.jpg"
+    },
+    {
+      "bvid": "BV1RoU2z8ELC",
+      "title": "从 v1.2.0 连肝四版到 v1.3.2！《辐射2》掌机版大进化：Pip-Boy复古绿/60帧跟拍/自动战斗/Mod管理器/Y700真机通关",
+      "author": "woden3702",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1RoU2z8ELC/",
+      "why": "公开标题同时提到《辐射 2 掌机版》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e8debb0a6929b1c47b1ed3900a9c3c2fb63c7f69.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频标题与简介",
+      "detail": "只整理公开标题、作者、日期和可核对的机型信息。"
+    }
+  ],
+  "updated": "2026-12-13"
+}

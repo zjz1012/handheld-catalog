@@ -1,0 +1,50 @@
+{
+  "slug": "dc-1-4",
+  "title": "莎木1半",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《莎木1半》的汉化发布或演示。视频作者为 小貳当家。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：掌机玩dc游戏莎木1半汉化简单测试",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14Zk4YTEBC",
+      "title": "掌机玩dc游戏莎木1半汉化简单测试",
+      "author": "小貳当家",
+      "published": "2024-12-21",
+      "url": "https://www.bilibili.com/video/BV14Zk4YTEBC/",
+      "why": "公开标题可核对 DC《莎木1半》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4a0a5718f1ef413bae2c258be23b3f42a72d483c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-12-21"
+}

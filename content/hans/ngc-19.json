@@ -1,0 +1,50 @@
+{
+  "slug": "ngc-19",
+  "title": "永恒的阿卡迪亚",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NGC 作品《永恒的阿卡迪亚》的汉化发布或演示。视频作者为 鸿辉社。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NGC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：永恒的阿卡迪亚NGC汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "NGC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1URW46XE1Q",
+      "title": "永恒的阿卡迪亚NGC汉化版",
+      "author": "鸿辉社",
+      "published": "2026-11-09",
+      "url": "https://www.bilibili.com/video/BV1URW46XE1Q/",
+      "why": "公开标题可核对 NGC《永恒的阿卡迪亚》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c2f23e7d1c8ae6c8a3b0ad5130a82fd3b925cd17.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-09"
+}

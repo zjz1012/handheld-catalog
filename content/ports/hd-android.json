@@ -1,0 +1,49 @@
+{
+  "slug": "hd-android",
+  "title": "塞尔达传说：风之杖 HD",
+  "originalTitle": "塞尔达传说：风之杖 HD",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Deck_HQ",
+  "summary": "B 站公开视频记录了《塞尔达传说：风之杖 HD》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zy1Nz2Emu",
+      "title": "《塞尔达传说：风之杖 HD》Steam Deck PC 原生移植版：完整性能测试",
+      "author": "Deck_HQ",
+      "published": "2026-11-28",
+      "url": "https://www.bilibili.com/video/BV1zy1Nz2Emu/",
+      "why": "公开标题记录了《塞尔达传说：风之杖 HD》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f7d2cf50219714452d58aba2d9eb37f6e05aab6b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-28"
+}

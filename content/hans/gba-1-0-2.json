@@ -1,0 +1,48 @@
+{
+  "slug": "gba-1-0-2",
+  "title": "落月1.0",
+  "groupSlug": "luoyue",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《落月1.0》的汉化发布或演示。视频作者为 东东游戏厅。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBA阿拉丁【落月1.0】汉化版简单版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XNQSB9ESx",
+      "title": "GBA阿拉丁【落月1.0】汉化版简单版",
+      "author": "东东游戏厅",
+      "published": "2026-03-25",
+      "url": "https://www.bilibili.com/video/BV1XNQSB9ESx/",
+      "why": "公开标题可核对 GBA《落月1.0》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f8b20d0e146ad798804c6e1db02b19382334bd6b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-03-25"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-f-2",
+  "title": "超级机器人大战f及完结篇合盘，",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《超级机器人大战f及完结篇合盘，》的汉化发布或演示。视频作者为 80后大孩子。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS1超级机器人大战f及完结篇合盘，汉化版，目前测试版更新中。感谢大佬@白光向日葵 制作并维护",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1w9CkzJEKu",
+      "title": "PS1超级机器人大战f及完结篇合盘，汉化版，目前测试版更新中。感谢大佬@白光向日葵 制作并维护",
+      "author": "80后大孩子",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1w9CkzJEKu/",
+      "why": "公开标题可核对 PS1《超级机器人大战f及完结篇合盘，》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ee0799a8815ee4c2a773e0e40b9dc3af2a221fce.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-13"
+}

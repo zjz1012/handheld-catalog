@@ -34,7 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main className="mx-auto w-full max-w-[1200px] flex-1 px-4 py-4 pb-24 lg:py-6 lg:pb-6">{children}</main>
           <footer className="border-t border-border bg-[var(--store-header)] pb-20 lg:pb-0">
             <div className="mx-auto max-w-[1200px] px-4 py-6 text-sm leading-6 text-muted-foreground">
-              资料来自 PortMaster 公开条目、汉化组公开介绍和 B 站公开视频标题、简介。商业游戏需自备正版文件。视频版权归原作者。图鉴不提供游戏、补丁或网盘下载。
+              资料来自 PortMaster 公开条目、汉化组公开介绍和 B 站公开视频标题、简介。商业游戏需自备正版文件。视频版权归原作者。图鉴不提供游戏、补丁或网盘下载。欢迎按仓库里的投稿说明补充或修正条目。
             </div>
           </footer>
         </ToyRuntime>

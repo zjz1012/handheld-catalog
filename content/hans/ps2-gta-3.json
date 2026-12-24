@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-gta-3",
+  "title": "经典大作：GTA罪恶都市",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《经典大作：GTA罪恶都市》的汉化发布或演示。视频作者为 jimmyjunjun。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：玩PS2经典大作：GTA罪恶都市中文版，画质完美，6星好市民游戏体验佳",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LbCczsEVC",
+      "title": "玩PS2经典大作：GTA罪恶都市中文版，画质完美，6星好市民游戏体验佳",
+      "author": "jimmyjunjun",
+      "published": "2026-12-08",
+      "url": "https://www.bilibili.com/video/BV1LbCczsEVC/",
+      "why": "公开标题可核对 PS2《经典大作：GTA罪恶都市》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3dc72ce8f5aa3266f8618172e6f74702dec9e8eb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-08"
+}

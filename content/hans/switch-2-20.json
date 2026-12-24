@@ -1,0 +1,50 @@
+{
+  "slug": "switch-2-20",
+  "title": "玩侠盗猎魔2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《玩侠盗猎魔2》的汉化发布或演示。视频作者为 超van会。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：switch玩侠盗猎魔2汉化未删减版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LPWb6iEAM",
+      "title": "switch玩侠盗猎魔2汉化未删减版",
+      "author": "超van会",
+      "published": "2026-11-09",
+      "url": "https://www.bilibili.com/video/BV1LPWb6iEAM/",
+      "why": "公开标题可核对 Switch《玩侠盗猎魔2》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d5077a9c4fcc99d03b09b0d28da660038c291ba1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-09"
+}

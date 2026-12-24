@@ -1,0 +1,63 @@
+{
+  "slug": "clannad",
+  "title": "Clannad",
+  "originalTitle": "Clannad",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Jeod、kloptops",
+  "summary": "PortMaster 公开条目《Clannad》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV139yPzZEMp",
+      "title": "双屏版重制版CLANNAD来了，如果当年的 CLANNAD 出在3ds上大概就是这个样子！",
+      "author": "知喵~",
+      "published": "2026-12-16",
+      "url": "https://www.bilibili.com/video/BV139yPzZEMp/",
+      "why": "公开标题同时提到《Clannad》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/61b8dabc4d89847f41563f13e955d9c7f6926625.jpg"
+    },
+    {
+      "bvid": "BV1wJyXzjEXS",
+      "title": "CLANNAD × 3DS】把青春装进口袋！非官方移植0.2.4测试版展示",
+      "author": "抱团取暖的胖子",
+      "published": "2026-11-23",
+      "url": "https://www.bilibili.com/video/BV1wJyXzjEXS/",
+      "why": "公开标题同时提到《Clannad》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/34d0c2b8c2c13700043cbc6c567ca61635315415.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Clannad，Files Required，更新于 2026-04-28。"
+    }
+  ],
+  "updated": "2026-12-16",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/clannad/screenshot.png"
+}

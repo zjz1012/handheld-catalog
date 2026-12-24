@@ -1,0 +1,50 @@
+{
+  "slug": "psv-2025",
+  "title": "没有好游戏？2025年的新",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《没有好游戏？2025年的新》的汉化发布或演示。视频作者为 核心玩家大川。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSV没有好游戏？2025年的新汉化你一定要试试！【汉化支援计划】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1B894Y1EgZ",
+      "title": "PSV没有好游戏？2025年的新汉化你一定要试试！【汉化支援计划】",
+      "author": "核心玩家大川",
+      "published": "2025-03-05",
+      "url": "https://www.bilibili.com/video/BV1B894Y1EgZ/",
+      "why": "公开标题可核对 PSV《没有好游戏？2025年的新》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/04fb038f1ccfa4f9edbb5e3e610370651b12aa20.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-03-05"
+}

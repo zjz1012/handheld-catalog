@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-8",
+  "title": "异度传说 系列 公测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《异度传说 系列 公测》的汉化发布或演示。视频作者为 鸿辉社。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：异度传说PS2系列汉化版公测发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Mpnd6tEpN",
+      "title": "异度传说PS2系列汉化版公测发布",
+      "author": "鸿辉社",
+      "published": "2026-10-26",
+      "url": "https://www.bilibili.com/video/BV1Mpnd6tEpN/",
+      "why": "公开标题可核对 PS2《异度传说 系列 公测》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/03bcebd034e2a4b11f9d0f416c88b0afad25c915.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-26"
+}

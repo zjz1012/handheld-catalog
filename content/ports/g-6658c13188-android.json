@@ -1,0 +1,49 @@
+{
+  "slug": "g-6658c13188-android",
+  "title": "咚奇刚 蕉力全开 安卓移植版",
+  "originalTitle": "咚奇刚 蕉力全开 安卓移植版",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "yxwkvfynhc865",
+  "summary": "B 站公开视频记录了《咚奇刚 蕉力全开 安卓移植版》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1w9UXzoEv5",
+      "title": "手机《咚奇刚 蕉力全开 安卓移植版》其实就是转译，并非真正意义上的手机版，不过帧数比switch2模拟器高很多。bzzl",
+      "author": "yxwkvfynhc865",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1w9UXzoEv5/",
+      "why": "公开标题记录了《咚奇刚 蕉力全开 安卓移植版》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b8e2445e87976b59ce76561546a5ac7e241f54a4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

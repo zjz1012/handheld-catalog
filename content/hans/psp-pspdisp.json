@@ -1,0 +1,50 @@
+{
+  "slug": "psp-pspdisp",
+  "title": "串流电脑打游戏？！PSPdisp",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSP 作品《串流电脑打游戏？！PSPdisp》的汉化发布或演示。视频作者为 百度网盘求盘。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：用PSP串流电脑打游戏？！PSPdisp汉化版发布！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vk4y1g7df",
+      "title": "用PSP串流电脑打游戏？！PSPdisp汉化版发布！",
+      "author": "百度网盘求盘",
+      "published": "2023-08-07",
+      "url": "https://www.bilibili.com/video/BV1vk4y1g7df/",
+      "why": "公开标题可核对 PSP《串流电脑打游戏？！PSPdisp》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7f944ee3660d5363b49210fa71b80fd1e3b2f26f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-08-07"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "g-76dfb5fa4c-android",
+  "title": "宝可梦：夜光白金",
+  "originalTitle": "宝可梦：夜光白金",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "青春忧伤",
+  "summary": "B 站公开视频记录了《宝可梦：夜光白金》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JP1tzVEdV",
+      "title": "宝可梦：夜光白金 安卓移植 超低功耗 高清画质 稳定60帧 8gen3完美运行 ！",
+      "author": "青春忧伤",
+      "published": "2026-11-27",
+      "url": "https://www.bilibili.com/video/BV1JP1tzVEdV/",
+      "why": "公开标题记录了《宝可梦：夜光白金》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3600648adc0e6c482789f9906b6667f4f248a171.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-27"
+}

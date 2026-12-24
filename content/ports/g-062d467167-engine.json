@@ -1,0 +1,51 @@
+{
+  "slug": "g-062d467167-engine",
+  "title": "帧率画质全对比+购买建议",
+  "originalTitle": "帧率画质全对比+购买建议",
+  "kind": "开源引擎移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "李白的漫游电台",
+  "summary": "B 站公开视频记录了《帧率画质全对比+购买建议》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19XsU6tECz",
+      "title": "掌机玩暗喻幻想香不香？NS2移植版帧率画质全对比+购买建议",
+      "author": "李白的漫游电台",
+      "published": "2026-11-18",
+      "url": "https://www.bilibili.com/video/BV19XsU6tECz/",
+      "why": "公开标题记录了《帧率画质全对比+购买建议》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9b954c62c1d8503d53f68834ff4b6126f15fbdd8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-18"
+}

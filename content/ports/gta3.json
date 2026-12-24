@@ -1,0 +1,63 @@
+{
+  "slug": "gta3",
+  "title": "侠盗猎车手 III",
+  "originalTitle": "Grand Theft Auto 3",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Orson",
+  "summary": "PortMaster 公开条目《Grand Theft Auto 3》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sTiiYrE4J",
+      "title": "掌机玩移植游戏GTA3侠盗猎车手实测",
+      "author": "小貳当家",
+      "published": "2024-12-06",
+      "url": "https://www.bilibili.com/video/BV1sTiiYrE4J/",
+      "why": "公开标题同时提到《侠盗猎车手 III》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/bb00ca5522a06454b9ab4bf8610219bce9da7a26.jpg"
+    },
+    {
+      "bvid": "BV1toD3BrEoV",
+      "title": "R36s玩gtA3。",
+      "author": "绝神无挂",
+      "published": "2026-04-05",
+      "url": "https://www.bilibili.com/video/BV1toD3BrEoV/",
+      "why": "公开标题同时提到《侠盗猎车手 III》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1a01ef3e8aea2cb60760c021b3411fa270835904.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Grand Theft Auto 3，Files Required，更新于 2025-10-07。"
+    }
+  ],
+  "updated": "2025-10-07",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster-MV/PortMaster-MV-New/refs/heads/main/ports/gta3/screenshot.jpg"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-121",
+  "title": "导演剪辑版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《导演剪辑版》的汉化发布或演示。视频作者为 小哈的怀旧游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【PS2汉化】《星之海洋3直到时间的尽头[导演剪辑版]》（2004年1月12日）[0.61版汉化：2025年12月]",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16m6gBaEMo",
+      "title": "【PS2汉化】《星之海洋3直到时间的尽头[导演剪辑版]》（2004年1月12日）[0.61版汉化：2025年12月]",
+      "author": "小哈的怀旧游戏",
+      "published": "2026-01-27",
+      "url": "https://www.bilibili.com/video/BV16m6gBaEMo/",
+      "why": "公开标题可核对 PS2《导演剪辑版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4a52315e6ff561b94d332f435b9d1517142223e5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-01-27"
+}

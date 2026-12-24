@@ -1,0 +1,50 @@
+{
+  "slug": "switch-90",
+  "title": "三角战略",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《三角战略》的汉化发布或演示。视频作者为 fun飞社。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：《三角战略》最终宣传片（中文版）。本作将于3月4日在Switch平台推出，支持中文。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pT4y1Q7HV",
+      "title": "《三角战略》最终宣传片（中文版）。本作将于3月4日在Switch平台推出，支持中文。",
+      "author": "fun飞社",
+      "published": "2022-02-22",
+      "url": "https://www.bilibili.com/video/BV1pT4y1Q7HV/",
+      "why": "公开标题可核对 Switch《三角战略》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/695d4dd8c717ee7a149a39fb305c023015d69429.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-02-22"
+}

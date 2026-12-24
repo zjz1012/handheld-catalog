@@ -1,0 +1,50 @@
+{
+  "slug": "psv-122",
+  "title": "奥丁领域：里普特拉西尔",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《奥丁领域：里普特拉西尔》的汉化发布或演示。视频作者为 love18dmkj。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSV 奥丁领域：里普特拉西尔 简体中文版测试",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1crG46VEzG",
+      "title": "PSV 奥丁领域：里普特拉西尔 简体中文版测试",
+      "author": "love18dmkj",
+      "published": "2026-05-25",
+      "url": "https://www.bilibili.com/video/BV1crG46VEzG/",
+      "why": "公开标题可核对 PSV《奥丁领域：里普特拉西尔》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4dfcace531ec3bf1641bb6bb9156fad4af5ea383.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-05-25"
+}

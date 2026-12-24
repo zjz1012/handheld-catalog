@@ -1,0 +1,48 @@
+{
+  "slug": "gb-6",
+  "title": "加美拉 大怪兽空中决战",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GB 作品《加美拉 大怪兽空中决战》的汉化发布或演示。视频作者为 求真杂记。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GB游戏《加美拉 大怪兽空中决战》汉化发布！以前只会乱按，现在才知道原来招式这么丰富",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XAaY6wE2u",
+      "title": "GB游戏《加美拉 大怪兽空中决战》汉化发布！以前只会乱按，现在才知道原来招式这么丰富",
+      "author": "求真杂记",
+      "published": "2026-09-27",
+      "url": "https://www.bilibili.com/video/BV1XAaY6wE2u/",
+      "why": "公开标题可核对 GB《加美拉 大怪兽空中决战》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cad85b9b65792291dde6c7d83d4efedc191d8bb1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-27"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "psp-psp-2",
+  "title": "PSP吧",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《PSP吧》的汉化发布或演示。视频作者为 海恩萌新天然呆。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：死或生 热带天堂 [简][PSP吧汉化组]",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Nb411b7cF",
+      "title": "死或生 热带天堂 [简][PSP吧汉化组]",
+      "author": "海恩萌新天然呆",
+      "published": "2019-02-28",
+      "url": "https://www.bilibili.com/video/BV1Nb411b7cF/",
+      "why": "公开标题可核对 PSP《PSP吧》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/949104b5b67be09c4d8b546635541bcc87db1ec8.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2019-02-28"
+}

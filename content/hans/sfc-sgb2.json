@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-sgb2",
+  "title": "实机+SGB2外设运行盗版卡带（新",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SFC 作品《实机+SGB2外设运行盗版卡带（新》的汉化发布或演示。视频作者为 旧国的骑士。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【盗版中文】第2次 超级机器人大战G 【完结】 SFC实机+SGB2外设运行盗版卡带（新汉化版）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gthNztEsW",
+      "title": "【盗版中文】第2次 超级机器人大战G 【完结】 SFC实机+SGB2外设运行盗版卡带（新汉化版）",
+      "author": "旧国的骑士",
+      "published": "2025-08-02",
+      "url": "https://www.bilibili.com/video/BV1gthNztEsW/",
+      "why": "公开标题可核对 SFC《实机+SGB2外设运行盗版卡带（新》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f3bb87fa904c06c5dc6fa10bdc048ebe5f5dea39.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-08-02"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "g-252361e3f1-android",
+  "title": "恶魔轮盘",
+  "originalTitle": "恶魔轮盘",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "zyf0990",
+  "summary": "B 站公开视频记录了《恶魔轮盘》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ABU2zCEFG",
+      "title": "恶魔轮盘 v2.2.0.6（PC+手机移植中文版）已亲测完美运行！BYSA",
+      "author": "zyf0990",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1ABU2zCEFG/",
+      "why": "公开标题记录了《恶魔轮盘》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/200b8dc21fe4e689cffc8e25988035ce561dcbfa.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

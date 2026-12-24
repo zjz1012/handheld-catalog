@@ -1,0 +1,50 @@
+{
+  "slug": "prototype-android",
+  "title": "虐杀原形",
+  "originalTitle": "Prototype",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "maz6833",
+  "summary": "B 站公开视频记录了《虐杀原形》的安卓原生移植、重编译或本地运行。安卓移植实机演示。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1WBU2zCEtb",
+      "title": "安卓移植手游《虐杀原形》简体中文实机演示，本体+启动器v0.15 EAQ",
+      "author": "maz6833",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1WBU2zCEtb/",
+      "why": "安卓移植实机演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/899f078a8477b5868fb69d319c61e3f97990d91e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

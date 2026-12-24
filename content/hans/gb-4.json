@@ -1,0 +1,48 @@
+{
+  "slug": "gb-4",
+  "title": "对，现在骂人是犯规，惩罚之吻要来咯（笑",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GB 作品《对，现在骂人是犯规，惩罚之吻要来咯（笑》的汉化发布或演示。视频作者为 青灯不弈。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【自汉化GB短篇】毒舌学弟喋喋不休？那就用吻堵上他的嘴！——《对，现在骂人是犯规，惩罚之吻要来咯（笑）》汉化发布+测试实况》",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PgShBDEsc",
+      "title": "【自汉化GB短篇】毒舌学弟喋喋不休？那就用吻堵上他的嘴！——《对，现在骂人是犯规，惩罚之吻要来咯（笑）》汉化发布+测试实况》",
+      "author": "青灯不弈",
+      "published": "2025-12-02",
+      "url": "https://www.bilibili.com/video/BV1PgShBDEsc/",
+      "why": "公开标题可核对 GB《对，现在骂人是犯规，惩罚之吻要来咯（笑》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/90745f15492f83cab2a9fa8d4366f5078a52b54b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-12-02"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "dc-2-12",
+  "title": "不义联盟2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《不义联盟2》的汉化发布或演示。视频作者为 K说数码游戏推荐。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：Steam移植手游《不义联盟2》中文版，steam特别好评的DC超级英雄格斗游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pqBDByEo3",
+      "title": "Steam移植手游《不义联盟2》中文版，steam特别好评的DC超级英雄格斗游戏",
+      "author": "K说数码游戏推荐",
+      "published": "2025-12-26",
+      "url": "https://www.bilibili.com/video/BV1pqBDByEo3/",
+      "why": "公开标题可核对 DC《不义联盟2》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ceb1e685f13cc0ed3808a93c68ad6129ba92d231.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-12-26"
+}

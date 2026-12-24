@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-12",
+  "title": "毁灭英雄",
+  "groupSlug": "author-008",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 3DS 作品《毁灭英雄》的汉化发布或演示。视频作者为 刮痧超人008。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：3ds游戏 毁灭英雄 汉化版发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1n7SKzfE6x",
+      "title": "3ds游戏 毁灭英雄 汉化版发布",
+      "author": "刮痧超人008",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1n7SKzfE6x/",
+      "why": "公开标题可核对 3DS《毁灭英雄》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a62eed112cc209901d85df97453bec6802065692.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

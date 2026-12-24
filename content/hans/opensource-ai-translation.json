@@ -1,0 +1,43 @@
+{
+  "slug": "opensource-ai-translation",
+  "title": "开源掌机 AI 翻译实测",
+  "groupSlug": "ai-translation",
+  "kind": "汉化工具",
+  "status": "已发布",
+  "summary": "这不是传统汉化组作品，而是开源掌机上的 AI 翻译实测。公开视频测试了多平台作品，适合作为另一种中文化路径。",
+  "requirements": [
+    "依赖掌机或配套工具的实时翻译能力。",
+    "效果因游戏文本和字体而异，不能直接等同于人工汉化完成度。"
+  ],
+  "notes": [
+    "视频简介列出测试作品，包括 FC 甜蜜之家、GBA 分裂细胞、SFC 勇者斗恶龙5 等。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h"
+  ],
+  "systems": [
+    "开源掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oyTNzVEi7",
+      "title": "开源掌机AI翻译游戏实测！7款经典游戏汉化效果如何？",
+      "author": "哈士奇狸克",
+      "published": "2025-06-06",
+      "url": "https://www.bilibili.com/video/BV1oyTNzVEi7/",
+      "why": "公开简介列出测试平台和作品，适合作为 AI 汉化效果入口。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/80e43c12fac8d0bcabd8373f91f718961e7e4e8d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频简介",
+      "detail": "列出测试平台与作品名称。"
+    }
+  ],
+  "updated": "2025-06-06"
+}

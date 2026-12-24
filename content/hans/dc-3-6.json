@@ -1,0 +1,50 @@
+{
+  "slug": "dc-3-6",
+  "title": "樱花大战3-巴黎在燃烧吗",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《樱花大战3-巴黎在燃烧吗》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文DC】2026年汉化的DC游戏 樱花大战3-巴黎在燃烧吗中文版 评分最高的一款樱花大战游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wBfcBpEtt",
+      "title": "【中文DC】2026年汉化的DC游戏 樱花大战3-巴黎在燃烧吗中文版 评分最高的一款樱花大战游戏",
+      "author": "全游360",
+      "published": "2026-02-22",
+      "url": "https://www.bilibili.com/video/BV1wBfcBpEtt/",
+      "why": "公开标题可核对 DC《樱花大战3-巴黎在燃烧吗》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/00406be62807d7e66ec2b19749d3995f7399d208.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-02-22"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "dc-1-21",
+  "title": "1.21/",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《1.21/》的汉化发布或演示。视频作者为 Minecraft菠萝君。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：[1.21/汉化] 超级英雄测试版V1.0 ✦ 漫威DC | 生存合成 | 变身英雄 ☭ Heroes Vanguard",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RfveBCEmc",
+      "title": "[1.21/汉化] 超级英雄测试版V1.0 ✦ 漫威DC | 生存合成 | 变身英雄 ☭ Heroes Vanguard",
+      "author": "Minecraft菠萝君",
+      "published": "2025-12-30",
+      "url": "https://www.bilibili.com/video/BV1RfveBCEmc/",
+      "why": "公开标题可核对 DC《1.21/》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a14aaf045c9edf6326355b3289c7424d6154a48e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-12-30"
+}

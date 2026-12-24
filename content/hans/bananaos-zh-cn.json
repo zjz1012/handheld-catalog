@@ -1,0 +1,50 @@
+{
+  "slug": "bananaos-zh-cn",
+  "title": "BananaOS 简体中文",
+  "groupSlug": "bananaos-zh",
+  "kind": "系统汉化",
+  "status": "维护中",
+  "summary": "BananaOS 是针对 RG DS / RG DS Plus 的轻量双屏 Linux 系统。公开视频记录了简体中文维护版和后续中文特供更新。",
+  "requirements": [
+    "适配机型为 RG DS / RG DS Plus。",
+    "这是系统界面汉化，不是单款游戏汉化。"
+  ],
+  "notes": [
+    "公开视频写明汉化与维护者为 Majirefy、知喵~。",
+    "图鉴不提供系统镜像下载。"
+  ],
+  "deviceSlugs": [
+    "rg-ds"
+  ],
+  "systems": [
+    "BananaOS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1KekrzJEze",
+      "title": "RG DS / DS Plus 玩家看过来！BananaOS 官方中文汉化分支更新发布了！",
+      "author": "知喵~",
+      "published": "2026-12-04",
+      "url": "https://www.bilibili.com/video/BV1KekrzJEze/",
+      "why": "介绍 BananaOS 简体中文维护版、适配机型和汉化维护者。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/94f5f140970dd367192fdeea10ac49a2ab615cc6.jpg"
+    },
+    {
+      "bvid": "BV1sZUVzDEsE",
+      "title": "RG DS/DSP必升！BananaOS 0.8.1中文特供版来了：10大离线应用+双屏B站/QQ音乐/漫画+EasyRPG+GPT修复",
+      "author": "知喵~",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1sZUVzDEsE/",
+      "why": "后续中文特供版更新，可对照系统汉化是否仍在维护。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fb98d7bbb3d20127a8db648e3cdb5ffba82be22f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频简介",
+      "detail": "写明适配机型、版本号和开源项目名称。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

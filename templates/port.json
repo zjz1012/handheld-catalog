@@ -1,0 +1,28 @@
+{
+  "slug": "example-port",
+  "title": "中文名",
+  "originalTitle": "Original Title",
+  "kind": "PortMaster 移植",
+  "status": "待复测",
+  "fileNeed": "需自备正版文件",
+  "porter": "移植者或项目名",
+  "summary": "用一两句话说明这是什么移植、能在哪些掌机上看到公开演示。",
+  "requirements": [
+    "写清运行前需要准备什么。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "还没有复测时，写明需要再看公开演示。"
+  ],
+  "deviceSlugs": ["rg35xx-h"],
+  "systems": ["PortMaster 支持的 Linux 定制系统"],
+  "dualScreenRelevant": false,
+  "videos": [],
+  "sources": [
+    {
+      "label": "公开出处",
+      "detail": "写明 PortMaster 条目、项目页或 B 站公开视频。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

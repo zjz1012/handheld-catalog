@@ -1,0 +1,50 @@
+{
+  "slug": "psp-3-2",
+  "title": "寄生前夜3：第三次生日",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSP 作品《寄生前夜3：第三次生日》的汉化发布或演示。视频作者为 老游戏的魔力。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【老游戏】【PSP游戏】寄生前夜3：第三次生日完全汉化版【完】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aW411Y7Tc",
+      "title": "【老游戏】【PSP游戏】寄生前夜3：第三次生日完全汉化版【完】",
+      "author": "老游戏的魔力",
+      "published": "2017-12-07",
+      "url": "https://www.bilibili.com/video/BV1aW411Y7Tc/",
+      "why": "公开标题可核对 PSP《寄生前夜3：第三次生日》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/856e57cda455f2ac972994d89f48481384c537a3.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2017-12-07"
+}

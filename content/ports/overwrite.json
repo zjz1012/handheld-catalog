@@ -1,0 +1,44 @@
+{
+  "slug": "overwrite",
+  "title": "Overwrite",
+  "originalTitle": "Overwrite",
+  "kind": "PortMaster 移植",
+  "status": "待复测",
+  "fileNeed": "开源可直接运行",
+  "porter": "tabreturn",
+  "summary": "PortMaster 公开条目《Overwrite》。公开页标明可直接运行。 暂未匹配到可核对的单款掌机实测视频，先按公开移植页收录。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源作品可按公开移植页直接运行。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Overwrite，Ready to run，更新于 2025-05-29。"
+    }
+  ],
+  "updated": "2025-05-29",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/overwrite/screenshot.png"
+}

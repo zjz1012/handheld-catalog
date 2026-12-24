@@ -1,0 +1,50 @@
+{
+  "slug": "psp-173",
+  "title": "大众网球",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《大众网球》的汉化发布或演示。视频作者为 小海龙王国。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：psp大众网球中文版非常好玩",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17v4y1w7NX",
+      "title": "psp大众网球中文版非常好玩",
+      "author": "小海龙王国",
+      "published": "2022-05-31",
+      "url": "https://www.bilibili.com/video/BV17v4y1w7NX/",
+      "why": "公开标题可核对 PSP《大众网球》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1a50aa8e355d28b1da46f74f1ec80fb96e1cb7b6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-05-31"
+}

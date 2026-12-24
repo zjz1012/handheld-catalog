@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-64",
+  "title": "勇者斗恶龙怪物篇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBC 作品《勇者斗恶龙怪物篇》的汉化发布或演示。视频作者为 bhe写作马。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：给《勇者斗恶龙怪物篇》加上血条和明雷遇敌｜GBC 汉化改造 02",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BYUSzCEU4",
+      "title": "给《勇者斗恶龙怪物篇》加上血条和明雷遇敌｜GBC 汉化改造 02",
+      "author": "bhe写作马",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1BYUSzCEU4/",
+      "why": "公开标题可核对 GBC《勇者斗恶龙怪物篇》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6228c0f473c362494f4c4f8cd71efda9ffc1845c.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

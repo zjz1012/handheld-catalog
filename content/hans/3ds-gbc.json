@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-gbc",
+  "title": "GBC新汉",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 3DS 作品《GBC新汉》的汉化发布或演示。视频作者为 围炉Go官方。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【GBC新汉】龙珠Z 传说的超战士们 1.0完全汉化 演示，附3DS格式",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Wor5YxEuj",
+      "title": "【GBC新汉】龙珠Z 传说的超战士们 1.0完全汉化 演示，附3DS格式",
+      "author": "围炉Go官方",
+      "published": "2025-01-06",
+      "url": "https://www.bilibili.com/video/BV1Wor5YxEuj/",
+      "why": "公开标题可核对 3DS《GBC新汉》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/abec59b159d0281be9f0927e031281e80abaf609.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-01-06"
+}

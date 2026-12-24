@@ -1,0 +1,44 @@
+{
+  "slug": "quake",
+  "title": "雷神之锤",
+  "originalTitle": "Quake 1",
+  "kind": "开源引擎移植",
+  "status": "待复测",
+  "fileNeed": "开源可直接运行",
+  "porter": "Christian_Haitian",
+  "summary": "PortMaster 公开条目《Quake 1》。该移植标为 Ready to Run，安装后可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源可直接运行，图鉴不提供游戏文件。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Quake 1，Ready to Run，更新于 2026-05-14。"
+    }
+  ],
+  "updated": "2026-05-14",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/quake/screenshot.png"
+}

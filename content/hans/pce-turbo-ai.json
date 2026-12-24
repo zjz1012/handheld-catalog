@@ -1,0 +1,48 @@
+{
+  "slug": "pce-turbo-ai",
+  "title": "桃太郎传说 Turbo AI",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PCE 作品《桃太郎传说 Turbo AI》的汉化发布或演示。视频作者为 O唯独。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PCE。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PCE 桃太郎传说 Turbo AI汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "PCE"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1c9n863EoL",
+      "title": "PCE 桃太郎传说 Turbo AI汉化发布",
+      "author": "O唯独",
+      "published": "2026-10-23",
+      "url": "https://www.bilibili.com/video/BV1c9n863EoL/",
+      "why": "公开标题可核对 PCE《桃太郎传说 Turbo AI》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/14bdf719b5e5089a4dd821a544ca1681430c186d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-23"
+}

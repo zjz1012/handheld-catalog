@@ -1,0 +1,50 @@
+{
+  "slug": "psv-158",
+  "title": "本增加支持",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《本增加支持》的汉化发布或演示。视频作者为 psp659123。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：psv的怪物猎人3-wii汉化版本增加支持中文输入法可以把猎人名字改成中文",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gRUhz2Erj",
+      "title": "psv的怪物猎人3-wii汉化版本增加支持中文输入法可以把猎人名字改成中文",
+      "author": "psp659123",
+      "published": "2026-12-18",
+      "url": "https://www.bilibili.com/video/BV1gRUhz2Erj/",
+      "why": "公开标题可核对 PSV《本增加支持》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6635894675e14bab812c055a7cf7b9a4139f0109.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-151",
+  "title": "恶霸鲁尼",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《恶霸鲁尼》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：分享2026年PS2新汉化游戏：恶霸鲁尼中文版美版汉化。感谢汉化作者。喜欢的可以试试。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jXnx6xEZ3",
+      "title": "分享2026年PS2新汉化游戏：恶霸鲁尼中文版美版汉化。感谢汉化作者。喜欢的可以试试。",
+      "author": "什么都不会的傻强",
+      "published": "2026-10-23",
+      "url": "https://www.bilibili.com/video/BV1jXnx6xEZ3/",
+      "why": "公开标题可核对 PS2《恶霸鲁尼》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/07b02d08fd59ba7ecfd8aaea08fefb80130a0b71.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-23"
+}

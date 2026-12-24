@@ -1,0 +1,54 @@
+{
+  "slug": "cuphead",
+  "title": "茶杯头",
+  "originalTitle": "Cuphead",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "wild1walker",
+  "summary": "PortMaster 公开条目《Cuphead》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Yh411A7zx",
+      "title": "“努比亚掌机”蛋蛋模拟器体验。4.1.9版本新功能。（骁龙8gen2八方旅人2，茶杯头，盟军敢死队2，斩妖，光明记忆无限，斩妖行，宝可梦朱紫）",
+      "author": "七点上床",
+      "published": "2023-07-06",
+      "url": "https://www.bilibili.com/video/BV1Yh411A7zx/",
+      "why": "公开标题同时提到《茶杯头》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/af44714bdecbb560ea1b6995a948110610348a3d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Cuphead，Files Required，更新于 2026-11-02。"
+    }
+  ],
+  "updated": "2026-11-02",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/cuphead/screenshot.jpg"
+}

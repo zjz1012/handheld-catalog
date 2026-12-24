@@ -1,0 +1,50 @@
+{
+  "slug": "dc-rap",
+  "title": "狂笑之蝠rap(致命玩笑",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《狂笑之蝠rap(致命玩笑》的汉化发布或演示。视频作者为 账号已注销。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【个人汉化】DC狂笑之蝠rap(致命玩笑)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12g4y1N7w7",
+      "title": "【个人汉化】DC狂笑之蝠rap(致命玩笑)",
+      "author": "账号已注销",
+      "published": "2023-06-28",
+      "url": "https://www.bilibili.com/video/BV12g4y1N7w7/",
+      "why": "公开标题可核对 DC《狂笑之蝠rap(致命玩笑》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/beef40aa0b6c5d5b2d0346cfbd026622cd2fbd7f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-06-28"
+}

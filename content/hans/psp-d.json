@@ -1,0 +1,50 @@
+{
+  "slug": "psp-d",
+  "title": "头文字D",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《头文字D》的汉化发布或演示。视频作者为 小貳当家。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：r36s掌机玩psp游戏头文字D汉化版测试",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jdSiBsEYf",
+      "title": "r36s掌机玩psp游戏头文字D汉化版测试",
+      "author": "小貳当家",
+      "published": "2025-11-30",
+      "url": "https://www.bilibili.com/video/BV1jdSiBsEYf/",
+      "why": "公开标题可核对 PSP《头文字D》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/44a8845ab93a1e7a3757be23cb784f6ac702ebdd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-11-30"
+}

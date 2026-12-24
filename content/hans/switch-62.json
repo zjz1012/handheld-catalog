@@ -1,0 +1,50 @@
+{
+  "slug": "switch-62",
+  "title": "方舟：生存进化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《方舟：生存进化》的汉化发布或演示。视频作者为 路易大金刚。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：SWITCH版《方舟：生存进化》最新2.08中文版增加新地图仙境.灭绝，太酷啦",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ah4y1X7Eo",
+      "title": "SWITCH版《方舟：生存进化》最新2.08中文版增加新地图仙境.灭绝，太酷啦",
+      "author": "路易大金刚",
+      "published": "2023-06-15",
+      "url": "https://www.bilibili.com/video/BV1ah4y1X7Eo/",
+      "why": "公开标题可核对 Switch《方舟：生存进化》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ca7e3c43e29dec4ea9042330f9fb353d84b3e8df.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-06-15"
+}

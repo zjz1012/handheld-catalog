@@ -1,0 +1,48 @@
+{
+  "slug": "gb-4-2",
+  "title": "幽游白书4-魔界统一 个人",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GB 作品《幽游白书4-魔界统一 个人》的汉化发布或演示。视频作者为 tedawo。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GB 幽游白书4-魔界统一 个人汉化加强版 发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1czx36iEcm",
+      "title": "GB 幽游白书4-魔界统一 个人汉化加强版 发布",
+      "author": "tedawo",
+      "published": "2026-10-27",
+      "url": "https://www.bilibili.com/video/BV1czx36iEcm/",
+      "why": "公开标题可核对 GB《幽游白书4-魔界统一 个人》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ce8525a3d927cc60b48ff327200f215db3744571.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-27"
+}

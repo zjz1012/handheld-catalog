@@ -1,0 +1,49 @@
+{
+  "slug": "nds-119",
+  "title": "光明力量：羽毛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《光明力量：羽毛》的汉化发布或演示。视频作者为 逆华君。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：《光明力量：羽毛》汉化预览版 | NDS经典战棋RPG中文实机演示",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1qHet6hE1H",
+      "title": "《光明力量：羽毛》汉化预览版 | NDS经典战棋RPG中文实机演示",
+      "author": "逆华君",
+      "published": "2026-09-19",
+      "url": "https://www.bilibili.com/video/BV1qHet6hE1H/",
+      "why": "公开标题可核对 NDS《光明力量：羽毛》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/024aba308f862aba8275f551c181ef51b103170b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-19"
+}

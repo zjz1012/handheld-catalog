@@ -1,0 +1,49 @@
+{
+  "slug": "g-a4f68a3fa4-android",
+  "title": "杏林物语",
+  "originalTitle": "杏林物语",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "弥彦SGR",
+  "summary": "B 站公开视频记录了《杏林物语》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Cj421U7Pq",
+      "title": "安卓手机单机游戏，STEAM移植ARPG手游《杏林物语》汉化版。",
+      "author": "弥彦SGR",
+      "published": "2024-03-05",
+      "url": "https://www.bilibili.com/video/BV1Cj421U7Pq/",
+      "why": "公开标题记录了《杏林物语》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/772780150e77c7799f21f87f39d424b68152111d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2024-03-05"
+}

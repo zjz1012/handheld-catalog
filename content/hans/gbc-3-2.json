@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-3-2",
+  "title": "超级马力欧乐园3 瓦力欧乐园",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GBC 作品《超级马力欧乐园3 瓦力欧乐园》的汉化发布或演示。视频作者为 哈士奇狸克。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBC《超级马力欧乐园3 瓦力欧乐园》DX汉化版发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17uFrztEjD",
+      "title": "GBC《超级马力欧乐园3 瓦力欧乐园》DX汉化版发布",
+      "author": "哈士奇狸克",
+      "published": "2026-02-07",
+      "url": "https://www.bilibili.com/video/BV17uFrztEjD/",
+      "why": "公开标题可核对 GBC《超级马力欧乐园3 瓦力欧乐园》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/81fbc6ed3e9f8fc8e0795f12692b02d2172c87f5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-02-07"
+}

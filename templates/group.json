@@ -1,0 +1,7 @@
+{
+  "slug": "example-group",
+  "name": "汉化组名称",
+  "focus": "主要平台或方向",
+  "summary": "用一两句话说明这个组别收录什么公开汉化。",
+  "platforms": ["GBA"]
+}

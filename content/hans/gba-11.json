@@ -1,0 +1,48 @@
+{
+  "slug": "gba-11",
+  "title": "女神战士-西雅",
+  "groupSlug": "author-360",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GBA 作品《女神战士-西雅》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文GBA】2026年10月汉化的GBA游戏 女神战士-西雅中文版 发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1u5n66mE5D",
+      "title": "【中文GBA】2026年10月汉化的GBA游戏 女神战士-西雅中文版 发布",
+      "author": "全游360",
+      "published": "2026-10-21",
+      "url": "https://www.bilibili.com/video/BV1u5n66mE5D/",
+      "why": "公开标题可核对 GBA《女神战士-西雅》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/acaba992171be594e5a49a471bb9a66c65d4994f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-21"
+}

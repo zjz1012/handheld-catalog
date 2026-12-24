@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-165",
+  "title": "極上パロディウス",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SFC 作品《極上パロディウス》的汉化发布或演示。视频作者为 忽明忽暗28。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：汉化了个SFC的老游戏《極上パロディウス》（Gokujou Parodius），译作极上疯狂大射击，也称极上沙罗曼蛇。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XmU6zGEfc",
+      "title": "汉化了个SFC的老游戏《極上パロディウス》（Gokujou Parodius），译作极上疯狂大射击，也称极上沙罗曼蛇。",
+      "author": "忽明忽暗28",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1XmU6zGEfc/",
+      "why": "公开标题可核对 SFC《極上パロディウス》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/55389824f9733103ce937290f0d6581c3887ce0d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

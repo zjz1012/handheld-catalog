@@ -1,0 +1,48 @@
+{
+  "slug": "fc-216",
+  "title": "空骑初体验绿色兵团日版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《空骑初体验绿色兵团日版》的汉化发布或演示。视频作者为 想飞的空骑。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：FC游戏 空骑初体验绿色兵团日版中文版（感觉比美版容易)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YTyPzFEDY",
+      "title": "FC游戏 空骑初体验绿色兵团日版中文版（感觉比美版容易)",
+      "author": "想飞的空骑",
+      "published": "2026-12-12",
+      "url": "https://www.bilibili.com/video/BV1YTyPzFEDY/",
+      "why": "公开标题可核对 FC《空骑初体验绿色兵团日版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ca97a2d183730203cc0dc76cf0022b8de2042bfb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-12"
+}

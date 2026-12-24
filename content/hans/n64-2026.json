@@ -1,0 +1,50 @@
+{
+  "slug": "n64-2026",
+  "title": "完美黑暗2026",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 N64 作品《完美黑暗2026》的汉化发布或演示。视频作者为 _Daytota_。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 N64。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【N64】完美黑暗2026汉化版发布 适配PC端和N64",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "N64"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SSWo6BEH7",
+      "title": "【N64】完美黑暗2026汉化版发布 适配PC端和N64",
+      "author": "_Daytota_",
+      "published": "2026-11-12",
+      "url": "https://www.bilibili.com/video/BV1SSWo6BEH7/",
+      "why": "公开标题可核对 N64《完美黑暗2026》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bb5ea298787c25969d5ce4c853ef335b0629de10.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-12"
+}

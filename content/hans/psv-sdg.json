@@ -1,0 +1,50 @@
+{
+  "slug": "psv-sdg",
+  "title": "SD高达G世纪创世",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《SD高达G世纪创世》的汉化发布或演示。视频作者为 奶白熊-Dendrobium。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【PS4/PSV】SD高达G世纪创世中文版剧情，任务攻略和事件系统完成（HELL难度）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Jx41187xj",
+      "title": "【PS4/PSV】SD高达G世纪创世中文版剧情，任务攻略和事件系统完成（HELL难度）",
+      "author": "奶白熊-Dendrobium",
+      "published": "2017-08-26",
+      "url": "https://www.bilibili.com/video/BV1Jx41187xj/",
+      "why": "公开标题可核对 PSV《SD高达G世纪创世》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c4b26b56e42ffe39973cdd88f15ffdc9d5bf9f27.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2017-08-26"
+}

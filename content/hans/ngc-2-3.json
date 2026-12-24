@@ -1,0 +1,50 @@
+{
+  "slug": "ngc-2-3",
+  "title": "密特罗德 究极2：回声",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NGC 作品《密特罗德 究极2：回声》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NGC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2026年NGC汉化游戏《密特罗德 究极2：回声》",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "NGC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Mu7S6wEMu",
+      "title": "2026年NGC汉化游戏《密特罗德 究极2：回声》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-06-06",
+      "url": "https://www.bilibili.com/video/BV1Mu7S6wEMu/",
+      "why": "公开标题可核对 NGC《密特罗德 究极2：回声》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/aa59295618e1c98ce9f9e9b9a16be9cf99f8a249.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-06-06"
+}

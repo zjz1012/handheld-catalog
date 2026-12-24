@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-ps1-10",
+  "title": "PS1 经典老游戏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《PS1 经典老游戏》的汉化发布或演示。视频作者为 ps1老游戏汉化。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：虹吸战士 3 汉化版！PS1 经典老游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14PUCzgETc",
+      "title": "虹吸战士 3 汉化版！PS1 经典老游戏",
+      "author": "ps1老游戏汉化",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV14PUCzgETc/",
+      "why": "公开标题可核对 PS1《PS1 经典老游戏》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/0203c98f6dd0346589980f4fe08684397dd1daf3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

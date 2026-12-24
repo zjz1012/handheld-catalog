@@ -1,0 +1,48 @@
+{
+  "slug": "gba-psv-3d",
+  "title": "原创 -PSV移植 口袋妖怪绿宝石3D版本",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《原创 -PSV移植 口袋妖怪绿宝石3D版本》的汉化发布或演示。视频作者为 全部资源在签名。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：原创汉化-PSV移植GBA口袋妖怪绿宝石3D版本",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BuUAzCEKd",
+      "title": "原创汉化-PSV移植GBA口袋妖怪绿宝石3D版本",
+      "author": "全部资源在签名",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1BuUAzCEKd/",
+      "why": "公开标题可核对 GBA《原创 -PSV移植 口袋妖怪绿宝石3D版本》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e8f79a399bc84e40c5b65e90fb0e8c9746551751.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-15"
+}

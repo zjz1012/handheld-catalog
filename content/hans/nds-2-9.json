@@ -1,0 +1,49 @@
+{
+  "slug": "nds-2-9",
+  "title": "西村京太郎悬疑2金泽函馆极寒峡谷 复仇之影",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《西村京太郎悬疑2金泽函馆极寒峡谷 复仇之影》的汉化发布或演示。视频作者为 玩vr乒乓的汤姆。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：nds汉化-西村京太郎悬疑2金泽函馆极寒峡谷 复仇之影",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1T1k4z1EBv",
+      "title": "nds汉化-西村京太郎悬疑2金泽函馆极寒峡谷 复仇之影",
+      "author": "玩vr乒乓的汤姆",
+      "published": "2026-12-04",
+      "url": "https://www.bilibili.com/video/BV1T1k4z1EBv/",
+      "why": "公开标题可核对 NDS《西村京太郎悬疑2金泽函馆极寒峡谷 复仇之影》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dca3835ff62759e372f508ca8f264bbeed659f09.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-04"
+}

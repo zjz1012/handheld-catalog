@@ -1,0 +1,50 @@
+{
+  "slug": "n64-8",
+  "title": "拆拆拆",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 N64 作品《拆拆拆》的汉化发布或演示。视频作者为 红之冷月。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 N64。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【拆拆拆】拆一台国行大神游游戏机，拆开看看内部构造。行货N64中文版ique",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "N64"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Xa4y1i7Po",
+      "title": "【拆拆拆】拆一台国行大神游游戏机，拆开看看内部构造。行货N64中文版ique",
+      "author": "红之冷月",
+      "published": "2020-05-14",
+      "url": "https://www.bilibili.com/video/BV1Xa4y1i7Po/",
+      "why": "公开标题可核对 N64《拆拆拆》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3a5b72e27c2413eda9a2697ddb8a65f866b55d05.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2020-05-14"
+}

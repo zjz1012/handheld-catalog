@@ -1,0 +1,48 @@
+{
+  "slug": "gba-74",
+  "title": "小马宝莉：水晶公主 出逃的彩虹",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GBA 作品《小马宝莉：水晶公主 出逃的彩虹》的汉化发布或演示。视频作者为 清蒸小师傅。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【GBA汉化发布】《小马宝莉：水晶公主 出逃的彩虹》| 独角兽公主的归家冒险 v1.2.0",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Q2y3z1EgR",
+      "title": "【GBA汉化发布】《小马宝莉：水晶公主 出逃的彩虹》| 独角兽公主的归家冒险 v1.2.0",
+      "author": "清蒸小师傅",
+      "published": "2026-11-22",
+      "url": "https://www.bilibili.com/video/BV1Q2y3z1EgR/",
+      "why": "公开标题可核对 GBA《小马宝莉：水晶公主 出逃的彩虹》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7524c67f82b7063ee0a9451b1d4a5d2f915db03c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-22"
+}

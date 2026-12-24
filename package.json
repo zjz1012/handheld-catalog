@@ -6,7 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "predev": "npm run catalog:build",
+    "prebuild": "npm run catalog:build",
+    "catalog:build": "node scripts/build-catalog.mjs",
+    "catalog:check": "node scripts/validate-catalog.mjs",
+    "catalog:new": "node scripts/new-entry.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

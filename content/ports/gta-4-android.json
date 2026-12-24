@@ -1,0 +1,49 @@
+{
+  "slug": "gta-4-android",
+  "title": "侠盗猎车手GTA 4",
+  "originalTitle": "侠盗猎车手GTA 4",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "非梦nanjing",
+  "summary": "B 站公开视频记录了《侠盗猎车手GTA 4》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Sp2pBfELw",
+      "title": "《侠盗猎车手GTA 4》奈飞移植版什么时候出？粉丝自制版（1.1GB）测试 | Netflix 手机原生移植版 安卓&iOS",
+      "author": "非梦nanjing",
+      "published": "2025-12-06",
+      "url": "https://www.bilibili.com/video/BV1Sp2pBfELw/",
+      "why": "公开标题记录了《侠盗猎车手GTA 4》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f82ab835156c310af312be342b70871b5af73dfb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2025-12-06"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "psp-fon11bup-tritoch",
+  "title": "修复更新：血战唐人街字体Fon11优化版。感谢B站up-Tritoch",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《修复更新：血战唐人街字体Fon11优化版。感谢B站up-Tritoch》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：分享PSP汉化修复更新：血战唐人街字体Fon11优化版。感谢B站up-Tritoch汉化修复字体。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1EZUrzsEB4",
+      "title": "分享PSP汉化修复更新：血战唐人街字体Fon11优化版。感谢B站up-Tritoch汉化修复字体。",
+      "author": "什么都不会的傻强",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1EZUrzsEB4/",
+      "why": "公开标题可核对 PSP《修复更新：血战唐人街字体Fon11优化版。感谢B站up-Tritoch》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d2c521da3ce8af7a677f9ea9de0d486f860399dc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

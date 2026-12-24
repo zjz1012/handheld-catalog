@@ -1,0 +1,50 @@
+{
+  "slug": "ss-rpg",
+  "title": "铁甲飞龙RPG",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SS 作品《铁甲飞龙RPG》的汉化发布或演示。视频作者为 滨崎步迷宫。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【2025.8.23】世嘉土星《铁甲飞龙RPG 汉化版 v1.00》发布！ #世嘉土星30周年纪念#",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oEeqzeEGH",
+      "title": "【2025.8.23】世嘉土星《铁甲飞龙RPG 汉化版 v1.00》发布！ #世嘉土星30周年纪念#",
+      "author": "滨崎步迷宫",
+      "published": "2025-08-23",
+      "url": "https://www.bilibili.com/video/BV1oEeqzeEGH/",
+      "why": "公开标题可核对 SS《铁甲飞龙RPG》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/610a8b262f17928675fcb7704971c90089a0cf1e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-08-23"
+}

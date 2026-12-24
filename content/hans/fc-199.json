@@ -1,0 +1,48 @@
+{
+  "slug": "fc-199",
+  "title": "红白机游戏魂斗罗",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《红白机游戏魂斗罗》的汉化发布或演示。视频作者为 小貳当家。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：rgb10x掌机玩经典fc红白机游戏魂斗罗汉化版前两关测试",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oWUeByELN",
+      "title": "rgb10x掌机玩经典fc红白机游戏魂斗罗汉化版前两关测试",
+      "author": "小貳当家",
+      "published": "2025-11-26",
+      "url": "https://www.bilibili.com/video/BV1oWUeByELN/",
+      "why": "公开标题可核对 FC《红白机游戏魂斗罗》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6b1bed2da02162a5551284ee028dac13b5abdc1b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-11-26"
+}

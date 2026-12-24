@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-ps2-6",
+  "title": "PS2新游",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《PS2新游》的汉化发布或演示。视频作者为 围炉Go官方。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【PS2新游】实况足球2023 世界杯版，汉化演示",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SM411m7cr",
+      "title": "【PS2新游】实况足球2023 世界杯版，汉化演示",
+      "author": "围炉Go官方",
+      "published": "2022-12-25",
+      "url": "https://www.bilibili.com/video/BV1SM411m7cr/",
+      "why": "公开标题可核对 PS2《PS2新游》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5f86bfefbd0b4dfef55840bd52c67261d3ec7b08.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-12-25"
+}

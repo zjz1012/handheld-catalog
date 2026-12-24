@@ -1,0 +1,48 @@
+{
+  "slug": "gba-gba-11",
+  "title": "GBA口袋妖怪 灵魂金",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《GBA口袋妖怪 灵魂金》的汉化发布或演示。视频作者为 半夜不睡觉起床上厕所。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：最新汉化！9代精灵！原创超进化！开局九选一！成就系统！精灵bods首领！隐藏洞穴！！！！更多玩法等你来探索！[GBA口袋妖怪 灵魂金]",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sQC2zKEQi",
+      "title": "最新汉化！9代精灵！原创超进化！开局九选一！成就系统！精灵bods首领！隐藏洞穴！！！！更多玩法等你来探索！[GBA口袋妖怪 灵魂金]",
+      "author": "半夜不睡觉起床上厕所",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1sQC2zKEQi/",
+      "why": "公开标题可核对 GBA《GBA口袋妖怪 灵魂金》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5acdca567d9d6297c8f096f5222b1739178dd28f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-13"
+}

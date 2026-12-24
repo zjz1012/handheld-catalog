@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-212",
+  "title": "白中探险部",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《白中探险部》的汉化发布或演示。视频作者为 短命的喵。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS2白中探险部中文版真结局",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NCyAz2EvT",
+      "title": "PS2白中探险部中文版真结局",
+      "author": "短命的喵",
+      "published": "2026-12-12",
+      "url": "https://www.bilibili.com/video/BV1NCyAz2EvT/",
+      "why": "公开标题可核对 PS2《白中探险部》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/48e2184396a66eb6301002bd342982ed2791707a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-12"
+}

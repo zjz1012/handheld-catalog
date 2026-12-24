@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-115",
+  "title": "太鼓达人大冒险系列",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《太鼓达人大冒险系列》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化资源分享】3DS 太鼓达人大冒险系列 汉化试玩 ！猫梨出品",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1RcGwzCELY",
+      "title": "【汉化资源分享】3DS 太鼓达人大冒险系列 汉化试玩 ！猫梨出品",
+      "author": "雪之舞神",
+      "published": "2025-07-09",
+      "url": "https://www.bilibili.com/video/BV1RcGwzCELY/",
+      "why": "公开标题可核对 3DS《太鼓达人大冒险系列》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1fb9d82b3e3e47902e7a9ef307668994071f8c44.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-07-09"
+}

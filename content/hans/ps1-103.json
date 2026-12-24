@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-103",
+  "title": "铃木爆发",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《铃木爆发》的汉化发布或演示。视频作者为 Netrams。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：什么东西都能变成炸弹？PS1奇作《铃木爆发》高清汉化版！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1cipp64EWj",
+      "title": "什么东西都能变成炸弹？PS1奇作《铃木爆发》高清汉化版！",
+      "author": "Netrams",
+      "published": "2026-10-11",
+      "url": "https://www.bilibili.com/video/BV1cipp64EWj/",
+      "why": "公开标题可核对 PS1《铃木爆发》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/56961eba8f5ad37156e0b59d57df232026609e6e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-11"
+}

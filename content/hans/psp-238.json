@@ -1,0 +1,50 @@
+{
+  "slug": "psp-238",
+  "title": "安琪莉可归来",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《安琪莉可归来》的汉化发布或演示。视频作者为 白希洛的冒险笔记。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSP《安琪莉可归来》汉化预览",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14ZCtzJE5A",
+      "title": "PSP《安琪莉可归来》汉化预览",
+      "author": "白希洛的冒险笔记",
+      "published": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV14ZCtzJE5A/",
+      "why": "公开标题可核对 PSP《安琪莉可归来》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f8684fcbb570f0389d0b62c0fb3a6beff9c2df20.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-09"
+}

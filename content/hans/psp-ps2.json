@@ -1,0 +1,50 @@
+{
+  "slug": "psp-ps2",
+  "title": "重校对和PS2移植",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《重校对和PS2移植》的汉化发布或演示。视频作者为 分柿方橙Spikey。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【A9-玛娜传奇】学园的炼金术士们~PS2版汉化文本处理工作流测试（Play汉化组PSP汉化重校对和PS2移植）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mi4c6DEAn",
+      "title": "【A9-玛娜传奇】学园的炼金术士们~PS2版汉化文本处理工作流测试（Play汉化组PSP汉化重校对和PS2移植）",
+      "author": "分柿方橙Spikey",
+      "published": "2026-11-02",
+      "url": "https://www.bilibili.com/video/BV1mi4c6DEAn/",
+      "why": "公开标题可核对 PSP《重校对和PS2移植》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7ba6910331371eb9dd802bab6219a13f184b8b1d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-02"
+}

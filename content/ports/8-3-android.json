@@ -1,0 +1,49 @@
+{
+  "slug": "8-3-android",
+  "title": "使命召唤8 现代战争3",
+  "originalTitle": "使命召唤8 现代战争3",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "不再快乐的小狐仙",
+  "summary": "B 站公开视频记录了《使命召唤8 现代战争3》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RkUKzmEmm",
+      "title": "汉化版《使命召唤8 现代战争3》安卓移植版来了！！全程满帧不发热！！吊打模拟器！！",
+      "author": "不再快乐的小狐仙",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1RkUKzmEmm/",
+      "why": "公开标题记录了《使命召唤8 现代战争3》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/881a7400c8cf5d874fb8d5064c582b7d30d922d7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-15"
+}

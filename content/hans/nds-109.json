@@ -1,0 +1,49 @@
+{
+  "slug": "nds-109",
+  "title": "宝可梦传说德尔塔",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《宝可梦传说德尔塔》的汉化发布或演示。视频作者为 小肉雞。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【宝可梦传说德尔塔】『最新汉化』俩主角双线冒险，一起探寻陨石躁动的异变与真相！Pokemon Legends Delta",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV15TySzoE4W",
+      "title": "【宝可梦传说德尔塔】『最新汉化』俩主角双线冒险，一起探寻陨石躁动的异变与真相！Pokemon Legends Delta",
+      "author": "小肉雞",
+      "published": "2026-11-26",
+      "url": "https://www.bilibili.com/video/BV15TySzoE4W/",
+      "why": "公开标题可核对 NDS《宝可梦传说德尔塔》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9e389010def8a866a310d38bd95c8045e201f37c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-26"
+}

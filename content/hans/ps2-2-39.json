@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-2-39",
+  "title": "龙与地下城2：黑暗秘影",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《龙与地下城2：黑暗秘影》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：CPS2经典街机游戏《龙与地下城2：黑暗秘影》中文汉化版，像素点阵反射滤镜效果演示",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xy4y1Z7NV",
+      "title": "CPS2经典街机游戏《龙与地下城2：黑暗秘影》中文汉化版，像素点阵反射滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2023-02-21",
+      "url": "https://www.bilibili.com/video/BV1xy4y1Z7NV/",
+      "why": "公开标题可核对 PS2《龙与地下城2：黑暗秘影》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/58aee5e5b3c00b09438b3d20741bc504e7b909f1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-02-21"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "spider-man-android",
+  "title": "神奇蜘蛛侠",
+  "originalTitle": "The Amazing Spider-Man",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Vesper_维斯珀_",
+  "summary": "B 站公开视频记录了《神奇蜘蛛侠》的安卓原生移植、重编译或本地运行。骁龙 8s Gen 3 上的安卓移植运行。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kMUDzSEBZ",
+      "title": "神奇蜘蛛侠1安卓移植版低画质骁龙8sgen3运行",
+      "author": "Vesper_维斯珀_",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1kMUDzSEBZ/",
+      "why": "骁龙 8s Gen 3 上的安卓移植运行。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/898b935070ad35644e1143f47c30f5dde72c815e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

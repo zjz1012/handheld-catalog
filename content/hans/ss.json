@@ -1,0 +1,50 @@
+{
+  "slug": "ss",
+  "title": "守护英雄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SS 作品《守护英雄》的汉化发布或演示。视频作者为 羅羅湯馬西。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【经典再现】 世嘉土星动作游戏《守护英雄》汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1354y1d7RV",
+      "title": "【经典再现】 世嘉土星动作游戏《守护英雄》汉化发布",
+      "author": "羅羅湯馬西",
+      "published": "2020-04-01",
+      "url": "https://www.bilibili.com/video/BV1354y1d7RV/",
+      "why": "公开标题可核对 SS《守护英雄》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/dce64e96129d89ecfbff62d1d5c527ff2fcc30eb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2020-04-01"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "android-recompile-roundup",
+  "title": "安卓重编译盘点",
+  "originalTitle": "Android native recompile roundup",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "非梦nanjing",
+  "summary": "B 站公开视频记录了《安卓重编译盘点》的安卓原生移植、重编译或本地运行。盘点安卓端 PC 与主机移植、静态重编译项目，适合作为安卓移植入口。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14oSHz7Ew7",
+      "title": "Cherry Native与多路重编译实测：20款安卓端 PC/主机移植与重编译游戏大点评",
+      "author": "非梦nanjing",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV14oSHz7Ew7/",
+      "why": "盘点安卓端 PC 与主机移植、静态重编译项目，适合作为安卓移植入口。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9b739f97c0fe9806a6674384ca0e40dc43d433f0.jpg"
+    },
+    {
+      "bvid": "BV1AF1zz1E3J",
+      "title": "30+款PC与主机游戏登陆安卓：最新静态重编译与原生移植游戏性能与画面测试",
+      "author": "非梦nanjing",
+      "published": "2026-12-02",
+      "url": "https://www.bilibili.com/video/BV1AF1zz1E3J/",
+      "why": "盘点安卓端 PC 与主机移植、静态重编译项目，适合作为安卓移植入口。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/28940d5fb51fd34c3cad4a1edfa6fda96b06bb35.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

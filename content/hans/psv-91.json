@@ -1,0 +1,50 @@
+{
+  "slug": "psv-91",
+  "title": "独占内容",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《独占内容》的汉化发布或演示。视频作者为 RailGun_炮姐。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【少女理论及其周边/乙女理論とその周辺】PSV独占内容汉化——共通线+里想奈线",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18vpd6KE2v",
+      "title": "【少女理论及其周边/乙女理論とその周辺】PSV独占内容汉化——共通线+里想奈线",
+      "author": "RailGun_炮姐",
+      "published": "2026-10-12",
+      "url": "https://www.bilibili.com/video/BV18vpd6KE2v/",
+      "why": "公开标题可核对 PSV《独占内容》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/71e144e9628a405dffbea34bb37907a8542966a6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-12"
+}

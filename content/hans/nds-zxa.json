@@ -1,0 +1,49 @@
+{
+  "slug": "nds-zxa",
+  "title": "洛克人ZXA 日版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《洛克人ZXA 日版》的汉化发布或演示。视频作者为 洛克人xzero。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【NDS】洛克人ZXA 日版汉化全收集流程 第四期 完结",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1U2421T7oS",
+      "title": "【NDS】洛克人ZXA 日版汉化全收集流程 第四期 完结",
+      "author": "洛克人xzero",
+      "published": "2024-02-25",
+      "url": "https://www.bilibili.com/video/BV1U2421T7oS/",
+      "why": "公开标题可核对 NDS《洛克人ZXA 日版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ad3bc79304cec9c423b73cf709ba1535cea5346f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-02-25"
+}

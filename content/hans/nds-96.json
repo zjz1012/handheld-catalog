@@ -1,0 +1,49 @@
+{
+  "slug": "nds-96",
+  "title": "迷宫探险家 邪神的领域",
+  "groupSlug": "co-team",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《迷宫探险家 邪神的领域》的汉化发布或演示。视频作者为 凌风Calvin。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS 迷宫探险家 邪神的领域 汉化版 CO汉化组",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV11vC4zLEsW",
+      "title": "NDS 迷宫探险家 邪神的领域 汉化版 CO汉化组",
+      "author": "凌风Calvin",
+      "published": "2026-12-11",
+      "url": "https://www.bilibili.com/video/BV11vC4zLEsW/",
+      "why": "公开标题可核对 NDS《迷宫探险家 邪神的领域》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c38f9ebb845337f91a72563b28c1a25d4a28876b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-11"
+}

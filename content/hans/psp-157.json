@@ -1,0 +1,50 @@
+{
+  "slug": "psp-157",
+  "title": "全民都爽快",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《全民都爽快》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：分享2026年PSP新汉化游戏：全民都爽快。感谢汉化作者。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wJmDzJENy",
+      "title": "分享2026年PSP新汉化游戏：全民都爽快。感谢汉化作者。",
+      "author": "什么都不会的傻强",
+      "published": "2026-12-16",
+      "url": "https://www.bilibili.com/video/BV1wJmDzJENy/",
+      "why": "公开标题可核对 PSP《全民都爽快》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c2ff7de8af3599dd3b95c1289daa4eb59e6bac8d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-16"
+}

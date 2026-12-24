@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-98um200202um",
+  "title": "拳皇98UM、2002、02UM",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《拳皇98UM、2002、02UM》的汉化发布或演示。视频作者为 Remiliaです。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS2拳皇98UM、2002、02UM汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1KbUYzVEYT",
+      "title": "PS2拳皇98UM、2002、02UM汉化发布",
+      "author": "Remiliaです",
+      "published": "2026-12-18",
+      "url": "https://www.bilibili.com/video/BV1KbUYzVEYT/",
+      "why": "公开标题可核对 PS2《拳皇98UM、2002、02UM》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d8e192e98d76a3d77a1fcbd813666a7bd30120be.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-18"
+}

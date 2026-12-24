@@ -1,0 +1,50 @@
+{
+  "slug": "psp-z-2",
+  "title": "第二次超级机器人大战Z破界篇（星组",
+  "groupSlug": "star-team",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《第二次超级机器人大战Z破界篇（星组》的汉化发布或演示。视频作者为 SFの隆盛君。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【SFの隆盛君】Z系列第二作也是唯一一部有中文汉化的作品 PSP第二次超级机器人大战Z破界篇（星组简体汉化版） 流程实况(完结)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ut4y1z7J5",
+      "title": "【SFの隆盛君】Z系列第二作也是唯一一部有中文汉化的作品 PSP第二次超级机器人大战Z破界篇（星组简体汉化版） 流程实况(完结)",
+      "author": "SFの隆盛君",
+      "published": "2021-02-04",
+      "url": "https://www.bilibili.com/video/BV1ut4y1z7J5/",
+      "why": "公开标题可核对 PSP《第二次超级机器人大战Z破界篇（星组》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6360d48cc1850c99b963eb7911407cfe668df7fa.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-02-04"
+}

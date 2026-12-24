@@ -1,0 +1,49 @@
+{
+  "slug": "3-real-racing-3-android",
+  "title": "真实赛车3（Real Racing 3",
+  "originalTitle": "真实赛车3（Real Racing 3",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Araki_天",
+  "summary": "B 站公开视频记录了《真实赛车3（Real Racing 3》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1q5kaz3ELf",
+      "title": "《真实赛车3（Real Racing 3）》Nintendo Switch 原生移植版 v0.27.2 重大画质与真机优化更新！",
+      "author": "Araki_天",
+      "published": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV1q5kaz3ELf/",
+      "why": "公开标题记录了《真实赛车3（Real Racing 3》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b2a1491c7548c2b9134c8187874953d2593f08e0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-05"
+}

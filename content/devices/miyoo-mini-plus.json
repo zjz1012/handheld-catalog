@@ -1,0 +1,22 @@
+{
+  "slug": "miyoo-mini-plus",
+  "name": "Miyoo Mini Plus",
+  "brand": "Miyoo",
+  "group": "opensource",
+  "os": [
+    "Linux"
+  ],
+  "systems": [
+    "OnionOS",
+    "Allium"
+  ],
+  "dualScreen": false,
+  "chip": "SigmaStar SSD202D",
+  "ram": "128MB 级公开资料常见",
+  "display": "3.5 寸 640x480",
+  "summary": "常见的迷你 Linux 开源掌机，适合对照低分辨率复古模拟和部分轻量移植。",
+  "notes": [
+    "性能和内存低于 H700 / RK3566 机型。",
+    "移植条目需要单独看是否支持该架构。"
+  ]
+}

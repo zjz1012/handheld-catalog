@@ -1,0 +1,50 @@
+{
+  "slug": "crisis-zone-arcade",
+  "title": "Crisis Zone Arcade 字幕",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 街机 作品《Crisis Zone Arcade 字幕》的汉化发布或演示。视频作者为 为啥总纠结。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：光枪游戏分享 危机地带 街机版 Crisis Zone Arcade 字幕 汉化版 同步回膛 受伤震动 置顶帖资源分享 - 为啥总纠结（2026-09）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xheQ6kEs1",
+      "title": "光枪游戏分享 危机地带 街机版 Crisis Zone Arcade 字幕 汉化版 同步回膛 受伤震动 置顶帖资源分享 - 为啥总纠结（2026-09）",
+      "author": "为啥总纠结",
+      "published": "2026-09-19",
+      "url": "https://www.bilibili.com/video/BV1xheQ6kEs1/",
+      "why": "公开标题可核对 街机《Crisis Zone Arcade 字幕》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/393cf4631ab1252cec631d9ecc35b0940e6bc0a4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-19"
+}

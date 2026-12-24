@@ -1,0 +1,50 @@
+{
+  "slug": "rotk-14-android",
+  "title": "三国志14",
+  "originalTitle": "Romance of the Three Kingdoms XIV",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "bili_77232552000",
+  "summary": "B 站公开视频记录了《三国志14》的安卓原生移植、重编译或本地运行。手机移植版演示。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ivULz5E93",
+      "title": "手机版三国志14移植版 全机型优化适配 离线畅玩 小白懒人一键安装包",
+      "author": "bili_77232552000",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1ivULz5E93/",
+      "why": "手机移植版演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/07d4e1ced0f34c00f7ea23b9c85cfa62ca0a1ed7.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "public-release",
+  "name": "公开汉化发布",
+  "focus": "B 站公开汉化演示",
+  "summary": "标题能核对作品名和平台、但发布者作品较少的公开汉化视频，统一放在这一组。",
+  "platforms": [
+    "GBA",
+    "3DS",
+    "PSP",
+    "NDS",
+    "PS1",
+    "Switch",
+    "PSV",
+    "SFC",
+    "DC",
+    "街机",
+    "MD",
+    "PS2",
+    "FC",
+    "GBC",
+    "WSC",
+    "N64",
+    "GB",
+    "PCE",
+    "NGC",
+    "SS",
+    "Wii",
+    "GG",
+    "NGPC"
+  ]
+}

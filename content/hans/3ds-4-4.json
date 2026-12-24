@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-4-4",
+  "title": "超级街头霸王4",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 3DS 作品《超级街头霸王4》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文3DS】2026年10月汉化的3DS游戏 超级街头霸王4中文版 发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1BJnr6AE7W",
+      "title": "【中文3DS】2026年10月汉化的3DS游戏 超级街头霸王4中文版 发布",
+      "author": "全游360",
+      "published": "2026-10-21",
+      "url": "https://www.bilibili.com/video/BV1BJnr6AE7W/",
+      "why": "公开标题可核对 3DS《超级街头霸王4》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d57cfb8135ed0dd24290e66259ae597362bdf334.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-21"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "switch-58",
+  "title": "泰拉瑞亚",
+  "groupSlug": "tgb",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《泰拉瑞亚》的汉化发布或演示。视频作者为 TGBUS电玩巴士。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：创造无限！！Switch《泰拉瑞亚》中文版宣传片",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16J411t79j",
+      "title": "创造无限！！Switch《泰拉瑞亚》中文版宣传片",
+      "author": "TGBUS电玩巴士",
+      "published": "2019-12-19",
+      "url": "https://www.bilibili.com/video/BV16J411t79j/",
+      "why": "公开标题可核对 Switch《泰拉瑞亚》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/99dd29715582d131390d499938669aa8e38517b9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2019-12-19"
+}

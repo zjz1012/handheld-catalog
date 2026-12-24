@@ -1,0 +1,63 @@
+{
+  "slug": "doom3",
+  "title": "毁灭战士 3",
+  "originalTitle": "Doom 3",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "brooksytech",
+  "summary": "PortMaster 公开条目《Doom 3》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19o4y1B7rh",
+      "title": "【PSVita移植】国外技术大佬真牛掰！没想到竟然能玩doom3了！",
+      "author": "账号已注销",
+      "published": "2023-03-13",
+      "url": "https://www.bilibili.com/video/BV19o4y1B7rh/",
+      "why": "公开标题同时提到《毁灭战士 3》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1631c2abc4fa5bb328b88bae1e4737c1d18f41d7.jpg"
+    },
+    {
+      "bvid": "BV1Z3ey6GE4Q",
+      "title": "【移植演示】DOOM3（Rin重构版）for Vita（现已发布）",
+      "author": "Zarathusitra",
+      "published": "2026-09-18",
+      "url": "https://www.bilibili.com/video/BV1Z3ey6GE4Q/",
+      "why": "公开标题同时提到《毁灭战士 3》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ee38dffdceb8157cc425afc592af80571c025ed0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Doom 3，Files Required，更新于 2025-10-04。"
+    }
+  ],
+  "updated": "2025-10-04",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/doom3/screenshot.jpg"
+}

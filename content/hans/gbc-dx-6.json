@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-dx-6",
+  "title": "超级马里奥DX",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBC 作品《超级马里奥DX》的汉化发布或演示。视频作者为 超级马里奥兄弟F7。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：（1985年系列版） GBC/GAME BOY游戏《超级马里奥DX》（超级马里奥DX（汉化版+中文版））1up（UP+Up+uP）无限加127命（完美系列通关）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Hb421p7v6",
+      "title": "（1985年系列版） GBC/GAME BOY游戏《超级马里奥DX》（超级马里奥DX（汉化版+中文版））1up（UP+Up+uP）无限加127命（完美系列通关）",
+      "author": "超级马里奥兄弟F7",
+      "published": "2024-07-01",
+      "url": "https://www.bilibili.com/video/BV1Hb421p7v6/",
+      "why": "公开标题可核对 GBC《超级马里奥DX》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8663a25c07ba3dea72c5e61bcf9d53969f07439f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-07-01"
+}

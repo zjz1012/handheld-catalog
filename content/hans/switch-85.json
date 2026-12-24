@@ -1,0 +1,50 @@
+{
+  "slug": "switch-85",
+  "title": "咚奇刚焦力全开",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《咚奇刚焦力全开》的汉化发布或演示。视频作者为 乔乔乔表哥。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：switch2【咚奇刚焦力全开】本以为就是文字汉化，没想到语音也翻译了，就这点70美刀我买单，愿未来所有游戏都能中文语音+配音。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rfgBzXE8q",
+      "title": "switch2【咚奇刚焦力全开】本以为就是文字汉化，没想到语音也翻译了，就这点70美刀我买单，愿未来所有游戏都能中文语音+配音。",
+      "author": "乔乔乔表哥",
+      "published": "2025-07-21",
+      "url": "https://www.bilibili.com/video/BV1rfgBzXE8q/",
+      "why": "公开标题可核对 Switch《咚奇刚焦力全开》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8980746906ed2cdf0950ec45c241c06c6333ae58.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-07-21"
+}

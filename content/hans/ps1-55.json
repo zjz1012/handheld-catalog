@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-55",
+  "title": "超魔神英雄传",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《超魔神英雄传》的汉化发布或演示。视频作者为 二游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【PS1超魔神英雄传】汉化版片头动画及游戏画面简单体验～",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1C31jYzEVQ",
+      "title": "【PS1超魔神英雄传】汉化版片头动画及游戏画面简单体验～",
+      "author": "二游戏",
+      "published": "2024-10-28",
+      "url": "https://www.bilibili.com/video/BV1C31jYzEVQ/",
+      "why": "公开标题可核对 PS1《超魔神英雄传》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/da6b6e1906696d6fab2f1e01415b98b1366c2aac.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-10-28"
+}

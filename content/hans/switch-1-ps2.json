@@ -1,0 +1,50 @@
+{
+  "slug": "switch-1-ps2",
+  "title": "1玩 PS2 李连杰荣誉之战",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《1玩 PS2 李连杰荣誉之战》的汉化发布或演示。视频作者为 主机掌机最爱。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：Switch1玩 PS2 李连杰荣誉之战汉化版。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1R4Urz1EBE",
+      "title": "Switch1玩 PS2 李连杰荣誉之战汉化版。",
+      "author": "主机掌机最爱",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1R4Urz1EBE/",
+      "why": "公开标题可核对 Switch《1玩 PS2 李连杰荣誉之战》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ea04478fca54152045417e6e9ced6f4365ebe634.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

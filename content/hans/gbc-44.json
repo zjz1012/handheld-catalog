@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-44",
+  "title": "猫女",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBC 作品《猫女》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBC游戏《猫女》汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17L4y1j7bH",
+      "title": "GBC游戏《猫女》汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-04-06",
+      "url": "https://www.bilibili.com/video/BV17L4y1j7bH/",
+      "why": "公开标题可核对 GBC《猫女》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/defcced3e8eb861c511ce9cf9da78dfbfa5c4d24.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-04-06"
+}

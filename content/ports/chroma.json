@@ -1,0 +1,63 @@
+{
+  "slug": "chroma",
+  "title": "Chroma",
+  "originalTitle": "Chroma",
+  "kind": "PortMaster 移植",
+  "status": "可玩",
+  "fileNeed": "开源可直接运行",
+  "porter": "Cebion",
+  "summary": "PortMaster 公开条目《Chroma》。公开页标明可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源作品可按公开移植页直接运行。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ryRoYrEo7",
+      "title": "100多R36Max4寸方屏掌机完胜三千元ModRetro Chromatic",
+      "author": "正经交易员谁对冲",
+      "published": "2025-04-05",
+      "url": "https://www.bilibili.com/video/BV1ryRoYrEo7/",
+      "why": "公开标题同时提到《Chroma》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e4b9f9f250b00e9c32b2267991a0e9e4f365848c.jpg"
+    },
+    {
+      "bvid": "BV1cTq5BvEKB",
+      "title": "开箱试玩音阶复古游戏掌机ModRetroChromatic 游戏机 modretro掌机（开机秒进-声音很大-重量手感不错-黑色星期五1489¥）",
+      "author": "我是宇宙超级牛B",
+      "published": "2025-12-17",
+      "url": "https://www.bilibili.com/video/BV1cTq5BvEKB/",
+      "why": "公开标题同时提到《Chroma》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/58e6bd85fa376cffc9cc9bc1e369fb2b9decfca5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Chroma，Ready to run，更新于 2024-11-28。"
+    }
+  ],
+  "updated": "2025-04-05",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/chroma/screenshot.png"
+}

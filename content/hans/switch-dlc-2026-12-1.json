@@ -1,0 +1,50 @@
+{
+  "slug": "switch-dlc-2026-12-1",
+  "title": "热血无赖全DLC 更新啦 2026.12.1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《热血无赖全DLC 更新啦 2026.12.1》的汉化发布或演示。视频作者为 乱编剧情。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：[switch移植]热血无赖全DLC中文版更新啦 2026.12.1",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1En1ezdEAX",
+      "title": "[switch移植]热血无赖全DLC中文版更新啦 2026.12.1",
+      "author": "乱编剧情",
+      "published": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1En1ezdEAX/",
+      "why": "公开标题可核对 Switch《热血无赖全DLC 更新啦 2026.12.1》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/87d4f56e6baaf43798ae8879483af7b876d5a4ab.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-01"
+}

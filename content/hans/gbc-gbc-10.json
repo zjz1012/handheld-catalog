@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-gbc-10",
+  "title": "GBC宝可梦卡牌",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBC 作品《GBC宝可梦卡牌》的汉化发布或演示。视频作者为 SHI的宝藏屋。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：今日分享《GBC宝可梦卡牌汉化版1代》",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rtXYBoEna",
+      "title": "今日分享《GBC宝可梦卡牌汉化版1代》",
+      "author": "SHI的宝藏屋",
+      "published": "2026-03-30",
+      "url": "https://www.bilibili.com/video/BV1rtXYBoEna/",
+      "why": "公开标题可核对 GBC《GBC宝可梦卡牌》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2be2719c8d210353a77b318a9baa4ed7e805059f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-03-30"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "nds-2025-4",
+  "title": "2025年新 ，使命召唤4大字体国语配音版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《2025年新 ，使命召唤4大字体国语配音版》的汉化发布或演示。视频作者为 fciq。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2025年新nds汉化游戏，使命召唤4大字体国语配音版。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV11onbzbEJt",
+      "title": "2025年新nds汉化游戏，使命召唤4大字体国语配音版。",
+      "author": "fciq",
+      "published": "2025-09-30",
+      "url": "https://www.bilibili.com/video/BV11onbzbEJt/",
+      "why": "公开标题可核对 NDS《2025年新 ，使命召唤4大字体国语配音版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/aebbcdfc53ab4a1b3cd52e9456b0833e738376fb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-09-30"
+}

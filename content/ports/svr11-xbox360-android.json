@@ -1,0 +1,49 @@
+{
+  "slug": "svr11-xbox360-android",
+  "title": "SVR11 XBOX360/",
+  "originalTitle": "SVR11 XBOX360/",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "宫藤SAMA",
+  "summary": "B 站公开视频记录了《SVR11 XBOX360/》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1S5nQ6jEXA",
+      "title": "【SVR11 XBOX360/安卓移植 #3】怎么在安卓端额外添加人物模型Mods (不是修改iso 用启动器自带功能)！",
+      "author": "宫藤SAMA",
+      "published": "2026-10-25",
+      "url": "https://www.bilibili.com/video/BV1S5nQ6jEXA/",
+      "why": "公开标题记录了《SVR11 XBOX360/》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c219b0f06d10de5dea1bd0cd9e431f3310153d4c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-25"
+}

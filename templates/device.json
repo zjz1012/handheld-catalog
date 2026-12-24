@@ -1,0 +1,17 @@
+{
+  "slug": "example-device",
+  "name": "机型名",
+  "brand": "品牌",
+  "group": "hardware",
+  "os": ["Android"],
+  "systems": ["Android"],
+  "dualScreen": false,
+  "chip": "芯片型号",
+  "ram": "公开资料中的内存",
+  "display": "屏幕规格",
+  "summary": "用一两句话说明这台机器和移植、汉化的关系。",
+  "notes": [
+    "规格来自公开资料。",
+    "具体能不能运行还要看系统和实测。"
+  ]
+}

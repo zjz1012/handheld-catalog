@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-142",
+  "title": "补丁还原-基础版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《补丁还原-基础版》的汉化发布或演示。视频作者为 重名玩家哟。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：3DS汉化补丁还原-基础版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1w44y1C7G5",
+      "title": "3DS汉化补丁还原-基础版",
+      "author": "重名玩家哟",
+      "published": "2021-08-22",
+      "url": "https://www.bilibili.com/video/BV1w44y1C7G5/",
+      "why": "公开标题可核对 3DS《补丁还原-基础版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/00a4fb9f87b1521d40077868cc9e3c44277fd9e0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-08-22"
+}

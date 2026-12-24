@@ -1,0 +1,49 @@
+{
+  "slug": "gta-sa-android",
+  "title": "也能用上双语字幕了！GTA:SA「无名双语字幕",
+  "originalTitle": "也能用上双语字幕了！GTA:SA「无名双语字幕",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "vanilla-CJ",
+  "summary": "B 站公开视频记录了《也能用上双语字幕了！GTA:SA「无名双语字幕》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tpmfzEEVt",
+      "title": "手机也能用上双语字幕了！GTA:SA「无名双语字幕」安卓移植版｜附说话人显示与字号调节，即装即用！",
+      "author": "vanilla-CJ",
+      "published": "2026-12-17",
+      "url": "https://www.bilibili.com/video/BV1tpmfzEEVt/",
+      "why": "公开标题记录了《也能用上双语字幕了！GTA:SA「无名双语字幕》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ec6a3d1e21088d7d4e6047e3aa3dec6c7ab4a31b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-17"
+}

@@ -43,3 +43,6 @@ next-env.d.ts
 # oil-ui process workspace
 .oil-ui/
 .cursor/skills/
+
+# generated catalog bundle
+/src/data/generated/

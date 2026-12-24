@@ -1,0 +1,49 @@
+{
+  "slug": "nds-25",
+  "title": "牧场物语 风之集市",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《牧场物语 风之集市》的汉化发布或演示。视频作者为 霏英。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS汉化《牧场物语 风之集市》2024精修版 发布 演示视频（和安琪结婚）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1eG411Q779",
+      "title": "NDS汉化《牧场物语 风之集市》2024精修版 发布 演示视频（和安琪结婚）",
+      "author": "霏英",
+      "published": "2023-11-12",
+      "url": "https://www.bilibili.com/video/BV1eG411Q779/",
+      "why": "公开标题可核对 NDS《牧场物语 风之集市》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8fe5bca730c45b38ab5d48810a73c0afbf639318.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-11-12"
+}

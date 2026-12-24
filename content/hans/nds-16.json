@@ -1,0 +1,49 @@
+{
+  "slug": "nds-16",
+  "title": "梦色糕点师",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《梦色糕点师》的汉化发布或演示。视频作者为 迷雾ppp。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【NDS汉化发布】梦色糕点师 完全汉化版(v0.9.01)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1FesY6xESq",
+      "title": "【NDS汉化发布】梦色糕点师 完全汉化版(v0.9.01)",
+      "author": "迷雾ppp",
+      "published": "2026-11-19",
+      "url": "https://www.bilibili.com/video/BV1FesY6xESq/",
+      "why": "公开标题可核对 NDS《梦色糕点师》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/27156672c79d6cf857c403b9d8ba434f846465b6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-19"
+}

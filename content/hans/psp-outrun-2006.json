@@ -1,0 +1,50 @@
+{
+  "slug": "psp-outrun-2006",
+  "title": "赛车游戏 OutRun 2006",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSP 作品《赛车游戏 OutRun 2006》的汉化发布或演示。视频作者为 九亩稻。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSP 赛车游戏 OutRun 2006 汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NpU7zwE8t",
+      "title": "PSP 赛车游戏 OutRun 2006 汉化发布",
+      "author": "九亩稻",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1NpU7zwE8t/",
+      "why": "公开标题可核对 PSP《赛车游戏 OutRun 2006》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/87ec8333f5e116195a83dfa01e792fb3b41b9aaf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

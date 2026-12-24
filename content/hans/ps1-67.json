@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-67",
+  "title": "格兰蒂亚",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《格兰蒂亚》的汉化发布或演示。视频作者为 滨崎步迷宫。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【P1】为什么那么多HD重制版、PS1汉化版一直没玩，就是为了等到最原汁原味的土星SS汉化版！世嘉土星SS游戏《格兰蒂亚 中文汉化版》实机通关攻略",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Jc476SEB3",
+      "title": "【P1】为什么那么多HD重制版、PS1汉化版一直没玩，就是为了等到最原汁原味的土星SS汉化版！世嘉土星SS游戏《格兰蒂亚 中文汉化版》实机通关攻略",
+      "author": "滨崎步迷宫",
+      "published": "2026-11-12",
+      "url": "https://www.bilibili.com/video/BV1Jc476SEB3/",
+      "why": "公开标题可核对 PS1《格兰蒂亚》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/498a9f00984735ff20fb269b36faeaffb0d0e603.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-12"
+}

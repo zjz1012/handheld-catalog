@@ -1,0 +1,48 @@
+{
+  "slug": "md",
+  "title": "安卓 拓王神全",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 MD 作品《安卓 拓王神全》的汉化发布或演示。视频作者为 拓王神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：MD安卓 拓王神全汉化 使用说明",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nG41187KY",
+      "title": "MD安卓 拓王神全汉化 使用说明",
+      "author": "拓王神",
+      "published": "2022-08-10",
+      "url": "https://www.bilibili.com/video/BV1nG41187KY/",
+      "why": "公开标题可核对 MD《安卓 拓王神全》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f620b6ed470815dc0e565aa3f557734e3a23b47f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-08-10"
+}

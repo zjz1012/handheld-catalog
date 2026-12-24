@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-sp-3",
+  "title": "热血硬派国夫君sp",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 3DS 作品《热血硬派国夫君sp》的汉化发布或演示。视频作者为 迷雾ppp。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：3DS汉化 热血硬派国夫君sp 完全汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1egp16kEbu",
+      "title": "3DS汉化 热血硬派国夫君sp 完全汉化版",
+      "author": "迷雾ppp",
+      "published": "2026-10-14",
+      "url": "https://www.bilibili.com/video/BV1egp16kEbu/",
+      "why": "公开标题可核对 3DS《热血硬派国夫君sp》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a215b721b55d5acb5f7339e567edf540d8ecdea1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-14"
+}

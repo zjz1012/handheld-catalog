@@ -1,0 +1,50 @@
+{
+  "slug": "switch-8-2",
+  "title": "使命召唤8搞定",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 Switch 作品《使命召唤8搞定》的汉化发布或演示。视频作者为 这砖真烫手啊。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：switch 使命召唤8搞定汉化了，发布的话等等我合作伙伴发布吧，整合了TU24和DLC，还能玩多人bot",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1dsksznESV",
+      "title": "switch 使命召唤8搞定汉化了，发布的话等等我合作伙伴发布吧，整合了TU24和DLC，还能玩多人bot",
+      "author": "这砖真烫手啊",
+      "published": "2026-12-04",
+      "url": "https://www.bilibili.com/video/BV1dsksznESV/",
+      "why": "公开标题可核对 Switch《使命召唤8搞定》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f7392fc124385cb14d4a0b132050537bf15a165b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-04"
+}

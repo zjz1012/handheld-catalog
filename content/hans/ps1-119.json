@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-119",
+  "title": "黄金小子",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《黄金小子》的汉化发布或演示。视频作者为 爱玩游戏的老诚。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：《黄金小子》江川达也担任人设！被遗忘的现实背景科技魔幻末世题材JRPG大作《G.O.D pure》是PS1游戏当中少有的没有汉化的精品，同时也几乎没几个人知道",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rUbBzNEcS",
+      "title": "《黄金小子》江川达也担任人设！被遗忘的现实背景科技魔幻末世题材JRPG大作《G.O.D pure》是PS1游戏当中少有的没有汉化的精品，同时也几乎没几个人知道",
+      "author": "爱玩游戏的老诚",
+      "published": "2025-08-14",
+      "url": "https://www.bilibili.com/video/BV1rUbBzNEcS/",
+      "why": "公开标题可核对 PS1《黄金小子》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/aea2955cc5d313a80732ab0519e2b1e0485bed4b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-08-14"
+}

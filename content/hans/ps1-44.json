@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-44",
+  "title": "少年篮球梦",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS1 作品《少年篮球梦》的汉化发布或演示。视频作者为 神喜009。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS1游戏《少年篮球梦》简体中文汉化版_v1.0 发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ufsW67EpV",
+      "title": "PS1游戏《少年篮球梦》简体中文汉化版_v1.0 发布",
+      "author": "神喜009",
+      "published": "2026-11-16",
+      "url": "https://www.bilibili.com/video/BV1ufsW67EpV/",
+      "why": "公开标题可核对 PS1《少年篮球梦》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4f29e9ad324d62f1c248768c512b8f599290a3b2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-16"
+}

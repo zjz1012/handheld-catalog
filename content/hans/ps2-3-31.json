@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-3-31",
+  "title": "装甲核心3：寂静前线",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《装甲核心3：寂静前线》的汉化发布或演示。视频作者为 小哈的怀旧游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【PS2汉化】《装甲核心3：寂静前线》（‌2003年1月23日--汉化2026年12月18日）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JiUhzfEh5",
+      "title": "【PS2汉化】《装甲核心3：寂静前线》（‌2003年1月23日--汉化2026年12月18日）",
+      "author": "小哈的怀旧游戏",
+      "published": "2026-12-18",
+      "url": "https://www.bilibili.com/video/BV1JiUhzfEh5/",
+      "why": "公开标题可核对 PS2《装甲核心3：寂静前线》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f8a4e8169c358b3e87102af93b958e9744226f95.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-18"
+}

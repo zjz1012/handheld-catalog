@@ -1,0 +1,48 @@
+{
+  "slug": "gba-1og",
+  "title": "1周目超级机器人大战OG选择人物响介：",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《1周目超级机器人大战OG选择人物响介：》的汉化发布或演示。视频作者为 辛格梅迪奥莱德。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【GBA游戏】1周目超级机器人大战OG选择人物响介：汉化版流程通关［己完结］",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1t14y197K1",
+      "title": "【GBA游戏】1周目超级机器人大战OG选择人物响介：汉化版流程通关［己完结］",
+      "author": "辛格梅迪奥莱德",
+      "published": "2023-07-18",
+      "url": "https://www.bilibili.com/video/BV1t14y197K1/",
+      "why": "公开标题可核对 GBA《1周目超级机器人大战OG选择人物响介：》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9954fcc521c06f1748c191e3ae6de6522a7b9260.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-07-18"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "mhr-sunbreak-android",
+  "title": "怪物猎人崛起：曙光",
+  "originalTitle": "Monster Hunter Rise: Sunbreak",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "不再快乐的小狐仙",
+  "summary": "B 站公开视频记录了《怪物猎人崛起：曙光》的安卓原生移植、重编译或本地运行。安卓移植版演示，公开标题提到原生画质和掌机操作。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sRC2zPE4S",
+      "title": "《怪物猎人崛起 曙光》安卓移植版来了！！全DLC，原生画质，吊打之前的一切版本！真正可玩的版本！",
+      "author": "不再快乐的小狐仙",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1sRC2zPE4S/",
+      "why": "安卓移植版演示，公开标题提到原生画质和掌机操作。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/734f0430b837b262763f28063f794d31575e8db1.jpg"
+    },
+    {
+      "bvid": "BV1ckU5zDEfd",
+      "title": "《怪物猎人崛起曙光》安卓移植版，绝佳搓屏体验",
+      "author": "桦雨379",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1ckU5zDEfd/",
+      "why": "安卓移植版演示，公开标题提到原生画质和掌机操作。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6e50354ae70c4a6a53d487b5f44c94b26d60aba8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-13"
+}

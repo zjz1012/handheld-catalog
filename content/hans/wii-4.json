@@ -1,0 +1,50 @@
+{
+  "slug": "wii-4",
+  "title": "生化危机4",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 Wii 作品《生化危机4》的汉化发布或演示。视频作者为 程序员猿圆。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Wii。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：Wii《生化危机4》日版汉化补丁正式版V1.00发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Wii"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16j9yBZEbh",
+      "title": "Wii《生化危机4》日版汉化补丁正式版V1.00发布",
+      "author": "程序员猿圆",
+      "published": "2026-04-28",
+      "url": "https://www.bilibili.com/video/BV16j9yBZEbh/",
+      "why": "公开标题可核对 Wii《生化危机4》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1e9579603953736e695759f8d2bef4edde67ec57.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-04-28"
+}

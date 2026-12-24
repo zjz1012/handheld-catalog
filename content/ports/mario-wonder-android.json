@@ -1,0 +1,50 @@
+{
+  "slug": "mario-wonder-android",
+  "title": "超级马力欧兄弟 惊奇",
+  "originalTitle": "Super Mario Bros. Wonder",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "十方荐游",
+  "summary": "B 站公开视频记录了《超级马力欧兄弟 惊奇》的安卓原生移植、重编译或本地运行。花生编译的安卓适配演示。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RQC1zjEdw",
+      "title": "安卓适配版《马里奥惊奇》花生编译！",
+      "author": "十方荐游",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1RQC1zjEdw/",
+      "why": "花生编译的安卓适配演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e551798b93ceb8eb9cea685d770dd0f7e90f3a32.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-13"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "123-android",
+  "title": "逆转裁判123成步堂精选集",
+  "originalTitle": "逆转裁判123成步堂精选集",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "阳光的酥皮",
+  "summary": "B 站公开视频记录了《逆转裁判123成步堂精选集》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1R1dHB4EAj",
+      "title": "教你怎么用手机玩《逆转裁判123成步堂精选集》，安卓原生游戏，不是模拟器",
+      "author": "阳光的酥皮",
+      "published": "2026-04-18",
+      "url": "https://www.bilibili.com/video/BV1R1dHB4EAj/",
+      "why": "公开标题记录了《逆转裁判123成步堂精选集》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/13827d9e34662ed90d34055e2f2bd5d0d1d3198b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-04-18"
+}

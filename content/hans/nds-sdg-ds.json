@@ -1,0 +1,49 @@
+{
+  "slug": "nds-sdg-ds",
+  "title": "SD高达G世纪 DS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《SD高达G世纪 DS》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化游戏分享】nds SD高达G世纪 DS 汉化公测版！公开测试中。。。7.13日同步更新1.1（BY;废柴君驾到）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1VrMt6tEfS",
+      "title": "【汉化游戏分享】nds SD高达G世纪 DS 汉化公测版！公开测试中。。。7.13日同步更新1.1（BY;废柴君驾到）",
+      "author": "雪之舞神",
+      "published": "2026-07-07",
+      "url": "https://www.bilibili.com/video/BV1VrMt6tEfS/",
+      "why": "公开标题可核对 NDS《SD高达G世纪 DS》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/19489581e015e65ff3e2ab2b37f357df5be913cc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-07-07"
+}

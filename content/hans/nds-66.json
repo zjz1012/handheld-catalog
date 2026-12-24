@@ -1,0 +1,49 @@
+{
+  "slug": "nds-66",
+  "title": "自制机器人竞技场测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《自制机器人竞技场测试版》的汉化发布或演示。视频作者为 白猪天子。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS汉化自制机器人竞技场测试版发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Wyy5zyEmy",
+      "title": "NDS汉化自制机器人竞技场测试版发布",
+      "author": "白猪天子",
+      "published": "2026-11-22",
+      "url": "https://www.bilibili.com/video/BV1Wyy5zyEmy/",
+      "why": "公开标题可核对 NDS《自制机器人竞技场测试版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/afa0ee2d2d5dff10ad6abbfd5fb1a3daa457214b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-22"
+}

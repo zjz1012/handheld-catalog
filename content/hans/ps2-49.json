@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-49",
+  "title": "我们的家族",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《我们的家族》的汉化发布或演示。视频作者为 ___不能说的秘密___。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS2《我们的家族》完全Ai汉化完成演示视频(已发布)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18CyXzfE5B",
+      "title": "PS2《我们的家族》完全Ai汉化完成演示视频(已发布)",
+      "author": "___不能说的秘密___",
+      "published": "2026-11-23",
+      "url": "https://www.bilibili.com/video/BV18CyXzfE5B/",
+      "why": "公开标题可核对 PS2《我们的家族》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/70b5cb748986f986a81f9fe75c6c17584ac74c0d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-23"
+}

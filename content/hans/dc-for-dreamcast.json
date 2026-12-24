@@ -1,0 +1,50 @@
+{
+  "slug": "dc-for-dreamcast",
+  "title": "超级机器人大战α for Dreamcast",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《超级机器人大战α for Dreamcast》的汉化发布或演示。视频作者为 小哈的怀旧游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【DC游戏汉化0.4】《超级机器人大战α for Dreamcast》（2021.08.30---汉化测试2026.09.28）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NpaW6tEnm",
+      "title": "【DC游戏汉化0.4】《超级机器人大战α for Dreamcast》（2021.08.30---汉化测试2026.09.28）",
+      "author": "小哈的怀旧游戏",
+      "published": "2026-09-29",
+      "url": "https://www.bilibili.com/video/BV1NpaW6tEnm/",
+      "why": "公开标题可核对 DC《超级机器人大战α for Dreamcast》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c56357ec9d78024066f903e7ea8f2725642d0463.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-29"
+}

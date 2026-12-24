@@ -1,0 +1,48 @@
+{
+  "slug": "gb-12",
+  "title": "星之卡比 梦幻大陆",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GB 作品《星之卡比 梦幻大陆》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化游戏推荐】GB 星之卡比 梦幻大陆 汉化发布中！相当经典的萌萌造型",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mX436SESa",
+      "title": "【汉化游戏推荐】GB 星之卡比 梦幻大陆 汉化发布中！相当经典的萌萌造型",
+      "author": "雪之舞神",
+      "published": "2026-11-03",
+      "url": "https://www.bilibili.com/video/BV1mX436SESa/",
+      "why": "公开标题可核对 GB《星之卡比 梦幻大陆》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ca35f10bce6e8e8f25c77e02507bce819308c1f8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-03"
+}

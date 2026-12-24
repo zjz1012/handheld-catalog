@@ -1,0 +1,49 @@
+{
+  "slug": "nds-33",
+  "title": "冷门格斗游戏，风舞格斗",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《冷门格斗游戏，风舞格斗》的汉化发布或演示。视频作者为 爱折腾的咕。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS冷门格斗游戏，风舞格斗汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1uFxy6GEd8",
+      "title": "NDS冷门格斗游戏，风舞格斗汉化发布",
+      "author": "爱折腾的咕",
+      "published": "2026-10-31",
+      "url": "https://www.bilibili.com/video/BV1uFxy6GEd8/",
+      "why": "公开标题可核对 NDS《冷门格斗游戏，风舞格斗》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/58a236f95ed4843d3b5354a920d91cba30234aca.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-31"
+}

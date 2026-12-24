@@ -1,0 +1,49 @@
+{
+  "slug": "nx2androidx0-4-android",
+  "title": "nx2androidx0.4版本重大更新 支持老金了，",
+  "originalTitle": "nx2androidx0.4版本重大更新 支持老金了，",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "阿泽说不行",
+  "summary": "B 站公开视频记录了《nx2androidx0.4版本重大更新 支持老金了，》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ga1az6EcF",
+      "title": "nx2androidx0.4版本重大更新 支持老金了，手机移植Switch工具#switch游戏 #switch移植 #手机玩switch游戏 #宝可梦朱紫",
+      "author": "阿泽说不行",
+      "published": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1ga1az6EcF/",
+      "why": "公开标题记录了《nx2androidx0.4版本重大更新 支持老金了，》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0c20cbbe694c33395c99fa101dcc9c25290d80c1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-01"
+}

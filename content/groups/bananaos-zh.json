@@ -1,0 +1,11 @@
+{
+  "slug": "bananaos-zh",
+  "name": "BananaOS 简体中文维护",
+  "focus": "开源双屏系统汉化",
+  "summary": "面向 Anbernic RG DS / RG DS Plus 的 BananaOS 简体中文补充、修正与后续维护。",
+  "platforms": [
+    "RG DS",
+    "RG DS Plus",
+    "BananaOS"
+  ]
+}

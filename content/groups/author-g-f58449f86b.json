@@ -1,0 +1,11 @@
+{
+  "slug": "author-g-f58449f86b",
+  "name": "木下萌子",
+  "focus": "Switch 等平台汉化发布",
+  "summary": "根据 B 站公开视频整理的「木下萌子」相关汉化条目。只记录作品名、平台和视频出处，不提供补丁或游戏文件。",
+  "platforms": [
+    "Switch",
+    "PSP",
+    "NDS"
+  ]
+}

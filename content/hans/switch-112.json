@@ -1,0 +1,50 @@
+{
+  "slug": "switch-112",
+  "title": "最新版相册",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《最新版相册》的汉化发布或演示。视频作者为 Hahappify。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：switch最新版相册汉化修复版来啦！！！支持21系统，支持在线主题，支持一键前端，支持插件商店",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uFCZBDEaL",
+      "title": "switch最新版相册汉化修复版来啦！！！支持21系统，支持在线主题，支持一键前端，支持插件商店",
+      "author": "Hahappify",
+      "published": "2025-11-19",
+      "url": "https://www.bilibili.com/video/BV1uFCZBDEaL/",
+      "why": "公开标题可核对 Switch《最新版相册》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/00e99a6e2c13e6ce4cc4c62533a6d8fc997b299e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-11-19"
+}

@@ -1,0 +1,24 @@
+name: 内容勘误
+description: 指出图鉴里写错、过时或对不上出处的条目
+title: "勘误："
+labels: ["correction"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 条目名称或页面地址
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪里不对
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 更正依据
+      description: 公开出处。不要贴下载链接。
+    validations:
+      required: true

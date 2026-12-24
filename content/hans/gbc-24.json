@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-24",
+  "title": "青蛙牛仔",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GBC 作品《青蛙牛仔》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文GBC】2026年10月汉化的GBC游戏 青蛙牛仔中文版 发布 一款很好玩的同人动作游戏 青蛙牛仔扫荡西部",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1V3ng6MEDK",
+      "title": "【中文GBC】2026年10月汉化的GBC游戏 青蛙牛仔中文版 发布 一款很好玩的同人动作游戏 青蛙牛仔扫荡西部",
+      "author": "全游360",
+      "published": "2026-10-18",
+      "url": "https://www.bilibili.com/video/BV1V3ng6MEDK/",
+      "why": "公开标题可核对 GBC《青蛙牛仔》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f91c81e778769562f3cc723317848df2d6877204.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-18"
+}

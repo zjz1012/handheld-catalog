@@ -1,0 +1,49 @@
+{
+  "slug": "nds-dsxx",
+  "title": "家庭教师DS火焰对战XX",
+  "groupSlug": "co-team",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《家庭教师DS火焰对战XX》的汉化发布或演示。视频作者为 成堆狗糧在此。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS汉化《家庭教师DS火焰对战XX》 汉化发布 co汉化组",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1uxCLzXE9L",
+      "title": "NDS汉化《家庭教师DS火焰对战XX》 汉化发布 co汉化组",
+      "author": "成堆狗糧在此",
+      "published": "2026-12-10",
+      "url": "https://www.bilibili.com/video/BV1uxCLzXE9L/",
+      "why": "公开标题可核对 NDS《家庭教师DS火焰对战XX》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7df83eaf9f069dd1e345b8cce0ec3863c60ea52c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-10"
+}

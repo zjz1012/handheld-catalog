@@ -1,0 +1,48 @@
+{
+  "slug": "gb-v1-0-0",
+  "title": "钟为蛙鸣v1.0.0",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GB 作品《钟为蛙鸣v1.0.0》的汉化发布或演示。视频作者为 RangerMarsh。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GB。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GB汉化发布-钟为蛙鸣v1.0.0",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GB"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TSwWeyEJf",
+      "title": "GB汉化发布-钟为蛙鸣v1.0.0",
+      "author": "RangerMarsh",
+      "published": "2025-01-20",
+      "url": "https://www.bilibili.com/video/BV1TSwWeyEJf/",
+      "why": "公开标题可核对 GB《钟为蛙鸣v1.0.0》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ba702f42223ec5b3169dd6357ba0b90ebec755fd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-01-20"
+}

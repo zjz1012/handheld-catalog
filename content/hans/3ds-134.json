@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-134",
+  "title": "约翰尼的疯狂打工日 演示，休闲小",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《约翰尼的疯狂打工日 演示，休闲小》的汉化发布或演示。视频作者为 围炉Go官方。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【25年汉化】3DS约翰尼的疯狂打工日 演示，休闲小游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1ojx7zREwh",
+      "title": "【25年汉化】3DS约翰尼的疯狂打工日 演示，休闲小游戏",
+      "author": "围炉Go官方",
+      "published": "2025-10-06",
+      "url": "https://www.bilibili.com/video/BV1ojx7zREwh/",
+      "why": "公开标题可核对 3DS《约翰尼的疯狂打工日 演示，休闲小》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/242697e026562be2cf18f55cdd0cdc16dbac97ad.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-10-06"
+}

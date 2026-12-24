@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-48",
+  "title": "超魔神英雄传：另一界层",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《超魔神英雄传：另一界层》的汉化发布或演示。视频作者为 JY_Play。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS1【超魔神英雄传：另一界层】汉化版，救世主-瓦塔诺（完结）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Fz4y177ok",
+      "title": "PS1【超魔神英雄传：另一界层】汉化版，救世主-瓦塔诺（完结）",
+      "author": "JY_Play",
+      "published": "2023-07-12",
+      "url": "https://www.bilibili.com/video/BV1Fz4y177ok/",
+      "why": "公开标题可核对 PS1《超魔神英雄传：另一界层》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/cc34ba5bbf3303580ef83fc0a8655a38e2dbb267.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-07-12"
+}

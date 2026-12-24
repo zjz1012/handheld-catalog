@@ -1,0 +1,59 @@
+{
+  "slug": "skyrim-android",
+  "title": "上古卷轴5：天际",
+  "originalTitle": "The Elder Scrolls V: Skyrim",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "不再快乐的小狐仙",
+  "summary": "B 站公开视频记录了《上古卷轴5：天际》的安卓原生移植、重编译或本地运行。安卓中文移植演示。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GKULzNEK2",
+      "title": "汉化版《上古卷轴5》安卓移植版更新！！支持全部DLC！！可用模组！已支持SKSE！！",
+      "author": "不再快乐的小狐仙",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1GKULzNEK2/",
+      "why": "安卓中文移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/bf226a8117982372f6a85b76afce1e01af373c21.jpg"
+    },
+    {
+      "bvid": "BV1cjSKz8EqH",
+      "title": "上古卷轴5：天际安卓中文移植版，完整中文版，已包含3个dlc， The Elder Scrolls V Skyrim",
+      "author": "安卓游戏窝",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1cjSKz8EqH/",
+      "why": "安卓中文移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ad6821c1fa24da03e2cd5f3c2a1bc37d10815e15.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

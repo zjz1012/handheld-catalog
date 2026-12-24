@@ -1,0 +1,49 @@
+{
+  "slug": "g-cf13b81c1d-android",
+  "title": "盖世游戏",
+  "originalTitle": "盖世游戏",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "59qwe",
+  "summary": "B 站公开视频记录了《盖世游戏》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xQEvzgEPQ",
+      "title": "【盖世游戏】都2025年了还不会用手机转译运行电脑PC游戏？今天这个视频教会你!",
+      "author": "59qwe",
+      "published": "2025-05-14",
+      "url": "https://www.bilibili.com/video/BV1xQEvzgEPQ/",
+      "why": "公开标题记录了《盖世游戏》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6bc62e284dd8b62c137e4343a95f26594c253f70.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2025-05-14"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "switch-2-15",
+  "title": "我的世界：地下城 2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《我的世界：地下城 2》的汉化发布或演示。视频作者为 川寻游戏分享。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：《我的世界：地下城 2》全新v1.1.1汉化版，手机+ Switch+PC，全DLC，支持联机，闪退修复。沉浸式感受方块地牢乐趣，享受轻松欢乐游戏时光。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1o5He6jESF",
+      "title": "《我的世界：地下城 2》全新v1.1.1汉化版，手机+ Switch+PC，全DLC，支持联机，闪退修复。沉浸式感受方块地牢乐趣，享受轻松欢乐游戏时光。",
+      "author": "川寻游戏分享",
+      "published": "2026-10-03",
+      "url": "https://www.bilibili.com/video/BV1o5He6jESF/",
+      "why": "公开标题可核对 Switch《我的世界：地下城 2》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/09e5a1b4f2ebada99b1eea2d95e7965b4be430d5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-03"
+}

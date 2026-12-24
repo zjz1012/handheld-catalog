@@ -1,0 +1,49 @@
+{
+  "slug": "nx2arm-android",
+  "title": "宝可梦：火红 nx2arm",
+  "originalTitle": "宝可梦：火红 nx2arm",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "青春忧伤",
+  "summary": "B 站公开视频记录了《宝可梦：火红 nx2arm》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1akSHzoEfa",
+      "title": "宝可梦：火红 nx2arm安卓移植 8gen3完美运行 ns移植版别有一番风味 有趣！",
+      "author": "青春忧伤",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1akSHzoEfa/",
+      "why": "公开标题记录了《宝可梦：火红 nx2arm》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e93a14b5bc2fc9eed70fd984ddc0a3e791be0408.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "gba-180",
+  "title": "摄影小子部分",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《摄影小子部分》的汉化发布或演示。视频作者为 尛怪兽Love。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBA摄影小子部分汉化演示",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jD421g75F",
+      "title": "GBA摄影小子部分汉化演示",
+      "author": "尛怪兽Love",
+      "published": "2024-06-03",
+      "url": "https://www.bilibili.com/video/BV1jD421g75F/",
+      "why": "公开标题可核对 GBA《摄影小子部分》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ac1bccc0b07922534e03f0c034885c85a9cfc05c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-06-03"
+}

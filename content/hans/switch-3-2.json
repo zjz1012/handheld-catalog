@@ -1,0 +1,50 @@
+{
+  "slug": "switch-3-2",
+  "title": "暗黑破坏神3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《暗黑破坏神3》的汉化发布或演示。视频作者为 秦大王是个小渣渣。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【萌新必看】收藏！！！Switch暗黑破坏神3中文版（手工）萌新简介~新手再也不用担心明年二月NS版的Diablo3份不出中文~",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xt411r7tT",
+      "title": "【萌新必看】收藏！！！Switch暗黑破坏神3中文版（手工）萌新简介~新手再也不用担心明年二月NS版的Diablo3份不出中文~",
+      "author": "秦大王是个小渣渣",
+      "published": "2018-12-27",
+      "url": "https://www.bilibili.com/video/BV1xt411r7tT/",
+      "why": "公开标题可核对 Switch《暗黑破坏神3》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9e94c767bda2839b4dceee072c378fc7824b69ec.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2018-12-27"
+}

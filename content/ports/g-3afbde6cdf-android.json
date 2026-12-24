@@ -1,0 +1,49 @@
+{
+  "slug": "g-3afbde6cdf-android",
+  "title": "恶魔城：绝望的和声",
+  "originalTitle": "恶魔城：绝望的和声",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "我都斯巴达了",
+  "summary": "B 站公开视频记录了《恶魔城：绝望的和声》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1C6UxzDEwf",
+      "title": "《恶魔城：绝望的和声》Android 原生流畅版。视频不要嫌我菜，我也不知道是不是手柄的问题，当然上次玩已经是10多年前了整理完善后会发布。",
+      "author": "我都斯巴达了",
+      "published": "2026-12-20",
+      "url": "https://www.bilibili.com/video/BV1C6UxzDEwf/",
+      "why": "公开标题记录了《恶魔城：绝望的和声》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6f43a9638acac5267ccea867d0f28da29ce3024d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-20"
+}

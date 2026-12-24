@@ -1,0 +1,49 @@
+{
+  "slug": "g-fad5a2727f-android",
+  "title": "新维加斯它来啦，文字语音全",
+  "originalTitle": "新维加斯它来啦，文字语音全",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "leonfs666",
+  "summary": "B 站公开视频记录了《新维加斯它来啦，文字语音全》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SU17zaEB3",
+      "title": "安卓原生移植新维加斯它来啦，文字语音全汉化！！！TTW加入",
+      "author": "leonfs666",
+      "published": "2026-11-26",
+      "url": "https://www.bilibili.com/video/BV1SU17zaEB3/",
+      "why": "公开标题记录了《新维加斯它来啦，文字语音全》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fc93c69a203a68a2f45ef6eaef3021cc819fca47.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-26"
+}

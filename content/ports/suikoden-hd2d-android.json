@@ -1,0 +1,50 @@
+{
+  "slug": "suikoden-hd2d-android",
+  "title": "吞食天地 HD2D",
+  "originalTitle": "Destiny of an Emperor HD2D",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "bili_69616050419",
+  "summary": "B 站公开视频记录了《吞食天地 HD2D》的安卓原生移植、重编译或本地运行。公开视频记录移植到手机和 PC 的试玩。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1x9UVzWEwr",
+      "title": "《吞食天地HD2D重制版》大佬移植至手机和PC端 流畅如原生游戏试玩",
+      "author": "bili_69616050419",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1x9UVzWEwr/",
+      "why": "公开视频记录移植到手机和 PC 的试玩。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6b225d3c97e331b36935d508a65b21b348466238.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

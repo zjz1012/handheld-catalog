@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-elysion",
+  "title": "Elysion/エリュシオン ～永遠のサンクチュアリ～",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《Elysion/エリュシオン ～永遠のサンクチュアリ～》的汉化发布或演示。视频作者为 我看见海浪的声音。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS2汉化 Elysion/エリュシオン ～永遠のサンクチュアリ～ 中文显示AI版本测试",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1KP13zuE6g",
+      "title": "PS2汉化 Elysion/エリュシオン ～永遠のサンクチュアリ～ 中文显示AI版本测试",
+      "author": "我看见海浪的声音",
+      "published": "2026-11-29",
+      "url": "https://www.bilibili.com/video/BV1KP13zuE6g/",
+      "why": "公开标题可核对 PS2《Elysion/エリュシオン ～永遠のサンクチュアリ～》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/29f80afb95129bceaed12bc6e1bddadcf3a246d9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-29"
+}

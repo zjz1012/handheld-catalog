@@ -1,0 +1,49 @@
+{
+  "slug": "nds-110",
+  "title": "零零七血石",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《零零七血石》的汉化发布或演示。视频作者为 fciq。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS零零七血石汉化配音版来了，UP主暴肝两星期汉化完成。克(qu)服了8*8小字体。这次能不能给个小小的硬硬的哪啥",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Bt4y1x7A7",
+      "title": "NDS零零七血石汉化配音版来了，UP主暴肝两星期汉化完成。克(qu)服了8*8小字体。这次能不能给个小小的硬硬的哪啥",
+      "author": "fciq",
+      "published": "2022-05-16",
+      "url": "https://www.bilibili.com/video/BV1Bt4y1x7A7/",
+      "why": "公开标题可核对 NDS《零零七血石》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9ca81a10c528b030f9a5d8cfd74098009276f384.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-05-16"
+}

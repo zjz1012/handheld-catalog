@@ -1,0 +1,50 @@
+{
+  "slug": "switch-2026switch",
+  "title": "2026年移植的SWITCH游戏 愤怒的小鸟",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《2026年移植的SWITCH游戏 愤怒的小鸟》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文SWITCH游戏】2026年移植的SWITCH游戏 愤怒的小鸟中文版 玩家可以在SWITCH上砸小猪了",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xC8g6UEYJ",
+      "title": "【中文SWITCH游戏】2026年移植的SWITCH游戏 愤怒的小鸟中文版 玩家可以在SWITCH上砸小猪了",
+      "author": "全游360",
+      "published": "2026-08-18",
+      "url": "https://www.bilibili.com/video/BV1xC8g6UEYJ/",
+      "why": "公开标题可核对 Switch《2026年移植的SWITCH游戏 愤怒的小鸟》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/52d0c202b469452435201ebd31adb052daff979f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-08-18"
+}

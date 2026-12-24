@@ -1,0 +1,49 @@
+{
+  "slug": "g-640d412462-android",
+  "title": "侍魂：晓",
+  "originalTitle": "侍魂：晓",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "吖吖军军",
+  "summary": "B 站公开视频记录了《侍魂：晓》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1takazfEpa",
+      "title": "《侍魂：晓》v1.96 安卓移植版，全DLC角色解锁，联动看守者参战，简体中文汉化修复，触屏搓招优化｜手柄支持，大量BUG修复离线单机｜硬核刀剑格斗，",
+      "author": "吖吖军军",
+      "published": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV1takazfEpa/",
+      "why": "公开标题记录了《侍魂：晓》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e0bc882a0e432bc7e585695937bf2bab498434a6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-05"
+}

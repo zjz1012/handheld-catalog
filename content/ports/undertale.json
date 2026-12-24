@@ -1,0 +1,63 @@
+{
+  "slug": "undertale",
+  "title": "传说之下",
+  "originalTitle": "Undertale",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "krishenriksen、Jeod、Ganimoth、curious_idiot",
+  "summary": "PortMaster 公开条目《Undertale》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19v4y1k7zp",
+      "title": "在被窝边玩边哭：RG353M试玩ports移植满分神作【传说之下】",
+      "author": "隔夜橙",
+      "published": "2023-01-27",
+      "url": "https://www.bilibili.com/video/BV19v4y1k7zp/",
+      "why": "公开标题同时提到《传说之下》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/38411186914cefe5498bd7dc33a79ae93eade6a9.jpg"
+    },
+    {
+      "bvid": "BV1AL411V7Gi",
+      "title": "【deltarune同人】继掌机undertale以来第二个——掌机版spamton NEO战试玩（带地址）",
+      "author": "Code_CUsakuya",
+      "published": "2022-01-01",
+      "url": "https://www.bilibili.com/video/BV1AL411V7Gi/",
+      "why": "公开标题同时提到《传说之下》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/32b648bb73e5c008871615cfce0c7d9d6ed43a9f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Undertale，Files Required，更新于 2025-08-01。"
+    }
+  ],
+  "updated": "2025-08-01",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/undertale/screenshot.png"
+}

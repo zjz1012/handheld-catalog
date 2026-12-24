@@ -1,0 +1,49 @@
+{
+  "slug": "nds-ds-6",
+  "title": "樱桃小丸子DS小丸子的小镇",
+  "groupSlug": "co-team",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《樱桃小丸子DS小丸子的小镇》的汉化发布或演示。视频作者为 成堆狗糧在此。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS汉化《樱桃小丸子DS小丸子的小镇》 测试版发布 co汉化组",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1zgyWzfEPQ",
+      "title": "NDS汉化《樱桃小丸子DS小丸子的小镇》 测试版发布 co汉化组",
+      "author": "成堆狗糧在此",
+      "published": "2026-11-20",
+      "url": "https://www.bilibili.com/video/BV1zgyWzfEPQ/",
+      "why": "公开标题可核对 NDS《樱桃小丸子DS小丸子的小镇》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/60d91cd01e8d8baa2ddfc5586074975ae2991d0f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-20"
+}

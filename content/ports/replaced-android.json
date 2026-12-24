@@ -1,0 +1,49 @@
+{
+  "slug": "replaced-android",
+  "title": "REPLACED",
+  "originalTitle": "REPLACED",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "咐置狼头飞龙叩苓",
+  "summary": "B 站公开视频记录了《REPLACED》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17fUTzdEh8",
+      "title": "《REPLACED》手机移植是真是假？深度解析",
+      "author": "咐置狼头飞龙叩苓",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV17fUTzdEh8/",
+      "why": "公开标题记录了《REPLACED》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1aa43a3cf4f0d4c57619e47274cf9a57c98c7fb6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-15"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "g-b26eb3fba2-engine",
+  "title": "生化危机：死之寂静",
+  "originalTitle": "生化危机：死之寂静",
+  "kind": "开源引擎移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "赤红十八",
+  "summary": "B 站公开视频记录了《生化危机：死之寂静》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oXCmzWExA",
+      "title": "NDS全流程解说《生化危机：死之寂静》！掌机移植最成功一作，创新与玩法兼顾。",
+      "author": "赤红十八",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1oXCmzWExA/",
+      "why": "公开标题记录了《生化危机：死之寂静》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4144faf803c22bb2a48998da6eb87d6deef52bde.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-13"
+}

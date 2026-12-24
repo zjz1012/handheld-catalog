@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-77",
+  "title": "孤岛冒险者",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBC 作品《孤岛冒险者》的汉化发布或演示。视频作者为 星汉华夏宇宙。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBC游戏《孤岛冒险者》中文版全结局欣赏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1P64k6cESa",
+      "title": "GBC游戏《孤岛冒险者》中文版全结局欣赏",
+      "author": "星汉华夏宇宙",
+      "published": "2026-08-29",
+      "url": "https://www.bilibili.com/video/BV1P64k6cESa/",
+      "why": "公开标题可核对 GBC《孤岛冒险者》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4763e74c418c6fb4d7c3d122fea29ac8ba403e1e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-08-29"
+}

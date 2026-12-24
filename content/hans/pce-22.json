@@ -1,0 +1,48 @@
+{
+  "slug": "pce-22",
+  "title": "天外魔境风云歌舞伎传出",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PCE 作品《天外魔境风云歌舞伎传出》的汉化发布或演示。视频作者为 史总中古游戏收藏家。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PCE。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：pce天外魔境风云歌舞伎传出汉化了，感谢advance汉化组#史总 #汉化游戏 #天外魔境",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "PCE"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Dw411x7iY",
+      "title": "pce天外魔境风云歌舞伎传出汉化了，感谢advance汉化组#史总 #汉化游戏 #天外魔境",
+      "author": "史总中古游戏收藏家",
+      "published": "2023-12-16",
+      "url": "https://www.bilibili.com/video/BV1Dw411x7iY/",
+      "why": "公开标题可核对 PCE《天外魔境风云歌舞伎传出》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f9b07e1c8c7767748385e76bf8807523698dc679.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-12-16"
+}

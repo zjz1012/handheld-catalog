@@ -1,0 +1,50 @@
+{
+  "slug": "tekken-6-android",
+  "title": "铁拳6",
+  "originalTitle": "Tekken 6",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "SamwiseTheBrave",
+  "summary": "B 站公开视频记录了《铁拳6》的安卓原生移植、重编译或本地运行。Xbox 360 版原生移植安卓的预告与 Y700 实机。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1f1UyzFEAU",
+      "title": "【铁拳6】Xbox360版原生移植安卓（非模拟器）预告：中文化 + 一键连招 + 局域网联机 Y700实机",
+      "author": "SamwiseTheBrave",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1f1UyzFEAU/",
+      "why": "Xbox 360 版原生移植安卓的预告与 Y700 实机。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b5ccaad723bb9f4c51fb081f2934fc8cc5bf4e25.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

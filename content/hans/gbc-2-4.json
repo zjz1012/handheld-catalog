@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-2-4",
+  "title": "银河战士2 萨姆斯归来",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBC 作品《银河战士2 萨姆斯归来》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2021年GBC汉化游戏《银河战士2 萨姆斯归来》",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hw411975F",
+      "title": "2021年GBC汉化游戏《银河战士2 萨姆斯归来》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-07-23",
+      "url": "https://www.bilibili.com/video/BV1hw411975F/",
+      "why": "公开标题可核对 GBC《银河战士2 萨姆斯归来》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9df3ddd3b71e28621fac45f10232467c530c3180.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-07-23"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "relichunters",
+  "title": "Relic Hunters",
+  "originalTitle": "Relic Hunters",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "mattyj513",
+  "summary": "PortMaster 公开条目《Relic Hunters》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：armhf。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ab421774q",
+      "title": "开源掌机中文《遗迹猎人Relic Hunters Zero Remix》肉鸽刷子switch游戏steam移植ports",
+      "author": "银河系游戏者",
+      "published": "2024-07-25",
+      "url": "https://www.bilibili.com/video/BV1Ab421774q/",
+      "why": "公开标题同时提到《Relic Hunters》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1869697fed07ee1996e416b2795679171c9b3913.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Relic Hunters，Files Required，更新于 2024-07-18。"
+    }
+  ],
+  "updated": "2024-07-25",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/relichunters/screenshot.png"
+}

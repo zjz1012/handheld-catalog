@@ -1,0 +1,50 @@
+{
+  "slug": "dc-ps2-3",
+  "title": "PS2 星之海洋3 排名战斗 玛丽亚爆发喷射",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《PS2 星之海洋3 排名战斗 玛丽亚爆发喷射》的汉化发布或演示。视频作者为 工匠Shop。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS2汉化游戏 星之海洋3DC 排名战斗 玛丽亚爆发喷射",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RFi8BhEch",
+      "title": "PS2汉化游戏 星之海洋3DC 排名战斗 玛丽亚爆发喷射",
+      "author": "工匠Shop",
+      "published": "2026-01-02",
+      "url": "https://www.bilibili.com/video/BV1RFi8BhEch/",
+      "why": "公开标题可核对 DC《PS2 星之海洋3 排名战斗 玛丽亚爆发喷射》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6502af1cd277134e334dee055fe306ffa6954b1a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-01-02"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "psv-3-7",
+  "title": "遥远时空中3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSV 作品《遥远时空中3》的汉化发布或演示。视频作者为 窗边的点点。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSV 遥远时空中3 汉化补丁发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Rq1LzwE3s",
+      "title": "PSV 遥远时空中3 汉化补丁发布",
+      "author": "窗边的点点",
+      "published": "2026-11-29",
+      "url": "https://www.bilibili.com/video/BV1Rq1LzwE3s/",
+      "why": "公开标题可核对 PSV《遥远时空中3》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8267056d532559eabc7bc6c3e31bc202b1d5de9b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "g-41cf751456-android",
+  "title": "年度最佳独立游戏",
+  "originalTitle": "年度最佳独立游戏",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Minecraft江山",
+  "summary": "B 站公开视频记录了《年度最佳独立游戏》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1AFyczMEmc",
+      "title": "《年度最佳独立游戏》挖掘者米娜 iOS/安卓移植版",
+      "author": "Minecraft江山",
+      "published": "2026-12-11",
+      "url": "https://www.bilibili.com/video/BV1AFyczMEmc/",
+      "why": "公开标题记录了《年度最佳独立游戏》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0d9070136f51717e7fea92fbfe71125bb8ff5e0a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-11"
+}

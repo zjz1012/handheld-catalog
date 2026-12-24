@@ -1,0 +1,50 @@
+{
+  "slug": "psv-1-3",
+  "title": "潜行吧1奈亚子 难以名状的游戏状物体",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSV 作品《潜行吧1奈亚子 难以名状的游戏状物体》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化游戏分享】PSV 潜行吧1奈亚子 难以名状的游戏状物体 汉化发布！PSV 少有的独占",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV142NA6TEFT",
+      "title": "【汉化游戏分享】PSV 潜行吧1奈亚子 难以名状的游戏状物体 汉化发布！PSV 少有的独占",
+      "author": "雪之舞神",
+      "published": "2026-07-11",
+      "url": "https://www.bilibili.com/video/BV142NA6TEFT/",
+      "why": "公开标题可核对 PSV《潜行吧1奈亚子 难以名状的游戏状物体》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/14e70b0483204947ab1fb6570c32dccb6009dbde.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-07-11"
+}

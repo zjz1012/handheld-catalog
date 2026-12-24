@@ -1,0 +1,22 @@
+{
+  "slug": "retroid-pocket-5",
+  "name": "Retroid Pocket 5",
+  "brand": "Retroid",
+  "group": "hardware",
+  "os": [
+    "Android"
+  ],
+  "systems": [
+    "ROCKNIX",
+    "Batocera"
+  ],
+  "dualScreen": false,
+  "chip": "SD865",
+  "ram": "8.0GB",
+  "display": "1920x1080",
+  "summary": "Retroid Pocket 5 收录于 PortMaster 公开设备信息，常见系统包括 ROCKNIX、Batocera。",
+  "notes": [
+    "规格来自 PortMaster-Info 公开 device_info。",
+    "具体可运行移植还要看内存、架构和系统版本。"
+  ]
+}

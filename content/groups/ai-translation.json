@@ -1,0 +1,12 @@
+{
+  "slug": "ai-translation",
+  "name": "开源掌机 AI 翻译",
+  "focus": "汉化工具与实测",
+  "summary": "把开源掌机上的实时翻译实测单独成组，方便和人工汉化组作品分开看。",
+  "platforms": [
+    "FC",
+    "GB",
+    "GBA",
+    "SFC"
+  ]
+}

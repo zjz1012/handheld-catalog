@@ -1,0 +1,54 @@
+{
+  "slug": "xess",
+  "title": "Xess",
+  "originalTitle": "Xess",
+  "kind": "PortMaster 移植",
+  "status": "可玩",
+  "fileNeed": "开源可直接运行",
+  "porter": "Ganimoth",
+  "summary": "PortMaster 公开条目《Xess》。公开页标明可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源作品可按公开移植页直接运行。",
+    "公开架构：以公开移植页为准。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FhymzYEQL",
+      "title": "宇宙机器人 4K240帧 PC移植版 启动器更新到v1.2.27官方中文全DLC 新增XESS超分老显卡也流畅了AMDFSR 2倍帧生成 PS5模拟器",
+      "author": "小张snake",
+      "published": "2026-11-26",
+      "url": "https://www.bilibili.com/video/BV1FhymzYEQL/",
+      "why": "公开标题同时提到《Xess》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cc99c8b7f0b4268508ccefeb63d5f2ec049d0241.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Xess，Ready to run，更新于 2025-05-01。"
+    }
+  ],
+  "updated": "2026-11-26",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/xess/screenshot.png"
+}

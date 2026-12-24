@@ -1,0 +1,48 @@
+{
+  "slug": "fc-4-7",
+  "title": "勇者斗恶龙4功能增强版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《勇者斗恶龙4功能增强版》的汉化发布或演示。视频作者为 SPACE0。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【不是单纯汉化】FC《勇者斗恶龙4功能增强版》现代化功能增强改版公测！实时寻路/193图鉴/遇敌调节/手动战斗｜442条工单打磨",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ppUBzQEC1",
+      "title": "【不是单纯汉化】FC《勇者斗恶龙4功能增强版》现代化功能增强改版公测！实时寻路/193图鉴/遇敌调节/手动战斗｜442条工单打磨",
+      "author": "SPACE0",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1ppUBzQEC1/",
+      "why": "公开标题可核对 FC《勇者斗恶龙4功能增强版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/80e068f839d8d4c82b7ce3ca72763da18997ad76.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

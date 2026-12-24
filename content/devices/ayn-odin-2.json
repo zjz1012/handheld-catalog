@@ -1,0 +1,20 @@
+{
+  "slug": "ayn-odin-2",
+  "name": "AYN Odin 2",
+  "brand": "AYN",
+  "group": "hardware",
+  "os": [
+    "Android"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreen": false,
+  "chip": "骁龙 8 Gen 2",
+  "ram": "公开评测常见 8G 起",
+  "display": "Android 掌机",
+  "summary": "常见的骁龙 8 Gen 2 安卓掌机，适合对照原生移植、静态重编译和高负载模拟。",
+  "notes": [
+    "和 Thor 同代芯片，但不是双屏形态。"
+  ]
+}

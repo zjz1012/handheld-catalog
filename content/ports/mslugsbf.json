@@ -1,0 +1,44 @@
+{
+  "slug": "mslugsbf",
+  "title": "Metal Slug FB Fanthology",
+  "originalTitle": "Metal Slug FB Fanthology",
+  "kind": "PortMaster 移植",
+  "status": "待复测",
+  "fileNeed": "需自备正版文件",
+  "porter": "Jeod、Ganimoth",
+  "summary": "PortMaster 公开条目《Metal Slug FB Fanthology》。需要玩家自备对应正版游戏文件后再运行。 暂未匹配到可核对的单款掌机实测视频，先按公开移植页收录。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Metal Slug FB Fanthology，Files Required，更新于 2026-05-14。"
+    }
+  ],
+  "updated": "2026-05-14",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/mslugsbf/screenshot.png"
+}

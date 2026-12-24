@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-48",
+  "title": "复刻",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 3DS 作品《复刻》的汉化发布或演示。视频作者为 万屁事。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【火焰之纹章:回声】GBA版 3DS复刻 完全汉化 10禁经典困难模式 无刷全剧情一遍过流程",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1jL411v7hQ",
+      "title": "【火焰之纹章:回声】GBA版 3DS复刻 完全汉化 10禁经典困难模式 无刷全剧情一遍过流程",
+      "author": "万屁事",
+      "published": "2023-04-19",
+      "url": "https://www.bilibili.com/video/BV1jL411v7hQ/",
+      "why": "公开标题可核对 3DS《复刻》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6e7d8852992e3446bbcc930b7533f2bbd21b77cc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-04-19"
+}

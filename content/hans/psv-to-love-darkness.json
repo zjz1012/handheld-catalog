@@ -1,0 +1,50 @@
+{
+  "slug": "psv-to-love-darkness",
+  "title": "To Love Darkness ~真正的公主~",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSV 作品《To Love Darkness ~真正的公主~》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化资源分享】psv To Love Darkness ~真正的公主~汉化1.0发布！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PjqFBAEMa",
+      "title": "【汉化资源分享】psv To Love Darkness ~真正的公主~汉化1.0发布！",
+      "author": "雪之舞神",
+      "published": "2026-01-06",
+      "url": "https://www.bilibili.com/video/BV1PjqFBAEMa/",
+      "why": "公开标题可核对 PSV《To Love Darkness ~真正的公主~》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b3a66e6850fa673bf7cd595989e42cf6a9c3dd3a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-01-06"
+}

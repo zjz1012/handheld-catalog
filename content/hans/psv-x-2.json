@@ -1,0 +1,50 @@
+{
+  "slug": "psv-x-2",
+  "title": "安卓运行 ：最终幻想X-2高清重置",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《安卓运行 ：最终幻想X-2高清重置》的汉化发布或演示。视频作者为 home-go。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：安卓运行psv游戏：最终幻想X-2高清重置中文版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sBMB6gEGk",
+      "title": "安卓运行psv游戏：最终幻想X-2高清重置中文版",
+      "author": "home-go",
+      "published": "2026-08-04",
+      "url": "https://www.bilibili.com/video/BV1sBMB6gEGk/",
+      "why": "公开标题可核对 PSV《安卓运行 ：最终幻想X-2高清重置》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/05327bdf01ab061df3350bec3d63355f55896c51.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-08-04"
+}

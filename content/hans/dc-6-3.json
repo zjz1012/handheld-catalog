@@ -1,0 +1,50 @@
+{
+  "slug": "dc-6-3",
+  "title": "生或死6:最后一战",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《生或死6:最后一战》的汉化发布或演示。视频作者为 小粥爱游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【生或死6:最后一战】V1.0豪华中文版丨全DC解锁，已测试流畅运行。这款好玩的格斗游戏推荐给大家！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1U3e16wEdQ",
+      "title": "【生或死6:最后一战】V1.0豪华中文版丨全DC解锁，已测试流畅运行。这款好玩的格斗游戏推荐给大家！",
+      "author": "小粥爱游戏",
+      "published": "2026-09-18",
+      "url": "https://www.bilibili.com/video/BV1U3e16wEdQ/",
+      "why": "公开标题可核对 DC《生或死6:最后一战》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e2262db50e8336b4f9c748adbd78fa382c8a8191.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-18"
+}

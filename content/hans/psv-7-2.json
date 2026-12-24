@@ -1,0 +1,50 @@
+{
+  "slug": "psv-7-2",
+  "title": "使命召唤7僵尸模式移植个人前端",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSV 作品《使命召唤7僵尸模式移植个人前端》的汉化发布或演示。视频作者为 游械师。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSV使命召唤7僵尸模式移植个人前端汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19r1QzNEQB",
+      "title": "PSV使命召唤7僵尸模式移植个人前端汉化版",
+      "author": "游械师",
+      "published": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV19r1QzNEQB/",
+      "why": "公开标题可核对 PSV《使命召唤7僵尸模式移植个人前端》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0204252571273b4642738ad761579ad2c7296dce.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-01"
+}

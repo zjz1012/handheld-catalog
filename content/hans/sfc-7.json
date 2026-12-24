@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-7",
+  "title": "塞尔达传说-众神的三角力量",
+  "groupSlug": "author-360",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SFC 作品《塞尔达传说-众神的三角力量》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文SFC】2026年11月汉化升级的SFC游戏 塞尔达传说-众神的三角力量中文版 发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LpyxzbE1j",
+      "title": "【中文SFC】2026年11月汉化升级的SFC游戏 塞尔达传说-众神的三角力量中文版 发布",
+      "author": "全游360",
+      "published": "2026-11-20",
+      "url": "https://www.bilibili.com/video/BV1LpyxzbE1j/",
+      "why": "公开标题可核对 SFC《塞尔达传说-众神的三角力量》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/49559703a8a97c20674f894ffdbd565e3d16b8d7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-20"
+}

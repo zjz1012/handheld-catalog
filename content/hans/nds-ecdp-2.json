@@ -1,0 +1,49 @@
+{
+  "slug": "nds-ecdp-2",
+  "title": "eCDP麦当劳培训",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《eCDP麦当劳培训》的汉化发布或演示。视频作者为 大帅哥oiiai。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：nds游戏eCDP麦当劳培训汉化进行中",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1sPao6UEbi",
+      "title": "nds游戏eCDP麦当劳培训汉化进行中",
+      "author": "大帅哥oiiai",
+      "published": "2026-09-30",
+      "url": "https://www.bilibili.com/video/BV1sPao6UEbi/",
+      "why": "公开标题可核对 NDS《eCDP麦当劳培训》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5083e5a90c3e07aa471a75129d4cca7a2dd7b82f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-30"
+}

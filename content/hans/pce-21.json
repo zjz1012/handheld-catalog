@@ -1,0 +1,48 @@
+{
+  "slug": "pce-21",
+  "title": "棉花小魔女 （ ）官方自带繁体",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PCE 作品《棉花小魔女 （ ）官方自带繁体》的汉化发布或演示。视频作者为 LPZ的饭团。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PCE。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：棉花小魔女中文版（PCE）官方自带繁体中文在那时候真是少见！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "PCE"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yzPLz1Ec7",
+      "title": "棉花小魔女中文版（PCE）官方自带繁体中文在那时候真是少见！",
+      "author": "LPZ的饭团",
+      "published": "2026-03-02",
+      "url": "https://www.bilibili.com/video/BV1yzPLz1Ec7/",
+      "why": "公开标题可核对 PCE《棉花小魔女 （ ）官方自带繁体》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/51ef89fd525870ab34bec1a2a2c47d2104f91599.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-03-02"
+}

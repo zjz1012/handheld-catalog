@@ -1,0 +1,50 @@
+{
+  "slug": "2012",
+  "title": "拳皇2012",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 街机 作品《拳皇2012》的汉化发布或演示。视频作者为 硕果jj。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：手游分享《拳皇2012》v1.2.0 汉化版 无限怒气 格斗 街机 推荐!",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13Gbj63Et4",
+      "title": "手游分享《拳皇2012》v1.2.0 汉化版 无限怒气 格斗 街机 推荐!",
+      "author": "硕果jj",
+      "published": "2026-09-05",
+      "url": "https://www.bilibili.com/video/BV13Gbj63Et4/",
+      "why": "公开标题可核对 街机《拳皇2012》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/dfa5b2c54fafe1f1596601772e93b4e089accd66.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-05"
+}

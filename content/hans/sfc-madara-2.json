@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-madara-2",
+  "title": "魍魉战记 MADARA 2",
+  "groupSlug": "modlogue",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SFC 作品《魍魉战记 MADARA 2》的汉化发布或演示。视频作者为 猫多乐-Modlogue汉化组。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：SFC 魍魉战记 MADARA 2 汉化测试版发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mm4z6oEuz",
+      "title": "SFC 魍魉战记 MADARA 2 汉化测试版发布",
+      "author": "猫多乐-Modlogue汉化组",
+      "published": "2026-11-06",
+      "url": "https://www.bilibili.com/video/BV1mm4z6oEuz/",
+      "why": "公开标题可核对 SFC《魍魉战记 MADARA 2》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d97862aa14ccaa4220629f1d0de3098135d9b64c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-06"
+}

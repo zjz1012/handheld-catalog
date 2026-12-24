@@ -1,0 +1,48 @@
+{
+  "slug": "wsc-retribution",
+  "title": "幻想魔传最游记 Retribution - 阳炎之所",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 WSC 作品《幻想魔传最游记 Retribution - 阳炎之所》的汉化发布或演示。视频作者为 LPZ的饭团。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 WSC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：WSC《幻想魔传最游记 Retribution - 阳炎之所》汉化1.0发布--你们猜，我为啥说只算汉化喜加一？",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "WSC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CBrjBdEZL",
+      "title": "WSC《幻想魔传最游记 Retribution - 阳炎之所》汉化1.0发布--你们猜，我为啥说只算汉化喜加一？",
+      "author": "LPZ的饭团",
+      "published": "2026-01-13",
+      "url": "https://www.bilibili.com/video/BV1CBrjBdEZL/",
+      "why": "公开标题可核对 WSC《幻想魔传最游记 Retribution - 阳炎之所》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0468c7ff2f54963c8cd54ac6119e3ee463186793.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-01-13"
+}

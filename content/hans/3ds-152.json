@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-152",
+  "title": "本地模式联机-银河战士联邦力量",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《本地模式联机-银河战士联邦力量》的汉化发布或演示。视频作者为 零式区域。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：3DS本地模式联机-银河战士联邦力量汉化v1.1",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1pnCqziEio",
+      "title": "3DS本地模式联机-银河战士联邦力量汉化v1.1",
+      "author": "零式区域",
+      "published": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV1pnCqziEio/",
+      "why": "公开标题可核对 3DS《本地模式联机-银河战士联邦力量》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8004c1d002b7c1f549546f55ce13ad472a50cad2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-09"
+}

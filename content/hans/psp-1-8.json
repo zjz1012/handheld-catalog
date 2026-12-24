@@ -1,0 +1,50 @@
+{
+  "slug": "psp-1-8",
+  "title": "天地之门1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《天地之门1》的汉化发布或演示。视频作者为 凌风Calvin。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PSP 天地之门1 中文版 仙剑奇侠传 传奇3 音乐修改版 补档 是古法修改没用到现在的AI技术 全手搓修改",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PNkszNECP",
+      "title": "PSP 天地之门1 中文版 仙剑奇侠传 传奇3 音乐修改版 补档 是古法修改没用到现在的AI技术 全手搓修改",
+      "author": "凌风Calvin",
+      "published": "2026-12-04",
+      "url": "https://www.bilibili.com/video/BV1PNkszNECP/",
+      "why": "公开标题可核对 PSP《天地之门1》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/97ed2dae46527ad42f5b8fa6dcae426013f06979.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-04"
+}

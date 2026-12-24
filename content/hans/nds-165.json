@@ -1,0 +1,49 @@
+{
+  "slug": "nds-165",
+  "title": "夺宝猎人-自己又有新游戏玩了-重新",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《夺宝猎人-自己又有新游戏玩了-重新》的汉化发布或演示。视频作者为 酷尔船长-帝凯哆。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS夺宝猎人-自己又有新游戏玩了-重新汉化",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1a5W76FEnk",
+      "title": "NDS夺宝猎人-自己又有新游戏玩了-重新汉化",
+      "author": "酷尔船长-帝凯哆",
+      "published": "2026-11-08",
+      "url": "https://www.bilibili.com/video/BV1a5W76FEnk/",
+      "why": "公开标题可核对 NDS《夺宝猎人-自己又有新游戏玩了-重新》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f339b0fb9c0f2c619b2a00fcf2fd2df426f189a4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-08"
+}

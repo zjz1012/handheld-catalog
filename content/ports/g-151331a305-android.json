@@ -1,0 +1,49 @@
+{
+  "slug": "g-151331a305-android",
+  "title": "三族神界内丹版",
+  "originalTitle": "三族神界内丹版",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "凡尘半醒",
+  "summary": "B 站公开视频记录了《三族神界内丹版》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yNSwzHEvp",
+      "title": "移植安卓《三族神界内丹版》一体包，新注册账号已开启最高权限，修复优化启动速度和后台保活，不玩的时候用管理保存数据。",
+      "author": "凡尘半醒",
+      "published": "2026-12-21",
+      "url": "https://www.bilibili.com/video/BV1yNSwzHEvp/",
+      "why": "公开标题记录了《三族神界内丹版》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/356857efdbc2623a9e2fc99a70b2ec2b550fe488.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-21"
+}

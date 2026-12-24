@@ -1,0 +1,48 @@
+{
+  "slug": "fc-106",
+  "title": "圣斗士星矢—真红少年传说 燃炸！ 全程国语配音",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《圣斗士星矢—真红少年传说 燃炸！ 全程国语配音》的汉化发布或演示。视频作者为 FFZERO1982。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【FC汉化&国语配音】圣斗士星矢—真红少年传说 燃炸！FC游戏全程国语配音",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1a1ywzxEdt",
+      "title": "【FC汉化&国语配音】圣斗士星矢—真红少年传说 燃炸！FC游戏全程国语配音",
+      "author": "FFZERO1982",
+      "published": "2026-12-12",
+      "url": "https://www.bilibili.com/video/BV1a1ywzxEdt/",
+      "why": "公开标题可核对 FC《圣斗士星矢—真红少年传说 燃炸！ 全程国语配音》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f8e87e405a96d4af6be931a0e2dde0076309b839.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-12"
+}

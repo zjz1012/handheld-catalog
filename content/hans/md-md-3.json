@@ -1,0 +1,48 @@
+{
+  "slug": "md-md-3",
+  "title": "王大师决斗MD",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 MD 作品《王大师决斗MD》的汉化发布或演示。视频作者为 写游戏的玩家。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【游戏王大师决斗MD】总攻击二十四万的黄金卿 这一拳二十年的功夫你挡得住吗 手游官方汉化中文版 游戏王大师决斗手机版 MasterDuel",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Bq4y1Y7gE",
+      "title": "【游戏王大师决斗MD】总攻击二十四万的黄金卿 这一拳二十年的功夫你挡得住吗 手游官方汉化中文版 游戏王大师决斗手机版 MasterDuel",
+      "author": "写游戏的玩家",
+      "published": "2022-03-27",
+      "url": "https://www.bilibili.com/video/BV1Bq4y1Y7gE/",
+      "why": "公开标题可核对 MD《王大师决斗MD》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/839071bb7e6815015a606deb35eae3be2ba99a04.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-03-27"
+}

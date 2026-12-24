@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-192",
+  "title": "御姐玫瑰",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《御姐玫瑰》的汉化发布或演示。视频作者为 老谭酸菜打卤面。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【PS2重置版】《御姐玫瑰》全剧情通关流程【中文版】 SIMPLE2000 Vol.61 牛仔装女剑士浴血斩丧尸 无解说完整纯享实况【老谭酸菜打卤】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ni4i6BEFX",
+      "title": "【PS2重置版】《御姐玫瑰》全剧情通关流程【中文版】 SIMPLE2000 Vol.61 牛仔装女剑士浴血斩丧尸 无解说完整纯享实况【老谭酸菜打卤】",
+      "author": "老谭酸菜打卤面",
+      "published": "2026-11-14",
+      "url": "https://www.bilibili.com/video/BV1ni4i6BEFX/",
+      "why": "公开标题可核对 PS2《御姐玫瑰》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/902b05974971369fddb06e22de67475827730c24.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-14"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "nds-mg-v-1-0-1",
+  "title": "超操纵机器MG（V.1.0.1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《超操纵机器MG（V.1.0.1》的汉化发布或演示。视频作者为 辛格梅迪奥莱德。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【NDS游戏】超操纵机器MG（V.1.0.1完全汉化版）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1m6aDe8EX2",
+      "title": "【NDS游戏】超操纵机器MG（V.1.0.1完全汉化版）",
+      "author": "辛格梅迪奥莱德",
+      "published": "2024-08-07",
+      "url": "https://www.bilibili.com/video/BV1m6aDe8EX2/",
+      "why": "公开标题可核对 NDS《超操纵机器MG（V.1.0.1》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b5c2072482cadb02c657d2460351668ea5c6ef46.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-08-07"
+}

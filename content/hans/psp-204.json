@@ -1,0 +1,50 @@
+{
+  "slug": "psp-204",
+  "title": "黑白双翼：携带版-黑，",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PSP 作品《黑白双翼：携带版-黑，》的汉化发布或演示。视频作者为 日本综艺。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【PSP】黑白双翼：携带版-黑，汉化初版完成",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1VjWy6CEMd",
+      "title": "【PSP】黑白双翼：携带版-黑，汉化初版完成",
+      "author": "日本综艺",
+      "published": "2026-11-11",
+      "url": "https://www.bilibili.com/video/BV1VjWy6CEMd/",
+      "why": "公开标题可核对 PSP《黑白双翼：携带版-黑，》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7343d651dbe025b5a64fdb2de952078af549e4dd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-11"
+}

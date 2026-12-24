@@ -1,0 +1,49 @@
+{
+  "slug": "nds-eragon",
+  "title": "Eragon 龙骑士",
+  "groupSlug": "co-team",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《Eragon 龙骑士》的汉化发布或演示。视频作者为 凌风Calvin。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS Eragon 龙骑士 汉化版 触屏画魔法攻击和吃药 20年前的游戏终于汉化补坑 CO汉化组",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1BZkszZEpt",
+      "title": "NDS Eragon 龙骑士 汉化版 触屏画魔法攻击和吃药 20年前的游戏终于汉化补坑 CO汉化组",
+      "author": "凌风Calvin",
+      "published": "2026-12-04",
+      "url": "https://www.bilibili.com/video/BV1BZkszZEpt/",
+      "why": "公开标题可核对 NDS《Eragon 龙骑士》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a0b6278b9a9f392e9bb0b54b9064302d6f76a32a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-04"
+}

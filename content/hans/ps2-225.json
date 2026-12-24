@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-225",
+  "title": "奈克瑟斯默示录",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS2 作品《奈克瑟斯默示录》的汉化发布或演示。视频作者为 黑麻麻打游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：安卓&电脑玩，ps2奈克瑟斯默示录中文版#ps2游戏 #经典游戏 #奥特曼 #奥特曼格斗",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gXkWzVEtu",
+      "title": "安卓&电脑玩，ps2奈克瑟斯默示录中文版#ps2游戏 #经典游戏 #奥特曼 #奥特曼格斗",
+      "author": "黑麻麻打游戏",
+      "published": "2026-12-04",
+      "url": "https://www.bilibili.com/video/BV1gXkWzVEtu/",
+      "why": "公开标题可核对 PS2《奈克瑟斯默示录》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e15db514008990e33113f38480c0276bb972660f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-04"
+}

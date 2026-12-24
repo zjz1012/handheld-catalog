@@ -1,0 +1,50 @@
+{
+  "slug": "g-d434f7feab",
+  "title": "墨西哥忍者",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 街机 作品《墨西哥忍者》的汉化发布或演示。视频作者为 小丸子的游戏分享。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：《墨西哥忍者》豪华中文版，爽快街机式清版战斗，丰富技能树自由搭配，挑战强悍 BOSS，沉浸式体验别样格斗魅力。又是玩到根本停不下来的一天呀！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bQtb6ME4f",
+      "title": "《墨西哥忍者》豪华中文版，爽快街机式清版战斗，丰富技能树自由搭配，挑战强悍 BOSS，沉浸式体验别样格斗魅力。又是玩到根本停不下来的一天呀！",
+      "author": "小丸子的游戏分享",
+      "published": "2026-08-31",
+      "url": "https://www.bilibili.com/video/BV1bQtb6ME4f/",
+      "why": "公开标题可核对 街机《墨西哥忍者》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c9c3d813adf21e56d5fae8d7da9d6c44705a4978.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-08-31"
+}

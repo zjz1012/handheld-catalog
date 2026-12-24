@@ -1,0 +1,48 @@
+{
+  "slug": "fc-206",
+  "title": "合金装备燃烧战车",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《合金装备燃烧战车》的汉化发布或演示。视频作者为 有能耐赶尽杀绝。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【别人不分享我分享！】FC合金装备燃烧战车中文汉化版！(又名金齿轮战士)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tBrXBaEjs",
+      "title": "【别人不分享我分享！】FC合金装备燃烧战车中文汉化版！(又名金齿轮战士)",
+      "author": "有能耐赶尽杀绝",
+      "published": "2026-01-17",
+      "url": "https://www.bilibili.com/video/BV1tBrXBaEjs/",
+      "why": "公开标题可核对 FC《合金装备燃烧战车》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/05ef0efed45ff923629708ed1646e3b91bf85638.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-01-17"
+}

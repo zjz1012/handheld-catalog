@@ -1,0 +1,49 @@
+{
+  "slug": "nds-ai-07",
+  "title": "AI 字幕） 广告07年",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《AI 字幕） 广告07年》的汉化发布或演示。视频作者为 吃白饭的白米饭。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：(AI汉化字幕）NDS广告07年",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Nym2z1Eoq",
+      "title": "(AI汉化字幕）NDS广告07年",
+      "author": "吃白饭的白米饭",
+      "published": "2026-12-16",
+      "url": "https://www.bilibili.com/video/BV1Nym2z1Eoq/",
+      "why": "公开标题可核对 NDS《AI 字幕） 广告07年》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c770f0e46e0391541a49016919a2d4ef20535168.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "md-3-9",
+  "title": "伊苏3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 MD 作品《伊苏3》的汉化发布或演示。视频作者为 speedwolf。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：MD《伊苏3》满级BUG(日版\\美版\\永盛中文版通用)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wG41187eB",
+      "title": "MD《伊苏3》满级BUG(日版\\美版\\永盛中文版通用)",
+      "author": "speedwolf",
+      "published": "2022-08-10",
+      "url": "https://www.bilibili.com/video/BV1wG41187eB/",
+      "why": "公开标题可核对 MD《伊苏3》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6eb5ce6394903c7bdbbd6a9c469014db1b5ef78e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-08-10"
+}

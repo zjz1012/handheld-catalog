@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-145",
+  "title": "快打刑事修罗 ( )你老抱着我干吗",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SFC 作品《快打刑事修罗 ( )你老抱着我干吗》的汉化发布或演示。视频作者为 LPZ的饭团。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：快打刑事修罗中文版(SFC)你老抱着我干吗！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TXe36KE9r",
+      "title": "快打刑事修罗中文版(SFC)你老抱着我干吗！",
+      "author": "LPZ的饭团",
+      "published": "2026-09-17",
+      "url": "https://www.bilibili.com/video/BV1TXe36KE9r/",
+      "why": "公开标题可核对 SFC《快打刑事修罗 ( )你老抱着我干吗》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d9c02c6bde794a4b7deaa6f534ce46dc48f00b28.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-17"
+}

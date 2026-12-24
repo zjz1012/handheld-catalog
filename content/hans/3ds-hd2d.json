@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-hd2d",
+  "title": "HD2d",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《HD2d》的汉化发布或演示。视频作者为 中二班班长。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：宝可梦 绿宝石 3DS HD2d v0.5.0 汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1wcWy69E68",
+      "title": "宝可梦 绿宝石 3DS HD2d v0.5.0 汉化版",
+      "author": "中二班班长",
+      "published": "2026-11-14",
+      "url": "https://www.bilibili.com/video/BV1wcWy69E68/",
+      "why": "公开标题可核对 3DS《HD2d》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/200385766f6d4e3d7f613ecadc4cd340ae9c4c38.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-14"
+}

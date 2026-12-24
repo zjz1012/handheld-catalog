@@ -1,0 +1,50 @@
+{
+  "slug": "psp-2-15",
+  "title": "薇欧的炼金工房 ～葛拉姆奈特的炼金术士2～ 群青色的回忆",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSP 作品《薇欧的炼金工房 ～葛拉姆奈特的炼金术士2～ 群青色的回忆》的汉化发布或演示。视频作者为 吉祥瑞星。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：[PSP汉化发布]薇欧的炼金工房 ～葛拉姆奈特的炼金术士2～ 群青色的回忆",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1G7sz6hEmx",
+      "title": "[PSP汉化发布]薇欧的炼金工房 ～葛拉姆奈特的炼金术士2～ 群青色的回忆",
+      "author": "吉祥瑞星",
+      "published": "2026-11-18",
+      "url": "https://www.bilibili.com/video/BV1G7sz6hEmx/",
+      "why": "公开标题可核对 PSP《薇欧的炼金工房 ～葛拉姆奈特的炼金术士2～ 群青色的回忆》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/892ba434e6cadff1f9b12a75107087641ad162fe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-18"
+}

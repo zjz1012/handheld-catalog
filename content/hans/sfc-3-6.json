@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-3-6",
+  "title": "超级中国人世界3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SFC 作品《超级中国人世界3》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文SFC】2026年11月汉化的SFC游戏 超级中国人世界3中文版 发布 联合发布第8弹",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hMypzGE5u",
+      "title": "【中文SFC】2026年11月汉化的SFC游戏 超级中国人世界3中文版 发布 联合发布第8弹",
+      "author": "全游360",
+      "published": "2026-11-23",
+      "url": "https://www.bilibili.com/video/BV1hMypzGE5u/",
+      "why": "公开标题可核对 SFC《超级中国人世界3》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0dfde8f25d84e396b00273d376517eedf66b108e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-23"
+}

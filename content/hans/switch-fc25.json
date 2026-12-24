@@ -1,0 +1,50 @@
+{
+  "slug": "switch-fc25",
+  "title": "+fc25传奇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《+fc25传奇》的汉化发布或演示。视频作者为 是小小呀TvT。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：switch+fc25传奇中文球员补丁，200多名传奇球员，回归母队或者在自由球员18岁，五大联赛全传奇全汉化，全版本通用，需要破解switch，送60帧补丁。",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yvz5YXEJT",
+      "title": "switch+fc25传奇中文球员补丁，200多名传奇球员，回归母队或者在自由球员18岁，五大联赛全传奇全汉化，全版本通用，需要破解switch，送60帧补丁。",
+      "author": "是小小呀TvT",
+      "published": "2024-11-26",
+      "url": "https://www.bilibili.com/video/BV1yvz5YXEJT/",
+      "why": "公开标题可核对 Switch《+fc25传奇》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6bc3b295562ff12e2cfebcd91b4e4ad584cb233a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-11-26"
+}

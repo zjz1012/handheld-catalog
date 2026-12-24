@@ -1,0 +1,48 @@
+{
+  "slug": "fc-123",
+  "title": "之：双月传（神风剑）(外星科技",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《之：双月传（神风剑）(外星科技》的汉化发布或演示。视频作者为 游戏玩家16888。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：经典FC游戏之：双月传（神风剑）(外星科技汉化版)",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kM411U78R",
+      "title": "经典FC游戏之：双月传（神风剑）(外星科技汉化版)",
+      "author": "游戏玩家16888",
+      "published": "2022-12-23",
+      "url": "https://www.bilibili.com/video/BV1kM411U78R/",
+      "why": "公开标题可核对 FC《之：双月传（神风剑）(外星科技》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/766c96fd4debbc9750731b51a19c493d92228958.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-12-23"
+}

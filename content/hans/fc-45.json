@@ -1,0 +1,48 @@
+{
+  "slug": "fc-45",
+  "title": "魍魉战记外星科技",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 FC 作品《魍魉战记外星科技》的汉化发布或演示。视频作者为 拒绝融化。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【FC】魍魉战记外星科技汉化版 转VRC6b版发布！【鬼影之复仇】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xNUnzgEh2",
+      "title": "【FC】魍魉战记外星科技汉化版 转VRC6b版发布！【鬼影之复仇】",
+      "author": "拒绝融化",
+      "published": "2026-12-20",
+      "url": "https://www.bilibili.com/video/BV1xNUnzgEh2/",
+      "why": "公开标题可核对 FC《魍魉战记外星科技》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6499e293a5f9979e4963bf0f7b06ad05469219ba.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-20"
+}

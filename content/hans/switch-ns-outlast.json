@@ -1,0 +1,50 @@
+{
+  "slug": "switch-ns-outlast",
+  "title": "Ns)逃生(Outlast)的",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《Ns)逃生(Outlast)的》的汉化发布或演示。视频作者为 冀一涯兄台。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：Switch(Ns)逃生(Outlast)的汉化过程，因为我找了好久，所以让后来的人方便点",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Qu4y1q7Hq",
+      "title": "Switch(Ns)逃生(Outlast)的汉化过程，因为我找了好久，所以让后来的人方便点",
+      "author": "冀一涯兄台",
+      "published": "2023-08-17",
+      "url": "https://www.bilibili.com/video/BV1Qu4y1q7Hq/",
+      "why": "公开标题可核对 Switch《Ns)逃生(Outlast)的》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/16c024f655035a7e78a8ccddb02d6ab8388e85b4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-08-17"
+}

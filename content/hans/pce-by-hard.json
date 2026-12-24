@@ -1,0 +1,48 @@
+{
+  "slug": "pce-by-hard",
+  "title": "接关 血 子弹时间 炸弹不减by馍王 HARD难度通关",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PCE 作品《接关 血 子弹时间 炸弹不减by馍王 HARD难度通关》的汉化发布或演示。视频作者为 胃老师3466555。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PCE。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：pce 1943汉化版 接关 血 子弹时间 炸弹不减by馍王 HARD难度通关",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "PCE"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12zztYtE3T",
+      "title": "pce 1943汉化版 接关 血 子弹时间 炸弹不减by馍王 HARD难度通关",
+      "author": "胃老师3466555",
+      "published": "2024-12-01",
+      "url": "https://www.bilibili.com/video/BV12zztYtE3T/",
+      "why": "公开标题可核对 PCE《接关 血 子弹时间 炸弹不减by馍王 HARD难度通关》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/153ab378814e32ea7abc4e7b63334f121d9f5e58.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-12-01"
+}

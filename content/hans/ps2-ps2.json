@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-ps2",
+  "title": "半条命PS2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《半条命PS2》的汉化发布或演示。视频作者为 没有电车的毒男。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化发布】半条命PS2汉化版来了！在PS2上体验中文语音的半条命吧！",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14a4y1N78W",
+      "title": "【汉化发布】半条命PS2汉化版来了！在PS2上体验中文语音的半条命吧！",
+      "author": "没有电车的毒男",
+      "published": "2023-04-14",
+      "url": "https://www.bilibili.com/video/BV14a4y1N78W/",
+      "why": "公开标题可核对 PS2《半条命PS2》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/27226c4d5ee8729b434e68b2e6e41c58a078a3ed.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-04-14"
+}

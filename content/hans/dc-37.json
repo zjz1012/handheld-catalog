@@ -1,0 +1,50 @@
+{
+  "slug": "dc-37",
+  "title": "我的世界基岩版 模组 ， 超级英雄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《我的世界基岩版 模组 ， 超级英雄》的汉化发布或演示。视频作者为 小时_畅玩。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：我的世界基岩版汉化模组分享，DC超级英雄",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1shGf6gEHG",
+      "title": "我的世界基岩版汉化模组分享，DC超级英雄",
+      "author": "小时_畅玩",
+      "published": "2026-05-25",
+      "url": "https://www.bilibili.com/video/BV1shGf6gEHG/",
+      "why": "公开标题可核对 DC《我的世界基岩版 模组 ， 超级英雄》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4bed1a52a10f06bd48f290f6c7512fbb82ca54e6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-05-25"
+}

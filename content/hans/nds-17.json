@@ -1,0 +1,49 @@
+{
+  "slug": "nds-17",
+  "title": "无限航路",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 NDS 作品《无限航路》的汉化发布或演示。视频作者为 三度音。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：[NDS]无限航路 个人汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1uQak6nE3w",
+      "title": "[NDS]无限航路 个人汉化发布",
+      "author": "三度音",
+      "published": "2026-10-01",
+      "url": "https://www.bilibili.com/video/BV1uQak6nE3w/",
+      "why": "公开标题可核对 NDS《无限航路》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/bb6ea593bfd58cb747bbed7833f3ff27f05d9745.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-01"
+}

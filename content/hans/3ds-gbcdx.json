@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-gbcdx",
+  "title": "GBC疯狂鼹鼠DX，带 版本 演示",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《GBC疯狂鼹鼠DX，带 版本 演示》的汉化发布或演示。视频作者为 围炉Go官方。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【25年汉化】GBC疯狂鼹鼠DX，带3DS版本 演示",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1w3BoBdEPj",
+      "title": "【25年汉化】GBC疯狂鼹鼠DX，带3DS版本 演示",
+      "author": "围炉Go官方",
+      "published": "2025-12-26",
+      "url": "https://www.bilibili.com/video/BV1w3BoBdEPj/",
+      "why": "公开标题可核对 3DS《GBC疯狂鼹鼠DX，带 版本 演示》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/37e33af81be562fef16fc4282483a736ec6cea2a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-12-26"
+}

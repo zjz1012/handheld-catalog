@@ -1,0 +1,50 @@
+{
+  "slug": "switch-dmc-2",
+  "title": "DMC鬼泣+维吉尔的陨落",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Switch 作品《DMC鬼泣+维吉尔的陨落》的汉化发布或演示。视频作者为 小帆216。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：Switch移植Xbox《DMC鬼泣+维吉尔的陨落》完整汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1t317zZEVt",
+      "title": "Switch移植Xbox《DMC鬼泣+维吉尔的陨落》完整汉化版",
+      "author": "小帆216",
+      "published": "2026-11-26",
+      "url": "https://www.bilibili.com/video/BV1t317zZEVt/",
+      "why": "公开标题可核对 Switch《DMC鬼泣+维吉尔的陨落》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4961d900ae5a48cc67fcd1459b6e49949b070d45.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-26"
+}

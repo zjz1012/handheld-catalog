@@ -1,0 +1,48 @@
+{
+  "slug": "fc-88",
+  "title": "热血物语",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《热血物语》的汉化发布或演示。视频作者为 F大仙的妙法屋。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：1989年经典FC游戏热血物语中文版9999999金钱密码全流程菜鸟过关视频快腿快拳扔人",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rr4y1z7nt",
+      "title": "1989年经典FC游戏热血物语中文版9999999金钱密码全流程菜鸟过关视频快腿快拳扔人",
+      "author": "F大仙的妙法屋",
+      "published": "2022-03-02",
+      "url": "https://www.bilibili.com/video/BV1rr4y1z7nt/",
+      "why": "公开标题可核对 FC《热血物语》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a19cc9415fbdace43973b2f864fa5c18e327fa65.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-03-02"
+}

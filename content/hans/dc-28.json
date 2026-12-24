@@ -1,0 +1,50 @@
+{
+  "slug": "dc-28",
+  "title": "生化危机 代号 维罗妮卡",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《生化危机 代号 维罗妮卡》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：DC游戏《生化危机 代号 维罗妮卡 完全版》汉化修改版2022年更新",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BW4y1H7Ai",
+      "title": "DC游戏《生化危机 代号 维罗妮卡 完全版》汉化修改版2022年更新",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-10-10",
+      "url": "https://www.bilibili.com/video/BV1BW4y1H7Ai/",
+      "why": "公开标题可核对 DC《生化危机 代号 维罗妮卡》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/125c9d3bc1a28dccd5462a16e2af81499d45adec.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-10-10"
+}

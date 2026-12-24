@@ -1,0 +1,50 @@
+{
+  "slug": "rdr2-android",
+  "title": "荒野大镖客2",
+  "originalTitle": "Red Dead Redemption 2",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "非梦nanjing",
+  "summary": "B 站公开视频记录了《荒野大镖客2》的安卓原生移植、重编译或本地运行。骁龙 8s Gen 4 上的安卓离线移植实测。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sTUrz8Ez4",
+      "title": "《荒野大镖客2》安卓离线移植版实测：开放世界与操作触控手感 骁龙8s Gen4",
+      "author": "非梦nanjing",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1sTUrz8Ez4/",
+      "why": "骁龙 8s Gen 4 上的安卓离线移植实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0ed34fa3c44a024dea6d8c0362691d94d04e3c5a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

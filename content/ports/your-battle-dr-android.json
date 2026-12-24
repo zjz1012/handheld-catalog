@@ -1,0 +1,49 @@
+{
+  "slug": "your-battle-dr-android",
+  "title": "your battle DR版",
+  "originalTitle": "your battle DR版",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "橘子爱你小号",
+  "summary": "B 站公开视频记录了《your battle DR版》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uesC6KE7c",
+      "title": "【your battle DR版汉化移植】三角符文同人汉化安卓移植",
+      "author": "橘子爱你小号",
+      "published": "2026-11-18",
+      "url": "https://www.bilibili.com/video/BV1uesC6KE7c/",
+      "why": "公开标题记录了《your battle DR版》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/897691499aed12c5c7d97409a5cfbbb33cf471d8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-18"
+}

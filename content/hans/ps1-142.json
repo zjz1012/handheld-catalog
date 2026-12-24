@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-142",
+  "title": "小椋",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《小椋》的汉化发布或演示。视频作者为 AIMONO_Shin。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【小椋】女神异闻录2：罪（PS1汉化版）-为梦而生",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hdCnzqEjR",
+      "title": "【小椋】女神异闻录2：罪（PS1汉化版）-为梦而生",
+      "author": "AIMONO_Shin",
+      "published": "2026-12-10",
+      "url": "https://www.bilibili.com/video/BV1hdCnzqEjR/",
+      "why": "公开标题可核对 PS1《小椋》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bd4d93b5549a728e8a6e824d177b97b057d580a1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-10"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "fc-2026-4",
+  "title": "2026新 侦探神宫寺三郎-横滨港连续杀人事件",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《2026新 侦探神宫寺三郎-横滨港连续杀人事件》的汉化发布或演示。视频作者为 小奶狗宝藏游戏。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2026新汉化FC侦探神宫寺三郎-横滨港连续杀人事件",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zKY46fEoU",
+      "title": "2026新汉化FC侦探神宫寺三郎-横滨港连续杀人事件",
+      "author": "小奶狗宝藏游戏",
+      "published": "2026-09-09",
+      "url": "https://www.bilibili.com/video/BV1zKY46fEoU/",
+      "why": "公开标题可核对 FC《2026新 侦探神宫寺三郎-横滨港连续杀人事件》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7e72b292a713f3d3eafbc43186c043577373666c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-09"
+}

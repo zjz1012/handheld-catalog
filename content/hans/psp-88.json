@@ -1,0 +1,50 @@
+{
+  "slug": "psp-88",
+  "title": "战争传奇-巴顿战役",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSP 作品《战争传奇-巴顿战役》的汉化发布或演示。视频作者为 刮痧超人008。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSP。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：psp游戏 战争传奇-巴顿战役 汉化版发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YumozJENB",
+      "title": "psp游戏 战争传奇-巴顿战役 汉化版发布",
+      "author": "刮痧超人008",
+      "published": "2026-12-17",
+      "url": "https://www.bilibili.com/video/BV1YumozJENB/",
+      "why": "公开标题可核对 PSP《战争传奇-巴顿战役》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f1615315cbc67ac930bde35fef3e0f7dce3bff47.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "ayaneo-pocket-ds",
+  "name": "AYANEO Pocket DS",
+  "brand": "AYANEO",
+  "group": "hardware",
+  "os": [
+    "Android"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreen": true,
+  "chip": "公开评测未单列",
+  "ram": "公开评测未单列",
+  "display": "双屏翻盖",
+  "summary": "安卓双屏掌机。有公开视频专门讲 3DS 模拟器设置，包括双屏布局和副屏显示下屏。",
+  "notes": [
+    "这里收录的是双屏设置与评测视频，不是游戏包。"
+  ]
+}

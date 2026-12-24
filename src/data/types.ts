@@ -28,6 +28,7 @@ export type VideoRef = {
   published: string;
   url: string;
   why: string;
+  coverUrl?: string;
 };
 
 export type PortEntry = {
@@ -47,6 +48,7 @@ export type PortEntry = {
   videos: VideoRef[];
   sources: { label: string; detail: string }[];
   updated: string;
+  coverUrl?: string;
 };
 
 export type HansGroup = {

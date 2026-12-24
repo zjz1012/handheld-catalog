@@ -1,0 +1,49 @@
+{
+  "slug": "nds-126",
+  "title": "随机",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《随机》的汉化发布或演示。视频作者为 有碍午安。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS汉化游戏随机",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1vt411t7jC",
+      "title": "NDS汉化游戏随机",
+      "author": "有碍午安",
+      "published": "2019-01-27",
+      "url": "https://www.bilibili.com/video/BV1vt411t7jC/",
+      "why": "公开标题可核对 NDS《随机》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fb4f307c82f3e2ad88f5bea81662c7a6f97c2530.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2019-01-27"
+}

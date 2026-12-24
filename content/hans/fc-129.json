@@ -1,0 +1,48 @@
+{
+  "slug": "fc-129",
+  "title": "吉米克",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《吉米克》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2021年FC汉化游戏《吉米克》，自带声卡的fc游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rB4y1T7H2",
+      "title": "2021年FC汉化游戏《吉米克》，自带声卡的fc游戏",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-07-07",
+      "url": "https://www.bilibili.com/video/BV1rB4y1T7H2/",
+      "why": "公开标题可核对 FC《吉米克》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/379ae9d2525c29da662d49e0912f16c4e1a6956c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-07-07"
+}

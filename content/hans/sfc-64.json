@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-64",
+  "title": "勇者斗恶龙64",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SFC 作品《勇者斗恶龙64》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文SFC】2026年10月汉化的SFC游戏 勇者斗恶龙64中文版 发布 用6的引擎来重制4的剧情",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sDnR6JEYx",
+      "title": "【中文SFC】2026年10月汉化的SFC游戏 勇者斗恶龙64中文版 发布 用6的引擎来重制4的剧情",
+      "author": "全游360",
+      "published": "2026-10-26",
+      "url": "https://www.bilibili.com/video/BV1sDnR6JEYx/",
+      "why": "公开标题可核对 SFC《勇者斗恶龙64》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/258773f7fd73e101d8923de09e5f08151a9b173c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-26"
+}

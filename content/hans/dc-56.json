@@ -1,0 +1,50 @@
+{
+  "slug": "dc-56",
+  "title": "超人",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《超人》的汉化发布或演示。视频作者为 海星社SFpress。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【DC】新52《超人》简体中文版来了，1、2同时登场",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1F64y1b7D4",
+      "title": "【DC】新52《超人》简体中文版来了，1、2同时登场",
+      "author": "海星社SFpress",
+      "published": "2021-06-29",
+      "url": "https://www.bilibili.com/video/BV1F64y1b7D4/",
+      "why": "公开标题可核对 DC《超人》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d028a289df045899f6438cc76243bf97d7822652.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-06-29"
+}

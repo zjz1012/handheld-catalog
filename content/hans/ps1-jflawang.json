@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-jflawang",
+  "title": "JFlawang",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《JFlawang》的汉化发布或演示。视频作者为 JFlawang。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【JFlawang】PS1：生化危机2震动版【日版汉化】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bz4y1d7tG",
+      "title": "【JFlawang】PS1：生化危机2震动版【日版汉化】",
+      "author": "JFlawang",
+      "published": "2020-05-17",
+      "url": "https://www.bilibili.com/video/BV1bz4y1d7tG/",
+      "why": "公开标题可核对 PS1《JFlawang》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/62af7407dd6d05fd143efc567968896acda9626d.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2020-05-17"
+}

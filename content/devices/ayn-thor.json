@@ -1,0 +1,20 @@
+{
+  "slug": "ayn-thor",
+  "name": "AYN Thor",
+  "brand": "AYN",
+  "group": "hardware",
+  "os": [
+    "Android"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreen": true,
+  "chip": "骁龙 8 Gen 2",
+  "ram": "公开评测常见 8G / 16G 版本",
+  "display": "双屏翻盖",
+  "summary": "安卓双屏掌机。公开评测集中在 3DS / NDS 双屏模拟，以及上屏游戏、下屏攻略这类副屏用法。",
+  "notes": [
+    "双屏主要用于还原上下屏掌机体验。"
+  ]
+}

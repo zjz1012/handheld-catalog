@@ -1,0 +1,61 @@
+{
+  "slug": "dark-souls-ports",
+  "title": "黑暗之魂相关移植演示",
+  "originalTitle": "Dark Souls handheld ports",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "社区移植与公开评测",
+  "summary": "根据 B 站公开视频整理的《黑暗之魂相关移植演示》掌机移植或双屏体验条目。只记录公开标题、作者和日期，不提供游戏文件。",
+  "requirements": [
+    "先确认目标掌机系统和内存是否匹配视频里的环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动和系统更新后需要复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "Linux"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1M6U8zMEyz",
+      "title": "[3DS移植分享] 黑暗之魂1 支持老3DS",
+      "author": "牧云foo",
+      "published": "2026-12-18",
+      "url": "https://www.bilibili.com/video/BV1M6U8zMEyz/",
+      "why": "公开标题同时提到《黑暗之魂相关移植演示》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/db2aa2ba4e8e216c5e947c0d11e2015aed15df0f.jpg"
+    },
+    {
+      "bvid": "BV1y8CpzAE8z",
+      "title": "安卓原生移植版黑暗之魂3 启动器已汉化 它不认港版 所以没中文 获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-10",
+      "url": "https://www.bilibili.com/video/BV1y8CpzAE8z/",
+      "why": "公开标题同时提到《黑暗之魂相关移植演示》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c2a6f1cbb4f85b941ca84ac31bfd813a0147414b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频标题与简介",
+      "detail": "只整理公开标题、作者、日期和可核对的机型信息。"
+    }
+  ],
+  "updated": "2026-12-18"
+}

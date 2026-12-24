@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-20",
+  "title": "圣龙传说",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SFC 作品《圣龙传说》的汉化发布或演示。视频作者为 九尾猫游戏解说。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【SFC 中文】《圣龙传说》完全汉化版正式免费发布！等了 30 年，终于能看懂这部史克威尔龙骑士战棋名作",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zS4h6WEL5",
+      "title": "【SFC 中文】《圣龙传说》完全汉化版正式免费发布！等了 30 年，终于能看懂这部史克威尔龙骑士战棋名作",
+      "author": "九尾猫游戏解说",
+      "published": "2026-11-05",
+      "url": "https://www.bilibili.com/video/BV1zS4h6WEL5/",
+      "why": "公开标题可核对 SFC《圣龙传说》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/40da76a32efac6e64b5c7ed13d9f114e3d27fb1a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-05"
+}

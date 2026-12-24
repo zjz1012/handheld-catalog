@@ -1,0 +1,48 @@
+{
+  "slug": "fc-24-2",
+  "title": "24球员名全",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《24球员名全》的汉化发布或演示。视频作者为 沙土司。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：FC 24球员名全汉化（更新FIFER模组名单汉化）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1UvbTePEjR",
+      "title": "FC 24球员名全汉化（更新FIFER模组名单汉化）",
+      "author": "沙土司",
+      "published": "2024-07-13",
+      "url": "https://www.bilibili.com/video/BV1UvbTePEjR/",
+      "why": "公开标题可核对 FC《24球员名全》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9dcb5e1031a307a9675af3fb1357c32e274c7cca.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-07-13"
+}

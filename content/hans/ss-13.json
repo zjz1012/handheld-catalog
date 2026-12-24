@@ -1,0 +1,50 @@
+{
+  "slug": "ss-13",
+  "title": "公主的皇冠",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SS 作品《公主的皇冠》的汉化发布或演示。视频作者为 中古黑孖。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：SS《公主的皇冠》汉化版剧情通关流程全收集全角色王冠中文版 世嘉土星单机游戏攻略【中古黑孖】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jh411s7Xs",
+      "title": "SS《公主的皇冠》汉化版剧情通关流程全收集全角色王冠中文版 世嘉土星单机游戏攻略【中古黑孖】",
+      "author": "中古黑孖",
+      "published": "2021-09-13",
+      "url": "https://www.bilibili.com/video/BV1jh411s7Xs/",
+      "why": "公开标题可核对 SS《公主的皇冠》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/613d554cb528bc4593730ccebea1ef69605ac282.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-09-13"
+}

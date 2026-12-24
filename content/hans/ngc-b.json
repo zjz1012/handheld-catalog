@@ -1,0 +1,50 @@
+{
+  "slug": "ngc-b",
+  "title": "已完结B盘",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NGC 作品《已完结B盘》的汉化发布或演示。视频作者为 使命cod。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NGC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【已完结B盘】初体验生化危机代号维罗妮卡ngc中文版 娱乐流程视频（up整个生化系列正传毕业）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "NGC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yK411F75n",
+      "title": "【已完结B盘】初体验生化危机代号维罗妮卡ngc中文版 娱乐流程视频（up整个生化系列正传毕业）",
+      "author": "使命cod",
+      "published": "2021-04-13",
+      "url": "https://www.bilibili.com/video/BV1yK411F75n/",
+      "why": "公开标题可核对 NGC《已完结B盘》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b23d85bf4bc3a46136105fb57647eb8603954c99.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2021-04-13"
+}

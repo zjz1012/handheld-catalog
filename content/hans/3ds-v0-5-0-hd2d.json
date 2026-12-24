@@ -1,0 +1,49 @@
+{
+  "slug": "3ds-v0-5-0-hd2d",
+  "title": "V0.5.0 HD2D",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 3DS 作品《V0.5.0 HD2D》的汉化发布或演示。视频作者为 gbwbql285。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 3DS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：宝可梦 绿宝石 3DS V0.5.0 HD2D 汉化版 附资源文件(见视频简介)，结尾有彩蛋dth",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1wvmfz3Eyt",
+      "title": "宝可梦 绿宝石 3DS V0.5.0 HD2D 汉化版 附资源文件(见视频简介)，结尾有彩蛋dth",
+      "author": "gbwbql285",
+      "published": "2026-12-17",
+      "url": "https://www.bilibili.com/video/BV1wvmfz3Eyt/",
+      "why": "公开标题可核对 3DS《V0.5.0 HD2D》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5b20a41f9ce182eb2e32755cd501e72672c80478.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-17"
+}

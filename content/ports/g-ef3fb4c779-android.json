@@ -1,0 +1,49 @@
+{
+  "slug": "g-ef3fb4c779-android",
+  "title": "酒鬼女神",
+  "originalTitle": "酒鬼女神",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "鮀騰",
+  "summary": "B 站公开视频记录了《酒鬼女神》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV143USzoEXm",
+      "title": "酒鬼女神移植版安卓手机上也可以玩电脑游戏了",
+      "author": "鮀騰",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV143USzoEXm/",
+      "why": "公开标题记录了《酒鬼女神》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c02b39369b1aac1baa3b6d5458a1cbb1e29c22d6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

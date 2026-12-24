@@ -1,0 +1,50 @@
+{
+  "slug": "dc-67",
+  "title": "买的版本无法记录就一直没玩，记得当初同学玩的很投入，现在能玩到",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《买的版本无法记录就一直没玩，记得当初同学玩的很投入，现在能玩到》的汉化发布或演示。视频作者为 年糕爸爸leon。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：初中DC版买的版本无法记录就一直没玩，记得当初同学玩的很投入，现在能玩到中文版太赞了，而且读取速度很快啊，就不知道自己是否可以坚持通关了",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ar5k6LEwY",
+      "title": "初中DC版买的版本无法记录就一直没玩，记得当初同学玩的很投入，现在能玩到中文版太赞了，而且读取速度很快啊，就不知道自己是否可以坚持通关了",
+      "author": "年糕爸爸leon",
+      "published": "2026-05-13",
+      "url": "https://www.bilibili.com/video/BV1ar5k6LEwY/",
+      "why": "公开标题可核对 DC《买的版本无法记录就一直没玩，记得当初同学玩的很投入，现在能玩到》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/90da2ffc438d78da17b9b931d6442c06e084117c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-05-13"
+}

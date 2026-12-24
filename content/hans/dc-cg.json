@@ -1,0 +1,50 @@
+{
+  "slug": "dc-cg",
+  "title": "正义联盟全灭布莱尼雅入侵 宣传CG",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《正义联盟全灭布莱尼雅入侵 宣传CG》的汉化发布或演示。视频作者为 Racoonamatata。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化老物】正义联盟全灭布莱尼雅入侵【DC宇宙OL】宣传CG完全版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15s411S74b",
+      "title": "【汉化老物】正义联盟全灭布莱尼雅入侵【DC宇宙OL】宣传CG完全版",
+      "author": "Racoonamatata",
+      "published": "2015-07-07",
+      "url": "https://www.bilibili.com/video/BV15s411S74b/",
+      "why": "公开标题可核对 DC《正义联盟全灭布莱尼雅入侵 宣传CG》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/89982a7458bb5dfaaadda665e3dfb55f70631a81.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2015-07-07"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-sfc-bs-x-sdg-next-duo-00791",
+  "title": "SFC-BS-X SD高达G NEXT DUO 0079剧情1 敖德萨",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SFC 作品《SFC-BS-X SD高达G NEXT DUO 0079剧情1 敖德萨》的汉化发布或演示。视频作者为 魔改的Aniki。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：AI汉化发布 SFC-BS-X SD高达G NEXT DUO 0079剧情1 敖德萨",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pFU5zJEvb",
+      "title": "AI汉化发布 SFC-BS-X SD高达G NEXT DUO 0079剧情1 敖德萨",
+      "author": "魔改的Aniki",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1pFU5zJEvb/",
+      "why": "公开标题可核对 SFC《SFC-BS-X SD高达G NEXT DUO 0079剧情1 敖德萨》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5bf1bfa99bd6c1dd2d5ace872745481e3b5e16aa.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

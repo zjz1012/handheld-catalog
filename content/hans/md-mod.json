@@ -1,0 +1,48 @@
+{
+  "slug": "md-mod",
+  "title": "决斗者遗产链接进化MOD",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 MD 作品《决斗者遗产链接进化MOD》的汉化发布或演示。视频作者为 旅途星尘。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 MD。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【MD】决斗者遗产链接进化MOD汉化版~震撼发布 体验最经典的卡牌决斗",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "MD"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV116gr6pEvW",
+      "title": "【MD】决斗者遗产链接进化MOD汉化版~震撼发布 体验最经典的卡牌决斗",
+      "author": "旅途星尘",
+      "published": "2026-07-22",
+      "url": "https://www.bilibili.com/video/BV116gr6pEvW/",
+      "why": "公开标题可核对 MD《决斗者遗产链接进化MOD》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c9cd573be5c58486dd1b8cc844fec39cf193b020.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-07-22"
+}

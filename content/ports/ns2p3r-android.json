@@ -1,0 +1,49 @@
+{
+  "slug": "ns2p3r-android",
+  "title": "ns2版p3r",
+  "originalTitle": "ns2版p3r",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Kanaty",
+  "summary": "B 站公开视频记录了《ns2版p3r》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18uSczfEYq",
+      "title": "安卓原生移植ns2版p3r",
+      "author": "Kanaty",
+      "published": "2026-12-21",
+      "url": "https://www.bilibili.com/video/BV18uSczfEYq/",
+      "why": "公开标题记录了《ns2版p3r》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f588717560d3d314a50875eef99fa1c98948965d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-21"
+}

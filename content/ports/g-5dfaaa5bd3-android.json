@@ -1,0 +1,49 @@
+{
+  "slug": "g-5dfaaa5bd3-android",
+  "title": "岛屿生存者",
+  "originalTitle": "岛屿生存者",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "rxam游戏推荐",
+  "summary": "B 站公开视频记录了《岛屿生存者》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19FUSzKEhv",
+      "title": "手游《岛屿生存者》最新安卓移植，程序生成岛屿的荒岛沙盒生存建造冒险游戏",
+      "author": "rxam游戏推荐",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV19FUSzKEhv/",
+      "why": "公开标题记录了《岛屿生存者》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0ee3d45c9be22330f3e6e80d95e8319a03f244fe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

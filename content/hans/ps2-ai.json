@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-ai",
+  "title": "武神零AI最终 测试",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《武神零AI最终 测试》的汉化发布或演示。视频作者为 深海型离岛。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：PS2武神零AI最终汉化测试发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Y24s6wEqy",
+      "title": "PS2武神零AI最终汉化测试发布",
+      "author": "深海型离岛",
+      "published": "2026-11-08",
+      "url": "https://www.bilibili.com/video/BV1Y24s6wEqy/",
+      "why": "公开标题可核对 PS2《武神零AI最终 测试》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/54295e3643566b0c3e76e89bf0ec9e25c58ff066.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-08"
+}

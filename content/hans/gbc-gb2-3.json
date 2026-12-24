@@ -1,0 +1,48 @@
+{
+  "slug": "gbc-gb2-3",
+  "title": "风来的西林GB2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBC 作品《风来的西林GB2》的汉化发布或演示。视频作者为 吃羊的155。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：GBC风来的西林GB2汉化1.00c[2022.5.1]，附3DSVC格式",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19Y411w7im",
+      "title": "GBC风来的西林GB2汉化1.00c[2022.5.1]，附3DSVC格式",
+      "author": "吃羊的155",
+      "published": "2022-05-01",
+      "url": "https://www.bilibili.com/video/BV19Y411w7im/",
+      "why": "公开标题可核对 GBC《风来的西林GB2》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/34c425294be7eae4f0c6a1c73e05f9bbe525dbfc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-05-01"
+}

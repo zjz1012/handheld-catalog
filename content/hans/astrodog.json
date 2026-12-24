@@ -1,0 +1,50 @@
+{
+  "slug": "astrodog",
+  "title": "Astrodog",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 街机 作品《Astrodog》的汉化发布或演示。视频作者为 一千零一夜游。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：[汉化补丁+实况] 画风清奇，我称之为星际火狐的兄弟之作《Astrodog》星际猎犬，还记得broken reality吗？他们居然还有一个休闲的街机独立游戏",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1foao6GEZb",
+      "title": "[汉化补丁+实况] 画风清奇，我称之为星际火狐的兄弟之作《Astrodog》星际猎犬，还记得broken reality吗？他们居然还有一个休闲的街机独立游戏",
+      "author": "一千零一夜游",
+      "published": "2026-09-30",
+      "url": "https://www.bilibili.com/video/BV1foao6GEZb/",
+      "why": "公开标题可核对 街机《Astrodog》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f3e2966b2e4baefba2d9a61a6c3a926a235c06d0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-30"
+}

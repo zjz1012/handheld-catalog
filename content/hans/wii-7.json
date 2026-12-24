@@ -1,0 +1,50 @@
+{
+  "slug": "wii-7",
+  "title": "手舞足蹈 瓦里奥制造",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 Wii 作品《手舞足蹈 瓦里奥制造》的汉化发布或演示。视频作者为 杉杉君_Official。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Wii。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【wii】手舞足蹈 瓦里奥制造 汉化全流程（一周目已完结！持续更新其他内容）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Wii"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19C4y197UW",
+      "title": "【wii】手舞足蹈 瓦里奥制造 汉化全流程（一周目已完结！持续更新其他内容）",
+      "author": "杉杉君_Official",
+      "published": "2023-12-06",
+      "url": "https://www.bilibili.com/video/BV19C4y197UW/",
+      "why": "公开标题可核对 Wii《手舞足蹈 瓦里奥制造》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c773aedcf4195546074b83cecfcc29a74ddaea29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2023-12-06"
+}

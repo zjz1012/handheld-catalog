@@ -1,0 +1,63 @@
+{
+  "slug": "hollowknight",
+  "title": "空洞骑士",
+  "originalTitle": "Hollow Knight",
+  "kind": "PortMaster 移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "wild1walker",
+  "summary": "PortMaster 公开条目《Hollow Knight》。需要玩家自备对应正版游戏文件后再运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zkAAzwEnh",
+      "title": "R36S也能玩空洞骑士了？",
+      "author": "君情六处",
+      "published": "2026-03-22",
+      "url": "https://www.bilibili.com/video/BV1zkAAzwEnh/",
+      "why": "公开标题同时提到《空洞骑士》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/199104b2d9ca1041c8888ca90b72e94b3c242106.jpg"
+    },
+    {
+      "bvid": "BV1h84115734",
+      "title": "《空洞骑士》苦痛之路，但是在Steam deck上",
+      "author": "寒水石233",
+      "published": "2022-12-03",
+      "url": "https://www.bilibili.com/video/BV1h84115734/",
+      "why": "公开标题同时提到《空洞骑士》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/13224bbe0e65c247c0945094efc1e2bffced79d9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Hollow Knight，Files Required，更新于 2026-11-22。"
+    }
+  ],
+  "updated": "2026-11-22",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/hollowknight/screenshot.jpg"
+}

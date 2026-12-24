@@ -1,0 +1,49 @@
+{
+  "slug": "nds-203",
+  "title": "世界树迷宫",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《世界树迷宫》的汉化发布或演示。视频作者为 贺攸梓。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS类巫术汉化游戏《世界树迷宫》仍然保留了DND的玩法（游戏推荐260）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1JcykzUEo2",
+      "title": "NDS类巫术汉化游戏《世界树迷宫》仍然保留了DND的玩法（游戏推荐260）",
+      "author": "贺攸梓",
+      "published": "2026-11-25",
+      "url": "https://www.bilibili.com/video/BV1JcykzUEo2/",
+      "why": "公开标题可核对 NDS《世界树迷宫》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3b1a076772fc7ad1408b4ee7b90868378488d315.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-25"
+}

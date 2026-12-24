@@ -1,0 +1,57 @@
+{
+  "slug": "nds-dual-screen",
+  "title": "NDS 双屏模拟",
+  "originalTitle": "Nintendo DS dual-screen play",
+  "kind": "双屏模拟适配",
+  "status": "双屏适配",
+  "fileNeed": "模拟器需自备游戏数据",
+  "porter": "社区移植与公开评测",
+  "summary": "根据 B 站公开视频整理的《NDS 双屏模拟》掌机移植或双屏体验条目。只记录公开标题、作者和日期，不提供游戏文件。",
+  "requirements": [
+    "先确认目标掌机系统和内存是否匹配视频里的环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动和系统更新后需要复测。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "ayaneo-pocket-ds"
+  ],
+  "systems": [
+    "Android",
+    "Linux"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1rVUuzNE4n",
+      "title": "RG DS Plus流畅支持NDS 4倍分辨率 - 升级GammaOS 1.5.1",
+      "author": "新超级大猫咪",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1rVUuzNE4n/",
+      "why": "公开视频讨论双屏掌机上的 NDS 体验。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4e678e47038c125e8b3d678aea81b21fc9ccb1cd.jpg"
+    },
+    {
+      "bvid": "BV1PxUMzME3X",
+      "title": "RG DS Plus 进一步测试NDS高分辨率，和简单测试3DS游戏",
+      "author": "新超级大猫咪",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1PxUMzME3X/",
+      "why": "公开视频讨论双屏掌机上的 NDS 体验。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/837f3b966d1bde896337f6ec9cee9d73ddfc6e4a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频标题与简介",
+      "detail": "只整理公开标题、作者、日期和可核对的机型信息。"
+    }
+  ],
+  "updated": "2026-12-15"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "nds-200",
+  "title": "灼眼的夏娜",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《灼眼的夏娜》的汉化发布或演示。视频作者为 永远是小辈。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：NDS灼眼的夏娜中文版3",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV11BRxB9ER1",
+      "title": "NDS灼眼的夏娜中文版3",
+      "author": "永远是小辈",
+      "published": "2026-05-06",
+      "url": "https://www.bilibili.com/video/BV11BRxB9ER1/",
+      "why": "公开标题可核对 NDS《灼眼的夏娜》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/11e9b258e398b54f7e6d4fa9180abef54f2adc5d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-05-06"
+}

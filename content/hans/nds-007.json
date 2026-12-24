@@ -1,0 +1,49 @@
+{
+  "slug": "nds-007",
+  "title": "007黄金眼",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 NDS 作品《007黄金眼》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：2022年NDS汉化游戏《007黄金眼》中文配音汉化版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "nintendo-3ds",
+    "nintendo-ds",
+    "retroid-pocket-5",
+    "ayn-odin-2"
+  ],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Yt4y1H7kT",
+      "title": "2022年NDS汉化游戏《007黄金眼》中文配音汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-06-10",
+      "url": "https://www.bilibili.com/video/BV1Yt4y1H7kT/",
+      "why": "公开标题可核对 NDS《007黄金眼》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/208670f1836ed2d41dbda6f0adbd4e40a96c0db5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2022-06-10"
+}

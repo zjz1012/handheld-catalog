@@ -1,0 +1,21 @@
+{
+  "slug": "rg-arc-d",
+  "name": "RG ARC-D",
+  "brand": "Anbernic",
+  "group": "opensource",
+  "os": [
+    "Linux"
+  ],
+  "systems": [
+    "ROCKNIX"
+  ],
+  "dualScreen": false,
+  "chip": "RK3566",
+  "ram": "2.0GB",
+  "display": "640x480",
+  "summary": "Anbernic RG ARC-D 收录于 PortMaster 公开设备信息，常见系统包括 ROCKNIX。",
+  "notes": [
+    "规格来自 PortMaster-Info 公开 device_info。",
+    "具体可运行移植还要看内存、架构和系统版本。"
+  ]
+}

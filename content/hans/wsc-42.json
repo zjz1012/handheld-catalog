@@ -1,0 +1,48 @@
+{
+  "slug": "wsc-42",
+  "title": "猎人贪婪之岛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 WSC 作品《猎人贪婪之岛》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 WSC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化游戏分享】WSC 猎人贪婪之岛 汉化测试（BY:LPZ的饭团）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "WSC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CNsfznEae",
+      "title": "【汉化游戏分享】WSC 猎人贪婪之岛 汉化测试（BY:LPZ的饭团）",
+      "author": "雪之舞神",
+      "published": "2025-10-25",
+      "url": "https://www.bilibili.com/video/BV1CNsfznEae/",
+      "why": "公开标题可核对 WSC《猎人贪婪之岛》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8e4ef2bed1e7ab24e63adb99cdccbd98a23b2fac.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-10-25"
+}

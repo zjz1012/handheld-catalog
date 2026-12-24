@@ -1,0 +1,49 @@
+{
+  "slug": "g-a9c642e6da-android",
+  "title": "星辰恋曲的白色永恒",
+  "originalTitle": "星辰恋曲的白色永恒",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "神1社叔公U3",
+  "summary": "B 站公开视频记录了《星辰恋曲的白色永恒》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14aU2zmEzK",
+      "title": "12月热门更新【星辰恋曲的白色永恒 】原生移植到了安卓，不用模拟器还能在线更新 懂得都懂 包你玩上！！！！！！",
+      "author": "神1社叔公U3",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV14aU2zmEzK/",
+      "why": "公开标题记录了《星辰恋曲的白色永恒》的掌机移植或实测。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9fbe5598427e4da2e7c3a4970c59e95f1907f200.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

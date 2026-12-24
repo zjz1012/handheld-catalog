@@ -1,0 +1,21 @@
+{
+  "slug": "nintendo-3ds",
+  "name": "Nintendo 3DS / New 3DS",
+  "brand": "Nintendo",
+  "group": "hardware",
+  "os": [
+    "原厂系统"
+  ],
+  "systems": [
+    "Nintendo 3DS"
+  ],
+  "dualScreen": true,
+  "chip": "原厂双屏掌机",
+  "ram": "原厂规格",
+  "display": "上下双屏",
+  "summary": "3DS 汉化和双屏体验的原厂对照机。图鉴用它说明作品原平台，不提供游戏文件。",
+  "notes": [
+    "汉化条目仍要求玩家自备原版数据。",
+    "系统栏目标成原平台，方便和安卓双屏掌机对照。"
+  ]
+}

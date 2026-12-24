@@ -1,0 +1,49 @@
+{
+  "slug": "3u-android",
+  "title": "怪物猎人3U",
+  "originalTitle": "怪物猎人3U",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "SamwiseTheBrave",
+  "summary": "B 站公开视频记录了《怪物猎人3U》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DZySzQEJt",
+      "title": "【怪物猎人3U】3DS 3G汉化移植至美版MH3U（安卓3u-native）中文补丁",
+      "author": "SamwiseTheBrave",
+      "published": "2026-11-23",
+      "url": "https://www.bilibili.com/video/BV1DZySzQEJt/",
+      "why": "公开标题记录了《怪物猎人3U》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/75a55e338eb291aabebaa15703c3391a76825330.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-23"
+}

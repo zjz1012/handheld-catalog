@@ -1,0 +1,49 @@
+{
+  "slug": "g-616375e1be-android",
+  "title": "纸片马里奥：折纸王国",
+  "originalTitle": "纸片马里奥：折纸王国",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "wenvil2",
+  "summary": "B 站公开视频记录了《纸片马里奥：折纸王国》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YQ1WzRE84",
+      "title": "PC 静态重编译《纸片马里奥：折纸王国》项目，支持4K 60帧",
+      "author": "wenvil2",
+      "published": "2026-11-27",
+      "url": "https://www.bilibili.com/video/BV1YQ1WzRE84/",
+      "why": "公开标题记录了《纸片马里奥：折纸王国》的掌机移植或实测。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9e509953442396268a6d59bfaefe644ef70a4b8f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-27"
+}

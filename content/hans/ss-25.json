@@ -1,0 +1,50 @@
+{
+  "slug": "ss-25",
+  "title": "犯行写真",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SS 作品《犯行写真》的汉化发布或演示。视频作者为 滨崎步迷宫。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SS。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【P1】实时汉化！全网首发！VR摄影棚+推理悬疑？世嘉土星SS游戏《犯行写真》通关视频",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1deTQ6xEMK",
+      "title": "【P1】实时汉化！全网首发！VR摄影棚+推理悬疑？世嘉土星SS游戏《犯行写真》通关视频",
+      "author": "滨崎步迷宫",
+      "published": "2026-07-11",
+      "url": "https://www.bilibili.com/video/BV1deTQ6xEMK/",
+      "why": "公开标题可核对 SS《犯行写真》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/98745e255fb17fcc6fa42c125beaf87a5fbd925c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-07-11"
+}

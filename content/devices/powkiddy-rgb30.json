@@ -1,0 +1,22 @@
+{
+  "slug": "powkiddy-rgb30",
+  "name": "RGB30",
+  "brand": "Powkiddy",
+  "group": "opensource",
+  "os": [
+    "Linux"
+  ],
+  "systems": [
+    "ArkOS",
+    "ROCKNIX"
+  ],
+  "dualScreen": false,
+  "chip": "RK3566",
+  "ram": "1.0GB",
+  "display": "720x720",
+  "summary": "Powkiddy RGB30 收录于 PortMaster 公开设备信息，常见系统包括 ArkOS、ROCKNIX。",
+  "notes": [
+    "规格来自 PortMaster-Info 公开 device_info。",
+    "具体可运行移植还要看内存、架构和系统版本。"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "gba-g",
+  "title": "桃太郎电铁G-打造黄金卡组",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 GBA 作品《桃太郎电铁G-打造黄金卡组》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【中文GBA】2026年9月汉化的GBA游戏 桃太郎电铁G-打造黄金卡组！中文版 发布 在原来的仅菜单汉化版本上的完美优化",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11Ea96rEaD",
+      "title": "【中文GBA】2026年9月汉化的GBA游戏 桃太郎电铁G-打造黄金卡组！中文版 发布 在原来的仅菜单汉化版本上的完美优化",
+      "author": "全游360",
+      "published": "2026-09-30",
+      "url": "https://www.bilibili.com/video/BV11Ea96rEaD/",
+      "why": "公开标题可核对 GBA《桃太郎电铁G-打造黄金卡组》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4efe3ff6435fa7f61eaec584a417e23895b76b15.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-30"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "rockbox",
+  "title": "Rockbox",
+  "originalTitle": "Rockbox",
+  "kind": "PortMaster 移植",
+  "status": "可玩",
+  "fileNeed": "开源可直接运行",
+  "porter": "IncognitoMan",
+  "summary": "PortMaster 公开条目《Rockbox》。公开页标明可直接运行。 B 站已有掌机实测或移植演示。",
+  "requirements": [
+    "先在支持 PortMaster 的 Linux 掌机系统中安装该移植。",
+    "开源作品可按公开移植页直接运行。",
+    "公开架构：aarch64。"
+  ],
+  "knownIssues": [
+    "不同系统和内存的表现可能不同，低内存机型需要单独看实测。",
+    "条目状态以公开移植页和已匹配视频为准，系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "r36s",
+    "trimui-smart-pro",
+    "powkiddy-rgb30",
+    "miyoo-mini-plus"
+  ],
+  "systems": [
+    "PortMaster 支持的 Linux 定制系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jvsGz5Ed1",
+      "title": "R36S掌机 rockbox音乐播放器，让你的掌机也能当听歌神器。",
+      "author": "天神豪鬼",
+      "published": "2025-10-23",
+      "url": "https://www.bilibili.com/video/BV1jvsGz5Ed1/",
+      "why": "公开标题同时提到《Rockbox》和掌机或移植，作为演示出处。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/102d8412dc64cfd268457bda00d646765d2678a1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PortMaster 公开条目",
+      "detail": "Rockbox，Ready to run，更新于 2025-09-23。"
+    }
+  ],
+  "updated": "2025-10-23",
+  "coverUrl": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/refs/heads/main/ports/rockbox/screenshot.png"
+}

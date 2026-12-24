@@ -1,0 +1,49 @@
+{
+  "slug": "gardendless-0-15-android",
+  "title": "Gardendless 0.15",
+  "originalTitle": "Gardendless 0.15",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "Cateners",
+  "summary": "B 站公开视频记录了《Gardendless 0.15》在掌机上的移植或实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "先确认目标掌机系统和性能是否匹配这条移植路径。",
+    "商业游戏需自备正版文件，图鉴不提供安装包或网盘。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时那台机器和那个版本的表现。",
+    "系统更新后建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LxH46dEvq",
+      "title": "Gardendless 0.15安卓移植完成，初步支持导入mod",
+      "author": "Cateners",
+      "published": "2026-10-05",
+      "url": "https://www.bilibili.com/video/BV1LxH46dEvq/",
+      "why": "公开标题记录了《Gardendless 0.15》的掌机移植或实测。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/629ede20758b3cafc83fd0e22ca2f7dacdcdda2f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-05"
+}

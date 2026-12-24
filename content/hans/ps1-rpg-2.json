@@ -1,0 +1,50 @@
+{
+  "slug": "ps1-rpg-2",
+  "title": "经典战旗RPG 泪指轮传说：尤特娜英雄战记",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 PS1 作品《经典战旗RPG 泪指轮传说：尤特娜英雄战记》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS1。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化资源分享】PS1经典战旗RPG 泪指轮传说：尤特娜英雄战记 汉化试玩测试 1.0修订版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16WEqzTEkV",
+      "title": "【汉化资源分享】PS1经典战旗RPG 泪指轮传说：尤特娜英雄战记 汉化试玩测试 1.0修订版",
+      "author": "雪之舞神",
+      "published": "2025-05-14",
+      "url": "https://www.bilibili.com/video/BV16WEqzTEkV/",
+      "why": "公开标题可核对 PS1《经典战旗RPG 泪指轮传说：尤特娜英雄战记》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1fec449dd239ffc71f774cd84d55f0082bf52586.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-05-14"
+}

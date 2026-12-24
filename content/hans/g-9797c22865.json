@@ -1,0 +1,50 @@
+{
+  "slug": "g-9797c22865",
+  "title": "怒首领蜂大往生魂",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 街机 作品《怒首领蜂大往生魂》的汉化发布或演示。视频作者为 玖龙小霸王Lee。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 街机。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：街机 怒首领蜂大往生魂中文版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "街机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hT421k7Kq",
+      "title": "街机 怒首领蜂大往生魂中文版",
+      "author": "玖龙小霸王Lee",
+      "published": "2024-07-13",
+      "url": "https://www.bilibili.com/video/BV1hT421k7Kq/",
+      "why": "公开标题可核对 街机《怒首领蜂大往生魂》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/afe75cbeacf1c32c737bc0fa614eb64eec2e94cd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-07-13"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "ps2-43",
+  "title": "新鬼武者幻梦知晓",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PS2 作品《新鬼武者幻梦知晓》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化游戏推荐】PS2 新鬼武者幻梦知晓 汉化发布中！人工精翻以合盘 （BY:咕嘎汉化组）",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aRxR65Ey7",
+      "title": "【汉化游戏推荐】PS2 新鬼武者幻梦知晓 汉化发布中！人工精翻以合盘 （BY:咕嘎汉化组）",
+      "author": "雪之舞神",
+      "published": "2026-11-04",
+      "url": "https://www.bilibili.com/video/BV1aRxR65Ey7/",
+      "why": "公开标题可核对 PS2《新鬼武者幻梦知晓》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6884cffd5de3f106d9028de5778d274f0f2d6862.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-04"
+}

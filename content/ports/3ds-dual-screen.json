@@ -1,0 +1,67 @@
+{
+  "slug": "3ds-dual-screen",
+  "title": "3DS 双屏模拟",
+  "originalTitle": "Nintendo 3DS dual-screen play",
+  "kind": "双屏模拟适配",
+  "status": "双屏适配",
+  "fileNeed": "模拟器需自备游戏数据",
+  "porter": "社区移植与公开评测",
+  "summary": "根据 B 站公开视频整理的《3DS 双屏模拟》掌机移植或双屏体验条目。只记录公开标题、作者和日期，不提供游戏文件。",
+  "requirements": [
+    "先确认目标掌机系统和内存是否匹配视频里的环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动和系统更新后需要复测。"
+  ],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "ayaneo-flip-1s-ds",
+    "rg-ds",
+    "ayaneo-pocket-ds"
+  ],
+  "systems": [
+    "Android",
+    "Windows",
+    "Linux"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1BsyaBaEqZ",
+      "title": "能否完美模拟3DS？18款游戏榨干骁龙8Gen2！AYN Thor全面测评",
+      "author": "B站公开评测",
+      "published": "2025-10-30",
+      "url": "https://www.bilibili.com/video/BV1BsyaBaEqZ/",
+      "why": "用多款游戏看 Thor 的 3DS 模拟表现。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6d3aa04c70f51ab22c9bd39ae6edf03c9593807f.jpg"
+    },
+    {
+      "bvid": "BV1yiWGzSEnF",
+      "title": "如何玩转3DS？AYANEO Pocket DS详细测评与模拟器设置",
+      "author": "B站公开评测",
+      "published": "2025-09-19",
+      "url": "https://www.bilibili.com/video/BV1yiWGzSEnF/",
+      "why": "公开简介里写了 3DS 模拟器设置和双屏布局要点。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/cc7a58e24530c36c498512761419165b7e520772.jpg"
+    },
+    {
+      "bvid": "BV1i5GGzyEma",
+      "title": "次世代3DS！AYANEO FLIP 1S DS 全面测评｜新品双屏Win掌机",
+      "author": "B站公开评测",
+      "published": "2025-07-10",
+      "url": "https://www.bilibili.com/video/BV1i5GGzyEma/",
+      "why": "Windows 双屏掌机评测，适合对照副屏形态。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9f054ea562325e1ff6d3194f7f8814e717c93267.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频标题与简介",
+      "detail": "只整理公开标题、作者、日期和可核对的机型信息。"
+    }
+  ],
+  "updated": "2025-10-30"
+}

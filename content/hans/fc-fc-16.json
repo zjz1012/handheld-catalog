@@ -1,0 +1,48 @@
+{
+  "slug": "fc-fc-16",
+  "title": "FC游戲",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 FC 作品《FC游戲》的汉化发布或演示。视频作者为 坂崎亮_龙哥。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 FC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【FC游戲】洛克人4（繁體中文版）一幣通關，NTSC",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PGHQ6kEM8",
+      "title": "【FC游戲】洛克人4（繁體中文版）一幣通關，NTSC",
+      "author": "坂崎亮_龙哥",
+      "published": "2026-10-08",
+      "url": "https://www.bilibili.com/video/BV1PGHQ6kEM8/",
+      "why": "公开标题可核对 FC《FC游戲》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/418e7cee0ab978231256e468e8313ebc95e5b835.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-10-08"
+}

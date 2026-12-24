@@ -1,0 +1,48 @@
+{
+  "slug": "gba-90",
+  "title": "跟随系统&精灵扩充&新特性新招式&季节变化&努力值系统",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 GBA 作品《跟随系统&精灵扩充&新特性新招式&季节变化&努力值系统》的汉化发布或演示。视频作者为 青山坤坤ing。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBA。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【GBA】水晶复刻版!2026年9月最新GBA汉化!跟随系统&精灵扩充&新特性新招式&季节变化&努力值系统",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13Tep6iEta",
+      "title": "【GBA】水晶复刻版!2026年9月最新GBA汉化!跟随系统&精灵扩充&新特性新招式&季节变化&努力值系统",
+      "author": "青山坤坤ing",
+      "published": "2026-09-15",
+      "url": "https://www.bilibili.com/video/BV13Tep6iEta/",
+      "why": "公开标题可核对 GBA《跟随系统&精灵扩充&新特性新招式&季节变化&努力值系统》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5b3c9f5e35a6999c9162f809dade7dbe9f6cbc40.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-09-15"
+}

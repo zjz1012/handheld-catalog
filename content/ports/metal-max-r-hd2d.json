@@ -1,0 +1,50 @@
+{
+  "slug": "metal-max-r-hd2d",
+  "title": "重装机兵R HD2D",
+  "originalTitle": "Metal Max R HD2D",
+  "kind": "安卓原生移植",
+  "status": "需调整",
+  "fileNeed": "需自备正版文件",
+  "porter": "metalmouse",
+  "summary": "B 站公开视频记录了《重装机兵R HD2D》的安卓原生移植、重编译或本地运行。公开视频介绍安卓端的重装机兵R HD2D 移植。 图鉴不提供安装包、网盘或补丁。",
+  "requirements": [
+    "先确认目标设备是安卓掌机或安卓系统，并看视频里的芯片和驱动环境。",
+    "商业游戏需自备正版数据，图鉴不提供安装包。"
+  ],
+  "knownIssues": [
+    "同名安卓移植可能有多个民间版本，结论以对应视频环境为准。",
+    "驱动、内存和系统版本变化后需要复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "retroid-pocket-4-pro",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "ayaneo-pocket-ds",
+    "mangmi-air-x-pro"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LqkHz1Ed8",
+      "title": "【HD2D移植汉化】安卓 PC《重装机兵R》HD2D加强版",
+      "author": "metalmouse",
+      "published": "2026-12-04",
+      "url": "https://www.bilibili.com/video/BV1LqkHz1Ed8/",
+      "why": "公开视频介绍安卓端的重装机兵R HD2D 移植。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/81206820bd25414171f2d823cd0864b9701eacb4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与安卓移植演示。"
+    }
+  ],
+  "updated": "2026-12-04"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "dc-psdc",
+  "title": "PS和DC",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 DC 作品《PS和DC》的汉化发布或演示。视频作者为 天國の花嫁。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 DC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：任性的桃天使1中文汉化版PS和DC完全版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "DC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1i1ybzgEyf",
+      "title": "任性的桃天使1中文汉化版PS和DC完全版",
+      "author": "天國の花嫁",
+      "published": "2026-11-20",
+      "url": "https://www.bilibili.com/video/BV1i1ybzgEyf/",
+      "why": "公开标题可核对 DC《PS和DC》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/56472bc9d6cb4bebd8b4af3a46026e9480399bfc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-11-20"
+}

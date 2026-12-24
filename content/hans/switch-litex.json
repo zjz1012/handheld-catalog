@@ -1,0 +1,50 @@
+{
+  "slug": "switch-litex",
+  "title": "lite勇者斗恶龙x离线不",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 Switch 作品《lite勇者斗恶龙x离线不》的汉化发布或演示。视频作者为 任天堂索尼老玩家来了。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：Switch lite勇者斗恶龙x离线不完全汉化版，一个月没玩了，昨天晚上玩了一个通宵，杀第一个大boss了，没想到这么猛，一拳一个哈哈，有要花时间升级了",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1x1421b7eC",
+      "title": "Switch lite勇者斗恶龙x离线不完全汉化版，一个月没玩了，昨天晚上玩了一个通宵，杀第一个大boss了，没想到这么猛，一拳一个哈哈，有要花时间升级了",
+      "author": "任天堂索尼老玩家来了",
+      "published": "2024-07-08",
+      "url": "https://www.bilibili.com/video/BV1x1421b7eC/",
+      "why": "公开标题可核对 Switch《lite勇者斗恶龙x离线不》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f8f3b10a27a14133dab4e835a67d36c9c0d0cc89.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2024-07-08"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-57",
+  "title": "魔天伝説",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 SFC 作品《魔天伝説》的汉化发布或演示。视频作者为 雄霸的三分归元气。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：更新 12/9.2026 [SFC] 冷門角色扮演遊戲 《魔天伝説》汉化发布 繁體中文【AI漢化】",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XukUzUEU3",
+      "title": "更新 12/9.2026 [SFC] 冷門角色扮演遊戲 《魔天伝説》汉化发布 繁體中文【AI漢化】",
+      "author": "雄霸的三分归元气",
+      "published": "2026-12-07",
+      "url": "https://www.bilibili.com/video/BV1XukUzUEU3/",
+      "why": "公开标题可核对 SFC《魔天伝説》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/75ecd384ebe51a1e802953d652941fc969be9213.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2026-12-07"
+}

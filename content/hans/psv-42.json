@@ -1,0 +1,50 @@
+{
+  "slug": "psv-42",
+  "title": "鲁弗兰的地下迷宫与魔女旅团仿日文版字体",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了 PSV 作品《鲁弗兰的地下迷宫与魔女旅团仿日文版字体》的汉化发布或演示。视频作者为 全息玫瑰凋零。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PSV。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：psv鲁弗兰的地下迷宫与魔女旅团仿日文版字体汉化发布",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5",
+    "retroid-pocket-mini",
+    "ayn-odin-2",
+    "ayn-thor",
+    "ayaneo-pocket-s",
+    "mangmi-air-x-pro",
+    "rg-ds",
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1e4CyBRE3b",
+      "title": "psv鲁弗兰的地下迷宫与魔女旅团仿日文版字体汉化发布",
+      "author": "全息玫瑰凋零",
+      "published": "2025-11-15",
+      "url": "https://www.bilibili.com/video/BV1e4CyBRE3b/",
+      "why": "公开标题可核对 PSV《鲁弗兰的地下迷宫与魔女旅团仿日文版字体》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/797ad773c951d757ab5261b554e77b3c1b8624a1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-11-15"
+}

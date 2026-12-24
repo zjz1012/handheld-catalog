@@ -1,0 +1,48 @@
+{
+  "slug": "sfc-158",
+  "title": "战斗机器人烈传",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "维护中",
+  "summary": "B 站公开视频记录了 SFC 作品《战斗机器人烈传》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 SFC。",
+    "需要玩家自备原版游戏数据。",
+    "图鉴不提供汉化补丁、ROM 或网盘链接。"
+  ],
+  "notes": [
+    "公开视频标题：【汉化资源分享】SFC 战斗机器人烈传 汉化测试版",
+    "开源掌机能否直接运行，还要看系统和模拟器。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h",
+    "rg35xx-plus",
+    "rg35xx-sp",
+    "rg40xx-h",
+    "rg34xx-sp",
+    "rg353",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bit1zYEKK",
+      "title": "【汉化资源分享】SFC 战斗机器人烈传 汉化测试版",
+      "author": "雪之舞神",
+      "published": "2025-08-08",
+      "url": "https://www.bilibili.com/video/BV1bit1zYEKK/",
+      "why": "公开标题可核对 SFC《战斗机器人烈传》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d0ce74d2cc79cd2f105c4c26a1316d2b10c25da6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布情况。"
+    }
+  ],
+  "updated": "2025-08-08"
+}
