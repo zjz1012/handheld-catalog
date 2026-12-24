@@ -8,7 +8,7 @@ const atlasMapPath = path.join(outDir, "pm-atlas-map.json");
 const atlasMap = fs.existsSync(atlasMapPath) ? JSON.parse(fs.readFileSync(atlasMapPath, "utf8")) : {};
 
 const dropPattern =
-  /(破解版|系统破解|无卡破解|需要破解|汉化破解|破解完成|完全破解|盗版|洗白|百度\s*\+\s*夸克|百度网盘|网盘求盘|【服务】|沙雕|希特勒|Nazi Zombies|超真实麻将同窗会|可调教|虐杀原形2|血腥世界|异世界自杀小队|想要的话私信找我)/i;
+  /(破解版|系统破解|无卡破解|需要破解|汉化破解|破解完成|完全破解|盗版|洗白|百度\s*\+\s*夸克|百度网盘|网盘求盘|【服务】|沙雕|希特勒|Nazi Zombies|超真实麻将同窗会|可调教|虐杀原形2|血腥世界|异世界自杀小队|想要的话私信找我|动物森友会)/i;
 
 const phraseReplacements = [
   ["图鉴不提供汉化补丁、ROM 或网盘链接。", "本图鉴只整理公开视频和作品信息。"],

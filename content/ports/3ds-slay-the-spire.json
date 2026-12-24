@@ -1,12 +1,12 @@
 {
   "slug": "3ds-slay-the-spire",
-  "title": "杀戮尖塔 3DS 移植",
-  "originalTitle": "杀戮尖塔 3DS 移植",
+  "title": "尖塔奇兵 3DS 移植",
+  "originalTitle": "Slay the Spire 3DS",
   "kind": "开源引擎移植",
   "status": "实测可玩",
   "fileNeed": "需自备正版文件",
   "porter": "牧云foo",
-  "summary": "B 站公开视频记录了《杀戮尖塔 3DS 移植》在任天堂掌机上的自制移植与实测。图鉴只整理移植情况和视频出处。",
+  "summary": "B 站公开视频记录了《尖塔奇兵 3DS 移植》在任天堂掌机上的自制移植与实测。图鉴只整理移植情况和视频出处。",
   "requirements": [
     "面向对应任天堂原厂掌机系统。",
     "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
@@ -25,11 +25,11 @@
   "videos": [
     {
       "bvid": "BV1JrSNzWEnE",
-      "title": "[3DS移植]杀戮尖塔 已登录3DS 爬塔游戏最高的山",
+      "title": "[3DS移植]尖塔奇兵 已登录3DS 爬塔游戏最高的山",
       "author": "牧云foo",
       "published": "2026-12-22",
       "url": "https://www.bilibili.com/video/BV1JrSNzWEnE/",
-      "why": "公开视频记录了《杀戮尖塔 3DS 移植》的实机运行与移植演示。",
+      "why": "公开视频记录了《尖塔奇兵 3DS 移植》的实机运行与移植演示。",
       "coverUrl": "https://i1.hdslb.com/bfs/archive/219e033774d6f3906832d59d3b168238206cba3b.jpg"
     }
   ],
