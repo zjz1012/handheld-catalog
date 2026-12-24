@@ -4,8 +4,7 @@
   "brand": "Anbernic",
   "group": "opensource",
   "os": [
-    "Linux",
-    "Android"
+    "Linux"
   ],
   "systems": [
     "Android 14",

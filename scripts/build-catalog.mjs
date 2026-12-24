@@ -22,7 +22,8 @@ const portTuningPattern = /(测试|beta|alpha|demo|试玩|预览|折腾|掉帧|�
 const hansMaintainPattern = /(更新|修复|维护|v\d+\.\d+|完善版|修正|补全|特供|重制版)/i;
 const hansTestingPattern = /(测试|试玩|开坑|预览|进度|招募|先导|pv|预告|demo|体验版|汉化中|筹备|内测)/i;
 
-const linuxPortHandhelds = [
+// 64-bit ARM Linux handhelds with GPU that support PortMaster
+const linuxPortMasterHandhelds = [
   "rg35xx-h",
   "rg35xx-plus",
   "rg35xx-sp",
@@ -33,6 +34,7 @@ const linuxPortHandhelds = [
   "rg40xx-v",
   "rgcubexx",
   "rg353",
+  "rg-ds",
   "powkiddy-x55",
   "powkiddy-rgb30",
   "rg-arc-d",
@@ -41,7 +43,10 @@ const linuxPortHandhelds = [
   "trimui-brick",
 ];
 
-const linuxRetroHandhelds = [...linuxPortHandhelds, "miyoo-mini-plus"];
+// All Linux retro handhelds (including Miyoo Mini Plus, which runs retro emulators but NOT PortMaster)
+const linuxRetroHandhelds = [...linuxPortMasterHandhelds, "miyoo-mini-plus"];
+
+// Pure Android handhelds
 const androidHandhelds = [
   "retroid-pocket-5",
   "retroid-pocket-mini",
@@ -52,38 +57,118 @@ const androidHandhelds = [
   "ayaneo-pocket-ds",
   "mangmi-air-x-pro",
 ];
+
+const pcHandhelds = ["steam-deck", "rog-ally", "ayaneo-flip-1s-ds"];
+const linuxPortSet = new Set(linuxPortMasterHandhelds);
+const androidSet = new Set(androidHandhelds);
 const linuxRetroSystems = new Set(["FC", "SFC", "GBA", "GBC", "GB", "MD", "PS1", "街机", "PCE", "GG", "WS", "NGP"]);
 
 function expandPortDeviceSlugs(entry) {
-  const set = new Set(entry.deviceSlugs ?? []);
-  if (
-    set.has("rg35xx-h") ||
-    set.has("rg353") ||
-    set.has("r36s") ||
-    entry.kind === "PortMaster 移植"
-  ) {
-    for (const slug of linuxPortHandhelds) set.add(slug);
+  const raw = new Set(entry.deviceSlugs ?? []);
+  const systemsText = (entry.systems ?? []).join(" ");
+  const reqText = (entry.requirements ?? []).join(" ");
+  const titleText = `${entry.title ?? ""} ${entry.originalTitle ?? ""}`;
+
+  // 1. Android native ports: strictly Android handhelds only (exclude Linux, RG DS, PC, original consoles)
+  if (entry.kind === "安卓原生移植") {
+    return [...androidHandhelds];
   }
-  if (set.has("retroid-pocket-5") || set.has("ayaneo-pocket-s") || entry.kind === "安卓原生移植") {
-    for (const slug of androidHandhelds) set.add(slug);
+
+  // 2. PortMaster ports: strictly PortMaster-capable Linux handhelds (exclude Miyoo Mini Plus, Android, original consoles)
+  if (entry.kind === "PortMaster 移植") {
+    const x86Only = /x86_64/i.test(reqText) && !/aarch64|armhf/i.test(reqText);
+    if (x86Only) return ["steam-deck", "rog-ally"];
+    return [...linuxPortMasterHandhelds];
   }
-  return [...set];
+
+  // 3. Dual-screen emulation adaptation
+  if (entry.kind === "双屏模拟适配") {
+    return ["rg-ds", "ayn-thor", "ayaneo-pocket-ds", "ayaneo-flip-1s-ds"];
+  }
+
+  // 4. Open-source engine / recompilation ports: distinguish PC vs Android vs Linux
+  const isPcPort = /steam deck|rog ally|steamos|windows|pc/i.test(`${systemsText} ${titleText}`);
+  const isAndroidPort = /android|安卓/i.test(systemsText) && !/linux/i.test(systemsText);
+  if (isPcPort && !isAndroidPort) {
+    return ["steam-deck", "rog-ally"];
+  }
+  if (isAndroidPort) {
+    return [...androidHandhelds];
+  }
+
+  const out = new Set();
+  for (const slug of raw) {
+    if (slug === "miyoo-mini-plus" || slug === "nintendo-3ds" || slug === "nintendo-ds") continue;
+    out.add(slug);
+  }
+  if ([...out].some((s) => linuxPortSet.has(s))) {
+    for (const s of linuxPortMasterHandhelds) out.add(s);
+  }
+  if ([...out].some((s) => androidSet.has(s))) {
+    for (const s of androidHandhelds) out.add(s);
+  }
+  if (out.size === 0) {
+    return [...linuxPortMasterHandhelds];
+  }
+  return [...out];
 }
 
 function expandHansDeviceSlugs(entry) {
-  const set = new Set(entry.deviceSlugs ?? []);
   const systems = entry.systems ?? [];
-  if (
-    set.has("rg35xx-h") ||
-    set.has("rg353") ||
-    systems.some((s) => linuxRetroSystems.has(s))
-  ) {
-    for (const slug of linuxRetroHandhelds) set.add(slug);
+  const sysSet = new Set(systems);
+
+  // Special system translation (e.g. BananaOS) keeps its explicit devices
+  if (entry.kind === "系统汉化") {
+    return [...new Set(entry.deviceSlugs ?? [])];
   }
-  if (set.has("retroid-pocket-5") || set.has("ayaneo-pocket-s")) {
-    for (const slug of androidHandhelds) set.add(slug);
+
+  const out = new Set(entry.deviceSlugs ?? []);
+
+  // Classic retro systems -> all Linux retro handhelds + Android handhelds
+  if (systems.some((s) => linuxRetroSystems.has(s))) {
+    for (const slug of linuxRetroHandhelds) out.add(slug);
+    for (const slug of androidHandhelds) out.add(slug);
   }
-  return [...set];
+
+  // NDS / 3DS dual-screen handling
+  if (sysSet.has("NDS")) {
+    out.add("nintendo-ds");
+    out.add("nintendo-3ds");
+    out.add("rg-ds");
+    out.add("ayn-thor");
+    out.add("ayaneo-pocket-ds");
+    out.add("ayaneo-flip-1s-ds");
+    for (const slug of androidHandhelds) out.add(slug);
+  }
+
+  if (sysSet.has("3DS")) {
+    out.add("nintendo-3ds");
+    out.add("ayn-thor");
+    out.add("ayaneo-pocket-ds");
+    out.add("ayaneo-flip-1s-ds");
+    for (const slug of androidHandhelds) out.add(slug);
+  }
+
+  // Strictly enforce original Nintendo hardware boundaries:
+  // Original Nintendo DS can ONLY run NDS and GBA (never 3DS, PS2, PSP, Switch, etc.)
+  if (!sysSet.has("NDS") && !sysSet.has("GBA")) {
+    out.delete("nintendo-ds");
+  }
+  if (sysSet.has("3DS") && !sysSet.has("NDS") && !sysSet.has("GBA")) {
+    out.delete("nintendo-ds");
+  }
+  // Original Nintendo 3DS can ONLY run 3DS and NDS
+  if (!sysSet.has("3DS") && !sysSet.has("NDS")) {
+    out.delete("nintendo-3ds");
+  }
+
+  // High-perf platforms (PS2/Switch/PSV/PSP/DC) -> Android + PC handhelds, exclude low-end Linux if not explicitly suited
+  if (sysSet.has("PS2") || sysSet.has("Switch") || sysSet.has("PSV") || sysSet.has("PSP") || sysSet.has("DC")) {
+    for (const slug of androidHandhelds) out.add(slug);
+    for (const slug of pcHandhelds) out.add(slug);
+  }
+
+  return [...out];
 }
 
 function normalizePortStatus(entry) {
@@ -115,6 +200,9 @@ function normalizeHansStatus(entry) {
 function normalizeDevice(device) {
   if (device.slug === "rgcubexx" && (!device.chip || device.chip === "UNKNOWN")) {
     return { ...device, chip: "全志 H700" };
+  }
+  if (device.slug === "rg-ds") {
+    return { ...device, os: ["Linux"] };
   }
   return device;
 }
