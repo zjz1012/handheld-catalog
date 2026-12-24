@@ -100,6 +100,76 @@ writeJson("hans-groups.json", hansGroups.map(sanitizeEntry));
 writeJson("devices.json", devices.map(sanitizeEntry));
 writeJson("meta.json", sanitizeEntry(meta));
 
+const cleanGroups = hansGroups.map(sanitizeEntry);
+const groupNameMap = new Map(cleanGroups.map((g) => [g.slug, g.name]));
+const coverOfPort = (p) => p.coverUrl || p.videos?.[0]?.coverUrl || "";
+const coverOfHans = (h) => h.videos?.[0]?.coverUrl || "";
+
+const spotlightEntry = keptHans.find((h) => h.slug === "bananaos-zh-cn") || keptHans[0];
+const pickedPorts = [
+  ...keptPorts.filter((p) => p.kind === "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
+  ...keptPorts.filter((p) => p.kind !== "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
+];
+const pickedHans = keptHans.filter((h) => coverOfHans(h)).slice(0, 8);
+const dualPorts = keptPorts.filter((p) => p.dualScreenRelevant).slice(0, 8);
+const dualHans = keptHans.filter((h) => h.dualScreenRelevant).slice(0, 8);
+const recent = [...keptPorts, ...keptHans]
+  .sort((a, b) => (b.updated || "").localeCompare(a.updated || ""))
+  .slice(0, 8)
+  .map((item) => ({
+    slug: item.slug,
+    title: item.title,
+    updated: item.updated,
+    isHans: "groupSlug" in item,
+  }));
+
+const videoSet = new Set();
+for (const p of keptPorts) for (const v of p.videos ?? []) videoSet.add(v.bvid);
+for (const h of keptHans) for (const v of h.videos ?? []) videoSet.add(v.bvid);
+for (const v of meta.backgroundVideos ?? []) videoSet.add(v.bvid);
+
+writeJson("home-summary.json", {
+  counts: {
+    ports: keptPorts.length,
+    hansGroups: cleanGroups.length,
+    hansEntries: keptHans.length,
+    devices: devices.length,
+    videos: videoSet.size,
+  },
+  spotlightCover: spotlightEntry ? coverOfHans(spotlightEntry) : "",
+  pickedPorts: pickedPorts.map((p) => ({
+    slug: p.slug,
+    title: p.title,
+    kind: p.kind,
+    status: p.status,
+    originalTitle: p.originalTitle,
+    coverUrl: coverOfPort(p),
+  })),
+  pickedHans: pickedHans.map((h) => ({
+    slug: h.slug,
+    title: h.title,
+    subtitle: groupNameMap.get(h.groupSlug) || h.kind,
+    status: h.status,
+    kind: h.kind,
+    coverUrl: coverOfHans(h),
+  })),
+  dualPorts: dualPorts.map((p) => ({
+    slug: p.slug,
+    title: p.title,
+    status: p.status,
+    originalTitle: p.originalTitle,
+    coverUrl: coverOfPort(p),
+  })),
+  dualHans: dualHans.map((h) => ({
+    slug: h.slug,
+    title: h.title,
+    status: h.status,
+    kind: h.kind,
+    coverUrl: coverOfHans(h),
+  })),
+  recent,
+});
+
 console.log(
   `toy catalog sanitized: ${keptPorts.length}/${ports.length} ports, ${keptHans.length}/${hansEntries.length} hans, dropped ${ports.length - keptPorts.length + hansEntries.length - keptHans.length}`,
 );

@@ -1,7 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { Lock } from "lucide-react";
 import { Capsule } from "@/components/capsule";
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
@@ -11,27 +12,38 @@ import { devices, portCover, ports, type OsFamily, type PortEntry, type PortStat
 
 const statuses: Array<PortStatus | "全部"> = ["全部", "实测可玩", "官方收录", "需调优"];
 const pageSize = 24;
+type PortSort = "实测优先" | "最新更新" | "名称排序";
 
 export function BrowsePorts() {
   const { unlocked, myDevices, favorites } = useToyRuntime();
+  const searchParams = useSearchParams();
+  const deviceParam = searchParams.get("device") || "全部";
   const [query, setQuery] = useState("");
   const [os, setOs] = useState<OsFamily | "全部">("全部");
+  const [deviceFilter, setDeviceFilter] = useState(deviceParam);
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [status, setStatus] = useState<PortStatus | "全部">("全部");
   const [kind, setKind] = useState<PortEntry["kind"] | "全部">("全部");
+  const [sortBy, setSortBy] = useState<PortSort>("实测优先");
   const [onlyMyDevices, setOnlyMyDevices] = useState(false);
   const [onlyWithVideo, setOnlyWithVideo] = useState(false);
   const [onlyFavorites, setOnlyFavorites] = useState(false);
   const [showLockTip, setShowLockTip] = useState(false);
   const [page, setPage] = useState(1);
 
+  useEffect(() => {
+    setDeviceFilter(deviceParam);
+    setPage(1);
+  }, [deviceParam]);
+
   const filtered = useMemo(() => {
-    return ports.filter((port) => {
+    const matched = ports.filter((port) => {
       const hay = `${port.title} ${port.originalTitle} ${port.summary} ${port.porter}`.toLowerCase();
       const matchQuery = hay.includes(query.trim().toLowerCase());
       const matchOs =
         os === "全部" ||
         port.deviceSlugs.some((slug) => devices.find((device) => device.slug === slug)?.os.includes(os));
+      const matchDevice = deviceFilter === "全部" || port.deviceSlugs.includes(deviceFilter);
       const matchDual =
         dual === "全部" || (dual === "双屏" ? port.dualScreenRelevant : !port.dualScreenRelevant);
       const matchStatus = status === "全部" || port.status === status;
@@ -42,9 +54,38 @@ export function BrowsePorts() {
         port.deviceSlugs.some((slug) => myDevices.includes(slug));
       const matchVideo = !onlyWithVideo || (port.videos && port.videos.length > 0);
       const matchFav = !onlyFavorites || favorites.includes(`port:${port.slug}`);
-      return matchQuery && matchOs && matchDual && matchStatus && matchKind && matchMyDevice && matchVideo && matchFav;
+      return (
+        matchQuery &&
+        matchOs &&
+        matchDevice &&
+        matchDual &&
+        matchStatus &&
+        matchKind &&
+        matchMyDevice &&
+        matchVideo &&
+        matchFav
+      );
     });
-  }, [query, os, dual, status, kind, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
+
+    return matched.sort((a, b) => {
+      if (sortBy === "最新更新") {
+        return b.updated.localeCompare(a.updated) || a.title.localeCompare(b.title);
+      }
+      if (sortBy === "名称排序") {
+        return a.title.localeCompare(b.title);
+      }
+      const scoreA =
+        (portCover(a) ? 4 : 0) +
+        (a.videos.length > 0 ? 2 : 0) +
+        (a.status === "实测可玩" ? 1 : 0);
+      const scoreB =
+        (portCover(b) ? 4 : 0) +
+        (b.videos.length > 0 ? 2 : 0) +
+        (b.status === "实测可玩" ? 1 : 0);
+      if (scoreB !== scoreA) return scoreB - scoreA;
+      return b.updated.localeCompare(a.updated);
+    });
+  }, [query, os, deviceFilter, dual, status, kind, sortBy, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
 
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const currentPage = Math.min(page, pageCount);
@@ -64,6 +105,29 @@ export function BrowsePorts() {
             placeholder="游戏名、移植者"
             aria-label="搜索移植区"
             className="rounded-md"
+          />
+        </FilterBlock>
+        <FilterBlock title="排序">
+          <FilterSelect
+            value={sortBy}
+            onChange={(value) => {
+              setSortBy(value as PortSort);
+              setPage(1);
+            }}
+            options={["实测优先", "最新更新", "名称排序"]}
+          />
+        </FilterBlock>
+        <FilterBlock title="适配机型">
+          <FilterSelect
+            value={deviceFilter}
+            onChange={(value) => {
+              setDeviceFilter(value);
+              setPage(1);
+            }}
+            options={[
+              { value: "全部", label: "全部机型" },
+              ...devices.map((d) => ({ value: d.slug, label: d.name })),
+            ]}
           />
         </FilterBlock>
         <FilterBlock title="移植路径">

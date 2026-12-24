@@ -1,14 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { Lock } from "lucide-react";
 import { Capsule } from "@/components/capsule";
 import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
 import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
-import { getHansGroup, hansCover, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
+import { devices, getHansGroup, hansCover, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
 
 const platformOptions = [
   "全部",
@@ -29,14 +30,20 @@ const platformOptions = [
   "街机",
 ];
 
+type HansSort = "实测优先" | "最新更新" | "名称排序";
+
 export function BrowseHans() {
   const { unlocked, myDevices, favorites } = useToyRuntime();
+  const searchParams = useSearchParams();
+  const deviceParam = searchParams.get("device") || "全部";
   const [query, setQuery] = useState("");
   const [platform, setPlatform] = useState("全部");
+  const [deviceFilter, setDeviceFilter] = useState(deviceParam);
   const [kind, setKind] = useState<HansKind | "全部">("全部");
   const [status, setStatus] = useState<HansStatus | "全部">("全部");
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [group, setGroup] = useState("全部");
+  const [sortBy, setSortBy] = useState<HansSort>("实测优先");
   const [onlyMyDevices, setOnlyMyDevices] = useState(false);
   const [onlyWithVideo, setOnlyWithVideo] = useState(false);
   const [onlyFavorites, setOnlyFavorites] = useState(false);
@@ -44,12 +51,18 @@ export function BrowseHans() {
   const [page, setPage] = useState(1);
   const [groupsOpen, setGroupsOpen] = useState(false);
 
+  useEffect(() => {
+    setDeviceFilter(deviceParam);
+    setPage(1);
+  }, [deviceParam]);
+
   const filtered = useMemo(() => {
-    return hansEntries.filter((entry) => {
+    const matched = hansEntries.filter((entry) => {
       const groupInfo = getHansGroup(entry.groupSlug);
       const hay = `${entry.title} ${entry.summary} ${groupInfo?.name ?? ""}`.toLowerCase();
       const matchQuery = hay.includes(query.trim().toLowerCase());
       const matchPlatform = platform === "全部" || entry.systems.includes(platform);
+      const matchDevice = deviceFilter === "全部" || entry.deviceSlugs.includes(deviceFilter);
       const matchKind = kind === "全部" || entry.kind === kind;
       const matchStatus = status === "全部" || entry.status === status;
       const matchDual =
@@ -61,9 +74,39 @@ export function BrowseHans() {
         entry.deviceSlugs.some((slug) => myDevices.includes(slug));
       const matchVideo = !onlyWithVideo || (entry.videos && entry.videos.length > 0);
       const matchFav = !onlyFavorites || favorites.includes(`hans:${entry.slug}`);
-      return matchQuery && matchPlatform && matchKind && matchStatus && matchDual && matchGroup && matchMyDevice && matchVideo && matchFav;
+      return (
+        matchQuery &&
+        matchPlatform &&
+        matchDevice &&
+        matchKind &&
+        matchStatus &&
+        matchDual &&
+        matchGroup &&
+        matchMyDevice &&
+        matchVideo &&
+        matchFav
+      );
     });
-  }, [query, platform, kind, status, dual, group, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
+
+    return matched.sort((a, b) => {
+      if (sortBy === "最新更新") {
+        return b.updated.localeCompare(a.updated) || a.title.localeCompare(b.title);
+      }
+      if (sortBy === "名称排序") {
+        return a.title.localeCompare(b.title);
+      }
+      const scoreA =
+        (hansCover(a) ? 4 : 0) +
+        (a.videos.length > 0 ? 2 : 0) +
+        (a.status === "已发布" ? 1 : 0);
+      const scoreB =
+        (hansCover(b) ? 4 : 0) +
+        (b.videos.length > 0 ? 2 : 0) +
+        (b.status === "已发布" ? 1 : 0);
+      if (scoreB !== scoreA) return scoreB - scoreA;
+      return b.updated.localeCompare(a.updated);
+    });
+  }, [query, platform, deviceFilter, kind, status, dual, group, sortBy, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
 
   const pageSize = 24;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -122,6 +165,29 @@ export function BrowseHans() {
               placeholder="作品名或汉化组"
               aria-label="搜索汉化组"
               className="rounded-md"
+            />
+          </FilterBlock>
+          <FilterBlock title="排序">
+            <FilterSelect
+              value={sortBy}
+              onChange={(value) => {
+                setSortBy(value as HansSort);
+                setPage(1);
+              }}
+              options={["实测优先", "最新更新", "名称排序"]}
+            />
+          </FilterBlock>
+          <FilterBlock title="适配机型">
+            <FilterSelect
+              value={deviceFilter}
+              onChange={(value) => {
+                setDeviceFilter(value);
+                setPage(1);
+              }}
+              options={[
+                { value: "全部", label: "全部机型" },
+                ...devices.map((d) => ({ value: d.slug, label: d.name })),
+              ]}
             />
           </FilterBlock>
           <FilterBlock title="平台">
