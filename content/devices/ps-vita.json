@@ -1,0 +1,21 @@
+{
+  "slug": "ps-vita",
+  "name": "PS Vita (PSV 1000 / 2000)",
+  "brand": "Sony",
+  "group": "hardware",
+  "os": [
+    "原厂系统"
+  ],
+  "systems": [
+    "PSV 原厂系统"
+  ],
+  "dualScreen": false,
+  "chip": "ARM Cortex-A9 四核 + SGX543MP4+",
+  "ram": "512MB RAM + 128MB VRAM",
+  "display": "5 英寸 960×544 OLED / LCD",
+  "summary": "索尼经典掌机，拥有活跃的民间汉化与原生自制移植社区，可直接运行大量 PSV 汉化与安卓/PC 民间移植作品。",
+  "notes": [
+    "本图鉴收录 PSV 平台的公开汉化发布与民间原生移植实测视频。",
+    "不同自制插件和超频设置可能影响帧率表现，请参考对应实测视频。"
+  ]
+}

@@ -101,8 +101,11 @@ function expandPortDeviceSlugs(entry) {
     return ["rg-ds", "ayn-thor", "ayaneo-pocket-ds", "ayaneo-flip-1s-ds"];
   }
 
-  // 4. Original Nintendo 3DS / NDS native ports: preserve explicit console devices
-  if (/3ds\s*原厂|nds\s*原厂/i.test(systemsText) || (raw.has("nintendo-3ds") && !raw.has("rg35xx-h") && !raw.has("retroid-pocket-5"))) {
+  // 4. Original console native ports (3DS / NDS / PS Vita): preserve explicit console devices
+  if (
+    /3ds\s*原厂|nds\s*原厂|psv\s*原厂|ps\s*vita/i.test(systemsText) ||
+    ((raw.has("nintendo-3ds") || raw.has("ps-vita")) && !raw.has("rg35xx-h") && !raw.has("retroid-pocket-5"))
+  ) {
     return [...raw];
   }
 
@@ -180,6 +183,14 @@ function expandHansDeviceSlugs(entry) {
   // Original Nintendo 3DS can ONLY run 3DS and NDS
   if (!sysSet.has("3DS") && !sysSet.has("NDS")) {
     out.delete("nintendo-3ds");
+  }
+
+  // PSV platform -> PS Vita original console
+  if (sysSet.has("PSV")) {
+    out.add("ps-vita");
+  }
+  if (!sysSet.has("PSV") && !sysSet.has("PSP") && !sysSet.has("PS1")) {
+    out.delete("ps-vita");
   }
 
   // High-perf platforms (PS2/Switch/PSV/PSP/DC) -> Android + PC handhelds, exclude low-end Linux if not explicitly suited

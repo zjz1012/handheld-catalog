@@ -1,0 +1,43 @@
+{
+  "slug": "psv-demons-souls-demo",
+  "title": "恶魔之魂 PSV 移植版 DEMO",
+  "originalTitle": "恶魔之魂 PSV 移植版 DEMO",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "sjzh画",
+  "summary": "B 站公开视频记录了《恶魔之魂 PSV 移植版 DEMO》在原厂掌机上的民间移植与实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 PSV 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "ps-vita"
+  ],
+  "systems": [
+    "PSV 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XAUSzPEuR",
+      "title": "psv 恶魔之魂 移植版 DEMO",
+      "author": "sjzh画",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1XAUSzPEuR/",
+      "why": "公开视频记录了《恶魔之魂 PSV 移植版 DEMO》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6fb067bbd50a6327351646ef7383a3aa02023ca0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

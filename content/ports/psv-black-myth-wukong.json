@@ -1,0 +1,43 @@
+{
+  "slug": "psv-black-myth-wukong",
+  "title": "黑神话悟空 PSV 民间移植",
+  "originalTitle": "黑神话悟空 PSV 民间移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "唐玩数码",
+  "summary": "B 站公开视频记录了《黑神话悟空 PSV 民间移植》在原厂掌机上的民间移植与实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 PSV 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "ps-vita"
+  ],
+  "systems": [
+    "PSV 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eGj96QE6E",
+      "title": "psv可以玩黑神话悟空了？｜民间移植",
+      "author": "唐玩数码",
+      "published": "2026-06-24",
+      "url": "https://www.bilibili.com/video/BV1eGj96QE6E/",
+      "why": "公开视频记录了《黑神话悟空 PSV 民间移植》的实机运行与移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e7cd6c5f0bcc4b470ef9f5e634a4822d13ab7e84.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-06-24"
+}
