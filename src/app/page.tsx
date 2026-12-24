@@ -44,8 +44,8 @@ const featured = [
 export default function HomePage() {
   const spotlight = featured[0];
   const queue = featured.slice(1);
-  const dualPorts = ports.filter((port) => port.dualScreenRelevant);
-  const dualHans = hansEntries.filter((entry) => entry.dualScreenRelevant);
+  const dualPorts = ports.filter((port) => port.dualScreenRelevant).slice(0, 8);
+  const dualHans = hansEntries.filter((entry) => entry.dualScreenRelevant).slice(0, 8);
   const recent = [...ports, ...hansEntries]
     .slice()
     .sort((a, b) => b.updated.localeCompare(a.updated))

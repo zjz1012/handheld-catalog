@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { Capsule } from "@/components/capsule";
-import { getHansGroup, hansCover, hansForGroup, hansGroups } from "@/data/catalog";
+import { GroupEntries } from "@/components/group-entries";
+import { getHansGroup, hansForGroup, hansGroups } from "@/data/catalog";
 
 export function generateStaticParams() {
   return hansGroups.map((group) => ({ slug: group.slug }));
@@ -16,23 +16,30 @@ export async function generateMetadata({
   return { title: group ? `${group.name} · 掌机移植图鉴` : "未找到汉化组" };
 }
 
-export default function HansGroupPage({ params }: PageProps<"/groups/[slug]">) {
+export default function HansGroupPage({
+  params,
+  searchParams,
+}: PageProps<"/groups/[slug]">) {
   return (
     <Suspense fallback={<p className="text-sm text-muted-foreground">正在打开汉化组…</p>}>
-      <HansGroupDetail params={params} />
+      <HansGroupDetail params={params} searchParams={searchParams} />
     </Suspense>
   );
 }
 
 async function HansGroupDetail({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ page?: string }>;
 }) {
   const { slug } = await params;
+  const query = await searchParams;
   const group = getHansGroup(slug);
   if (!group) notFound();
   const entries = hansForGroup(group.slug);
+  const page = Number.parseInt(query.page || "1", 10) || 1;
 
   return (
     <article className="space-y-6">
@@ -45,29 +52,7 @@ async function HansGroupDetail({
         <p className="mt-3 max-w-3xl leading-7 text-foreground">{group.summary}</p>
         <p className="mt-3 text-sm text-muted-foreground">覆盖平台：{group.platforms.join("、")}</p>
       </div>
-      <section className="space-y-3">
-        <h2 className="text-lg font-medium text-foreground">该组作品</h2>
-        {entries.length === 0 ? (
-          <p className="rounded-lg border border-dashed border-border px-4 py-10 text-sm text-muted-foreground">
-            这个组别还没有拆出单条作品。
-          </p>
-        ) : (
-          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-            {entries.map((entry) => (
-              <Capsule
-                key={entry.slug}
-                href={`/hans/${entry.slug}`}
-                title={entry.title}
-                subtitle={entry.kind}
-                meta={entry.status}
-                mark={entry.kind}
-                artKey={entry.slug}
-                coverUrl={hansCover(entry)}
-              />
-            ))}
-          </div>
-        )}
-      </section>
+      <GroupEntries entries={entries} page={page} basePath={`/groups/${group.slug}`} />
     </article>
   );
 }
