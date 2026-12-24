@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
     "predev": "npm run catalog:build",
     "prebuild": "npm run catalog:build",
     "catalog:build": "node scripts/build-catalog.mjs",
