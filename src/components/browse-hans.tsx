@@ -1,0 +1,117 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import { Capsule } from "@/components/capsule";
+import { Empty, FilterBlock, FilterSelect } from "@/components/browse-ports";
+import { Input } from "@/components/ui/input";
+import { getHansGroup, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
+
+export function BrowseHans() {
+  const [query, setQuery] = useState("");
+  const [kind, setKind] = useState<HansKind | "全部">("全部");
+  const [status, setStatus] = useState<HansStatus | "全部">("全部");
+  const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
+  const [group, setGroup] = useState("全部");
+
+  const filtered = useMemo(() => {
+    return hansEntries.filter((entry) => {
+      const groupInfo = getHansGroup(entry.groupSlug);
+      const hay = `${entry.title} ${entry.summary} ${groupInfo?.name ?? ""}`.toLowerCase();
+      const matchQuery = hay.includes(query.trim().toLowerCase());
+      const matchKind = kind === "全部" || entry.kind === kind;
+      const matchStatus = status === "全部" || entry.status === status;
+      const matchDual =
+        dual === "全部" || (dual === "双屏" ? entry.dualScreenRelevant : !entry.dualScreenRelevant);
+      const matchGroup = group === "全部" || entry.groupSlug === group;
+      return matchQuery && matchKind && matchStatus && matchDual && matchGroup;
+    });
+  }, [query, kind, status, dual, group]);
+
+  return (
+    <div className="space-y-6">
+      <section className="space-y-3">
+        <h1 className="text-2xl font-semibold text-white">汉化组</h1>
+        <p className="max-w-3xl text-sm leading-6 text-[#8f98a0]">
+          按组别查看游戏汉化、系统汉化和汉化工具。样板只整理公开介绍和视频出处，不提供补丁。
+        </p>
+        <div className="grid gap-3 md:grid-cols-2">
+          {hansGroups.map((item) => (
+            <Link key={item.slug} href={`/groups/${item.slug}`} className="bg-[#16202d] p-4 hover:bg-[#2a475e]">
+              <p className="text-xs text-[#66c0f4]">{item.focus}</p>
+              <p className="mt-1 text-lg font-medium text-white">{item.name}</p>
+              <p className="mt-2 line-clamp-2 text-sm leading-6 text-[#8f98a0]">{item.summary}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <div className="grid gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
+        <aside className="space-y-5 bg-[#16202d] p-4">
+          <FilterBlock title="搜索">
+            <Input
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="作品名或汉化组"
+              aria-label="搜索汉化组"
+              className="rounded-sm"
+            />
+          </FilterBlock>
+          <FilterBlock title="组别">
+            <FilterSelect
+              value={group}
+              onChange={setGroup}
+              options={[
+                { value: "全部", label: "全部" },
+                ...hansGroups.map((item) => ({ value: item.slug, label: item.name })),
+              ]}
+            />
+          </FilterBlock>
+          <FilterBlock title="类型">
+            <FilterSelect
+              value={kind}
+              onChange={(value) => setKind(value as HansKind | "全部")}
+              options={["全部", "游戏汉化", "系统汉化", "汉化工具"]}
+            />
+          </FilterBlock>
+          <FilterBlock title="状态">
+            <FilterSelect
+              value={status}
+              onChange={(value) => setStatus(value as HansStatus | "全部")}
+              options={["全部", "已发布", "维护中", "进行中"]}
+            />
+          </FilterBlock>
+          <FilterBlock title="屏幕">
+            <FilterSelect
+              value={dual}
+              onChange={(value) => setDual(value as "全部" | "双屏" | "单屏")}
+              options={["全部", "双屏", "单屏"]}
+            />
+          </FilterBlock>
+        </aside>
+        <section className="space-y-4">
+          <div className="flex items-center justify-between">
+            <h2 className="text-lg font-medium text-white">汉化作品</h2>
+            <p className="text-sm text-[#8f98a0]">{filtered.length} 条结果</p>
+          </div>
+          {filtered.length === 0 ? (
+            <Empty text="没有符合当前筛选的汉化条目。" />
+          ) : (
+            <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+              {filtered.map((entry) => (
+                <Capsule
+                  key={entry.slug}
+                  href={`/hans/${entry.slug}`}
+                  title={entry.title}
+                  subtitle={getHansGroup(entry.groupSlug)?.name ?? entry.kind}
+                  meta={entry.status}
+                  artKey={entry.slug}
+                />
+              ))}
+            </div>
+          )}
+        </section>
+      </div>
+    </div>
+  );
+}
