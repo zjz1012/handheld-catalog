@@ -2,13 +2,13 @@
 
 import { useMemo, useState } from "react";
 import { Check, GitCompareArrows, Lock, Plus, X } from "lucide-react";
-import { Capsule } from "@/components/capsule";
 import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
+import { DeviceCard } from "@/components/device-card";
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
 import { useToyRuntime } from "@/components/toy-runtime";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { deviceCover, devices, hansEntries, ports, type DeviceKind, type OsFamily } from "@/data/catalog";
+import { devices, hansEntries, ports, type DeviceKind, type OsFamily } from "@/data/catalog";
 
 export function BrowseDevices() {
   const { unlocked, myDevices, toggleMyDevice } = useToyRuntime();
@@ -259,14 +259,7 @@ export function BrowseDevices() {
               const compared = compareSlugs.includes(device.slug);
               return (
                 <div key={device.slug} className="space-y-1.5">
-                  <Capsule
-                    href={`/devices/${device.slug}`}
-                    title={device.name}
-                    subtitle={`${device.os.join(" / ")} · ${device.dualScreen ? "双屏" : "单屏"}`}
-                    mark={device.brand}
-                    artKey={device.slug}
-                    coverUrl={deviceCover(device)}
-                  />
+                  <DeviceCard device={device} />
                   <div className="flex gap-1.5">
                     <button
                       type="button"

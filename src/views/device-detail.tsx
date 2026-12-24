@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { Capsule } from "@/components/capsule";
 import { DeviceOwnButton } from "@/components/device-own-button";
+import { DeviceRelatedTabs } from "@/components/device-related-tabs";
 import { BulletList, SideFact, StoreDetail } from "@/components/store-detail";
 import { Badge } from "@/components/ui/badge";
 import {
-  deviceCover,
   deviceTags,
   hansCover,
   hansForDevice,
@@ -42,8 +41,6 @@ export function DeviceDetailView({ device }: { device: Device }) {
       if (scoreB !== scoreA) return scoreB - scoreA;
       return b.updated.localeCompare(a.updated);
     });
-  const shownPorts = relatedPorts.slice(0, 6);
-  const shownHans = relatedHans.slice(0, 6);
 
   return (
     <StoreDetail
@@ -53,7 +50,6 @@ export function DeviceDetailView({ device }: { device: Device }) {
       title={device.name}
       subtitle={`${device.brand} · ${device.chip}`}
       summary={device.summary}
-      coverUrl={deviceCover(device)}
       badges={
         <>
           <Badge variant="outline">{device.os.join(" / ")}</Badge>
@@ -63,80 +59,11 @@ export function DeviceDetailView({ device }: { device: Device }) {
         </>
       }
       media={
-        <div className="space-y-6">
-          <div>
-            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-              <h2 className="text-lg font-medium text-foreground">
-                相关移植
-                {relatedPorts.length > 0 ? `（共 ${relatedPorts.length} 条）` : ""}
-              </h2>
-              {relatedPorts.length > shownPorts.length ? (
-                <Link
-                  href={`/ports?device=${device.slug}`}
-                  className="text-sm font-medium text-primary hover:text-foreground"
-                >
-                  查看全部 {relatedPorts.length} 条 →
-                </Link>
-              ) : null}
-            </div>
-            {relatedPorts.length === 0 ? (
-              <p className="rounded-lg border border-dashed border-border px-4 py-8 text-sm text-muted-foreground">
-                这台机型还没有挂上具体移植条目。
-              </p>
-            ) : (
-              <div className="grid gap-3 sm:grid-cols-2">
-                {shownPorts.map((port) => (
-                  <Capsule
-                    key={port.slug}
-                    href={`/ports/${port.slug}`}
-                    title={port.title}
-                    subtitle={port.kind}
-                    meta={port.status}
-                    mark={port.originalTitle}
-                    artKey={port.slug}
-                    coverUrl={portCover(port)}
-                  />
-                ))}
-              </div>
-            )}
-          </div>
-          <div>
-            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-              <h2 className="text-lg font-medium text-foreground">
-                相关汉化
-                {relatedHans.length > 0 ? `（共 ${relatedHans.length} 条）` : ""}
-              </h2>
-              {relatedHans.length > shownHans.length ? (
-                <Link
-                  href={`/hans?device=${device.slug}`}
-                  className="text-sm font-medium text-primary hover:text-foreground"
-                >
-                  查看全部 {relatedHans.length} 条 →
-                </Link>
-              ) : null}
-            </div>
-            {relatedHans.length === 0 ? (
-              <p className="rounded-lg border border-dashed border-border px-4 py-8 text-sm text-muted-foreground">
-                这台机型还没有挂上汉化条目。
-              </p>
-            ) : (
-              <div className="grid gap-3 sm:grid-cols-2">
-                {shownHans.map((entry) => (
-                  <Capsule
-                    key={entry.slug}
-                    href={`/hans/${entry.slug}`}
-                    title={entry.title}
-                    subtitle={entry.kind}
-                    meta={entry.status}
-                    mark={entry.kind}
-                    artKey={entry.slug}
-                    coverUrl={hansCover(entry)}
-                  />
-                ))}
-              </div>
-            )}
-          </div>
-        </div>
+        <DeviceRelatedTabs
+          deviceSlug={device.slug}
+          ports={relatedPorts}
+          hans={relatedHans}
+        />
       }
       sidebar={
         <>

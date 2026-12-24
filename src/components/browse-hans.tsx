@@ -114,39 +114,32 @@ export function BrowseHans() {
   const visible = filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize);
 
   return (
-    <div className="space-y-6">
-      <section className="space-y-3">
-        <h1 className="section-title text-2xl text-foreground">汉化组</h1>
-        <p className="max-w-3xl text-sm leading-6 text-muted-foreground">
-          按组别查看游戏汉化、系统汉化和汉化工具。
-        </p>
-        <div className="space-y-2 lg:hidden">
-          <div className={`flex flex-wrap gap-2 ${groupsOpen ? "" : "max-h-24 overflow-hidden"}`}>
-            {hansGroups.map((item) => (
-              <Link
-                key={item.slug}
-                href={`/groups/${item.slug}`}
-                className="inline-flex min-h-11 items-center whitespace-nowrap rounded-md border border-border bg-card px-3 text-sm text-foreground"
-              >
-                {item.name}
-              </Link>
-            ))}
+    <div className="space-y-5">
+      <section className="panel space-y-3 p-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h1 className="section-title text-xl text-foreground">汉化组与汉化作品</h1>
+            <p className="mt-0.5 text-xs text-muted-foreground">
+              下方共有 {hansEntries.length} 条汉化作品，可按平台、组别和状态筛选；点击组名可查看该组专题页。
+            </p>
           </div>
           <button
             type="button"
-            className="text-sm text-primary"
+            className="rounded-md border border-border bg-secondary px-2.5 py-1 text-xs font-medium text-foreground hover:border-primary/40 hover:text-primary"
             onClick={() => setGroupsOpen((value) => !value)}
             aria-expanded={groupsOpen}
           >
-            {groupsOpen ? "收起组别" : "展开全部组别"}
+            {groupsOpen ? "收起组别列表" : `展开全部 ${hansGroups.length} 个组别`}
           </button>
         </div>
-        <div className="hidden gap-3 md:grid-cols-2 lg:grid">
+        <div className={`flex flex-wrap gap-2 ${groupsOpen ? "" : "max-h-10 overflow-hidden"}`}>
           {hansGroups.map((item) => (
-            <Link key={item.slug} href={`/groups/${item.slug}`} className="panel p-4 hover:border-primary/40">
-              <p className="text-xs text-primary">{item.focus}</p>
-              <p className="mt-1 text-lg font-medium text-foreground">{item.name}</p>
-              <p className="mt-2 line-clamp-3 text-sm leading-6 text-muted-foreground">{item.summary}</p>
+            <Link
+              key={item.slug}
+              href={`/groups/${item.slug}`}
+              className="inline-flex h-8 items-center whitespace-nowrap rounded-md border border-border bg-background px-2.5 text-xs text-foreground transition-colors hover:border-primary/50 hover:text-primary"
+            >
+              {item.name}
             </Link>
           ))}
         </div>
