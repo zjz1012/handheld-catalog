@@ -60,7 +60,7 @@ async function buildPosterDataUrl(opts: {
 
   ctx.fillStyle = "#38bdf8";
   ctx.font = "bold 20px sans-serif";
-  ctx.fillText("掌机移植与汉化公开图鉴", 44, 62);
+  ctx.fillText("掌机巷 · 掌机移植与汉化图鉴", 44, 62);
 
   ctx.fillStyle = "#f8fafc";
   ctx.font = "bold 34px sans-serif";
@@ -218,7 +218,7 @@ export function ToyActions({
       }
     }
     const dataUrl = await buildPosterDataUrl({
-      title: title || document.title || "掌机移植与汉化公开图鉴",
+      title: title || document.title || "掌机巷",
       subtitle,
       tags,
       qrBase64: qrData,

@@ -8,6 +8,9 @@ import { getDevice, portCover, ports, portTags, type PortEntry } from "@/data/ca
 
 export function PortDetailView({ port }: { port: PortEntry }) {
   const related = ports.filter((item) => item.slug !== port.slug).slice(0, 3);
+  const cover = portCover(port);
+  const firstVideoCover = port.videos[0]?.coverUrl;
+  const showTopCover = cover && !(port.videos.length > 0 && (!firstVideoCover || cover === firstVideoCover));
 
   return (
     <StoreDetail
@@ -17,7 +20,7 @@ export function PortDetailView({ port }: { port: PortEntry }) {
       title={port.title}
       subtitle={port.originalTitle}
       summary={port.summary}
-      coverUrl={portCover(port)}
+      coverUrl={showTopCover ? cover : undefined}
       favoriteKey={`port:${port.slug}`}
       badges={
         <>

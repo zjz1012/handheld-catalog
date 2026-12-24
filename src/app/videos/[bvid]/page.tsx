@@ -12,7 +12,7 @@ export async function generateMetadata({
 }: PageProps<"/videos/[bvid]">) {
   const { bvid } = await params;
   const video = getVideo(bvid);
-  return { title: video ? `${video.title} · 掌机移植图鉴` : "未找到视频" };
+  return { title: video ? `${video.title} · 掌机巷` : "未找到视频" };
 }
 
 export default function VideoPage({

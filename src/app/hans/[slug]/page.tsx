@@ -12,7 +12,7 @@ export async function generateMetadata({
 }: PageProps<"/hans/[slug]">) {
   const { slug } = await params;
   const entry = getHansEntry(slug);
-  return { title: entry ? `${entry.title} · 掌机移植图鉴` : "未找到条目" };
+  return { title: entry ? `${entry.title} · 掌机巷` : "未找到条目" };
 }
 
 export default function HansEntryPage({ params }: PageProps<"/hans/[slug]">) {

@@ -79,12 +79,12 @@ export function StoreHeader() {
               >
                 <span
                   onClick={onLogoBadgeClick}
-                  title="掌机移植图鉴"
+                  title="掌机巷"
                   className="inline-flex size-8 items-center justify-center rounded-lg border border-primary/60 bg-primary/15 text-primary"
                 >
                   <Gamepad2 className="size-4.5" />
                 </span>
-                掌机移植图鉴
+                掌机巷
               </Link>
               {authorTapMsg ? (
                 <span className="rounded bg-primary/15 px-2 py-0.5 text-xs text-primary">{authorTapMsg}</span>

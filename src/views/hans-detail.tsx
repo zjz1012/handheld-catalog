@@ -18,7 +18,7 @@ export function HansDetailView({ entry }: { entry: HansEntry }) {
       title={entry.title}
       subtitle={entry.kind}
       summary={entry.summary}
-      coverUrl={hansCover(entry)}
+      coverUrl={entry.videos.length > 0 ? undefined : hansCover(entry)}
       favoriteKey={`hans:${entry.slug}`}
       badges={
         <>

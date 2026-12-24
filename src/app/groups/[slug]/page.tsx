@@ -12,7 +12,7 @@ export async function generateMetadata({
 }: PageProps<"/groups/[slug]">) {
   const { slug } = await params;
   const group = getHansGroup(slug);
-  return { title: group ? `${group.name} · 掌机移植图鉴` : "未找到汉化组" };
+  return { title: group ? `${group.name} · 掌机巷` : "未找到汉化组" };
 }
 
 export default function HansGroupPage({

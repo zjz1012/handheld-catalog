@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { CopyButton } from "@/components/copy-button";
 import { CoverImage } from "@/components/cover-image";
 import { ToyActions } from "@/components/toy-actions";
-import { VideoEmbed } from "@/components/video-embed";
+import { OpenVideoButton, VideoEmbed } from "@/components/video-embed";
 import type { VideoRef } from "@/data/catalog";
 
 export function StoreDetail({
@@ -116,7 +116,10 @@ export function VideoGallery({ videos, empty }: { videos: VideoRef[]; empty: str
                 {video.author} · {video.published}
               </p>
             </div>
-            <CopyButton text={video.title} label="复制视频标题" />
+            <div className="flex flex-wrap items-center gap-2">
+              <OpenVideoButton bvid={video.bvid} href={video.url} />
+              <CopyButton text={video.title} label="复制视频标题" />
+            </div>
           </div>
           <VideoEmbed bvid={video.bvid} title={video.title} href={video.url} />
           <p className="text-sm text-muted-foreground">{video.why}</p>

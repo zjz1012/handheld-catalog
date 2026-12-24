@@ -1,10 +1,25 @@
 "use client";
 
 import { useState } from "react";
+import { ExternalLink } from "lucide-react";
 import { CoverImage } from "@/components/cover-image";
 import { useToyRuntime } from "@/components/toy-runtime";
 import { videoCover } from "@/data/catalog";
 import { openBilibiliVideo } from "@/lib/toy";
+
+export function OpenVideoButton({ bvid, href }: { bvid: string; href?: string }) {
+  const publicUrl = href ?? `https://www.bilibili.com/video/${bvid}/`;
+  return (
+    <button
+      type="button"
+      onClick={() => openBilibiliVideo(bvid, publicUrl)}
+      className="inline-flex shrink-0 items-center gap-1 rounded-md bg-primary px-3 py-1.5 text-xs font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+    >
+      前往 B 站原视频
+      <ExternalLink className="size-3.5" />
+    </button>
+  );
+}
 
 type VideoEmbedProps = {
   bvid: string;

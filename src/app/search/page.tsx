@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { SearchResults } from "@/components/search-results";
 
 export const metadata = {
-  title: "搜索 · 掌机移植图鉴",
+  title: "搜索 · 掌机巷",
 };
 
 export default function SearchPage() {

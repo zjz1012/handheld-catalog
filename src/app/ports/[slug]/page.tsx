@@ -12,7 +12,7 @@ export async function generateMetadata({
 }: PageProps<"/ports/[slug]">) {
   const { slug } = await params;
   const port = getPort(slug);
-  return { title: port ? `${port.title} · 掌机移植图鉴` : "未找到条目" };
+  return { title: port ? `${port.title} · 掌机巷` : "未找到条目" };
 }
 
 export default function PortPage({ params }: PageProps<"/ports/[slug]">) {

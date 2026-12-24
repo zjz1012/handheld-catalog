@@ -12,7 +12,7 @@ export async function generateMetadata({
 }: PageProps<"/devices/[slug]">) {
   const { slug } = await params;
   const device = getDevice(slug);
-  return { title: device ? `${device.name} · 掌机移植图鉴` : "未找到机型" };
+  return { title: device ? `${device.name} · 掌机巷` : "未找到机型" };
 }
 
 export default function DevicePage({

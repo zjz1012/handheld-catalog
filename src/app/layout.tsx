@@ -12,7 +12,7 @@ const notoSans = Noto_Sans_SC({
 });
 
 export const metadata: Metadata = {
-  title: "掌机移植图鉴",
+  title: "掌机巷",
   description:
     "按移植区和汉化组浏览掌机移植情况、系统、双屏适配和 B 站实测视频。图鉴不提供下载。",
 };
@@ -21,7 +21,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="zh-CN" className={`${notoSans.variable} dark h-full antialiased`}>
       <head>
-        <meta property="og:title" content="掌机移植图鉴" />
+        <meta property="og:title" content="掌机巷" />
         <meta property="og:image" content="/og.jpg" />
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />

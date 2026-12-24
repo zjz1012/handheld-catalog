@@ -29,8 +29,8 @@ function CurrentPage() {
   }, []);
 
   useEffect(() => {
-    if (route.pathname === "/") document.title = "掌机移植图鉴";
-    else if (route.pathname === "/author") document.title = "作者 · 掌机移植图鉴";
+    if (route.pathname === "/") document.title = "掌机巷";
+    else if (route.pathname === "/author") document.title = "作者 · 掌机巷";
     window.scrollTo(0, 0);
   }, [route.pathname, route.query]);
 
