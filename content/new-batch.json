@@ -1,15 +1,4 @@
 {
-  "ports": [
-    "3ds-wukejiuyao",
-    "nds-ocarina-of-time",
-    "psv-black-myth-wukong",
-    "psv-demons-souls-demo",
-    "psv-dnf-gunner",
-    "psv-kingdom-hearts-recoded",
-    "psv-nonamekill",
-    "psv-resident-evil-4",
-    "psv-yugioh-legacy",
-    "psv-zenonia-2"
-  ],
+  "ports": [],
   "hans": []
 }
