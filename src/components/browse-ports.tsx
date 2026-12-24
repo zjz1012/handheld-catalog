@@ -75,7 +75,7 @@ export function BrowsePorts() {
       </FilterAside>
       <section className="space-y-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-2xl font-semibold text-foreground">移植区</h1>
+          <h1 className="section-title text-2xl text-foreground">移植区</h1>
           <p className="text-sm text-muted-foreground">{filtered.length} 条结果</p>
         </div>
         {filtered.length === 0 ? (

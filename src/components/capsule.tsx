@@ -64,15 +64,15 @@ export function Capsule({
           } as CSSProperties
         }
       >
-        <div className="absolute inset-3 rounded-[0.4rem] border border-white/15 bg-black/10 shadow-[inset_0_0_0_1px_rgb(0_0_0/25%)]" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
+        <div className="screen-bezel absolute inset-3 rounded-[0.45rem] bg-black/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/78 via-black/18 to-transparent" />
         {mark ? (
-          <p className="absolute left-5 top-5 max-w-[70%] truncate text-xs tracking-wide text-white/75">
+          <p className="absolute left-5 top-5 max-w-[70%] truncate text-xs tracking-wide text-primary">
             {mark}
           </p>
         ) : null}
         <div className="absolute inset-x-5 bottom-4">
-          <p className="text-[1.05rem] font-semibold leading-snug tracking-wide text-foreground">
+          <p className="text-lg font-semibold leading-snug tracking-wide text-foreground">
             {title}
           </p>
         </div>
@@ -99,7 +99,7 @@ export function CapsuleRow({
   return (
     <section className="space-y-3">
       <div className="flex items-end justify-between gap-3">
-        <h2 className="text-lg font-medium text-foreground">{title}</h2>
+        <h2 className="section-title text-foreground">{title}</h2>
         {href ? (
           <Link href={href} className="text-sm text-primary hover:text-foreground">
             查看全部

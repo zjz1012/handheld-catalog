@@ -56,18 +56,21 @@ export default function HomePage() {
             className="capsule-art absolute inset-0"
             style={{ ["--capsule-from" as string]: "#3d6b58", ["--capsule-to" as string]: "#14241e" }}
           />
-          <div className="absolute inset-4 rounded-[0.5rem] border border-white/15" />
+          <div className="screen-bezel absolute inset-4 rounded-[0.55rem]" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/78 via-black/40 to-transparent" />
-          <div className="relative flex h-full min-h-[240px] flex-col justify-between p-6 md:min-h-[300px] md:p-8">
-            <p className="text-sm tracking-wide text-white/75">BananaOS</p>
+          <div className="relative flex h-full min-h-[260px] flex-col justify-between p-6 md:min-h-[320px] md:p-8">
+            <p className="text-sm tracking-wide text-primary">BananaOS</p>
             <div>
             <p className="kicker">{spotlight.kicker}</p>
-            <h1 className="mt-2 text-3xl font-semibold leading-tight text-foreground md:text-4xl">
+            <h1 className="mt-2 text-3xl font-semibold leading-tight text-foreground md:text-5xl">
               {spotlight.title}
             </h1>
             <p className="mt-3 max-w-xl text-sm leading-7 text-foreground">{spotlight.summary}</p>
-            <div className="mt-4">
+            <div className="mt-4 flex flex-wrap items-center gap-3">
               <StatusBadge status={spotlight.status} />
+              <span className="rounded-md bg-primary px-3 py-1.5 text-sm font-medium text-primary-foreground">
+                查看这条
+              </span>
             </div>
             </div>
           </div>
@@ -148,7 +151,7 @@ export default function HomePage() {
       </CapsuleRow>
 
       <section className="space-y-3">
-        <h2 className="text-lg font-medium text-foreground">最近更新</h2>
+        <h2 className="section-title text-foreground">最近更新</h2>
         <div className="panel divide-y divide-border">
           {recent.map((item) => {
             const isHans = "groupSlug" in item;
@@ -176,7 +179,7 @@ export default function HomePage() {
 
 function HubCard({ href, title, text }: { href: string; title: string; text: string }) {
   return (
-    <Link href={href} className="panel px-4 py-4 hover:border-primary/40">
+    <Link href={href} className="panel hub-card px-4 py-4 hover:border-primary/40">
       <p className="font-medium text-foreground">{title}</p>
       <p className="mt-1 text-sm text-muted-foreground">{text}</p>
     </Link>

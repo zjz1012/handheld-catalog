@@ -31,7 +31,7 @@ export function BrowseHans() {
   return (
     <div className="space-y-6">
       <section className="space-y-3">
-        <h1 className="text-2xl font-semibold text-foreground">汉化组</h1>
+        <h1 className="section-title text-2xl text-foreground">汉化组</h1>
         <p className="max-w-3xl text-sm leading-6 text-muted-foreground">
           按组别查看游戏汉化、系统汉化和汉化工具。
         </p>
@@ -93,7 +93,7 @@ export function BrowseHans() {
         </FilterAside>
         <section className="space-y-4">
           <div className="flex items-center justify-between">
-            <h2 className="text-lg font-medium text-foreground">汉化作品</h2>
+            <h2 className="section-title text-foreground">汉化作品</h2>
             <p className="text-sm text-muted-foreground">{filtered.length} 条结果</p>
           </div>
           {filtered.length === 0 ? (

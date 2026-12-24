@@ -24,10 +24,13 @@ export function StoreHeader() {
   }
 
   return (
-    <header className="sticky top-0 z-20 border-b border-border/80 bg-[var(--store-header)]/95 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b-2 border-primary/70 bg-[var(--store-header)]/95 backdrop-blur">
       <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-3 px-4 py-3 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-wrap items-center gap-4">
-          <Link href="/" className="text-lg font-semibold tracking-wide text-foreground">
+          <Link href="/" className="flex items-center gap-2 text-lg font-semibold tracking-wide text-foreground">
+            <span className="inline-flex h-7 w-10 items-center justify-center rounded-[0.35rem] border-2 border-primary bg-primary/15 text-[0.65rem] font-bold text-primary">
+              屏
+            </span>
             掌机移植图鉴
           </Link>
           <nav className="flex flex-wrap gap-1 text-sm">

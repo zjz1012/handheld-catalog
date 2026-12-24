@@ -66,7 +66,7 @@ export function BrowseDevices() {
       </FilterAside>
       <section className="space-y-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-2xl font-semibold text-foreground">机型库</h1>
+          <h1 className="section-title text-2xl text-foreground">机型库</h1>
           <p className="text-sm text-muted-foreground">{filtered.length} 台机型</p>
         </div>
         <p className="text-sm text-muted-foreground">

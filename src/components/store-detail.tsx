@@ -53,11 +53,11 @@ export function StoreDetail({
         </aside>
       </div>
       <section className="panel space-y-3 p-4">
-        <h2 className="text-lg font-medium text-foreground">关于此条目</h2>
+        <h2 className="section-title text-foreground">关于此条目</h2>
         {about}
       </section>
       <section className="space-y-3">
-        <h2 className="text-lg font-medium text-foreground">标签</h2>
+        <h2 className="section-title text-foreground">标签</h2>
         <div className="flex flex-wrap gap-2">
           {tags.map((tag) => (
             <span key={tag} className="rounded-md bg-secondary px-2 py-1 text-xs text-foreground">
@@ -67,7 +67,7 @@ export function StoreDetail({
         </div>
       </section>
       <section className="space-y-3">
-        <h2 className="text-lg font-medium text-foreground">相关条目</h2>
+        <h2 className="section-title text-foreground">相关条目</h2>
         {related}
       </section>
     </article>
