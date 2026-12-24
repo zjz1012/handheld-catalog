@@ -44,7 +44,7 @@ npx next dev -H 127.0.0.1 -p 43127
 npm run toy:pack
 ```
 
-生成 `toy/handheld-catalog-toy.zip`。压缩包根目录是 `index.html`，页面用 `#/ports` 这种 hash 路由，资源走相对路径。上传到 Toy 发布页后，用链接可见或密码可见先预览。图鉴封面继续使用已收录的公开图片地址。
+生成 `toy/handheld-catalog-toy.zip`。可上传的成品也放在 `toy/publish/handheld-catalog-toy.zip`。压缩包根目录是 `index.html`，页面用 `#/ports` 这种 hash 路由，资源走相对路径。上传到 Toy 发布页后，用链接可见或密码可见先预览。图鉴封面继续使用已收录的公开图片地址。
 
 发布页还需要封面和玩具图标：
 
