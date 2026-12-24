@@ -85,16 +85,6 @@ npm run dev
 npm run toy:pack
 ```
 
-### 日常视频查重与快速入库（本地运维工具）
-
-```bash
-npm run video:check -- BV1zkAAzwEnh        # 检查 BV 号或关键词是否已收录
-npm run video:check -- 空洞骑士            # 查找已有条目 slug 与文件路径
-npm run video:add -- BV号                  # 自动拉取 B 站视频信息生成新条目 JSON
-npm run video:add -- BV号 --bind hollowknight  # 给已有条目追加一条实测视频
-npm run video:search -- "PortMaster 移植"  # 巡检 B 站最新投稿，过滤出未收录新视频
-```
-
 构建脚本会自动执行数据汇总、规范化校验与 Vite 打包，并在 `toy/handheld-catalog-toy.zip` 生成可直接上传 B 站 Toy 平台的压缩包（根目录为 `index.html`，Hash 路由，全相对路径）。
 
 发布页配套素材：
