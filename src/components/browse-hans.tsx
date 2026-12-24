@@ -10,9 +10,29 @@ import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
 import { getHansGroup, hansCover, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
 
+const platformOptions = [
+  "全部",
+  "PSP",
+  "PS2",
+  "FC",
+  "NDS",
+  "SFC",
+  "GBA",
+  "Switch",
+  "3DS",
+  "PSV",
+  "PS1",
+  "MD",
+  "GBC",
+  "DC",
+  "GB",
+  "街机",
+];
+
 export function BrowseHans() {
   const { unlocked, myDevices, favorites } = useToyRuntime();
   const [query, setQuery] = useState("");
+  const [platform, setPlatform] = useState("全部");
   const [kind, setKind] = useState<HansKind | "全部">("全部");
   const [status, setStatus] = useState<HansStatus | "全部">("全部");
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
@@ -29,6 +49,7 @@ export function BrowseHans() {
       const groupInfo = getHansGroup(entry.groupSlug);
       const hay = `${entry.title} ${entry.summary} ${groupInfo?.name ?? ""}`.toLowerCase();
       const matchQuery = hay.includes(query.trim().toLowerCase());
+      const matchPlatform = platform === "全部" || entry.systems.includes(platform);
       const matchKind = kind === "全部" || entry.kind === kind;
       const matchStatus = status === "全部" || entry.status === status;
       const matchDual =
@@ -40,9 +61,9 @@ export function BrowseHans() {
         entry.deviceSlugs.some((slug) => myDevices.includes(slug));
       const matchVideo = !onlyWithVideo || (entry.videos && entry.videos.length > 0);
       const matchFav = !onlyFavorites || favorites.includes(`hans:${entry.slug}`);
-      return matchQuery && matchKind && matchStatus && matchDual && matchGroup && matchMyDevice && matchVideo && matchFav;
+      return matchQuery && matchPlatform && matchKind && matchStatus && matchDual && matchGroup && matchMyDevice && matchVideo && matchFav;
     });
-  }, [query, kind, status, dual, group, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
+  }, [query, platform, kind, status, dual, group, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
 
   const pageSize = 24;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -101,6 +122,16 @@ export function BrowseHans() {
               placeholder="作品名或汉化组"
               aria-label="搜索汉化组"
               className="rounded-md"
+            />
+          </FilterBlock>
+          <FilterBlock title="平台">
+            <FilterSelect
+              value={platform}
+              onChange={(value) => {
+                setPlatform(value);
+                setPage(1);
+              }}
+              options={platformOptions}
             />
           </FilterBlock>
           <FilterBlock title="组别">

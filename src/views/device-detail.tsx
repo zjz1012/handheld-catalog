@@ -13,8 +13,34 @@ import {
 } from "@/data/catalog";
 
 export function DeviceDetailView({ device }: { device: Device }) {
-  const relatedPorts = portsForDevice(device.slug);
-  const relatedHans = hansForDevice(device.slug);
+  const relatedPorts = portsForDevice(device.slug)
+    .slice()
+    .sort((a, b) => {
+      const scoreA =
+        (portCover(a) ? 4 : 0) +
+        (a.videos.length > 0 ? 2 : 0) +
+        (a.status === "实测可玩" ? 1 : 0);
+      const scoreB =
+        (portCover(b) ? 4 : 0) +
+        (b.videos.length > 0 ? 2 : 0) +
+        (b.status === "实测可玩" ? 1 : 0);
+      if (scoreB !== scoreA) return scoreB - scoreA;
+      return b.updated.localeCompare(a.updated);
+    });
+  const relatedHans = hansForDevice(device.slug)
+    .slice()
+    .sort((a, b) => {
+      const scoreA =
+        (hansCover(a) ? 4 : 0) +
+        (a.videos.length > 0 ? 2 : 0) +
+        (a.status === "已发布" ? 1 : 0);
+      const scoreB =
+        (hansCover(b) ? 4 : 0) +
+        (b.videos.length > 0 ? 2 : 0) +
+        (b.status === "已发布" ? 1 : 0);
+      if (scoreB !== scoreA) return scoreB - scoreA;
+      return b.updated.localeCompare(a.updated);
+    });
   const shownPorts = relatedPorts.slice(0, 6);
   const shownHans = relatedHans.slice(0, 6);
 

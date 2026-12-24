@@ -22,6 +22,70 @@ const portTuningPattern = /(测试|beta|alpha|demo|试玩|预览|折腾|掉帧|�
 const hansMaintainPattern = /(更新|修复|维护|v\d+\.\d+|完善版|修正|补全|特供|重制版)/i;
 const hansTestingPattern = /(测试|试玩|开坑|预览|进度|招募|先导|pv|预告|demo|体验版|汉化中|筹备|内测)/i;
 
+const linuxPortHandhelds = [
+  "rg35xx-h",
+  "rg35xx-plus",
+  "rg35xx-sp",
+  "rg34xx-sp",
+  "rg34xx",
+  "rg28xx",
+  "rg40xx-h",
+  "rg40xx-v",
+  "rgcubexx",
+  "rg353",
+  "powkiddy-x55",
+  "powkiddy-rgb30",
+  "rg-arc-d",
+  "r36s",
+  "trimui-smart-pro",
+  "trimui-brick",
+];
+
+const linuxRetroHandhelds = [...linuxPortHandhelds, "miyoo-mini-plus"];
+const androidHandhelds = [
+  "retroid-pocket-5",
+  "retroid-pocket-mini",
+  "retroid-pocket-4-pro",
+  "ayn-odin-2",
+  "ayn-thor",
+  "ayaneo-pocket-s",
+  "ayaneo-pocket-ds",
+  "mangmi-air-x-pro",
+];
+const linuxRetroSystems = new Set(["FC", "SFC", "GBA", "GBC", "GB", "MD", "PS1", "街机", "PCE", "GG", "WS", "NGP"]);
+
+function expandPortDeviceSlugs(entry) {
+  const set = new Set(entry.deviceSlugs ?? []);
+  if (
+    set.has("rg35xx-h") ||
+    set.has("rg353") ||
+    set.has("r36s") ||
+    entry.kind === "PortMaster 移植"
+  ) {
+    for (const slug of linuxPortHandhelds) set.add(slug);
+  }
+  if (set.has("retroid-pocket-5") || set.has("ayaneo-pocket-s") || entry.kind === "安卓原生移植") {
+    for (const slug of androidHandhelds) set.add(slug);
+  }
+  return [...set];
+}
+
+function expandHansDeviceSlugs(entry) {
+  const set = new Set(entry.deviceSlugs ?? []);
+  const systems = entry.systems ?? [];
+  if (
+    set.has("rg35xx-h") ||
+    set.has("rg353") ||
+    systems.some((s) => linuxRetroSystems.has(s))
+  ) {
+    for (const slug of linuxRetroHandhelds) set.add(slug);
+  }
+  if (set.has("retroid-pocket-5") || set.has("ayaneo-pocket-s")) {
+    for (const slug of androidHandhelds) set.add(slug);
+  }
+  return [...set];
+}
+
 function normalizePortStatus(entry) {
   const hasVideos = Array.isArray(entry.videos) && entry.videos.length > 0;
   if (entry.status === "可玩" || entry.status === "双屏适配") {
@@ -48,18 +112,32 @@ function normalizeHansStatus(entry) {
   return "已发布";
 }
 
+function normalizeDevice(device) {
+  if (device.slug === "rgcubexx" && (!device.chip || device.chip === "UNKNOWN")) {
+    return { ...device, chip: "全志 H700" };
+  }
+  return device;
+}
+
 fs.mkdirSync(outDir, { recursive: true });
 
 const ports = readDir("content/ports").map((entry) => ({
   ...entry,
   status: normalizePortStatus(entry),
+  deviceSlugs: expandPortDeviceSlugs(entry),
 }));
+
+const hansGroups = readDir("content/groups").filter((group) => !group.slug.startsWith("author-"));
+const validGroupSlugs = new Set(hansGroups.map((g) => g.slug));
+
 const hansEntries = readDir("content/hans").map((entry) => ({
   ...entry,
+  groupSlug: validGroupSlugs.has(entry.groupSlug) ? entry.groupSlug : "public-release",
   status: normalizeHansStatus(entry),
+  deviceSlugs: expandHansDeviceSlugs(entry),
 }));
-const hansGroups = readDir("content/groups");
-const devices = readDir("content/devices");
+
+const devices = readDir("content/devices").map(normalizeDevice);
 const meta = JSON.parse(fs.readFileSync(path.join(root, "content/meta.json"), "utf8"));
 
 writeJson("ports.json", ports);
