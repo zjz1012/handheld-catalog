@@ -22,7 +22,7 @@ export default function DevicePage({
   params,
 }: PageProps<"/devices/[slug]">) {
   return (
-    <Suspense fallback={<p className="text-sm text-[#8f98a0]">正在打开机型…</p>}>
+    <Suspense fallback={<p className="text-sm text-muted-foreground">正在打开机型…</p>}>
       <DeviceDetail params={params} />
     </Suspense>
   );
@@ -58,10 +58,10 @@ async function DeviceDetail({
       media={
         <div className="space-y-4">
           <div>
-            <h2 className="mb-3 text-lg font-medium text-white">相关移植</h2>
+            <h2 className="mb-3 text-lg font-medium text-foreground">相关移植</h2>
             {relatedPorts.length === 0 ? (
-              <p className="border border-dashed border-[#2a475e] px-4 py-8 text-sm text-[#8f98a0]">
-                这台样板机型还没有挂上具体移植条目。
+              <p className="rounded-lg border border-dashed border-border px-4 py-8 text-sm text-muted-foreground">
+                这台机型还没有挂上具体移植条目。
               </p>
             ) : (
               <div className="grid gap-3 sm:grid-cols-2">
@@ -72,6 +72,7 @@ async function DeviceDetail({
                     title={port.title}
                     subtitle={port.kind}
                     meta={port.status}
+                    mark={port.originalTitle}
                     artKey={port.slug}
                   />
                 ))}
@@ -79,10 +80,10 @@ async function DeviceDetail({
             )}
           </div>
           <div>
-            <h2 className="mb-3 text-lg font-medium text-white">相关汉化</h2>
+            <h2 className="mb-3 text-lg font-medium text-foreground">相关汉化</h2>
             {relatedHans.length === 0 ? (
-              <p className="border border-dashed border-[#2a475e] px-4 py-8 text-sm text-[#8f98a0]">
-                这台样板机型还没有挂上汉化条目。
+              <p className="rounded-lg border border-dashed border-border px-4 py-8 text-sm text-muted-foreground">
+                这台机型还没有挂上汉化条目。
               </p>
             ) : (
               <div className="grid gap-3 sm:grid-cols-2">
@@ -93,6 +94,7 @@ async function DeviceDetail({
                     title={entry.title}
                     subtitle={entry.kind}
                     meta={entry.status}
+                    mark={entry.kind}
                     artKey={entry.slug}
                   />
                 ))}
@@ -111,13 +113,13 @@ async function DeviceDetail({
       about={<BulletList items={device.notes} />}
       tags={deviceTags(device)}
       related={
-        <p className="text-sm text-[#8f98a0]">
+        <p className="text-sm text-muted-foreground">
           回到
-          <Link href="/ports" className="mx-1 text-[#66c0f4] hover:text-white">
+          <Link href="/ports" className="mx-1 text-primary hover:text-foreground">
             移植区
           </Link>
           或
-          <Link href="/hans" className="mx-1 text-[#66c0f4] hover:text-white">
+          <Link href="/hans" className="mx-1 text-primary hover:text-foreground">
             汉化组
           </Link>
           继续按作品浏览。

@@ -12,7 +12,7 @@ const notoSans = Noto_Sans_SC({
 export const metadata: Metadata = {
   title: "掌机移植图鉴",
   description:
-    "按移植区和汉化组浏览掌机移植情况、系统、双屏适配和 B 站实测视频。样板不提供下载。",
+    "按移植区和汉化组浏览掌机移植情况、系统、双屏适配和 B 站实测视频。图鉴不提供下载。",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -29,9 +29,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full bg-background font-sans text-foreground">
         <StoreHeader />
         <main className="mx-auto w-full max-w-[1200px] flex-1 px-4 py-6">{children}</main>
-        <footer className="border-t border-[#2a475e] bg-[#171a21]">
-          <div className="mx-auto max-w-[1200px] px-4 py-6 text-sm leading-6 text-[#8f98a0]">
-            样板数据来自 PortMaster 公开条目、汉化组公开介绍和 B 站公开视频标题、简介。商业游戏需自备正版文件。视频版权归原作者。图鉴不提供游戏、补丁或网盘下载。
+        <footer className="border-t border-border bg-[var(--store-header)]">
+          <div className="mx-auto max-w-[1200px] px-4 py-6 text-sm leading-6 text-muted-foreground">
+            资料来自 PortMaster 公开条目、汉化组公开介绍和 B 站公开视频标题、简介。商业游戏需自备正版文件。视频版权归原作者。图鉴不提供游戏、补丁或网盘下载。
           </div>
         </footer>
       </body>

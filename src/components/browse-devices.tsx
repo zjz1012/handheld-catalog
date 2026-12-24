@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { Capsule } from "@/components/capsule";
-import { Empty, FilterBlock, FilterSelect } from "@/components/browse-ports";
+import { Empty, FilterAside, FilterBlock, FilterSelect } from "@/components/browse-ports";
 import { Input } from "@/components/ui/input";
 import { devices, type DeviceKind, type OsFamily } from "@/data/catalog";
 
@@ -26,14 +26,15 @@ export function BrowseDevices() {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
-      <aside className="space-y-5 bg-[#16202d] p-4">
+      <FilterAside>
+        <div className="space-y-5">
         <FilterBlock title="搜索">
           <Input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="机型、芯片、品牌"
             aria-label="搜索机型库"
-            className="rounded-sm"
+            className="rounded-md"
           />
         </FilterBlock>
         <FilterBlock title="类型">
@@ -61,14 +62,15 @@ export function BrowseDevices() {
             options={["全部", "双屏", "单屏"]}
           />
         </FilterBlock>
-      </aside>
+        </div>
+      </FilterAside>
       <section className="space-y-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-2xl font-semibold text-white">机型库</h1>
-          <p className="text-sm text-[#8f98a0]">{filtered.length} 台机型</p>
+          <h1 className="text-2xl font-semibold text-foreground">机型库</h1>
+          <p className="text-sm text-muted-foreground">{filtered.length} 台机型</p>
         </div>
-        <p className="text-sm text-[#8f98a0]">
-          机型用来对照移植区和汉化组，不作为商店主分类。可按系统、是否双屏筛选。
+        <p className="text-sm text-muted-foreground">
+          用来对照移植区和汉化组，可按系统、是否双屏筛选。
         </p>
         {filtered.length === 0 ? (
           <Empty text="没有符合筛选的机型。" />
@@ -80,7 +82,7 @@ export function BrowseDevices() {
                 href={`/devices/${device.slug}`}
                 title={device.name}
                 subtitle={`${device.os.join(" / ")} · ${device.dualScreen ? "双屏" : "单屏"}`}
-                meta={device.brand}
+                mark={device.brand}
                 artKey={device.slug}
               />
             ))}

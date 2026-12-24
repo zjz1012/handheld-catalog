@@ -21,7 +21,7 @@ export async function generateMetadata({
 
 export default function PortPage({ params }: PageProps<"/ports/[slug]">) {
   return (
-    <Suspense fallback={<p className="text-sm text-[#8f98a0]">正在打开移植条目…</p>}>
+    <Suspense fallback={<p className="text-sm text-muted-foreground">正在打开移植条目…</p>}>
       <PortDetail params={params} />
     </Suspense>
   );
@@ -55,7 +55,7 @@ async function PortDetail({
       media={
         <VideoGallery
           videos={port.videos}
-          empty="这条样板目前以公开移植页为主，还没有绑定可核对的实测视频。"
+          empty="这条目前以公开移植页为主，还没有绑定可核对的实测视频。"
         />
       }
       sidebar={
@@ -70,7 +70,7 @@ async function PortDetail({
                   const device = getDevice(deviceSlug);
                   if (!device) return null;
                   return (
-                    <Link key={device.slug} href={`/devices/${device.slug}`} className="text-[#66c0f4] hover:text-white">
+                    <Link key={device.slug} href={`/devices/${device.slug}`} className="text-primary hover:text-foreground">
                       {device.name}
                     </Link>
                   );
@@ -84,14 +84,14 @@ async function PortDetail({
       about={
         <div className="grid gap-4 md:grid-cols-2">
           <div>
-            <h3 className="mb-2 font-medium text-white">运行条件</h3>
+            <h3 className="mb-2 font-medium text-foreground">运行条件</h3>
             <BulletList items={port.requirements} />
           </div>
           <div>
-            <h3 className="mb-2 font-medium text-white">已知情况</h3>
+            <h3 className="mb-2 font-medium text-foreground">已知情况</h3>
             <BulletList items={port.knownIssues} />
           </div>
-          <div className="md:col-span-2 text-sm text-[#8f98a0]">
+          <div className="md:col-span-2 text-sm text-muted-foreground">
             {port.sources.map((source) => (
               <p key={source.label}>
                 {source.label}：{source.detail}
@@ -110,6 +110,7 @@ async function PortDetail({
               title={item.title}
               subtitle={item.kind}
               meta={item.status}
+              mark={item.originalTitle}
               artKey={item.slug}
             />
           ))}

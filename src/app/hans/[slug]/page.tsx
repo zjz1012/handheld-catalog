@@ -21,7 +21,7 @@ export async function generateMetadata({
 
 export default function HansEntryPage({ params }: PageProps<"/hans/[slug]">) {
   return (
-    <Suspense fallback={<p className="text-sm text-[#8f98a0]">正在打开汉化条目…</p>}>
+    <Suspense fallback={<p className="text-sm text-muted-foreground">正在打开汉化条目…</p>}>
       <HansDetail params={params} />
     </Suspense>
   );
@@ -56,7 +56,7 @@ async function HansDetail({
       media={
         <VideoGallery
           videos={entry.videos}
-          empty="这条样板目前以公开介绍为主，单作实测视频待继续整理。"
+          empty="这条目前以公开介绍为主，单作实测视频待继续整理。"
         />
       }
       sidebar={
@@ -65,7 +65,7 @@ async function HansDetail({
             label="汉化组"
             value={
               group ? (
-                <Link href={`/groups/${group.slug}`} className="text-[#66c0f4] hover:text-white">
+                <Link href={`/groups/${group.slug}`} className="text-primary hover:text-foreground">
                   {group.name}
                 </Link>
               ) : (
@@ -82,7 +82,7 @@ async function HansDetail({
                   const device = getDevice(deviceSlug);
                   if (!device) return null;
                   return (
-                    <Link key={device.slug} href={`/devices/${device.slug}`} className="text-[#66c0f4] hover:text-white">
+                    <Link key={device.slug} href={`/devices/${device.slug}`} className="text-primary hover:text-foreground">
                       {device.name}
                     </Link>
                   );
@@ -96,14 +96,14 @@ async function HansDetail({
       about={
         <div className="grid gap-4 md:grid-cols-2">
           <div>
-            <h3 className="mb-2 font-medium text-white">使用条件</h3>
+            <h3 className="mb-2 font-medium text-foreground">使用条件</h3>
             <BulletList items={entry.requirements} />
           </div>
           <div>
-            <h3 className="mb-2 font-medium text-white">已知情况</h3>
+            <h3 className="mb-2 font-medium text-foreground">已知情况</h3>
             <BulletList items={entry.notes} />
           </div>
-          <div className="md:col-span-2 text-sm text-[#8f98a0]">
+          <div className="md:col-span-2 text-sm text-muted-foreground">
             {entry.sources.map((source) => (
               <p key={source.label}>
                 {source.label}：{source.detail}
@@ -122,6 +122,7 @@ async function HansDetail({
               title={item.title}
               subtitle={item.kind}
               meta={item.status}
+              mark={item.kind}
               artKey={item.slug}
             />
           ))}

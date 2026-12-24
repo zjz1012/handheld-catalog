@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# oil-ui process workspace
+.oil-ui/
+.cursor/skills/

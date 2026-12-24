@@ -55,43 +55,45 @@
 
 :root,
 .dark {
-  --background: #1b2838;
-  --foreground: #c7d5e0;
-  --card: #16202d;
-  --card-foreground: #c7d5e0;
-  --popover: #16202d;
-  --popover-foreground: #c7d5e0;
-  --primary: #66c0f4;
-  --primary-foreground: #0e1a27;
-  --secondary: #2a475e;
-  --secondary-foreground: #c7d5e0;
-  --muted: #213447;
-  --muted-foreground: #8f98a0;
-  --accent: #2a475e;
-  --accent-foreground: #ffffff;
-  --destructive: #c15755;
-  --border: #2a475e;
-  --input: #316282;
-  --ring: #66c0f4;
-  --chart-1: #66c0f4;
-  --chart-2: #a4d007;
-  --chart-3: #c7d5e0;
-  --chart-4: #8f98a0;
-  --chart-5: #2a475e;
-  --radius: 0.2rem;
-  --sidebar: #16202d;
-  --sidebar-foreground: #c7d5e0;
-  --sidebar-primary: #66c0f4;
-  --sidebar-primary-foreground: #0e1a27;
-  --sidebar-accent: #2a475e;
-  --sidebar-accent-foreground: #ffffff;
-  --sidebar-border: #2a475e;
-  --sidebar-ring: #66c0f4;
-  --store: #1b2838;
-  --store-header: #171a21;
-  --store-panel: #16202d;
-  --store-hover: #2a475e;
-  --store-link: #66c0f4;
+  --background: #141210;
+  --foreground: #f0ebe3;
+  --card: #1c1916;
+  --card-foreground: #f0ebe3;
+  --popover: #1c1916;
+  --popover-foreground: #f0ebe3;
+  --primary: #e0a24a;
+  --primary-foreground: #1a1208;
+  --secondary: #2a2520;
+  --secondary-foreground: #f0ebe3;
+  --muted: #221e1a;
+  --muted-foreground: #a39e96;
+  --accent: #2a2520;
+  --accent-foreground: #f7f3ec;
+  --destructive: #d0726c;
+  --border: #3a342c;
+  --input: #433c34;
+  --ring: #e0a24a;
+  --chart-1: #e0a24a;
+  --chart-2: #7eb8a2;
+  --chart-3: #f0ebe3;
+  --chart-4: #a39e96;
+  --chart-5: #2a2520;
+  --radius: 0.55rem;
+  --sidebar: #1c1916;
+  --sidebar-foreground: #f0ebe3;
+  --sidebar-primary: #e0a24a;
+  --sidebar-primary-foreground: #1a1208;
+  --sidebar-accent: #2a2520;
+  --sidebar-accent-foreground: #f7f3ec;
+  --sidebar-border: #3a342c;
+  --sidebar-ring: #e0a24a;
+  --store: #141210;
+  --store-header: #100e0c;
+  --store-panel: #1c1916;
+  --store-hover: #2a2520;
+  --store-link: #e0a24a;
+  --ease-press: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-press: 140ms;
 }
 
 @layer base {
@@ -100,20 +102,49 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-size: 15px;
+    line-height: 1.65;
   }
   html {
     @apply font-sans;
+  }
+  a,
+  button,
+  select,
+  input {
+    transition:
+      color var(--duration-press) var(--ease-press),
+      background-color var(--duration-press) var(--ease-press),
+      border-color var(--duration-press) var(--ease-press),
+      transform var(--duration-press) var(--ease-press),
+      box-shadow var(--duration-press) var(--ease-press);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
   }
 }
 
 .store-scroll {
   scrollbar-width: thin;
-  scrollbar-color: #2a475e transparent;
+  scrollbar-color: #433c34 transparent;
 }
 
 .capsule-art {
   background-image:
-    radial-gradient(circle at 18% 22%, rgb(255 255 255 / 18%), transparent 36%),
-    radial-gradient(circle at 82% 78%, rgb(0 0 0 / 28%), transparent 42%),
-    linear-gradient(135deg, var(--capsule-from), var(--capsule-to));
+    radial-gradient(circle at 16% 18%, rgb(255 255 255 / 16%), transparent 34%),
+    radial-gradient(circle at 84% 82%, rgb(0 0 0 / 34%), transparent 46%),
+    linear-gradient(145deg, var(--capsule-from), var(--capsule-to));
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+  border-radius: var(--radius);
+}
+
+.kicker {
+  color: var(--primary);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
 }

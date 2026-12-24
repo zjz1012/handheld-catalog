@@ -17,7 +17,7 @@ export function CopyButton({ text, label }: { text: string; label: string }) {
   }
 
   return (
-    <Button type="button" variant="outline" size="sm" onClick={onCopy}>
+    <Button type="button" variant="outline" size="sm" className="self-start" onClick={onCopy}>
       {copied ? "已复制" : label}
     </Button>
   );

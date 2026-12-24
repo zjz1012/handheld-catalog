@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Capsule } from "@/components/capsule";
-import { Empty, FilterBlock, FilterSelect } from "@/components/browse-ports";
+import { Empty, FilterAside, FilterBlock, FilterSelect } from "@/components/browse-ports";
 import { Input } from "@/components/ui/input";
 import { getHansGroup, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
 
@@ -31,30 +31,31 @@ export function BrowseHans() {
   return (
     <div className="space-y-6">
       <section className="space-y-3">
-        <h1 className="text-2xl font-semibold text-white">汉化组</h1>
-        <p className="max-w-3xl text-sm leading-6 text-[#8f98a0]">
-          按组别查看游戏汉化、系统汉化和汉化工具。样板只整理公开介绍和视频出处，不提供补丁。
+        <h1 className="text-2xl font-semibold text-foreground">汉化组</h1>
+        <p className="max-w-3xl text-sm leading-6 text-muted-foreground">
+          按组别查看游戏汉化、系统汉化和汉化工具。
         </p>
         <div className="grid gap-3 md:grid-cols-2">
           {hansGroups.map((item) => (
-            <Link key={item.slug} href={`/groups/${item.slug}`} className="bg-[#16202d] p-4 hover:bg-[#2a475e]">
-              <p className="text-xs text-[#66c0f4]">{item.focus}</p>
-              <p className="mt-1 text-lg font-medium text-white">{item.name}</p>
-              <p className="mt-2 line-clamp-2 text-sm leading-6 text-[#8f98a0]">{item.summary}</p>
+            <Link key={item.slug} href={`/groups/${item.slug}`} className="panel p-4 hover:border-primary/40">
+              <p className="text-xs text-primary">{item.focus}</p>
+              <p className="mt-1 text-lg font-medium text-foreground">{item.name}</p>
+              <p className="mt-2 line-clamp-3 text-sm leading-6 text-muted-foreground">{item.summary}</p>
             </Link>
           ))}
         </div>
       </section>
 
       <div className="grid gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
-        <aside className="space-y-5 bg-[#16202d] p-4">
+        <FilterAside>
+          <div className="space-y-5">
           <FilterBlock title="搜索">
             <Input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="作品名或汉化组"
               aria-label="搜索汉化组"
-              className="rounded-sm"
+              className="rounded-md"
             />
           </FilterBlock>
           <FilterBlock title="组别">
@@ -88,11 +89,12 @@ export function BrowseHans() {
               options={["全部", "双屏", "单屏"]}
             />
           </FilterBlock>
-        </aside>
+          </div>
+        </FilterAside>
         <section className="space-y-4">
           <div className="flex items-center justify-between">
-            <h2 className="text-lg font-medium text-white">汉化作品</h2>
-            <p className="text-sm text-[#8f98a0]">{filtered.length} 条结果</p>
+            <h2 className="text-lg font-medium text-foreground">汉化作品</h2>
+            <p className="text-sm text-muted-foreground">{filtered.length} 条结果</p>
           </div>
           {filtered.length === 0 ? (
             <Empty text="没有符合当前筛选的汉化条目。" />
@@ -105,6 +107,7 @@ export function BrowseHans() {
                   title={entry.title}
                   subtitle={getHansGroup(entry.groupSlug)?.name ?? entry.kind}
                   meta={entry.status}
+                  mark={entry.kind}
                   artKey={entry.slug}
                 />
               ))}

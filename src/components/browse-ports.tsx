@@ -30,14 +30,15 @@ export function BrowsePorts() {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
-      <aside className="space-y-5 bg-[#16202d] p-4">
+      <FilterAside>
+        <div className="space-y-5">
         <FilterBlock title="搜索">
           <Input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="游戏名、移植者"
             aria-label="搜索移植区"
-            className="rounded-sm"
+            className="rounded-md"
           />
         </FilterBlock>
         <FilterBlock title="系统">
@@ -61,8 +62,8 @@ export function BrowsePorts() {
                 key={item}
                 type="button"
                 onClick={() => setStatus(item)}
-                className={`px-2 py-1 text-xs ${
-                  status === item ? "bg-[#66c0f4] text-[#0e1a27]" : "bg-[#2a475e] text-[#c7d5e0]"
+                className={`rounded-md px-2.5 py-1 text-xs ${
+                  status === item ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
                 }`}
               >
                 {item}
@@ -70,11 +71,12 @@ export function BrowsePorts() {
             ))}
           </div>
         </FilterBlock>
-      </aside>
+        </div>
+      </FilterAside>
       <section className="space-y-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-2xl font-semibold text-white">移植区</h1>
-          <p className="text-sm text-[#8f98a0]">{filtered.length} 条结果</p>
+          <h1 className="text-2xl font-semibold text-foreground">移植区</h1>
+          <p className="text-sm text-muted-foreground">{filtered.length} 条结果</p>
         </div>
         {filtered.length === 0 ? (
           <Empty text="没有符合当前筛选的移植条目。可以清空搜索，或改回“全部”。" />
@@ -87,6 +89,7 @@ export function BrowsePorts() {
                 title={port.title}
                 subtitle={port.kind}
                 meta={port.status}
+                mark={port.originalTitle}
                 artKey={port.slug}
               />
             ))}
@@ -97,10 +100,29 @@ export function BrowsePorts() {
   );
 }
 
+export function FilterAside({ children }: { children: ReactNode }) {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <div>
+      <button
+        type="button"
+        className="mb-3 flex h-10 w-full items-center justify-between rounded-md border border-border bg-card px-3 text-sm text-foreground lg:hidden"
+        onClick={() => setOpen((value) => !value)}
+        aria-expanded={open}
+      >
+        筛选
+        <span className="text-muted-foreground">{open ? "收起" : "展开"}</span>
+      </button>
+      <aside className={`panel space-y-5 p-4 ${open ? "block" : "hidden"} lg:block`}>{children}</aside>
+    </div>
+  );
+}
+
 export function FilterBlock({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div className="space-y-2">
-      <p className="text-sm font-medium text-white">{title}</p>
+      <p className="text-sm font-medium text-foreground">{title}</p>
       {children}
     </div>
   );
@@ -117,7 +139,7 @@ export function FilterSelect({
 }) {
   return (
     <select
-      className="h-8 w-full border border-[#316282] bg-[#1b2838] px-2 text-sm text-[#c7d5e0]"
+      className="h-9 w-full rounded-md border border-input bg-background px-2 text-sm text-foreground"
       value={value}
       onChange={(event) => onChange(event.target.value)}
     >
@@ -135,7 +157,7 @@ export function FilterSelect({
 
 export function Empty({ text }: { text: string }) {
   return (
-    <div className="border border-dashed border-[#2a475e] px-4 py-12 text-center text-sm text-[#8f98a0]">
+    <div className="rounded-lg border border-dashed border-border px-4 py-12 text-center text-sm text-muted-foreground">
       {text}
     </div>
   );

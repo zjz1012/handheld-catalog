@@ -9,7 +9,7 @@ export default function SearchPage() {
   return (
     <Suspense
       fallback={
-        <div className="border border-dashed border-[#2a475e] px-4 py-12 text-center text-sm text-[#8f98a0]">
+        <div className="rounded-lg border border-dashed border-border px-4 py-12 text-center text-sm text-muted-foreground">
           正在搜索…
         </div>
       }

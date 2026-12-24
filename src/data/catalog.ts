@@ -100,7 +100,7 @@ export const devices: Device[] = [
       "常见的 RK3326 开源掌机。PortMaster 支持列表收录，适合作为低内存机型对照。",
     notes: [
       "内存 1GB，部分移植会受内存限制。",
-      "样板暂未绑定可公开核对的单款实测视频。",
+      "暂未绑定可公开核对的单款实测视频。",
     ],
   },
   {
@@ -168,7 +168,7 @@ export const devices: Device[] = [
       "安卓双屏掌机。公开评测集中在 3DS / NDS 双屏模拟，以及上屏游戏、下屏攻略这类副屏用法。",
     notes: [
       "双屏主要用于还原上下屏掌机体验。",
-      "样板把它放在机型库，方便和移植区、汉化组对照。",
+      "放在机型库，方便和移植区、汉化组对照。",
     ],
   },
   {
@@ -179,12 +179,12 @@ export const devices: Device[] = [
     os: ["Android"],
     systems: ["Android"],
     dualScreen: true,
-    chip: "公开评测未在样板中单列",
-    ram: "公开评测未在样板中单列",
+    chip: "公开评测未单列",
+    ram: "公开评测未单列",
     display: "双屏翻盖",
     summary:
       "安卓双屏掌机。有公开视频专门讲 3DS 模拟器设置，包括双屏布局和副屏显示下屏。",
-    notes: ["样板收录的是双屏设置与评测视频，不是游戏包。"],
+    notes: ["这里收录的是双屏设置与评测视频，不是游戏包。"],
   },
   {
     slug: "ayaneo-flip-1s-ds",
@@ -195,7 +195,7 @@ export const devices: Device[] = [
     systems: ["Windows"],
     dualScreen: true,
     chip: "Ryzen AI 9 HX 370",
-    ram: "公开资料未在样板中单列",
+    ram: "公开资料未单列",
     display: "7 英寸主屏 + 4.5 英寸副屏",
     summary:
       "Windows 翻盖双屏掌机。官方介绍强调副屏可作扩展屏，公开评测常把它和 3DS 双屏体验放在一起讨论。",
@@ -439,7 +439,7 @@ export const ports: PortEntry[] = [
     fileNeed: "需自备正版文件",
     porter: "多名社区作者，条目按视频盘点整理",
     summary:
-      "样板先用两条公开视频做入口：一条在芒米 Air X Pro 上连测 30 多款移植，一条盘点 30 多款登陆安卓的静态重编译与原生移植。具体到单款游戏，还需要按视频时间戳拆条。",
+      "先用两条公开视频做入口：一条在芒米 Air X Pro 上连测 30 多款移植，一条盘点 30 多款登陆安卓的静态重编译与原生移植。具体到单款游戏，还需要按视频时间戳拆条。",
     requirements: [
       "先确认目标掌机是 Android，以及内存和存储是否够用。",
       "多数商业游戏仍需自备正版数据，图鉴不提供安装包。",
@@ -472,7 +472,7 @@ export const ports: PortEntry[] = [
     sources: [
       {
         label: "B站公开视频标题与简介",
-        detail: "样板只整理公开标题、日期和简介中的机型信息。",
+        detail: "只整理公开标题、日期和简介中的机型信息。",
       },
     ],
     updated: "2026-12-05",
@@ -486,7 +486,7 @@ export const ports: PortEntry[] = [
     fileNeed: "模拟器需自备游戏数据",
     porter: "社区模拟器与掌机评测",
     summary:
-      "这不是 PortMaster 移植，而是双屏掌机上的 3DS 体验。样板把它单独列出，方便按“是否双屏”筛选。公开视频覆盖 AYN Thor、AYANEO Pocket DS 和 Flip 1S DS。",
+      "这不是 PortMaster 移植，而是双屏掌机上的 3DS 体验。单独列出，方便按“是否双屏”筛选。公开视频覆盖 AYN Thor、AYANEO Pocket DS 和 Flip 1S DS。",
     requirements: [
       "需要双屏掌机，或能把上下屏分别映射到主屏和副屏。",
       "模拟器需自行配置屏幕布局。",
@@ -528,7 +528,7 @@ export const ports: PortEntry[] = [
     sources: [
       {
         label: "B站公开评测",
-        detail: "样板只引用视频标题、日期和公开简介，不转载游戏画面文件。",
+        detail: "只引用视频标题、日期和公开简介，不转载游戏画面文件。",
       },
     ],
     updated: "2025-10-30",
@@ -574,7 +574,7 @@ export const hansGroups: HansGroup[] = [
     name: "PB汉化组",
     focus: "3DS 等掌机游戏汉化",
     summary:
-      "公开站点与 GitHub 收录多款 3DS 汉化项目。样板只整理组别、作品名和公开介绍，不提供补丁或游戏文件。",
+      "公开站点与 GitHub 收录多款 3DS 汉化项目。这里只整理组别、作品名和公开介绍，不提供补丁或游戏文件。",
     platforms: ["Nintendo 3DS"],
   },
   {
@@ -582,7 +582,7 @@ export const hansGroups: HansGroup[] = [
     name: "猫多乐-Modlogue汉化组",
     focus: "GB / GBC / GBA / SFC 汉化",
     summary:
-      "B 站公开空间持续发布掌机与部分家用机汉化演示。样板把它作为汉化组入驻样例，方便按平台查看。",
+      "B 站公开空间持续发布掌机与部分家用机汉化演示。按组别收录，方便按平台查看。",
     platforms: ["GB", "GBC", "GBA", "SFC"],
   },
   {
@@ -590,7 +590,7 @@ export const hansGroups: HansGroup[] = [
     name: "开源掌机 AI 翻译",
     focus: "汉化工具与实测",
     summary:
-      "把开源掌机上的实时翻译实测单独成组，方便和人工汉化组作品分开看。样板只收录公开视频里的测试范围。",
+      "把开源掌机上的实时翻译实测单独成组，方便和人工汉化组作品分开看。这里只收录公开视频里的测试范围。",
     platforms: ["FC", "GB", "GBA", "SFC", "MD", "PS1", "PS2"],
   },
 ];
@@ -650,7 +650,7 @@ export const hansEntries: HansEntry[] = [
     kind: "游戏汉化",
     status: "已发布",
     summary:
-      "PB汉化组公开过的 3DS 汉化作品。B 站有对应汉化版演示，简介列出监制与技术支援人员。样板只记录汉化情况和视频出处。",
+      "PB汉化组公开过的 3DS 汉化作品。B 站有对应汉化版演示，简介列出监制与技术支援人员。这里只记录汉化情况和视频出处。",
     requirements: [
       "面向 Nintendo 3DS。",
       "需要玩家自备原版游戏数据。",
@@ -692,14 +692,14 @@ export const hansEntries: HansEntry[] = [
     kind: "游戏汉化",
     status: "已发布",
     summary:
-      "PB汉化组公开站点列出《生化危机：雇佣兵3D》《名侦探柯南：木偶交响曲》《冒险岛：命运的少女》等 3DS 汉化作品。样板先收成一组目录，方便以后按作品拆条。",
+      "PB汉化组公开站点列出《生化危机：雇佣兵3D》《名侦探柯南：木偶交响曲》《冒险岛：命运的少女》等 3DS 汉化作品。先收成一组目录，方便以后按作品拆条。",
     requirements: [
       "每款作品都需要对应原版游戏。",
       "先看汉化组和版本，再决定是否继续追踪单作。",
     ],
     notes: [
       "公开站点停留在较早年份的作品列表，后续作品需要继续补。",
-      "合集视频常夹带资源分享，样板不收录这类下载向内容。",
+      "合集视频常夹带资源分享，图鉴不收录这类下载向内容。",
     ],
     deviceSlugs: ["ayn-thor", "ayaneo-pocket-ds"],
     systems: ["Nintendo 3DS"],
@@ -720,14 +720,14 @@ export const hansEntries: HansEntry[] = [
     kind: "游戏汉化",
     status: "维护中",
     summary:
-      "猫多乐-Modlogue汉化组的 B 站空间在 2026 年 11 月到 12 月仍在发布 GB、GBC、GBA、SFC 汉化演示。样板先收组别和平台，单作视频待你后续逐条整理。",
+      "猫多乐-Modlogue汉化组的 B 站空间在 2026 年 11 月到 12 月仍在发布 GB、GBC、GBA、SFC 汉化演示。先收组别和平台，单作视频待后续逐条整理。",
     requirements: [
       "按原平台区分 GB / GBC / GBA / SFC。",
       "开源掌机能否直接运行，还要看系统和模拟器。",
     ],
     notes: [
       "公开空间可见近期作品包括 GBC、GBA、SFC 汉化发布演示。",
-      "样板暂未拆到每一支视频的 BV 号，避免把未核对的条目写死。",
+      "暂未拆到每一支视频的 BV 号，避免把未核对的条目写死。",
     ],
     deviceSlugs: ["rg34xx-sp", "rg353", "r36s", "trimui-smart-pro"],
     systems: ["GB", "GBC", "GBA", "SFC"],
@@ -755,7 +755,7 @@ export const hansEntries: HansEntry[] = [
     ],
     notes: [
       "视频简介列出测试作品，包括 FC 甜蜜之家、GBA 分裂细胞、SFC 勇者斗恶龙5 等。",
-      "样板把它标成汉化工具，避免和汉化组正式作品混在一起。",
+      "标成汉化工具，避免和汉化组正式作品混在一起。",
     ],
     deviceSlugs: ["rg34xx-sp", "trimui-smart-pro", "r36s"],
     systems: ["开源掌机系统"],

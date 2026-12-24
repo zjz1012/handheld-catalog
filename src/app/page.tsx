@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Capsule, CapsuleRow } from "@/components/capsule";
 import { StatusBadge } from "@/components/status-badge";
 import {
-  collectedOn,
   devices,
   getHansGroup,
   hansEntries,
@@ -38,6 +37,7 @@ const featured = [
 
 export default function HomePage() {
   const spotlight = featured[0];
+  const queue = featured.slice(1);
   const dualPorts = ports.filter((port) => port.dualScreenRelevant);
   const dualHans = hansEntries.filter((entry) => entry.dualScreenRelevant);
   const recent = [...ports, ...hansEntries]
@@ -47,31 +47,37 @@ export default function HomePage() {
 
   return (
     <div className="space-y-8">
-      <p className="text-sm text-[#8f98a0]">样板商店 · 公开资料整理于 {collectedOn} · 只链视频，不提供下载</p>
-
       <section className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_280px]">
-        <Link href={spotlight.href} className="group relative min-h-[280px] overflow-hidden bg-[#16202d] md:min-h-[360px]">
-          <div className="capsule-art absolute inset-0" style={{ ["--capsule-from" as string]: "#1f6f5b", ["--capsule-to" as string]: "#0d2c26" }} />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/35 to-transparent" />
-          <div className="relative flex h-full flex-col justify-end p-6 md:p-8">
-            <p className="text-sm text-[#66c0f4]">{spotlight.kicker}</p>
-            <h1 className="mt-2 text-3xl font-semibold text-white md:text-4xl">{spotlight.title}</h1>
-            <p className="mt-3 max-w-xl text-sm leading-6 text-[#c7d5e0]">{spotlight.summary}</p>
+        <Link
+          href={spotlight.href}
+          className="group panel relative min-h-[240px] overflow-hidden md:min-h-[300px]"
+        >
+          <div
+            className="capsule-art absolute inset-0"
+            style={{ ["--capsule-from" as string]: "#3d6b58", ["--capsule-to" as string]: "#14241e" }}
+          />
+          <div className="absolute inset-4 rounded-[0.5rem] border border-white/15" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/78 via-black/40 to-transparent" />
+          <div className="relative flex h-full min-h-[240px] flex-col justify-between p-6 md:min-h-[300px] md:p-8">
+            <p className="text-sm tracking-wide text-white/75">BananaOS</p>
+            <div>
+            <p className="kicker">{spotlight.kicker}</p>
+            <h1 className="mt-2 text-3xl font-semibold leading-tight text-foreground md:text-4xl">
+              {spotlight.title}
+            </h1>
+            <p className="mt-3 max-w-xl text-sm leading-7 text-foreground">{spotlight.summary}</p>
             <div className="mt-4">
               <StatusBadge status={spotlight.status} />
+            </div>
             </div>
           </div>
         </Link>
         <div className="grid gap-2">
-          {featured.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="bg-[#16202d] px-4 py-3 hover:bg-[#2a475e]"
-            >
-              <p className="text-xs text-[#66c0f4]">{item.kicker}</p>
-              <p className="mt-1 font-medium text-white">{item.title}</p>
-              <p className="mt-1 line-clamp-2 text-xs leading-5 text-[#8f98a0]">{item.summary}</p>
+          {queue.map((item) => (
+            <Link key={item.href} href={item.href} className="panel px-4 py-3 hover:border-primary/40">
+              <p className="kicker">{item.kicker}</p>
+              <p className="mt-1 font-medium text-foreground">{item.title}</p>
+              <p className="mt-1 text-sm leading-6 text-muted-foreground">{item.summary}</p>
             </Link>
           ))}
         </div>
@@ -92,6 +98,7 @@ export default function HomePage() {
               title={port.title}
               subtitle={port.kind}
               meta={port.status}
+              mark={port.originalTitle}
               artKey={port.slug}
             />
           </div>
@@ -106,6 +113,7 @@ export default function HomePage() {
               title={entry.title}
               subtitle={getHansGroup(entry.groupSlug)?.name ?? entry.kind}
               meta={entry.status}
+              mark={entry.kind}
               artKey={entry.slug}
             />
           </div>
@@ -120,6 +128,7 @@ export default function HomePage() {
               title={port.title}
               subtitle="移植区 · 双屏"
               meta={port.status}
+              mark={port.originalTitle}
               artKey={`dual-${port.slug}`}
             />
           </div>
@@ -131,6 +140,7 @@ export default function HomePage() {
               title={entry.title}
               subtitle="汉化组 · 双屏"
               meta={entry.status}
+              mark={entry.kind}
               artKey={`dual-${entry.slug}`}
             />
           </div>
@@ -138,19 +148,23 @@ export default function HomePage() {
       </CapsuleRow>
 
       <section className="space-y-3">
-        <h2 className="text-lg font-medium text-white">最近更新</h2>
-        <div className="divide-y divide-[#2a475e] bg-[#16202d]">
+        <h2 className="text-lg font-medium text-foreground">最近更新</h2>
+        <div className="panel divide-y divide-border">
           {recent.map((item) => {
             const isHans = "groupSlug" in item;
             const href = isHans ? `/hans/${item.slug}` : `/ports/${item.slug}`;
             const section = isHans ? "汉化组" : "移植区";
             return (
-              <Link key={item.slug} href={href} className="flex items-center justify-between gap-4 px-4 py-3 hover:bg-[#2a475e]">
+              <Link
+                key={item.slug}
+                href={href}
+                className="flex items-center justify-between gap-4 px-4 py-3 hover:bg-secondary"
+              >
                 <div>
-                  <p className="font-medium text-white">{item.title}</p>
-                  <p className="text-xs text-[#8f98a0]">{section}</p>
+                  <p className="font-medium text-foreground">{item.title}</p>
+                  <p className="text-xs text-muted-foreground">{section}</p>
                 </div>
-                <p className="text-sm text-[#66c0f4]">{item.updated}</p>
+                <p className="text-sm text-primary">{item.updated}</p>
               </Link>
             );
           })}
@@ -162,9 +176,9 @@ export default function HomePage() {
 
 function HubCard({ href, title, text }: { href: string; title: string; text: string }) {
   return (
-    <Link href={href} className="bg-[#16202d] px-4 py-4 hover:bg-[#2a475e]">
-      <p className="font-medium text-white">{title}</p>
-      <p className="mt-1 text-sm text-[#8f98a0]">{text}</p>
+    <Link href={href} className="panel px-4 py-4 hover:border-primary/40">
+      <p className="font-medium text-foreground">{title}</p>
+      <p className="mt-1 text-sm text-muted-foreground">{text}</p>
     </Link>
   );
 }
