@@ -51,7 +51,7 @@ export function SearchResults() {
         <p className="mt-2 text-sm text-muted-foreground">
           {q
             ? `“${q}” 显示 ${hits.length} 条结果${hits.length === 40 ? "，已到单次上限" : ""}`
-            : "在顶部搜索移植、汉化、机型或视频标题。"}
+            : "用搜索框查找移植、汉化、机型或视频标题。"}
         </p>
         {q ? (
           <button
