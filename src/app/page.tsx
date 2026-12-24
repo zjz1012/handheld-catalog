@@ -29,7 +29,7 @@ const featured = [
     href: "/ports/hollowknight",
     title: "空洞骑士",
     kicker: "移植区 · PortMaster",
-    summary: "Linux 掌机原生移植。官方页写明需自备正版文件，并给出 RG34XX-SP 帧率记录。",
+    summary: "Linux 掌机原生移植。官方页写明需准备原版游戏，并给出 RG34XX-SP 帧率记录。",
     status: "可玩" as const,
   },
   {

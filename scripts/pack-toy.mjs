@@ -12,6 +12,7 @@ function run(command, args) {
 }
 
 run("npm", ["run", "catalog:build"]);
+run("node", ["scripts/sanitize-toy-catalog.mjs"]);
 run("npx", ["vite", "build", "--config", "toy/vite.config.ts"]);
 
 rmSync(zipPath, { force: true });

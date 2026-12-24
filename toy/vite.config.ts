@@ -5,7 +5,6 @@ import { defineConfig } from "vite";
 export default defineConfig({
   root: path.resolve(__dirname),
   base: "./",
-  plugins: [tailwindcss()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "../src"),
@@ -13,6 +12,20 @@ export default defineConfig({
       "next/navigation": path.resolve(__dirname, "shims/navigation.ts"),
     },
   },
+  plugins: [
+    tailwindcss(),
+    {
+      name: "toy-sanitized-catalog",
+      enforce: "pre",
+      resolveId(source, importer) {
+        if (!importer || !source.includes("generated/") || !source.endsWith(".json")) return null;
+        const resolved = path.resolve(path.dirname(importer), source);
+        const generated = path.resolve(__dirname, "../src/data/generated");
+        if (!resolved.startsWith(generated + path.sep)) return null;
+        return path.join(path.resolve(__dirname, "generated"), path.basename(resolved));
+      },
+    },
+  ],
   build: {
     outDir: path.resolve(__dirname, "dist"),
     emptyOutDir: true,

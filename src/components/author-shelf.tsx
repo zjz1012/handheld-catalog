@@ -12,7 +12,7 @@ export function AuthorShelf() {
       <section className="panel hidden space-y-2 p-4 lg:block">
         <p className="text-sm text-primary">Toy 能力</p>
         <p className="text-sm leading-6 text-muted-foreground">
-          当前是网页预览。放进 B 站 Toy 后，视频会走站内跳转，并可用作者资料、作者投稿封面、分享和本页二维码。图鉴仍然不提供下载。
+          当前是网页预览。放进 B 站 Toy 后，视频会走站内跳转，并可用作者资料、作者投稿封面、分享和本页二维码。
         </p>
       </section>
     );

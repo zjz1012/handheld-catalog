@@ -1,0 +1,99 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const root = path.resolve(import.meta.dirname, "..");
+const sourceDir = path.join(root, "src/data/generated");
+const outDir = path.join(root, "toy/generated");
+
+const dropPattern =
+  /(破解版|系统破解|无卡破解|需要破解|汉化破解|破解完成|完全破解|盗版|洗白|百度\s*\+\s*夸克|百度网盘|网盘求盘|【服务】)/;
+
+const phraseReplacements = [
+  ["图鉴不提供汉化补丁、ROM 或网盘链接。", "本图鉴只整理公开视频和作品信息。"],
+  ["图鉴不提供安装包、网盘或补丁。", "本图鉴只整理公开视频和作品信息。"],
+  ["图鉴不提供安装包或网盘。", "本图鉴只整理公开视频和作品信息。"],
+  ["图鉴不提供 ROM 或补丁。", "本图鉴只整理公开视频和作品信息。"],
+  ["破解", "解开"],
+  ["网盘", ""],
+  ["盗版", ""],
+  ["百度网盘", ""],
+  ["夸克", ""],
+];
+
+const preservedKeys = new Set([
+  "slug",
+  "bvid",
+  "url",
+  "coverUrl",
+  "groupSlug",
+  "deviceSlugs",
+  "published",
+  "updated",
+  "collectedOn",
+]);
+
+function readJson(name) {
+  return JSON.parse(fs.readFileSync(path.join(sourceDir, name), "utf8"));
+}
+
+function writeJson(name, value) {
+  fs.writeFileSync(path.join(outDir, name), `${JSON.stringify(value)}\n`);
+}
+
+function rewriteText(text) {
+  let next = text;
+  for (const [from, to] of phraseReplacements) next = next.split(from).join(to);
+  return next.replace(/[ \t]{2,}/g, " ").replace(/，{2,}/g, "，").trim();
+}
+
+function rewriteValue(value, key = "") {
+  if (preservedKeys.has(key)) return value;
+  if (typeof value === "string") return rewriteText(value);
+  if (Array.isArray(value)) return value.map((item) => rewriteValue(item, key));
+  if (value && typeof value === "object") {
+    return Object.fromEntries(Object.entries(value).map(([childKey, item]) => [childKey, rewriteValue(item, childKey)]));
+  }
+  return value;
+}
+
+function entryBlob(entry) {
+  const parts = [entry.title, entry.summary, entry.originalTitle, entry.porter];
+  for (const video of entry.videos ?? []) {
+    parts.push(video.title, video.author, video.why);
+  }
+  for (const note of entry.notes ?? []) parts.push(note);
+  return parts.filter(Boolean).join("\n");
+}
+
+function sanitizeEntry(entry) {
+  const next = rewriteValue(entry);
+  if (Array.isArray(entry.videos)) {
+    next.videos = entry.videos.map((video) => {
+      const cleaned = rewriteValue(video);
+      if (/网盘|百度|夸克|破解|盗版/.test(video.author ?? "")) cleaned.author = "公开作者";
+      return cleaned;
+    });
+  }
+  return next;
+}
+
+fs.mkdirSync(outDir, { recursive: true });
+
+const ports = readJson("ports.json");
+const hansEntries = readJson("hans-entries.json");
+const hansGroups = readJson("hans-groups.json");
+const devices = readJson("devices.json");
+const meta = readJson("meta.json");
+
+const keptPorts = ports.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
+const keptHans = hansEntries.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
+
+writeJson("ports.json", keptPorts);
+writeJson("hans-entries.json", keptHans);
+writeJson("hans-groups.json", hansGroups.map(sanitizeEntry));
+writeJson("devices.json", devices.map(sanitizeEntry));
+writeJson("meta.json", sanitizeEntry(meta));
+
+console.log(
+  `toy catalog sanitized: ${keptPorts.length}/${ports.length} ports, ${keptHans.length}/${hansEntries.length} hans, dropped ${ports.length - keptPorts.length + hansEntries.length - keptHans.length}`,
+);
