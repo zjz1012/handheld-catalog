@@ -43,7 +43,7 @@ export function StoreDetail({
       <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
         <div>
           <p className="text-sm text-primary">{kicker}</p>
-          <h1 className="mt-1 text-3xl font-semibold text-foreground">{title}</h1>
+          <h1 className="mt-1 text-2xl font-semibold leading-tight text-foreground lg:text-3xl">{title}</h1>
           {subtitle ? <p className="mt-1 text-muted-foreground">{subtitle}</p> : null}
         </div>
         <div className="flex flex-col items-start gap-2">
@@ -72,7 +72,7 @@ export function StoreDetail({
       <section className="space-y-3">
         <h2 className="section-title text-foreground">标签</h2>
         <div className="flex flex-wrap gap-2">
-          {tags.map((tag) => (
+          {[...new Set(tags)].map((tag) => (
             <span key={tag} className="rounded-md bg-secondary px-2 py-1 text-xs text-foreground">
               {tag}
             </span>

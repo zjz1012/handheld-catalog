@@ -69,14 +69,14 @@ export function SearchResults() {
         ) : null}
       </div>
       {q && hits.length === 0 ? (
-        <div className="rounded-lg border border-dashed border-border px-4 py-12 text-center text-sm text-muted-foreground">
+        <div className="panel px-4 py-12 text-center text-sm text-muted-foreground">
           没有找到相关条目。可以换个游戏名、汉化组或机型再试。
         </div>
       ) : (
         <div className="panel divide-y divide-border">
           {hits.map((hit) => (
             <Link key={`${hit.kind}-${hit.href}`} href={hit.href} className="flex gap-3 px-4 py-3 hover:bg-secondary">
-              <div className="relative hidden h-16 w-28 shrink-0 overflow-hidden rounded-md bg-secondary sm:block">
+              <div className="relative h-14 w-20 shrink-0 overflow-hidden rounded-md bg-secondary sm:h-16 sm:w-28">
                 <CoverImage src={hitCover(hit.href)} alt="" className="h-full w-full object-cover" />
               </div>
               <div>

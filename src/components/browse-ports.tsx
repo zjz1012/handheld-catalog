@@ -139,7 +139,7 @@ export function FilterAside({ children }: { children: ReactNode }) {
     <div>
       <button
         type="button"
-        className="mb-3 flex h-10 w-full items-center justify-between rounded-md border border-border bg-card px-3 text-sm text-foreground lg:hidden"
+        className="mb-3 flex min-h-11 w-full items-center justify-between rounded-md border border-border bg-card px-3 text-sm text-foreground lg:hidden"
         onClick={() => setOpen((value) => !value)}
         aria-expanded={open}
       >

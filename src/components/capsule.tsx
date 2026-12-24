@@ -76,7 +76,7 @@ export function Capsule({
           </p>
         ) : null}
         <div className="absolute inset-x-5 bottom-4">
-          <p className="text-lg font-semibold leading-snug tracking-wide text-foreground">
+          <p className="line-clamp-2 text-base font-semibold leading-6 tracking-wide text-foreground lg:text-lg lg:leading-snug">
             {title}
           </p>
         </div>

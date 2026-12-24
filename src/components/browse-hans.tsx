@@ -14,6 +14,7 @@ export function BrowseHans() {
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [group, setGroup] = useState("全部");
   const [page, setPage] = useState(1);
+  const [groupsOpen, setGroupsOpen] = useState(false);
 
   const filtered = useMemo(() => {
     return hansEntries.filter((entry) => {
@@ -41,7 +42,28 @@ export function BrowseHans() {
         <p className="max-w-3xl text-sm leading-6 text-muted-foreground">
           按组别查看游戏汉化、系统汉化和汉化工具。
         </p>
-        <div className="grid gap-3 md:grid-cols-2">
+        <div className="space-y-2 lg:hidden">
+          <div className={`flex flex-wrap gap-2 ${groupsOpen ? "" : "max-h-24 overflow-hidden"}`}>
+            {hansGroups.map((item) => (
+              <Link
+                key={item.slug}
+                href={`/groups/${item.slug}`}
+                className="inline-flex min-h-11 items-center whitespace-nowrap rounded-md border border-border bg-card px-3 text-sm text-foreground"
+              >
+                {item.name}
+              </Link>
+            ))}
+          </div>
+          <button
+            type="button"
+            className="text-sm text-primary"
+            onClick={() => setGroupsOpen((value) => !value)}
+            aria-expanded={groupsOpen}
+          >
+            {groupsOpen ? "收起组别" : "展开全部组别"}
+          </button>
+        </div>
+        <div className="hidden gap-3 md:grid-cols-2 lg:grid">
           {hansGroups.map((item) => (
             <Link key={item.slug} href={`/groups/${item.slug}`} className="panel p-4 hover:border-primary/40">
               <p className="text-xs text-primary">{item.focus}</p>
