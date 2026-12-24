@@ -38,6 +38,8 @@ async function DeviceDetail({
   if (!device) notFound();
   const relatedPorts = portsForDevice(device.slug);
   const relatedHans = hansForDevice(device.slug);
+  const shownPorts = relatedPorts.slice(0, 6);
+  const shownHans = relatedHans.slice(0, 6);
 
   return (
     <StoreDetail
@@ -58,14 +60,17 @@ async function DeviceDetail({
       media={
         <div className="space-y-4">
           <div>
-            <h2 className="mb-3 text-lg font-medium text-foreground">相关移植</h2>
+            <h2 className="mb-3 text-lg font-medium text-foreground">
+              相关移植
+              {relatedPorts.length > shownPorts.length ? ` · 先看 ${shownPorts.length} / ${relatedPorts.length}` : ""}
+            </h2>
             {relatedPorts.length === 0 ? (
               <p className="rounded-lg border border-dashed border-border px-4 py-8 text-sm text-muted-foreground">
                 这台机型还没有挂上具体移植条目。
               </p>
             ) : (
               <div className="grid gap-3 sm:grid-cols-2">
-                {relatedPorts.map((port) => (
+                {shownPorts.map((port) => (
                   <Capsule
                     key={port.slug}
                     href={`/ports/${port.slug}`}
@@ -80,14 +85,17 @@ async function DeviceDetail({
             )}
           </div>
           <div>
-            <h2 className="mb-3 text-lg font-medium text-foreground">相关汉化</h2>
+            <h2 className="mb-3 text-lg font-medium text-foreground">
+              相关汉化
+              {relatedHans.length > shownHans.length ? ` · 先看 ${shownHans.length} / ${relatedHans.length}` : ""}
+            </h2>
             {relatedHans.length === 0 ? (
               <p className="rounded-lg border border-dashed border-border px-4 py-8 text-sm text-muted-foreground">
                 这台机型还没有挂上汉化条目。
               </p>
             ) : (
               <div className="grid gap-3 sm:grid-cols-2">
-                {relatedHans.map((entry) => (
+                {shownHans.map((entry) => (
                   <Capsule
                     key={entry.slug}
                     href={`/hans/${entry.slug}`}

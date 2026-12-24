@@ -4,15 +4,18 @@ import type { ReactNode } from "react";
 import { useMemo, useState } from "react";
 import { Capsule } from "@/components/capsule";
 import { Input } from "@/components/ui/input";
-import { devices, ports, type OsFamily, type PortStatus } from "@/data/catalog";
+import { devices, ports, type OsFamily, type PortEntry, type PortStatus } from "@/data/catalog";
 
 const statuses: Array<PortStatus | "全部"> = ["全部", "可玩", "需调整", "双屏适配", "待复测"];
+const pageSize = 24;
 
 export function BrowsePorts() {
   const [query, setQuery] = useState("");
   const [os, setOs] = useState<OsFamily | "全部">("全部");
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [status, setStatus] = useState<PortStatus | "全部">("全部");
+  const [kind, setKind] = useState<PortEntry["kind"] | "全部">("全部");
+  const [page, setPage] = useState(1);
 
   const filtered = useMemo(() => {
     return ports.filter((port) => {
@@ -24,9 +27,14 @@ export function BrowsePorts() {
       const matchDual =
         dual === "全部" || (dual === "双屏" ? port.dualScreenRelevant : !port.dualScreenRelevant);
       const matchStatus = status === "全部" || port.status === status;
-      return matchQuery && matchOs && matchDual && matchStatus;
+      const matchKind = kind === "全部" || port.kind === kind;
+      return matchQuery && matchOs && matchDual && matchStatus && matchKind;
     });
-  }, [query, os, dual, status]);
+  }, [query, os, dual, status, kind]);
+
+  const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const currentPage = Math.min(page, pageCount);
+  const visible = filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize);
 
   return (
     <div className="grid gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
@@ -35,23 +43,42 @@ export function BrowsePorts() {
         <FilterBlock title="搜索">
           <Input
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => {
+              setQuery(event.target.value);
+              setPage(1);
+            }}
             placeholder="游戏名、移植者"
             aria-label="搜索移植区"
             className="rounded-md"
           />
         </FilterBlock>
+        <FilterBlock title="移植路径">
+          <FilterSelect
+            value={kind}
+            onChange={(value) => {
+              setKind(value as PortEntry["kind"] | "全部");
+              setPage(1);
+            }}
+            options={["全部", "PortMaster 移植", "开源引擎移植", "安卓原生移植", "双屏模拟适配"]}
+          />
+        </FilterBlock>
         <FilterBlock title="系统">
           <FilterSelect
             value={os}
-            onChange={(value) => setOs(value as OsFamily | "全部")}
-            options={["全部", "Linux", "Android", "Windows"]}
+            onChange={(value) => {
+              setOs(value as OsFamily | "全部");
+              setPage(1);
+            }}
+            options={["全部", "Linux", "Android", "Windows", "SteamOS", "原厂系统"]}
           />
         </FilterBlock>
         <FilterBlock title="屏幕">
           <FilterSelect
             value={dual}
-            onChange={(value) => setDual(value as "全部" | "双屏" | "单屏")}
+            onChange={(value) => {
+              setDual(value as "全部" | "双屏" | "单屏");
+              setPage(1);
+            }}
             options={["全部", "双屏", "单屏"]}
           />
         </FilterBlock>
@@ -61,7 +88,10 @@ export function BrowsePorts() {
               <button
                 key={item}
                 type="button"
-                onClick={() => setStatus(item)}
+                onClick={() => {
+                  setStatus(item);
+                  setPage(1);
+                }}
                 className={`rounded-md px-2.5 py-1 text-xs ${
                   status === item ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
                 }`}
@@ -82,7 +112,7 @@ export function BrowsePorts() {
           <Empty text="没有符合当前筛选的移植条目。可以清空搜索，或改回“全部”。" />
         ) : (
           <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-            {filtered.map((port) => (
+            {visible.map((port) => (
               <Capsule
                 key={port.slug}
                 href={`/ports/${port.slug}`}
@@ -95,6 +125,7 @@ export function BrowsePorts() {
             ))}
           </div>
         )}
+        <Pager page={currentPage} pageCount={pageCount} onPage={setPage} />
       </section>
     </div>
   );
@@ -152,6 +183,41 @@ export function FilterSelect({
         );
       })}
     </select>
+  );
+}
+
+export function Pager({
+  page,
+  pageCount,
+  onPage,
+}: {
+  page: number;
+  pageCount: number;
+  onPage: (page: number) => void;
+}) {
+  if (pageCount <= 1) return null;
+  return (
+    <div className="flex items-center justify-between gap-3">
+      <button
+        type="button"
+        className="rounded-md border border-border px-3 py-1.5 text-sm text-foreground disabled:opacity-40"
+        disabled={page <= 1}
+        onClick={() => onPage(page - 1)}
+      >
+        上一页
+      </button>
+      <p className="text-sm text-muted-foreground">
+        第 {page} / {pageCount} 页
+      </p>
+      <button
+        type="button"
+        className="rounded-md border border-border px-3 py-1.5 text-sm text-foreground disabled:opacity-40"
+        disabled={page >= pageCount}
+        onClick={() => onPage(page + 1)}
+      >
+        下一页
+      </button>
+    </div>
   );
 }
 

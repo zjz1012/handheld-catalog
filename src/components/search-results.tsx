@@ -14,7 +14,9 @@ export function SearchResults() {
       <div>
         <h1 className="text-2xl font-semibold text-foreground">搜索</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          {q ? `“${q}” 找到 ${hits.length} 条结果` : "在顶部搜索移植、汉化、机型或视频标题。"}
+          {q
+            ? `“${q}” 显示 ${hits.length} 条结果${hits.length === 40 ? "，已到单次上限" : ""}`
+            : "在顶部搜索移植、汉化、机型或视频标题。"}
         </p>
       </div>
       {q && hits.length === 0 ? (

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Capsule } from "@/components/capsule";
-import { Empty, FilterAside, FilterBlock, FilterSelect } from "@/components/browse-ports";
+import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
 import { Input } from "@/components/ui/input";
 import { getHansGroup, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
 
@@ -13,6 +13,7 @@ export function BrowseHans() {
   const [status, setStatus] = useState<HansStatus | "全部">("全部");
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [group, setGroup] = useState("全部");
+  const [page, setPage] = useState(1);
 
   const filtered = useMemo(() => {
     return hansEntries.filter((entry) => {
@@ -27,6 +28,11 @@ export function BrowseHans() {
       return matchQuery && matchKind && matchStatus && matchDual && matchGroup;
     });
   }, [query, kind, status, dual, group]);
+
+  const pageSize = 24;
+  const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const currentPage = Math.min(page, pageCount);
+  const visible = filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize);
 
   return (
     <div className="space-y-6">
@@ -52,7 +58,10 @@ export function BrowseHans() {
           <FilterBlock title="搜索">
             <Input
               value={query}
-              onChange={(event) => setQuery(event.target.value)}
+              onChange={(event) => {
+                setQuery(event.target.value);
+                setPage(1);
+              }}
               placeholder="作品名或汉化组"
               aria-label="搜索汉化组"
               className="rounded-md"
@@ -61,7 +70,10 @@ export function BrowseHans() {
           <FilterBlock title="组别">
             <FilterSelect
               value={group}
-              onChange={setGroup}
+              onChange={(value) => {
+                setGroup(value);
+                setPage(1);
+              }}
               options={[
                 { value: "全部", label: "全部" },
                 ...hansGroups.map((item) => ({ value: item.slug, label: item.name })),
@@ -71,21 +83,30 @@ export function BrowseHans() {
           <FilterBlock title="类型">
             <FilterSelect
               value={kind}
-              onChange={(value) => setKind(value as HansKind | "全部")}
+              onChange={(value) => {
+                setKind(value as HansKind | "全部");
+                setPage(1);
+              }}
               options={["全部", "游戏汉化", "系统汉化", "汉化工具"]}
             />
           </FilterBlock>
           <FilterBlock title="状态">
             <FilterSelect
               value={status}
-              onChange={(value) => setStatus(value as HansStatus | "全部")}
+              onChange={(value) => {
+                setStatus(value as HansStatus | "全部");
+                setPage(1);
+              }}
               options={["全部", "已发布", "维护中", "进行中"]}
             />
           </FilterBlock>
           <FilterBlock title="屏幕">
             <FilterSelect
               value={dual}
-              onChange={(value) => setDual(value as "全部" | "双屏" | "单屏")}
+              onChange={(value) => {
+                setDual(value as "全部" | "双屏" | "单屏");
+                setPage(1);
+              }}
               options={["全部", "双屏", "单屏"]}
             />
           </FilterBlock>
@@ -100,7 +121,7 @@ export function BrowseHans() {
             <Empty text="没有符合当前筛选的汉化条目。" />
           ) : (
             <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-              {filtered.map((entry) => (
+              {visible.map((entry) => (
                 <Capsule
                   key={entry.slug}
                   href={`/hans/${entry.slug}`}
@@ -113,6 +134,7 @@ export function BrowseHans() {
               ))}
             </div>
           )}
+          <Pager page={currentPage} pageCount={pageCount} onPage={setPage} />
         </section>
       </div>
     </div>

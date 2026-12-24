@@ -20,7 +20,7 @@ const featured = [
     status: "维护中" as const,
   },
   {
-    href: "/ports/hollow-knight",
+    href: "/ports/hollowknight",
     title: "空洞骑士",
     kicker: "移植区 · PortMaster",
     summary: "Linux 掌机原生移植。官方页写明需自备正版文件，并给出 RG34XX-SP 帧率记录。",
@@ -43,7 +43,7 @@ export default function HomePage() {
   const recent = [...ports, ...hansEntries]
     .slice()
     .sort((a, b) => b.updated.localeCompare(a.updated))
-    .slice(0, 6);
+    .slice(0, 8);
 
   return (
     <div className="space-y-8">
@@ -87,14 +87,21 @@ export default function HomePage() {
       </section>
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <HubCard href="/ports" title="移植区" text={`${ports.length} 条移植与双屏适配`} />
+        <HubCard
+          href="/ports"
+          title="移植区"
+          text={`${ports.length} 条，含 PortMaster 与安卓原生移植`}
+        />
         <HubCard href="/hans" title="汉化组" text={`${hansGroups.length} 个组别 · ${hansEntries.length} 条作品`} />
         <HubCard href="/devices" title="机型库" text={`${devices.length} 台掌机，可按系统和双屏筛选`} />
         <HubCard href="/search" title="实测视频" text={`${videos.length} 条公开视频出处`} />
       </section>
 
       <CapsuleRow title="移植区精选" href="/ports">
-        {ports.map((port) => (
+        {[
+          ...ports.filter((port) => port.kind === "安卓原生移植" && port.videos.length > 0).slice(0, 4),
+          ...ports.filter((port) => port.kind !== "安卓原生移植" && port.videos.length > 0).slice(0, 4),
+        ].map((port) => (
           <div key={port.slug} className="w-[280px] shrink-0 sm:w-[320px]">
             <Capsule
               href={`/ports/${port.slug}`}
@@ -109,7 +116,7 @@ export default function HomePage() {
       </CapsuleRow>
 
       <CapsuleRow title="汉化组动态" href="/hans">
-        {hansEntries.map((entry) => (
+        {hansEntries.slice(0, 8).map((entry) => (
           <div key={entry.slug} className="w-[280px] shrink-0 sm:w-[320px]">
             <Capsule
               href={`/hans/${entry.slug}`}

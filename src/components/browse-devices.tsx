@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { Capsule } from "@/components/capsule";
-import { Empty, FilterAside, FilterBlock, FilterSelect } from "@/components/browse-ports";
+import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
 import { Input } from "@/components/ui/input";
 import { devices, type DeviceKind, type OsFamily } from "@/data/catalog";
 
@@ -11,6 +11,7 @@ export function BrowseDevices() {
   const [os, setOs] = useState<OsFamily | "全部">("全部");
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [kind, setKind] = useState<DeviceKind | "全部">("全部");
+  const [page, setPage] = useState(1);
 
   const filtered = useMemo(() => {
     return devices.filter((device) => {
@@ -24,6 +25,11 @@ export function BrowseDevices() {
     });
   }, [query, os, dual, kind]);
 
+  const pageSize = 24;
+  const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const currentPage = Math.min(page, pageCount);
+  const visible = filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize);
+
   return (
     <div className="grid gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
       <FilterAside>
@@ -31,7 +37,10 @@ export function BrowseDevices() {
         <FilterBlock title="搜索">
           <Input
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => {
+              setQuery(event.target.value);
+              setPage(1);
+            }}
             placeholder="机型、芯片、品牌"
             aria-label="搜索机型库"
             className="rounded-md"
@@ -40,7 +49,10 @@ export function BrowseDevices() {
         <FilterBlock title="类型">
           <FilterSelect
             value={kind}
-            onChange={(value) => setKind(value as DeviceKind | "全部")}
+            onChange={(value) => {
+              setKind(value as DeviceKind | "全部");
+              setPage(1);
+            }}
             options={[
               { value: "全部", label: "全部" },
               { value: "opensource", label: "开源掌机" },
@@ -51,14 +63,20 @@ export function BrowseDevices() {
         <FilterBlock title="系统">
           <FilterSelect
             value={os}
-            onChange={(value) => setOs(value as OsFamily | "全部")}
-            options={["全部", "Linux", "Android", "Windows"]}
+            onChange={(value) => {
+              setOs(value as OsFamily | "全部");
+              setPage(1);
+            }}
+            options={["全部", "Linux", "Android", "Windows", "SteamOS", "原厂系统"]}
           />
         </FilterBlock>
         <FilterBlock title="屏幕">
           <FilterSelect
             value={dual}
-            onChange={(value) => setDual(value as "全部" | "双屏" | "单屏")}
+            onChange={(value) => {
+              setDual(value as "全部" | "双屏" | "单屏");
+              setPage(1);
+            }}
             options={["全部", "双屏", "单屏"]}
           />
         </FilterBlock>
@@ -76,7 +94,7 @@ export function BrowseDevices() {
           <Empty text="没有符合筛选的机型。" />
         ) : (
           <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-            {filtered.map((device) => (
+            {visible.map((device) => (
               <Capsule
                 key={device.slug}
                 href={`/devices/${device.slug}`}
@@ -88,6 +106,7 @@ export function BrowseDevices() {
             ))}
           </div>
         )}
+        <Pager page={currentPage} pageCount={pageCount} onPage={setPage} />
       </section>
     </div>
   );
