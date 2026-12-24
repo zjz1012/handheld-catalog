@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { Capsule } from "@/components/capsule";
 import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
 import { Input } from "@/components/ui/input";
-import { devices, type DeviceKind, type OsFamily } from "@/data/catalog";
+import { deviceCover, devices, type DeviceKind, type OsFamily } from "@/data/catalog";
 
 export function BrowseDevices() {
   const [query, setQuery] = useState("");
@@ -102,6 +102,7 @@ export function BrowseDevices() {
                 subtitle={`${device.os.join(" / ")} · ${device.dualScreen ? "双屏" : "单屏"}`}
                 mark={device.brand}
                 artKey={device.slug}
+                coverUrl={deviceCover(device)}
               />
             ))}
           </div>

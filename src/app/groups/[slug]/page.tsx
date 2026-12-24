@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Capsule } from "@/components/capsule";
-import { getHansGroup, hansForGroup, hansGroups } from "@/data/catalog";
+import { getHansGroup, hansCover, hansForGroup, hansGroups } from "@/data/catalog";
 
 export function generateStaticParams() {
   return hansGroups.map((group) => ({ slug: group.slug }));
@@ -62,6 +62,7 @@ async function HansGroupDetail({
                 meta={entry.status}
                 mark={entry.kind}
                 artKey={entry.slug}
+                coverUrl={hansCover(entry)}
               />
             ))}
           </div>

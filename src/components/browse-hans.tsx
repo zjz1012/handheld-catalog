@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import { Capsule } from "@/components/capsule";
 import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
 import { Input } from "@/components/ui/input";
-import { getHansGroup, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
+import { getHansGroup, hansCover, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
 
 export function BrowseHans() {
   const [query, setQuery] = useState("");
@@ -130,6 +130,7 @@ export function BrowseHans() {
                   meta={entry.status}
                   mark={entry.kind}
                   artKey={entry.slug}
+                  coverUrl={hansCover(entry)}
                 />
               ))}
             </div>

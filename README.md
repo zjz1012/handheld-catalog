@@ -11,8 +11,12 @@
 - **机型库**：RG35XX / RG40XX / RG34XX / R36S / TrimUI / Miyoo / Powkiddy、Retroid、AYN、AYANEO、Steam Deck、ROG Ally 和原厂双屏机
 - 分类页左侧可按系统、状态、是否双屏筛选，结果分页
 - 详情页按商店条目排：介绍、标签、相关机型和站内视频
+- 封面优先用 PortMaster 公开效果图，其余用对应 B 站视频封面；加载失败时回退到原来的色块
+- 已接入 Toy JS SDK：站内跳转视频 / 搜索 / 作者空间，作者资料和作者投稿封面，分享，本页二维码，以及 App 内安全区。网页预览里这些能力会降级，页面仍可浏览
 
 数据整理日期：2026-12-24。移植名单来自 PortMaster 公开条目，汉化和实测来自 B 站公开视频的标题、作者和日期。图鉴不收录网盘、补丁或 ROM。
+
+Toy 的 `getAuthorVideos` / `getAuthorVideoRange` 只能取当前 Toy 作者自己的投稿封面。图鉴里其他作者的封面来自公开视频封面地址，不经过 Toy 作者接口。
 
 ## 本地运行
 

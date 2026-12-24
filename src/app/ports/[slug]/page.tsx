@@ -5,7 +5,7 @@ import { Capsule } from "@/components/capsule";
 import { StatusBadge } from "@/components/status-badge";
 import { BulletList, SideFact, StoreDetail, VideoGallery } from "@/components/store-detail";
 import { Badge } from "@/components/ui/badge";
-import { getDevice, getPort, ports, portTags } from "@/data/catalog";
+import { getDevice, getPort, portCover, ports, portTags } from "@/data/catalog";
 
 export function generateStaticParams() {
   return ports.map((port) => ({ slug: port.slug }));
@@ -45,6 +45,7 @@ async function PortDetail({
       title={port.title}
       subtitle={port.originalTitle}
       summary={port.summary}
+      coverUrl={portCover(port)}
       badges={
         <>
           <StatusBadge status={port.status} />
@@ -112,6 +113,7 @@ async function PortDetail({
               meta={item.status}
               mark={item.originalTitle}
               artKey={item.slug}
+              coverUrl={portCover(item)}
             />
           ))}
         </div>

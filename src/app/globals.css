@@ -179,3 +179,10 @@
 .hub-card {
   border-left: 4px solid var(--primary);
 }
+
+.toy-shell {
+  padding-top: var(--toy-safe-top, 0px);
+  padding-right: var(--toy-safe-right, 0px);
+  padding-bottom: var(--toy-safe-bottom, 0px);
+  padding-left: var(--toy-safe-left, 0px);
+}

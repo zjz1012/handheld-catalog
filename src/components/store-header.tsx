@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
+import { ToyHeaderBadge } from "@/components/toy-header-badge";
 import { Input } from "@/components/ui/input";
 
 const nav = [
@@ -33,6 +34,7 @@ export function StoreHeader() {
             </span>
             掌机移植图鉴
           </Link>
+          <ToyHeaderBadge />
           <nav className="flex flex-wrap gap-1 text-sm">
             {nav.map((item) => {
               const active =

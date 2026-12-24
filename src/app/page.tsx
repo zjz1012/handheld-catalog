@@ -1,11 +1,17 @@
 import Link from "next/link";
+import { AuthorShelf } from "@/components/author-shelf";
 import { Capsule, CapsuleRow } from "@/components/capsule";
+import { CoverImage } from "@/components/cover-image";
 import { StatusBadge } from "@/components/status-badge";
+import { ToyActions } from "@/components/toy-actions";
 import {
   devices,
+  getHansEntry,
   getHansGroup,
+  hansCover,
   hansEntries,
   hansGroups,
+  portCover,
   ports,
   videos,
 } from "@/data/catalog";
@@ -44,6 +50,7 @@ export default function HomePage() {
     .slice()
     .sort((a, b) => b.updated.localeCompare(a.updated))
     .slice(0, 8);
+  const spotlightCover = hansCover(getHansEntry("bananaos-zh-cn") ?? hansEntries[0]);
 
   return (
     <div className="space-y-8">
@@ -56,6 +63,7 @@ export default function HomePage() {
             className="capsule-art absolute inset-0"
             style={{ ["--capsule-from" as string]: "#3d6b58", ["--capsule-to" as string]: "#14241e" }}
           />
+          <CoverImage src={spotlightCover} alt="" className="absolute inset-0 h-full w-full object-cover" />
           <div className="screen-bezel absolute inset-4 rounded-[0.55rem]" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/78 via-black/40 to-transparent" />
           <div className="relative flex h-full min-h-[260px] flex-col justify-between p-6 md:min-h-[320px] md:p-8">
@@ -86,6 +94,11 @@ export default function HomePage() {
         </div>
       </section>
 
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <ToyActions />
+      </div>
+      <AuthorShelf />
+
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <HubCard
           href="/ports"
@@ -110,6 +123,7 @@ export default function HomePage() {
               meta={port.status}
               mark={port.originalTitle}
               artKey={port.slug}
+              coverUrl={portCover(port)}
             />
           </div>
         ))}
@@ -125,6 +139,7 @@ export default function HomePage() {
               meta={entry.status}
               mark={entry.kind}
               artKey={entry.slug}
+              coverUrl={hansCover(entry)}
             />
           </div>
         ))}
@@ -140,6 +155,7 @@ export default function HomePage() {
               meta={port.status}
               mark={port.originalTitle}
               artKey={`dual-${port.slug}`}
+              coverUrl={portCover(port)}
             />
           </div>
         ))}
@@ -152,6 +168,7 @@ export default function HomePage() {
               meta={entry.status}
               mark={entry.kind}
               artKey={`dual-${entry.slug}`}
+              coverUrl={hansCover(entry)}
             />
           </div>
         ))}

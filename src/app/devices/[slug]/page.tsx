@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { Capsule } from "@/components/capsule";
 import { BulletList, SideFact, StoreDetail } from "@/components/store-detail";
 import { Badge } from "@/components/ui/badge";
-import { devices, deviceTags, getDevice, hansForDevice, portsForDevice } from "@/data/catalog";
+import { deviceCover, devices, deviceTags, getDevice, hansCover, hansForDevice, portCover, portsForDevice } from "@/data/catalog";
 
 export function generateStaticParams() {
   return devices.map((device) => ({ slug: device.slug }));
@@ -49,6 +49,7 @@ async function DeviceDetail({
       title={device.name}
       subtitle={`${device.brand} · ${device.chip}`}
       summary={device.summary}
+      coverUrl={deviceCover(device)}
       badges={
         <>
           <Badge variant="outline">{device.os.join(" / ")}</Badge>
@@ -79,6 +80,7 @@ async function DeviceDetail({
                     meta={port.status}
                     mark={port.originalTitle}
                     artKey={port.slug}
+                    coverUrl={portCover(port)}
                   />
                 ))}
               </div>
@@ -104,6 +106,7 @@ async function DeviceDetail({
                     meta={entry.status}
                     mark={entry.kind}
                     artKey={entry.slug}
+                    coverUrl={hansCover(entry)}
                   />
                 ))}
               </div>

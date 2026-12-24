@@ -1,3 +1,4 @@
+import { portShots, videoCovers } from "./covers";
 import { devices } from "./devices";
 import { hansEntries, hansGroups } from "./hans";
 import { ports } from "./ports";
@@ -20,6 +21,7 @@ export type {
 } from "./types";
 
 export { devices, hansEntries, hansGroups, ports };
+export { portShots, videoCovers };
 
 export const collectedOn = "2026-12-24";
 
@@ -117,6 +119,44 @@ export function deviceTags(device: Device) {
     ...device.os,
     ...device.systems,
   ];
+}
+
+export function videoCover(bvid: string) {
+  return videoCovers[bvid];
+}
+
+export function firstVideoCover(items: VideoRef[]) {
+  for (const item of items) {
+    const cover = videoCovers[item.bvid];
+    if (cover) return cover;
+  }
+  return undefined;
+}
+
+export function portCover(port: PortEntry) {
+  return portShots[port.slug] ?? firstVideoCover(port.videos);
+}
+
+export function hansCover(entry: HansEntry) {
+  return firstVideoCover(entry.videos);
+}
+
+export function deviceCover(device: Device) {
+  const relatedPorts = ports.filter(
+    (port) => port.deviceSlugs.includes(device.slug) && Boolean(portCover(port)),
+  );
+  if (relatedPorts.length > 0) {
+    let hash = 0;
+    for (const char of device.slug) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+    return portCover(relatedPorts[hash % relatedPorts.length]);
+  }
+  const relatedHans = hansEntries.filter(
+    (entry) => entry.deviceSlugs.includes(device.slug) && Boolean(hansCover(entry)),
+  );
+  if (relatedHans.length === 0) return undefined;
+  let hash = 0;
+  for (const char of device.slug) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  return hansCover(relatedHans[hash % relatedHans.length]);
 }
 
 export function searchCatalog(query: string): SearchHit[] {

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { CopyButton } from "@/components/copy-button";
+import { CoverImage } from "@/components/cover-image";
+import { ToyActions } from "@/components/toy-actions";
 import { VideoEmbed } from "@/components/video-embed";
 import type { VideoRef } from "@/data/catalog";
 
@@ -17,6 +19,7 @@ export function StoreDetail({
   about,
   tags,
   related,
+  coverUrl,
 }: {
   backHref: string;
   backLabel: string;
@@ -30,6 +33,7 @@ export function StoreDetail({
   about: ReactNode;
   tags: string[];
   related: ReactNode;
+  coverUrl?: string;
 }) {
   return (
     <article className="space-y-6">
@@ -42,8 +46,17 @@ export function StoreDetail({
           <h1 className="mt-1 text-3xl font-semibold text-foreground">{title}</h1>
           {subtitle ? <p className="mt-1 text-muted-foreground">{subtitle}</p> : null}
         </div>
-        <CopyButton text={title} label="复制标题" />
+        <div className="flex flex-col items-start gap-2">
+          <CopyButton text={title} label="复制标题" />
+          <ToyActions />
+        </div>
       </div>
+      {coverUrl ? (
+        <div className="panel relative aspect-[16/7] overflow-hidden">
+          <CoverImage src={coverUrl} alt="" className="absolute inset-0 h-full w-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/55 to-transparent" />
+        </div>
+      ) : null}
       <div className="flex flex-wrap gap-2">{badges}</div>
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
         <div className="space-y-4">{media}</div>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
+import { CoverImage } from "@/components/cover-image";
 
 const palettes = [
   ["#3d6b58", "#14241e"],
@@ -35,6 +36,7 @@ export function Capsule({
   meta,
   mark,
   artKey,
+  coverUrl,
   wide = false,
 }: {
   href: string;
@@ -43,6 +45,7 @@ export function Capsule({
   meta?: string;
   mark?: string;
   artKey: string;
+  coverUrl?: string;
   wide?: boolean;
 }) {
   const [from, to] = paletteFor(artKey);
@@ -64,6 +67,7 @@ export function Capsule({
           } as CSSProperties
         }
       >
+        <CoverImage src={coverUrl} alt="" className="absolute inset-0 h-full w-full object-cover" />
         <div className="screen-bezel absolute inset-3 rounded-[0.45rem] bg-black/10" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/78 via-black/18 to-transparent" />
         {mark ? (

@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { useMemo, useState } from "react";
 import { Capsule } from "@/components/capsule";
 import { Input } from "@/components/ui/input";
-import { devices, ports, type OsFamily, type PortEntry, type PortStatus } from "@/data/catalog";
+import { devices, portCover, ports, type OsFamily, type PortEntry, type PortStatus } from "@/data/catalog";
 
 const statuses: Array<PortStatus | "全部"> = ["全部", "可玩", "需调整", "双屏适配", "待复测"];
 const pageSize = 24;
@@ -121,6 +121,7 @@ export function BrowsePorts() {
                 meta={port.status}
                 mark={port.originalTitle}
                 artKey={port.slug}
+                coverUrl={portCover(port)}
               />
             ))}
           </div>

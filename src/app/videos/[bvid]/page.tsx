@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { CopyButton } from "@/components/copy-button";
+import { ToyActions } from "@/components/toy-actions";
 import { VideoEmbed } from "@/components/video-embed";
 import { getVideo, hansEntries, ports, videos } from "@/data/catalog";
 
@@ -55,7 +56,10 @@ async function VideoDetail({
             {video.author} · {video.published} · {video.bvid}
           </p>
         </div>
-        <CopyButton text={video.title} label="复制标题" />
+        <div className="flex flex-col items-start gap-2">
+          <CopyButton text={video.title} label="复制标题" />
+          <ToyActions path={`videos/${video.bvid}`} />
+        </div>
       </div>
       <p className="max-w-3xl leading-7 text-foreground">{video.why}</p>
       <VideoEmbed bvid={video.bvid} title={video.title} href={video.url} />

@@ -5,7 +5,7 @@ import { Capsule } from "@/components/capsule";
 import { StatusBadge } from "@/components/status-badge";
 import { BulletList, SideFact, StoreDetail, VideoGallery } from "@/components/store-detail";
 import { Badge } from "@/components/ui/badge";
-import { getDevice, getHansEntry, getHansGroup, hansEntries, hansTags } from "@/data/catalog";
+import { getDevice, getHansEntry, getHansGroup, hansCover, hansEntries, hansTags } from "@/data/catalog";
 
 export function generateStaticParams() {
   return hansEntries.map((entry) => ({ slug: entry.slug }));
@@ -46,6 +46,7 @@ async function HansDetail({
       title={entry.title}
       subtitle={entry.kind}
       summary={entry.summary}
+      coverUrl={hansCover(entry)}
       badges={
         <>
           <StatusBadge status={entry.status} />
@@ -124,6 +125,7 @@ async function HansDetail({
               meta={item.status}
               mark={item.kind}
               artKey={item.slug}
+              coverUrl={hansCover(item)}
             />
           ))}
         </div>
