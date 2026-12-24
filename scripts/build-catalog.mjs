@@ -63,6 +63,11 @@ const linuxPortSet = new Set(linuxPortMasterHandhelds);
 const androidSet = new Set(androidHandhelds);
 const linuxRetroSystems = new Set(["FC", "SFC", "GBA", "GBC", "GB", "MD", "PS1", "街机", "PCE", "GG", "WS", "NGP"]);
 
+const pmAvailMapPath = path.join(root, "content/pm-avail-map.json");
+const pmAvailMap = fs.existsSync(pmAvailMapPath)
+  ? JSON.parse(fs.readFileSync(pmAvailMapPath, "utf8"))
+  : {};
+
 function expandPortDeviceSlugs(entry) {
   const raw = new Set(entry.deviceSlugs ?? []);
   const systemsText = (entry.systems ?? []).join(" ");
@@ -74,11 +79,21 @@ function expandPortDeviceSlugs(entry) {
     return [...androidHandhelds];
   }
 
-  // 2. PortMaster ports: strictly PortMaster-capable Linux handhelds (exclude Miyoo Mini Plus, Android, original consoles)
+  // 2. PortMaster ports: use official PortMaster per-device availability map first
   if (entry.kind === "PortMaster 移植") {
+    const official = pmAvailMap[entry.slug];
+    if (Array.isArray(official) && official.length > 0) {
+      return [...official];
+    }
     const x86Only = /x86_64/i.test(reqText) && !/aarch64|armhf/i.test(reqText);
     if (x86Only) return ["steam-deck", "rog-ally"];
-    return [...linuxPortMasterHandhelds];
+    const fallback = new Set(linuxPortMasterHandhelds);
+    if (/armhf/i.test(reqText)) fallback.add("miyoo-mini-plus");
+    if (/x86_64/i.test(reqText)) {
+      fallback.add("steam-deck");
+      fallback.add("rog-ally");
+    }
+    return [...fallback];
   }
 
   // 3. Dual-screen emulation adaptation
@@ -86,7 +101,12 @@ function expandPortDeviceSlugs(entry) {
     return ["rg-ds", "ayn-thor", "ayaneo-pocket-ds", "ayaneo-flip-1s-ds"];
   }
 
-  // 4. Open-source engine / recompilation ports: distinguish PC vs Android vs Linux
+  // 4. Original Nintendo 3DS / NDS native ports: preserve explicit console devices
+  if (/3ds\s*原厂|nds\s*原厂/i.test(systemsText) || (raw.has("nintendo-3ds") && !raw.has("rg35xx-h") && !raw.has("retroid-pocket-5"))) {
+    return [...raw];
+  }
+
+  // 5. Open-source engine / recompilation ports: distinguish PC vs Android vs Linux
   const isPcPort = /steam deck|rog ally|steamos|windows|pc/i.test(`${systemsText} ${titleText}`);
   const isAndroidPort = /android|安卓/i.test(systemsText) && !/linux/i.test(systemsText);
   if (isPcPort && !isAndroidPort) {

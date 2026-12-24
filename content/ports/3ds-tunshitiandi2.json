@@ -1,0 +1,42 @@
+{
+  "slug": "3ds-tunshitiandi2",
+  "title": "吞食天地2 完全版 3DS 移植",
+  "originalTitle": "吞食天地2 完全版 3DS 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "最遥远de距离",
+  "summary": "B 站公开视频记录了《吞食天地2 完全版 3DS 移植》在任天堂掌机上的自制移植与实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向对应任天堂原厂掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1eDSNz7EHh",
+      "title": "吞食天地2完全版3ds移植",
+      "author": "最遥远de距离",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1eDSNz7EHh/",
+      "why": "公开视频记录了《吞食天地2 完全版 3DS 移植》的实机运行与移植演示。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-22"
+}
