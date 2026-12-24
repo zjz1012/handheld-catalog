@@ -13,6 +13,9 @@
     "catalog:build": "node scripts/build-catalog.mjs",
     "catalog:check": "node scripts/validate-catalog.mjs",
     "catalog:new": "node scripts/new-entry.mjs",
+    "video:check": "node scripts/video-tool.mjs check",
+    "video:add": "node scripts/video-tool.mjs add",
+    "video:search": "node scripts/video-tool.mjs search",
     "toy:pack": "node scripts/pack-toy.mjs"
   },
   "dependencies": {
