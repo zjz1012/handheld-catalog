@@ -4,6 +4,8 @@ import path from "node:path";
 const root = path.resolve(import.meta.dirname, "..");
 const sourceDir = path.join(root, "src/data/generated");
 const outDir = path.join(root, "toy/generated");
+const atlasMapPath = path.join(outDir, "pm-atlas-map.json");
+const atlasMap = fs.existsSync(atlasMapPath) ? JSON.parse(fs.readFileSync(atlasMapPath, "utf8")) : {};
 
 const dropPattern =
   /(破解版|系统破解|无卡破解|需要破解|汉化破解|破解完成|完全破解|盗版|洗白|百度\s*\+\s*夸克|百度网盘|网盘求盘|【服务】|沙雕|希特勒|Nazi Zombies|超真实麻将同窗会|可调教|虐杀原形2|血腥世界|异世界自杀小队|想要的话私信找我)/i;
@@ -79,7 +81,7 @@ function stripBoilerplate(list) {
 function sanitizeEntry(entry) {
   const next = rewriteValue(entry);
   if (typeof next.coverUrl === "string" && next.coverUrl.includes("raw.githubusercontent.com")) {
-    next.coverUrl = "";
+    next.coverUrl = atlasMap[next.slug] || "";
   }
   if (Array.isArray(next.requirements)) next.requirements = stripBoilerplate(next.requirements);
   if (Array.isArray(next.knownIssues)) next.knownIssues = stripBoilerplate(next.knownIssues);
