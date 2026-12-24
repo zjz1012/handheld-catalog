@@ -38,6 +38,19 @@ npx next dev -H 127.0.0.1 -p 43127
 
 浏览器打开 `http://127.0.0.1:43127`。
 
+## Toy 测试包
+
+```bash
+npm run toy:pack
+```
+
+生成 `toy/handheld-catalog-toy.zip`。压缩包根目录是 `index.html`，页面用 `#/ports` 这种 hash 路由，资源走相对路径。上传到 Toy 发布页后，用链接可见或密码可见先预览。图鉴封面继续使用已收录的公开图片地址。
+
+发布页还需要封面和玩具图标：
+
+- 封面：`toy/publish/handheld-catalog-cover.jpg`，1200×900，4:3
+- 图标：`toy/publish/handheld-catalog-icon.jpg`，500×500，1:1
+
 投稿前先跑：
 
 ```bash

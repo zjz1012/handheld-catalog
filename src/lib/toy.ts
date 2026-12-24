@@ -70,6 +70,9 @@ export async function toySupports(ability: string) {
 
 export function currentToyPath() {
   if (typeof window === "undefined") return "";
+  if (window.location.hash.startsWith("#/")) {
+    return `index.html${window.location.hash}`;
+  }
   const path = window.location.pathname.replace(/^\//, "");
   return `${path}${window.location.search}`;
 }
@@ -84,6 +87,7 @@ export async function openBilibiliVideo(bvid: string, fallbackUrl: string) {
       // Fall through to the public video page when the host cannot jump.
     }
   }
+  if (toy) return;
   window.open(fallbackUrl, "_blank", "noopener,noreferrer");
 }
 

@@ -46,3 +46,7 @@ next-env.d.ts
 
 # generated catalog bundle
 /src/data/generated/
+
+# toy package output
+/toy/dist/
+/toy/handheld-catalog-toy.zip

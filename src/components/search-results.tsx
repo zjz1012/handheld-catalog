@@ -14,7 +14,7 @@ import {
   searchCatalog,
   videoCover,
 } from "@/data/catalog";
-import { openBilibiliSearch } from "@/lib/toy";
+import { getToy, openBilibiliSearch } from "@/lib/toy";
 
 function hitCover(href: string) {
   if (href.startsWith("/ports/")) {
@@ -59,7 +59,7 @@ export function SearchResults() {
             className="mt-3 rounded-md border border-border px-3 py-1.5 text-sm text-foreground hover:border-primary/40"
             onClick={async () => {
               const jumped = await openBilibiliSearch(q);
-              if (!jumped) {
+              if (!jumped && !getToy()) {
                 window.open(`https://search.bilibili.com/all?keyword=${encodeURIComponent(q)}`, "_blank", "noopener,noreferrer");
               }
             }}
