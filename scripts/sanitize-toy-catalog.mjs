@@ -8,7 +8,7 @@ const atlasMapPath = path.join(outDir, "pm-atlas-map.json");
 const atlasMap = fs.existsSync(atlasMapPath) ? JSON.parse(fs.readFileSync(atlasMapPath, "utf8")) : {};
 
 const dropPattern =
-  /(破解版|系统破解|无卡破解|需要破解|汉化破解|破解完成|完全破解|盗版|洗白|百度\s*\+\s*夸克|百度网盘|网盘求盘|【服务】|沙雕|希特勒|Nazi Zombies|超真实麻将同窗会|可调教|虐杀原形2|血腥世界|异世界自杀小队|想要的话私信找我|动物森友会|奋起日本|内置修改器)/i;
+  /(破解版|系统破解|无卡破解|需要破解|汉化破解|破解完成|完全破解|盗版|洗白|百度\s*\+\s*夸克|百度网盘|网盘求盘|【服务】|沙雕|希特勒|Nazi Zombies|超真实麻将同窗会|可调教|虐杀原形2|血腥世界|异世界自杀小队|想要的话私信找我|动物森友会|奋起日本|内置修改器|进击的巨人)/i;
 
 const phraseReplacements = [
   ["图鉴不提供汉化补丁、ROM 或网盘链接。", "本图鉴只整理公开视频和作品信息。"],
@@ -127,15 +127,15 @@ const groupNameMap = new Map(cleanGroups.map((g) => [g.slug, g.name]));
 const coverOfPort = (p) => p.coverUrl || p.videos?.[0]?.coverUrl || "";
 const coverOfHans = (h) => h.videos?.[0]?.coverUrl || "";
 
-const spotlightEntry = allKeptHans.find((h) => h.slug === "bananaos-zh-cn") || allKeptHans[0];
+const spotlightEntry = keptHans.find((h) => h.slug === "bananaos-zh-cn") || keptHans[0];
 const pickedPorts = [
-  ...allKeptPorts.filter((p) => p.kind === "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
-  ...allKeptPorts.filter((p) => p.kind !== "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
+  ...keptPorts.filter((p) => p.kind === "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
+  ...keptPorts.filter((p) => p.kind !== "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
 ];
-const pickedHans = allKeptHans.filter((h) => coverOfHans(h)).slice(0, 8);
-const dualPorts = allKeptPorts.filter((p) => p.dualScreenRelevant).slice(0, 8);
-const dualHans = allKeptHans.filter((h) => h.dualScreenRelevant).slice(0, 8);
-const recent = [...allKeptPorts, ...allKeptHans]
+const pickedHans = keptHans.filter((h) => coverOfHans(h)).slice(0, 8);
+const dualPorts = keptPorts.filter((p) => p.dualScreenRelevant).slice(0, 8);
+const dualHans = keptHans.filter((h) => h.dualScreenRelevant).slice(0, 8);
+const recent = [...keptPorts, ...keptHans]
   .sort((a, b) => (b.updated || "").localeCompare(a.updated || ""))
   .slice(0, 8)
   .map((item) => ({
