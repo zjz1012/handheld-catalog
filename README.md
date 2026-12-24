@@ -4,7 +4,7 @@
 
 图鉴不提供游戏、汉化补丁、整合包或网盘下载。商业游戏条目会标明需要自备正版文件。
 
-欢迎用 Pull Request 补充或修正条目。步骤见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+欢迎用 Pull Request 补充或修正条目。仓库地址是 [zjz1012/handheld-catalog](https://github.com/zjz1012/handheld-catalog)，步骤见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 里面有什么
 
