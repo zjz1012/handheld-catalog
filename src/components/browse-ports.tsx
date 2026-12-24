@@ -2,19 +2,27 @@
 
 import type { ReactNode } from "react";
 import { useMemo, useState } from "react";
+import { Lock } from "lucide-react";
 import { Capsule } from "@/components/capsule";
+import { FollowUnlockHint } from "@/components/follow-unlock-banner";
+import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
 import { devices, portCover, ports, type OsFamily, type PortEntry, type PortStatus } from "@/data/catalog";
 
-const statuses: Array<PortStatus | "全部"> = ["全部", "可玩", "需调整", "双屏适配", "待复测"];
+const statuses: Array<PortStatus | "全部"> = ["全部", "实测可玩", "官方收录", "需调优"];
 const pageSize = 24;
 
 export function BrowsePorts() {
+  const { unlocked, myDevices, favorites } = useToyRuntime();
   const [query, setQuery] = useState("");
   const [os, setOs] = useState<OsFamily | "全部">("全部");
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [status, setStatus] = useState<PortStatus | "全部">("全部");
   const [kind, setKind] = useState<PortEntry["kind"] | "全部">("全部");
+  const [onlyMyDevices, setOnlyMyDevices] = useState(false);
+  const [onlyWithVideo, setOnlyWithVideo] = useState(false);
+  const [onlyFavorites, setOnlyFavorites] = useState(false);
+  const [showLockTip, setShowLockTip] = useState(false);
   const [page, setPage] = useState(1);
 
   const filtered = useMemo(() => {
@@ -28,9 +36,15 @@ export function BrowsePorts() {
         dual === "全部" || (dual === "双屏" ? port.dualScreenRelevant : !port.dualScreenRelevant);
       const matchStatus = status === "全部" || port.status === status;
       const matchKind = kind === "全部" || port.kind === kind;
-      return matchQuery && matchOs && matchDual && matchStatus && matchKind;
+      const matchMyDevice =
+        !onlyMyDevices ||
+        myDevices.length === 0 ||
+        port.deviceSlugs.some((slug) => myDevices.includes(slug));
+      const matchVideo = !onlyWithVideo || (port.videos && port.videos.length > 0);
+      const matchFav = !onlyFavorites || favorites.includes(`port:${port.slug}`);
+      return matchQuery && matchOs && matchDual && matchStatus && matchKind && matchMyDevice && matchVideo && matchFav;
     });
-  }, [query, os, dual, status, kind]);
+  }, [query, os, dual, status, kind, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
 
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const currentPage = Math.min(page, pageCount);
@@ -99,6 +113,65 @@ export function BrowsePorts() {
                 {item}
               </button>
             ))}
+          </div>
+        </FilterBlock>
+        <FilterBlock title="进阶筛选（关注解锁）">
+          <div className="space-y-2">
+            <button
+              type="button"
+              onClick={() => {
+                if (!unlocked) {
+                  setShowLockTip(true);
+                  return;
+                }
+                setOnlyMyDevices((v) => !v);
+                setPage(1);
+              }}
+              className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                onlyMyDevices ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+              }`}
+            >
+              <span>只看我的掌机能玩 ({myDevices.length})</span>
+              {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                if (!unlocked) {
+                  setShowLockTip(true);
+                  return;
+                }
+                setOnlyWithVideo((v) => !v);
+                setPage(1);
+              }}
+              className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                onlyWithVideo ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+              }`}
+            >
+              <span>仅看已挂 B 站实测视频</span>
+              {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                if (!unlocked) {
+                  setShowLockTip(true);
+                  return;
+                }
+                setOnlyFavorites((v) => !v);
+                setPage(1);
+              }}
+              className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                onlyFavorites ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+              }`}
+            >
+              <span>仅看我的收藏</span>
+              {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+            </button>
+            {onlyMyDevices && myDevices.length === 0 ? (
+              <p className="text-[11px] text-muted-foreground">请先到「机型库」勾选你手头的掌机</p>
+            ) : null}
+            {showLockTip && !unlocked ? <FollowUnlockHint featureName="我的掌机筛选、收藏夹与实测过滤" /> : null}
           </div>
         </FilterBlock>
         </div>

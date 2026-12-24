@@ -6,13 +6,16 @@ const sourceDir = path.join(root, "src/data/generated");
 const outDir = path.join(root, "toy/generated");
 
 const dropPattern =
-  /(破解版|系统破解|无卡破解|需要破解|汉化破解|破解完成|完全破解|盗版|洗白|百度\s*\+\s*夸克|百度网盘|网盘求盘|【服务】)/;
+  /(破解版|系统破解|无卡破解|需要破解|汉化破解|破解完成|完全破解|盗版|洗白|百度\s*\+\s*夸克|百度网盘|网盘求盘|【服务】|沙雕|希特勒|Nazi Zombies|超真实麻将同窗会|可调教|虐杀原形2|血腥世界|异世界自杀小队|想要的话私信找我)/i;
 
 const phraseReplacements = [
   ["图鉴不提供汉化补丁、ROM 或网盘链接。", "本图鉴只整理公开视频和作品信息。"],
   ["图鉴不提供安装包、网盘或补丁。", "本图鉴只整理公开视频和作品信息。"],
   ["图鉴不提供安装包或网盘。", "本图鉴只整理公开视频和作品信息。"],
   ["图鉴不提供 ROM 或补丁。", "本图鉴只整理公开视频和作品信息。"],
+  ["【汉化资源分享】", ""],
+  ["汉化资源分享", ""],
+  ["资源包", ""],
   ["破解", "解开"],
   ["网盘", ""],
   ["盗版", ""],
@@ -67,6 +70,9 @@ function entryBlob(entry) {
 
 function sanitizeEntry(entry) {
   const next = rewriteValue(entry);
+  if (typeof next.coverUrl === "string" && next.coverUrl.includes("raw.githubusercontent.com")) {
+    next.coverUrl = "";
+  }
   if (Array.isArray(entry.videos)) {
     next.videos = entry.videos.map((video) => {
       const cleaned = rewriteValue(video);

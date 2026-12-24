@@ -20,6 +20,7 @@ export function StoreDetail({
   tags,
   related,
   coverUrl,
+  favoriteKey,
 }: {
   backHref: string;
   backLabel: string;
@@ -34,6 +35,7 @@ export function StoreDetail({
   tags: string[];
   related: ReactNode;
   coverUrl?: string;
+  favoriteKey?: string;
 }) {
   return (
     <article className="space-y-6">
@@ -48,7 +50,12 @@ export function StoreDetail({
         </div>
         <div className="flex flex-col items-start gap-2">
           <CopyButton text={title} label="复制标题" />
-          <ToyActions />
+          <ToyActions
+            title={title}
+            subtitle={subtitle || kicker}
+            tags={tags}
+            favoriteKey={favoriteKey}
+          />
         </div>
       </div>
       {coverUrl ? (

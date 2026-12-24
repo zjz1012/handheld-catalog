@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useEffect, useRef, useState } from "react";
-import { Search, X } from "lucide-react";
+import { Gamepad2, Search, X } from "lucide-react";
 import { MobileTabBar } from "@/components/mobile-tab-bar";
 import { ToyHeaderBadge } from "@/components/toy-header-badge";
+import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
 
 const nav = [
@@ -13,15 +14,43 @@ const nav = [
   { href: "/ports", label: "移植区" },
   { href: "/hans", label: "汉化组" },
   { href: "/devices", label: "机型库" },
+  { href: "/author", label: "作者" },
 ];
 
 export function StoreHeader() {
   const pathname = usePathname();
   const router = useRouter();
+  const { unlockSource, enableAuthorBypass, disableAuthorBypass } = useToyRuntime();
   const [query, setQuery] = useState("");
   const [searchState, setSearchState] = useState({ path: pathname, open: false });
+  const [authorTapMsg, setAuthorTapMsg] = useState("");
+  const tapCountRef = useRef(0);
+  const tapTimerRef = useRef<number | null>(null);
   const searchOpen = searchState.path === pathname && searchState.open;
   const inputRef = useRef<HTMLInputElement>(null);
+
+  function onLogoBadgeClick(event: React.MouseEvent) {
+    tapCountRef.current += 1;
+    if (tapCountRef.current > 1) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+    if (tapTimerRef.current !== null) window.clearTimeout(tapTimerRef.current);
+    tapTimerRef.current = window.setTimeout(() => {
+      tapCountRef.current = 0;
+    }, 1500);
+    if (tapCountRef.current >= 5) {
+      tapCountRef.current = 0;
+      if (unlockSource === "author") {
+        disableAuthorBypass();
+        setAuthorTapMsg("已关闭作者免认证模式");
+      } else {
+        enableAuthorBypass();
+        setAuthorTapMsg("已开启作者免认证模式");
+      }
+      window.setTimeout(() => setAuthorTapMsg(""), 2500);
+    }
+  }
 
   useEffect(() => {
     if (searchOpen) inputRef.current?.focus();
@@ -48,11 +77,18 @@ export function StoreHeader() {
                 href="/"
                 className="flex shrink-0 items-center gap-2 text-base font-semibold tracking-wide text-foreground lg:text-lg"
               >
-                <span className="inline-flex h-7 w-10 items-center justify-center rounded-[0.35rem] border-2 border-primary bg-primary/15 text-[0.65rem] font-bold text-primary">
-                  屏
+                <span
+                  onClick={onLogoBadgeClick}
+                  title="掌机移植图鉴"
+                  className="inline-flex size-8 items-center justify-center rounded-lg border border-primary/60 bg-primary/15 text-primary"
+                >
+                  <Gamepad2 className="size-4.5" />
                 </span>
                 掌机移植图鉴
               </Link>
+              {authorTapMsg ? (
+                <span className="rounded bg-primary/15 px-2 py-0.5 text-xs text-primary">{authorTapMsg}</span>
+              ) : null}
               <span className="hidden lg:inline-flex">
                 <ToyHeaderBadge />
               </span>

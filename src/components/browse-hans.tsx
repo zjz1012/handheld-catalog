@@ -2,17 +2,25 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { Lock } from "lucide-react";
 import { Capsule } from "@/components/capsule";
 import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
+import { FollowUnlockHint } from "@/components/follow-unlock-banner";
+import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
 import { getHansGroup, hansCover, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
 
 export function BrowseHans() {
+  const { unlocked, myDevices, favorites } = useToyRuntime();
   const [query, setQuery] = useState("");
   const [kind, setKind] = useState<HansKind | "全部">("全部");
   const [status, setStatus] = useState<HansStatus | "全部">("全部");
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [group, setGroup] = useState("全部");
+  const [onlyMyDevices, setOnlyMyDevices] = useState(false);
+  const [onlyWithVideo, setOnlyWithVideo] = useState(false);
+  const [onlyFavorites, setOnlyFavorites] = useState(false);
+  const [showLockTip, setShowLockTip] = useState(false);
   const [page, setPage] = useState(1);
   const [groupsOpen, setGroupsOpen] = useState(false);
 
@@ -26,9 +34,15 @@ export function BrowseHans() {
       const matchDual =
         dual === "全部" || (dual === "双屏" ? entry.dualScreenRelevant : !entry.dualScreenRelevant);
       const matchGroup = group === "全部" || entry.groupSlug === group;
-      return matchQuery && matchKind && matchStatus && matchDual && matchGroup;
+      const matchMyDevice =
+        !onlyMyDevices ||
+        myDevices.length === 0 ||
+        entry.deviceSlugs.some((slug) => myDevices.includes(slug));
+      const matchVideo = !onlyWithVideo || (entry.videos && entry.videos.length > 0);
+      const matchFav = !onlyFavorites || favorites.includes(`hans:${entry.slug}`);
+      return matchQuery && matchKind && matchStatus && matchDual && matchGroup && matchMyDevice && matchVideo && matchFav;
     });
-  }, [query, kind, status, dual, group]);
+  }, [query, kind, status, dual, group, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
 
   const pageSize = 24;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -119,7 +133,7 @@ export function BrowseHans() {
                 setStatus(value as HansStatus | "全部");
                 setPage(1);
               }}
-              options={["全部", "已发布", "维护中", "进行中"]}
+              options={["全部", "已发布", "更新维护", "测试中"]}
             />
           </FilterBlock>
           <FilterBlock title="屏幕">
@@ -131,6 +145,65 @@ export function BrowseHans() {
               }}
               options={["全部", "双屏", "单屏"]}
             />
+          </FilterBlock>
+          <FilterBlock title="进阶筛选（关注解锁）">
+            <div className="space-y-2">
+              <button
+                type="button"
+                onClick={() => {
+                  if (!unlocked) {
+                    setShowLockTip(true);
+                    return;
+                  }
+                  setOnlyMyDevices((v) => !v);
+                  setPage(1);
+                }}
+                className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                  onlyMyDevices ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+                }`}
+              >
+                <span>只看我的掌机能玩 ({myDevices.length})</span>
+                {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  if (!unlocked) {
+                    setShowLockTip(true);
+                    return;
+                  }
+                  setOnlyWithVideo((v) => !v);
+                  setPage(1);
+                }}
+                className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                  onlyWithVideo ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+                }`}
+              >
+                <span>仅看已挂 B 站实测视频</span>
+                {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  if (!unlocked) {
+                    setShowLockTip(true);
+                    return;
+                  }
+                  setOnlyFavorites((v) => !v);
+                  setPage(1);
+                }}
+                className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                  onlyFavorites ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+                }`}
+              >
+                <span>仅看我的收藏</span>
+                {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+              </button>
+              {onlyMyDevices && myDevices.length === 0 ? (
+                <p className="text-[11px] text-muted-foreground">请先到「机型库」勾选你手头的掌机</p>
+              ) : null}
+              {showLockTip && !unlocked ? <FollowUnlockHint featureName="我的掌机筛选、收藏夹与实测过滤" /> : null}
+            </div>
           </FilterBlock>
           </div>
         </FilterAside>

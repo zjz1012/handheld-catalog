@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
+import { AuthorShelf } from "@/components/author-shelf";
 import { BrowseDevices } from "@/components/browse-devices";
 import { BrowseHans } from "@/components/browse-hans";
 import { BrowsePorts } from "@/components/browse-ports";
+import { FollowUnlockModal } from "@/components/follow-unlock-banner";
 import { SearchResults } from "@/components/search-results";
 import { StoreHeader } from "@/components/store-header";
 import { ToyRuntime } from "@/components/toy-runtime";
@@ -26,6 +28,7 @@ function titleFor(pathname: string) {
   if (pathname === "/ports") return "移植区 · 掌机移植图鉴";
   if (pathname === "/hans") return "汉化组 · 掌机移植图鉴";
   if (pathname === "/devices") return "机型库 · 掌机移植图鉴";
+  if (pathname === "/author") return "作者 · 掌机移植图鉴";
   if (pathname === "/search") return "搜索 · 掌机移植图鉴";
   if (pathname.startsWith("/ports/")) {
     const port = getPort(decodeURIComponent(pathname.slice("/ports/".length)));
@@ -71,35 +74,39 @@ function CurrentPage() {
 
   const { pathname, query } = route;
 
-  if (pathname === "/") return <HomePage />;
-  if (pathname === "/ports") return <BrowsePorts />;
-  if (pathname === "/hans") return <BrowseHans />;
-  if (pathname === "/devices") return <BrowseDevices />;
-  if (pathname === "/search") return <SearchResults />;
-
-  if (pathname.startsWith("/ports/")) {
+  let pageContent = <NotFoundView />;
+  if (pathname === "/") pageContent = <HomePage />;
+  else if (pathname === "/ports") pageContent = <BrowsePorts />;
+  else if (pathname === "/hans") pageContent = <BrowseHans />;
+  else if (pathname === "/devices") pageContent = <BrowseDevices />;
+  else if (pathname === "/author") pageContent = <AuthorShelf />;
+  else if (pathname === "/search") pageContent = <SearchResults />;
+  else if (pathname.startsWith("/ports/")) {
     const port = getPort(decodeURIComponent(pathname.slice("/ports/".length)));
-    return port ? <PortDetailView port={port} /> : <NotFoundView />;
-  }
-  if (pathname.startsWith("/hans/")) {
+    pageContent = port ? <PortDetailView port={port} /> : <NotFoundView />;
+  } else if (pathname.startsWith("/hans/")) {
     const entry = getHansEntry(decodeURIComponent(pathname.slice("/hans/".length)));
-    return entry ? <HansDetailView entry={entry} /> : <NotFoundView />;
-  }
-  if (pathname.startsWith("/devices/")) {
+    pageContent = entry ? <HansDetailView entry={entry} /> : <NotFoundView />;
+  } else if (pathname.startsWith("/devices/")) {
     const device = getDevice(decodeURIComponent(pathname.slice("/devices/".length)));
-    return device ? <DeviceDetailView device={device} /> : <NotFoundView />;
-  }
-  if (pathname.startsWith("/groups/")) {
+    pageContent = device ? <DeviceDetailView device={device} /> : <NotFoundView />;
+  } else if (pathname.startsWith("/groups/")) {
     const group = getHansGroup(decodeURIComponent(pathname.slice("/groups/".length)));
-    if (!group) return <NotFoundView />;
-    const page = Number.parseInt(query.get("page") || "1", 10) || 1;
-    return <GroupDetailView group={group} page={page} />;
-  }
-  if (pathname.startsWith("/videos/")) {
+    if (group) {
+      const page = Number.parseInt(query.get("page") || "1", 10) || 1;
+      pageContent = <GroupDetailView group={group} page={page} />;
+    }
+  } else if (pathname.startsWith("/videos/")) {
     const video = getVideo(decodeURIComponent(pathname.slice("/videos/".length)));
-    return video ? <VideoDetailView video={video} /> : <NotFoundView />;
+    pageContent = video ? <VideoDetailView video={video} /> : <NotFoundView />;
   }
-  return <NotFoundView />;
+
+  return (
+    <>
+      {pageContent}
+      <FollowUnlockModal pathname={pathname} />
+    </>
+  );
 }
 
 export function ToyApp() {

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { AuthorShelf } from "@/components/author-shelf";
 import { Capsule, CapsuleRow } from "@/components/capsule";
 import { CoverImage } from "@/components/cover-image";
 import { StatusBadge } from "@/components/status-badge";
@@ -23,21 +22,21 @@ const featured = [
     kicker: "汉化组 · 系统汉化",
     summary:
       "RG DS / RG DS Plus 双屏系统的简体中文维护版。公开视频记录了词条补全和后续中文特供更新。",
-    status: "维护中" as const,
+    status: "更新维护" as const,
   },
   {
     href: "/ports/hollowknight",
     title: "空洞骑士",
     kicker: "移植区 · PortMaster",
     summary: "Linux 掌机原生移植。官方页写明需准备原版游戏，并给出 RG34XX-SP 帧率记录。",
-    status: "可玩" as const,
+    status: "实测可玩" as const,
   },
   {
     href: "/ports/3ds-dual-screen",
     title: "3DS 双屏模拟",
     kicker: "移植区 · 双屏适配",
     summary: "双屏掌机上的 3DS 体验入口，覆盖 Thor、Pocket DS、Flip 1S DS 和 RG DS。",
-    status: "双屏适配" as const,
+    status: "实测可玩" as const,
   },
 ];
 
@@ -97,7 +96,6 @@ export default function HomePage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <ToyActions />
       </div>
-      <AuthorShelf />
 
       <section className="hidden gap-3 lg:grid lg:grid-cols-4">
         <HubCard href="/ports" title="移植区" text={`${ports.length} 条，含 PortMaster 与安卓原生移植`} />

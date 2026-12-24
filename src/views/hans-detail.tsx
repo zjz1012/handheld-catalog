@@ -18,6 +18,7 @@ export function HansDetailView({ entry }: { entry: HansEntry }) {
       subtitle={entry.kind}
       summary={entry.summary}
       coverUrl={hansCover(entry)}
+      favoriteKey={`hans:${entry.slug}`}
       badges={
         <>
           <StatusBadge status={entry.status} />

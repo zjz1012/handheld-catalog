@@ -17,6 +17,7 @@ export function PortDetailView({ port }: { port: PortEntry }) {
       subtitle={port.originalTitle}
       summary={port.summary}
       coverUrl={portCover(port)}
+      favoriteKey={`port:${port.slug}`}
       badges={
         <>
           <StatusBadge status={port.status} />

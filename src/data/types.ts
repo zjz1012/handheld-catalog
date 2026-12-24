@@ -1,8 +1,8 @@
 export type SectionId = "ports" | "hans" | "devices";
 export type DeviceKind = "opensource" | "hardware";
 export type OsFamily = "Linux" | "Android" | "Windows" | "SteamOS" | "原厂系统";
-export type PortStatus = "可玩" | "需调整" | "双屏适配" | "待复测";
-export type HansStatus = "已发布" | "维护中" | "进行中";
+export type PortStatus = "实测可玩" | "官方收录" | "需调优";
+export type HansStatus = "已发布" | "更新维护" | "测试中";
 export type HansKind = "游戏汉化" | "系统汉化" | "汉化工具";
 export type FileNeed = "需自备正版文件" | "开源可直接运行" | "模拟器需自备游戏数据";
 

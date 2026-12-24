@@ -14,13 +14,12 @@ const palettes = [
 ];
 
 const statusChip: Record<string, string> = {
-  可玩: "bg-emerald-500/20 text-emerald-200",
-  需调整: "bg-orange-500/20 text-orange-200",
-  双屏适配: "bg-teal-500/20 text-teal-200",
-  待复测: "bg-stone-500/25 text-stone-200",
+  实测可玩: "bg-emerald-500/20 text-emerald-200",
+  官方收录: "bg-sky-500/20 text-sky-200",
+  需调优: "bg-orange-500/20 text-orange-200",
   已发布: "bg-emerald-500/20 text-emerald-200",
-  维护中: "bg-teal-500/20 text-teal-200",
-  进行中: "bg-orange-500/20 text-orange-200",
+  更新维护: "bg-teal-500/20 text-teal-200",
+  测试中: "bg-orange-500/20 text-orange-200",
 };
 
 function paletteFor(key: string) {

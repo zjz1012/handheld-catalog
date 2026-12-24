@@ -47,7 +47,7 @@ npm run catalog:check
 
 ### 移植 `status`
 
-`可玩`、`需调整`、`双屏适配`、`待复测`
+`实测可玩`、`官方收录`、`需调优`
 
 ### 移植 `fileNeed`
 
@@ -56,7 +56,7 @@ npm run catalog:check
 ### 汉化 `kind` / `status`
 
 - kind：`游戏汉化`、`系统汉化`、`汉化工具`
-- status：`已发布`、`维护中`、`进行中`
+- status：`已发布`、`更新维护`、`测试中`
 
 ### 机型
 

@@ -8,6 +8,7 @@ const tabs = [
   { href: "/ports", label: "移植区" },
   { href: "/hans", label: "汉化组" },
   { href: "/devices", label: "机型库" },
+  { href: "/author", label: "作者" },
 ];
 
 export function MobileTabBar() {
@@ -18,7 +19,7 @@ export function MobileTabBar() {
       className="fixed inset-x-0 bottom-0 z-30 border-t border-primary/40 bg-[var(--store-header)]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
       aria-label="手机导航"
     >
-      <div className="mx-auto grid max-w-[1200px] grid-cols-4">
+      <div className="mx-auto grid max-w-[1200px] grid-cols-5">
         {tabs.map((tab) => {
           const active =
             tab.href === "/"
