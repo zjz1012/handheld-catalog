@@ -68,11 +68,22 @@ function entryBlob(entry) {
   return parts.filter(Boolean).join("\n");
 }
 
+const boilerplatePattern =
+  /^(先在支持 PortMaster 的 Linux 掌机系统中安装该移植|商业游戏需自备正版|开源作品可按公开移植页直接运行|开源可直接运行，图鉴不提供游戏文件|先确认目标掌机系统和性能|先确认目标设备是安卓掌机|不同系统和内存的表现可能不同|条目状态以公开移植页和已匹配视频为准|公开视频只能说明当时那台机器|系统更新后建议复测|同名.*移植可能有多个民间版本|驱动.*系统版本变化后需要复测|需要玩家自备原版游戏数据|本图鉴只整理公开视频和作品信息|开源掌机能否直接运行，还要看系统和模拟器|面向 |公开视频标题：)/;
+
+function stripBoilerplate(list) {
+  if (!Array.isArray(list)) return list;
+  return list.filter((item) => typeof item === "string" && (item.startsWith("公开架构：") || !boilerplatePattern.test(item)));
+}
+
 function sanitizeEntry(entry) {
   const next = rewriteValue(entry);
   if (typeof next.coverUrl === "string" && next.coverUrl.includes("raw.githubusercontent.com")) {
     next.coverUrl = "";
   }
+  if (Array.isArray(next.requirements)) next.requirements = stripBoilerplate(next.requirements);
+  if (Array.isArray(next.knownIssues)) next.knownIssues = stripBoilerplate(next.knownIssues);
+  if (Array.isArray(next.notes)) next.notes = stripBoilerplate(next.notes);
   if (Array.isArray(entry.videos)) {
     next.videos = entry.videos.map((video) => {
       const cleaned = rewriteValue(video);

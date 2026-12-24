@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Capsule } from "@/components/capsule";
+import { HansAboutCard } from "@/components/entry-guide";
 import { StatusBadge } from "@/components/status-badge";
-import { BulletList, SideFact, StoreDetail, VideoGallery } from "@/components/store-detail";
+import { SideFact, StoreDetail, VideoGallery } from "@/components/store-detail";
 import { Badge } from "@/components/ui/badge";
 import { getDevice, getHansGroup, hansCover, hansEntries, hansTags, type HansEntry } from "@/data/catalog";
 
@@ -66,25 +67,7 @@ export function HansDetailView({ entry }: { entry: HansEntry }) {
           <SideFact label="资料更新" value={entry.updated} />
         </>
       }
-      about={
-        <div className="grid gap-4 md:grid-cols-2">
-          <div>
-            <h3 className="mb-2 font-medium text-foreground">使用条件</h3>
-            <BulletList items={entry.requirements} />
-          </div>
-          <div>
-            <h3 className="mb-2 font-medium text-foreground">已知情况</h3>
-            <BulletList items={entry.notes} />
-          </div>
-          <div className="md:col-span-2 text-sm text-muted-foreground">
-            {entry.sources.map((source) => (
-              <p key={source.label}>
-                {source.label}：{source.detail}
-              </p>
-            ))}
-          </div>
-        </div>
-      }
+      about={<HansAboutCard entry={entry} />}
       tags={hansTags(entry)}
       related={
         <div className="grid gap-3 sm:grid-cols-3">

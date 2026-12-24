@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Capsule } from "@/components/capsule";
+import { PortAboutCard } from "@/components/entry-guide";
 import { StatusBadge } from "@/components/status-badge";
-import { BulletList, SideFact, StoreDetail, VideoGallery } from "@/components/store-detail";
+import { SideFact, StoreDetail, VideoGallery } from "@/components/store-detail";
 import { Badge } from "@/components/ui/badge";
 import { getDevice, portCover, ports, portTags, type PortEntry } from "@/data/catalog";
 
@@ -54,25 +55,7 @@ export function PortDetailView({ port }: { port: PortEntry }) {
           <SideFact label="资料更新" value={port.updated} />
         </>
       }
-      about={
-        <div className="grid gap-4 md:grid-cols-2">
-          <div>
-            <h3 className="mb-2 font-medium text-foreground">运行条件</h3>
-            <BulletList items={port.requirements} />
-          </div>
-          <div>
-            <h3 className="mb-2 font-medium text-foreground">已知情况</h3>
-            <BulletList items={port.knownIssues} />
-          </div>
-          <div className="md:col-span-2 text-sm text-muted-foreground">
-            {port.sources.map((source) => (
-              <p key={source.label}>
-                {source.label}：{source.detail}
-              </p>
-            ))}
-          </div>
-        </div>
-      }
+      about={<PortAboutCard port={port} />}
       tags={portTags(port)}
       related={
         <div className="grid gap-3 sm:grid-cols-3">
