@@ -3,8 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Lock } from "lucide-react";
-import { Capsule } from "@/components/capsule";
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
+import { SteamGameList, type SteamListItem } from "@/components/steam-game-list";
 import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
 import {
@@ -16,24 +16,13 @@ import {
   ports,
 } from "@/data/catalog";
 
-const pageSize = 24;
+const pageSize = 30;
 type SourceTab = "全部" | "移植" | "汉化";
 type StoreSort = "实测优先" | "最新更新" | "名称排序";
 
-type UnifiedItem = {
-  id: string;
-  href: string;
-  title: string;
-  subtitle: string;
+type UnifiedItem = SteamListItem & {
   source: "移植" | "汉化";
-  status: string;
-  systems: string[];
-  deviceSlugs: string[];
-  genres: string[];
   hasVideo: boolean;
-  coverUrl?: string;
-  artKey: string;
-  updated: string;
   favKey: string;
   searchHay: string;
 };
@@ -44,14 +33,19 @@ const unifiedCatalog: UnifiedItem[] = [
     href: `/ports/${p.slug}`,
     title: p.title,
     subtitle: `移植 · ${p.systems[0] || p.kind}`,
+    sourceBadge: `移植 · ${p.kind.replace("移植", "").trim() || "原生"}`,
     source: "移植" as const,
     status: p.status,
     systems: p.systems,
     deviceSlugs: p.deviceSlugs,
     genres: p.genres ?? ["其他佳作"],
+    summary: p.summary,
     hasVideo: (p.videos?.length ?? 0) > 0,
+    videoCount: p.videos?.length ?? 0,
+    bvid: p.videos?.[0]?.bvid,
+    videoTitle: p.videos?.[0]?.title,
+    videoAuthor: p.videos?.[0]?.author || p.porter,
     coverUrl: portCover(p),
-    artKey: p.slug,
     updated: p.updated || "",
     favKey: `port:${p.slug}`,
     searchHay: `${p.title} ${p.originalTitle} ${p.summary} ${p.porter} ${p.systems.join(" ")} ${(p.genres ?? []).join(" ")}`.toLowerCase(),
@@ -61,14 +55,19 @@ const unifiedCatalog: UnifiedItem[] = [
     href: `/hans/${h.slug}`,
     title: h.title,
     subtitle: `汉化 · ${h.systems[0] || h.kind}`,
+    sourceBadge: "汉化",
     source: "汉化" as const,
     status: h.status,
     systems: h.systems,
     deviceSlugs: h.deviceSlugs,
     genres: h.genres ?? ["其他佳作"],
+    summary: h.summary,
     hasVideo: (h.videos?.length ?? 0) > 0,
+    videoCount: h.videos?.length ?? 0,
+    bvid: h.videos?.[0]?.bvid,
+    videoTitle: h.videos?.[0]?.title,
+    videoAuthor: h.videos?.[0]?.author,
     coverUrl: hansCover(h),
-    artKey: h.slug,
     updated: h.updated || "",
     favKey: `hans:${h.slug}`,
     searchHay: `${h.title} ${h.summary} ${h.systems.join(" ")} ${(h.genres ?? []).join(" ")}`.toLowerCase(),
@@ -295,27 +294,11 @@ export function BrowseGames() {
         {showLockTip && !unlocked ? <FollowUnlockHint featureName="我的掌机筛选、收藏夹与实测过滤" /> : null}
       </div>
 
-      {/* Results Grid */}
-      {pageItems.length === 0 ? (
-        <div className="panel p-8 text-center text-sm text-muted-foreground">
-          当前筛选条件下没有找到匹配作品，试试切换游戏类型或清空关键词。
-        </div>
-      ) : (
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {pageItems.map((item) => (
-            <Capsule
-              key={item.id}
-              href={item.href}
-              title={item.title}
-              subtitle={item.subtitle}
-              meta={item.status}
-              mark={item.genres[0]}
-              artKey={item.artKey}
-              coverUrl={item.coverUrl}
-            />
-          ))}
-        </div>
-      )}
+      {/* Steam-style High-Density List + Right Hover Preview */}
+      <SteamGameList
+        items={pageItems}
+        emptyText="当前筛选条件下没有找到匹配作品，试试切换游戏类型或清空关键词。"
+      />
 
       {/* Pagination */}
       {pageCount > 1 ? (

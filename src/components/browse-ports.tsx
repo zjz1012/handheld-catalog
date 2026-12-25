@@ -4,14 +4,14 @@ import type { ReactNode } from "react";
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Lock } from "lucide-react";
-import { Capsule } from "@/components/capsule";
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
+import { SteamGameList } from "@/components/steam-game-list";
 import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
 import { GAME_GENRES, devices, portCover, ports, type OsFamily, type PortEntry, type PortStatus } from "@/data/catalog";
 
 const statuses: Array<PortStatus | "全部"> = ["全部", "实测可玩", "官方收录", "需调优"];
-const pageSize = 24;
+const pageSize = 30;
 type PortSort = "实测优先" | "最新更新" | "名称排序";
 
 export function BrowsePorts() {
@@ -261,24 +261,26 @@ export function BrowsePorts() {
           <h1 className="section-title text-2xl text-foreground">移植区</h1>
           <p className="text-sm text-muted-foreground">{filtered.length} 条结果</p>
         </div>
-        {filtered.length === 0 ? (
-          <Empty text="没有符合当前筛选的移植条目。可以清空搜索，或改回“全部”。" />
-        ) : (
-          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-            {visible.map((port) => (
-              <Capsule
-                key={port.slug}
-                href={`/ports/${port.slug}`}
-                title={port.title}
-                subtitle={port.kind}
-                meta={port.status}
-                mark={port.originalTitle}
-                artKey={port.slug}
-                coverUrl={portCover(port)}
-              />
-            ))}
-          </div>
-        )}
+        <SteamGameList
+          items={visible.map((port) => ({
+            id: `port:${port.slug}`,
+            href: `/ports/${port.slug}`,
+            title: port.title,
+            sourceBadge: port.kind,
+            status: port.status,
+            genres: port.genres ?? ["其他佳作"],
+            systems: port.systems,
+            deviceSlugs: port.deviceSlugs,
+            summary: port.summary,
+            updated: port.updated,
+            coverUrl: portCover(port),
+            videoCount: port.videos.length,
+            bvid: port.videos[0]?.bvid,
+            videoTitle: port.videos[0]?.title,
+            videoAuthor: port.videos[0]?.author || port.porter,
+          }))}
+          emptyText="没有符合当前筛选的移植条目。可以清空搜索，或改回“全部”。"
+        />
         <Pager page={currentPage} pageCount={pageCount} onPage={setPage} />
       </section>
     </div>

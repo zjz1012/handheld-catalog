@@ -4,9 +4,9 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Lock } from "lucide-react";
-import { Capsule } from "@/components/capsule";
-import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
+import { FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
+import { SteamGameList } from "@/components/steam-game-list";
 import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
 import { GAME_GENRES, devices, getHansGroup, hansCover, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
@@ -111,7 +111,7 @@ export function BrowseHans() {
     });
   }, [query, platform, deviceFilter, kind, status, dual, group, genre, sortBy, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
 
-  const pageSize = 24;
+  const pageSize = 30;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const currentPage = Math.min(page, pageCount);
   const visible = filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize);
@@ -318,24 +318,26 @@ export function BrowseHans() {
             <h2 className="section-title text-foreground">汉化作品</h2>
             <p className="text-sm text-muted-foreground">{filtered.length} 条结果</p>
           </div>
-          {filtered.length === 0 ? (
-            <Empty text="没有符合当前筛选的汉化条目。" />
-          ) : (
-            <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-              {visible.map((entry) => (
-                <Capsule
-                  key={entry.slug}
-                  href={`/hans/${entry.slug}`}
-                  title={entry.title}
-                  subtitle={getHansGroup(entry.groupSlug)?.name ?? entry.kind}
-                  meta={entry.status}
-                  mark={entry.kind}
-                  artKey={entry.slug}
-                  coverUrl={hansCover(entry)}
-                />
-              ))}
-            </div>
-          )}
+          <SteamGameList
+            items={visible.map((entry) => ({
+              id: `hans:${entry.slug}`,
+              href: `/hans/${entry.slug}`,
+              title: entry.title,
+              sourceBadge: getHansGroup(entry.groupSlug)?.name ?? entry.kind,
+              status: entry.status,
+              genres: entry.genres ?? ["其他佳作"],
+              systems: entry.systems,
+              deviceSlugs: entry.deviceSlugs,
+              summary: entry.summary,
+              updated: entry.updated,
+              coverUrl: hansCover(entry),
+              videoCount: entry.videos.length,
+              bvid: entry.videos[0]?.bvid,
+              videoTitle: entry.videos[0]?.title,
+              videoAuthor: entry.videos[0]?.author,
+            }))}
+            emptyText="没有符合当前筛选的汉化条目。"
+          />
           <Pager page={currentPage} pageCount={pageCount} onPage={setPage} />
         </section>
       </div>
