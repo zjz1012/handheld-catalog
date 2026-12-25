@@ -1,0 +1,36 @@
+{
+  "slug": "switch-guardian-heroes-hd",
+  "title": "守护英雄 HD",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《守护英雄 HD》的汉化发布或演示。视频作者为 哈士奇狸克。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV16xCxzYEH6",
+      "title": "NS/PC《守护英雄HD》汉化版发布",
+      "author": "哈士奇狸克",
+      "published": "2026-12-11",
+      "url": "https://www.bilibili.com/video/BV16xCxzYEH6/",
+      "why": "公开标题可核对 Switch 《守护英雄 HD》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/151248524a252801a193eb5de16a3072dc8fda90.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-11"
+}

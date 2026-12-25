@@ -1,0 +1,43 @@
+{
+  "slug": "switch-oot-remake",
+  "title": "塞尔达传说：时之笛重制版 Switch 移植",
+  "originalTitle": "塞尔达传说：时之笛重制版 Switch 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "木子说木子",
+  "summary": "B 站公开视频记录了《塞尔达传说：时之笛重制版 Switch 移植》在任天堂 Switch 原厂掌机上的民间移植与实测。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZwStzEEk8",
+      "title": "switch移植版 塞尔达传说时之笛重制版 已经可以正常游玩了 更新之后流畅太多了",
+      "author": "木子说木子",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1ZwStzEEk8/",
+      "why": "公开视频记录了《塞尔达传说：时之笛重制版 Switch 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/16b4fb6740b29f0ca2b449f95cb77a22837a578b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "nintendo-switch",
+  "name": "Nintendo Switch (OLED / Lite)",
+  "brand": "Nintendo",
+  "group": "hardware",
+  "os": [
+    "原厂系统"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreen": false,
+  "chip": "NVIDIA Tegra X1",
+  "ram": "4GB LPDDR4",
+  "display": "6.2 / 7 英寸 720p LCD / OLED",
+  "summary": "任天堂混合形态掌机，拥有海量民间中文汉化发布，以及活跃的社区原生移植与静态重编译作品。",
+  "notes": [
+    "本图鉴收录 Switch 平台的公开汉化发布与民间原生移植实测视频。",
+    "不同机型（续航版 / OLED / Lite）及超频设置可能影响帧率表现，请参考对应实测视频。"
+  ]
+}

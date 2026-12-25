@@ -101,10 +101,12 @@ function expandPortDeviceSlugs(entry) {
     return ["rg-ds", "ayn-thor", "ayaneo-pocket-ds", "ayaneo-flip-1s-ds"];
   }
 
-  // 4. Original console native ports (3DS / NDS / PS Vita): preserve explicit console devices
+  // 4. Original console native ports (3DS / NDS / PS Vita / Switch): preserve explicit console devices
   if (
-    /3ds\s*原厂|nds\s*原厂|psv\s*原厂|ps\s*vita/i.test(systemsText) ||
-    ((raw.has("nintendo-3ds") || raw.has("ps-vita")) && !raw.has("rg35xx-h") && !raw.has("retroid-pocket-5"))
+    /3ds\s*原厂|nds\s*原厂|psv\s*原厂|ps\s*vita|switch\s*原厂|nintendo\s*switch/i.test(systemsText) ||
+    ((raw.has("nintendo-3ds") || raw.has("ps-vita") || raw.has("nintendo-switch")) &&
+      !raw.has("rg35xx-h") &&
+      !raw.has("retroid-pocket-5"))
   ) {
     return [...raw];
   }
@@ -191,6 +193,14 @@ function expandHansDeviceSlugs(entry) {
   }
   if (!sysSet.has("PSV") && !sysSet.has("PSP") && !sysSet.has("PS1")) {
     out.delete("ps-vita");
+  }
+
+  // Switch platform -> Nintendo Switch original console
+  if (sysSet.has("Switch")) {
+    out.add("nintendo-switch");
+  }
+  if (!sysSet.has("Switch")) {
+    out.delete("nintendo-switch");
   }
 
   // High-perf platforms (PS2/Switch/PSV/PSP/DC) -> Android + PC handhelds, exclude low-end Linux if not explicitly suited
