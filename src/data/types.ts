@@ -31,6 +31,20 @@ export type VideoRef = {
   coverUrl?: string;
 };
 
+export const GAME_GENRES = [
+  "RPG 角色扮演",
+  "动作平台",
+  "策略战棋",
+  "文字冒险",
+  "射击弹幕",
+  "格斗竞技",
+  "竞速体育",
+  "模拟休闲",
+  "其他佳作",
+] as const;
+
+export type GameGenre = (typeof GAME_GENRES)[number];
+
 export type PortEntry = {
   slug: string;
   title: string;
@@ -45,6 +59,7 @@ export type PortEntry = {
   deviceSlugs: string[];
   systems: string[];
   dualScreenRelevant: boolean;
+  genres?: string[];
   videos: VideoRef[];
   sources: { label: string; detail: string }[];
   updated: string;
@@ -71,6 +86,7 @@ export type HansEntry = {
   deviceSlugs: string[];
   systems: string[];
   dualScreenRelevant: boolean;
+  genres?: string[];
   videos: VideoRef[];
   sources: { label: string; detail: string }[];
   updated: string;

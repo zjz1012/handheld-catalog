@@ -9,7 +9,7 @@ import { Empty, FilterAside, FilterBlock, FilterSelect, Pager } from "@/componen
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
 import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
-import { devices, getHansGroup, hansCover, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
+import { GAME_GENRES, devices, getHansGroup, hansCover, hansEntries, hansGroups, type HansKind, type HansStatus } from "@/data/catalog";
 
 const platformOptions = [
   "全部",
@@ -43,6 +43,7 @@ export function BrowseHans() {
   const [status, setStatus] = useState<HansStatus | "全部">("全部");
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [group, setGroup] = useState("全部");
+  const [genre, setGenre] = useState("全部");
   const [sortBy, setSortBy] = useState<HansSort>("实测优先");
   const [onlyMyDevices, setOnlyMyDevices] = useState(false);
   const [onlyWithVideo, setOnlyWithVideo] = useState(false);
@@ -68,6 +69,7 @@ export function BrowseHans() {
       const matchDual =
         dual === "全部" || (dual === "双屏" ? entry.dualScreenRelevant : !entry.dualScreenRelevant);
       const matchGroup = group === "全部" || entry.groupSlug === group;
+      const matchGenre = genre === "全部" || (entry.genres ?? ["其他佳作"]).includes(genre);
       const matchMyDevice =
         !onlyMyDevices ||
         myDevices.length === 0 ||
@@ -82,6 +84,7 @@ export function BrowseHans() {
         matchStatus &&
         matchDual &&
         matchGroup &&
+        matchGenre &&
         matchMyDevice &&
         matchVideo &&
         matchFav
@@ -106,7 +109,7 @@ export function BrowseHans() {
       if (scoreB !== scoreA) return scoreB - scoreA;
       return b.updated.localeCompare(a.updated);
     });
-  }, [query, platform, deviceFilter, kind, status, dual, group, sortBy, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
+  }, [query, platform, deviceFilter, kind, status, dual, group, genre, sortBy, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
 
   const pageSize = 24;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -191,6 +194,19 @@ export function BrowseHans() {
                 setPage(1);
               }}
               options={platformOptions}
+            />
+          </FilterBlock>
+          <FilterBlock title="游戏类型">
+            <FilterSelect
+              value={genre}
+              onChange={(value) => {
+                setGenre(value);
+                setPage(1);
+              }}
+              options={[
+                { value: "全部", label: "全部类型" },
+                ...GAME_GENRES.map((g) => ({ value: g, label: g })),
+              ]}
             />
           </FilterBlock>
           <FilterBlock title="组别">

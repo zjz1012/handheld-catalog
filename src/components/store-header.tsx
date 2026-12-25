@@ -11,6 +11,7 @@ import { Input } from "@/components/ui/input";
 
 const nav = [
   { href: "/", label: "商店首页" },
+  { href: "/games", label: "按类型逛" },
   { href: "/ports", label: "移植区" },
   { href: "/hans", label: "汉化组" },
   { href: "/devices", label: "机型库" },

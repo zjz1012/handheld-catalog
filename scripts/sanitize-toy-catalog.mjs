@@ -167,6 +167,27 @@ for (const p of allKeptPorts) for (const v of p.videos ?? []) videoSet.add(v.bvi
 for (const h of allKeptHans) for (const v of h.videos ?? []) videoSet.add(v.bvid);
 for (const v of meta.backgroundVideos ?? []) videoSet.add(v.bvid);
 
+const genreCountMap = new Map();
+for (const item of [...allKeptPorts, ...allKeptHans]) {
+  for (const g of item.genres ?? ["其他佳作"]) {
+    genreCountMap.set(g, (genreCountMap.get(g) || 0) + 1);
+  }
+}
+const genreOrder = [
+  "RPG 角色扮演",
+  "动作平台",
+  "策略战棋",
+  "文字冒险",
+  "射击弹幕",
+  "格斗竞技",
+  "竞速体育",
+  "模拟休闲",
+  "其他佳作",
+];
+const genreCounts = genreOrder
+  .map((name) => ({ name, count: genreCountMap.get(name) || 0 }))
+  .filter((x) => x.count > 0);
+
 writeJson("home-summary.json", {
   counts: {
     ports: allKeptPorts.length,
@@ -175,6 +196,7 @@ writeJson("home-summary.json", {
     devices: devices.length,
     videos: videoSet.size,
   },
+  genreCounts,
   spotlightCover: spotlightEntry ? coverOfHans(spotlightEntry) : "",
   pickedPorts: pickedPorts.map((p) => ({
     slug: p.slug,

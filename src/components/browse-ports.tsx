@@ -8,7 +8,7 @@ import { Capsule } from "@/components/capsule";
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
 import { useToyRuntime } from "@/components/toy-runtime";
 import { Input } from "@/components/ui/input";
-import { devices, portCover, ports, type OsFamily, type PortEntry, type PortStatus } from "@/data/catalog";
+import { GAME_GENRES, devices, portCover, ports, type OsFamily, type PortEntry, type PortStatus } from "@/data/catalog";
 
 const statuses: Array<PortStatus | "全部"> = ["全部", "实测可玩", "官方收录", "需调优"];
 const pageSize = 24;
@@ -24,6 +24,7 @@ export function BrowsePorts() {
   const [dual, setDual] = useState<"全部" | "双屏" | "单屏">("全部");
   const [status, setStatus] = useState<PortStatus | "全部">("全部");
   const [kind, setKind] = useState<PortEntry["kind"] | "全部">("全部");
+  const [genre, setGenre] = useState<string>("全部");
   const [sortBy, setSortBy] = useState<PortSort>("实测优先");
   const [onlyMyDevices, setOnlyMyDevices] = useState(false);
   const [onlyWithVideo, setOnlyWithVideo] = useState(false);
@@ -48,6 +49,7 @@ export function BrowsePorts() {
         dual === "全部" || (dual === "双屏" ? port.dualScreenRelevant : !port.dualScreenRelevant);
       const matchStatus = status === "全部" || port.status === status;
       const matchKind = kind === "全部" || port.kind === kind;
+      const matchGenre = genre === "全部" || (port.genres ?? ["其他佳作"]).includes(genre);
       const matchMyDevice =
         !onlyMyDevices ||
         myDevices.length === 0 ||
@@ -61,6 +63,7 @@ export function BrowsePorts() {
         matchDual &&
         matchStatus &&
         matchKind &&
+        matchGenre &&
         matchMyDevice &&
         matchVideo &&
         matchFav
@@ -85,7 +88,7 @@ export function BrowsePorts() {
       if (scoreB !== scoreA) return scoreB - scoreA;
       return b.updated.localeCompare(a.updated);
     });
-  }, [query, os, deviceFilter, dual, status, kind, sortBy, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
+  }, [query, os, deviceFilter, dual, status, kind, genre, sortBy, onlyMyDevices, onlyWithVideo, onlyFavorites, myDevices, favorites]);
 
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const currentPage = Math.min(page, pageCount);
@@ -178,6 +181,19 @@ export function BrowsePorts() {
               </button>
             ))}
           </div>
+        </FilterBlock>
+        <FilterBlock title="游戏类型">
+          <FilterSelect
+            value={genre}
+            onChange={(value) => {
+              setGenre(value);
+              setPage(1);
+            }}
+            options={[
+              { value: "全部", label: "全部类型" },
+              ...GAME_GENRES.map((g) => ({ value: g, label: g })),
+            ]}
+          />
         </FilterBlock>
         <FilterBlock title="进阶筛选（关注解锁）">
           <div className="space-y-2">

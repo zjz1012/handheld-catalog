@@ -33,7 +33,7 @@ const featured = [
 export function ToyHomePage() {
   const spotlight = featured[0];
   const queue = featured.slice(1);
-  const { counts, spotlightCover, pickedPorts, recent } = homeSummary;
+  const { counts, genreCounts, spotlightCover, pickedPorts, recent } = homeSummary;
 
   return (
     <div className="space-y-6 lg:space-y-8">
@@ -86,6 +86,29 @@ export function ToyHomePage() {
         <HubCard href="/hans" title="汉化组" count={`${counts.hansEntries} 条`} text={`${counts.hansGroups} 个组别与多平台汉化`} />
         <HubCard href="/devices" title="机型库" count={`${counts.devices} 台`} text="按系统与双屏对比选机" />
         <HubCard href="/search" title="全站搜索" count={`${counts.ports + counts.hansEntries} 条`} text={`${counts.videos} 个 B 站实测视频可检索`} />
+      </section>
+
+      <section className="space-y-3">
+        <div className="flex items-center justify-between">
+          <h2 className="section-title text-foreground">按游戏类型逛</h2>
+          <Link href="/games" className="text-sm text-primary hover:text-foreground">
+            进入游戏库 →
+          </Link>
+        </div>
+        <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4">
+          {(genreCounts ?? [])
+            .filter((g) => g.name !== "其他佳作")
+            .map((g) => (
+              <Link
+                key={g.name}
+                href={`/games?genre=${encodeURIComponent(g.name)}`}
+                className="panel flex items-center justify-between gap-2 px-3.5 py-3 transition hover:border-primary/50"
+              >
+                <span className="truncate text-sm font-medium text-foreground">{g.name}</span>
+                <span className="shrink-0 text-xs font-medium text-primary">{g.count}</span>
+              </Link>
+            ))}
+        </div>
       </section>
 
       <section className="space-y-3">

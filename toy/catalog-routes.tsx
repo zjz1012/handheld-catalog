@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { BrowseDevices } from "@/components/browse-devices";
+import { BrowseGames } from "@/components/browse-games";
 import { BrowseHans } from "@/components/browse-hans";
 import { BrowsePorts } from "@/components/browse-ports";
 import { SearchResults } from "@/components/search-results";
@@ -12,6 +13,7 @@ import { PortDetailView } from "@/views/port-detail";
 import { VideoDetailView } from "@/views/video-detail";
 
 function detailTitleFor(pathname: string) {
+  if (pathname === "/games") return "按游戏类型逛 · 掌机巷";
   if (pathname === "/ports") return "移植区 · 掌机巷";
   if (pathname === "/hans") return "汉化组 · 掌机巷";
   if (pathname === "/devices") return "机型库 · 掌机巷";
@@ -50,6 +52,7 @@ export default function CatalogRoutes({
     document.title = detailTitleFor(pathname);
   }, [pathname]);
 
+  if (pathname === "/games") return <BrowseGames />;
   if (pathname === "/ports") return <BrowsePorts />;
   if (pathname === "/hans") return <BrowseHans />;
   if (pathname === "/devices") return <BrowseDevices />;

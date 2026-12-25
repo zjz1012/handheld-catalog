@@ -4,10 +4,15 @@ import { PortAboutCard } from "@/components/entry-guide";
 import { StatusBadge } from "@/components/status-badge";
 import { SideFact, StoreDetail, VideoGallery } from "@/components/store-detail";
 import { Badge } from "@/components/ui/badge";
-import { getDevice, portCover, ports, portTags, type PortEntry } from "@/data/catalog";
+import { getDevice, portCover, ports, portTags, relatedCrossEntries, type PortEntry } from "@/data/catalog";
 
 export function PortDetailView({ port }: { port: PortEntry }) {
-  const related = ports.filter((item) => item.slug !== port.slug).slice(0, 3);
+  const crossRelated = relatedCrossEntries(port.title, `/ports/${port.slug}`, 6);
+  const fallbackRelated = crossRelated.length > 0
+    ? []
+    : ports
+        .filter((item) => item.slug !== port.slug && (item.genres ?? []).some((g) => (port.genres ?? []).includes(g)))
+        .slice(0, 3);
   const cover = portCover(port);
   const firstVideoCover = port.videos[0]?.coverUrl;
   const showTopCover = cover && !(port.videos.length > 0 && (!firstVideoCover || cover === firstVideoCover));
@@ -27,6 +32,11 @@ export function PortDetailView({ port }: { port: PortEntry }) {
           <StatusBadge status={port.status} />
           <Badge variant="outline">{port.kind}</Badge>
           <Badge variant="outline">{port.fileNeed}</Badge>
+          {(port.genres ?? []).map((g) => (
+            <Link key={g} href={`/games?genre=${encodeURIComponent(g)}`}>
+              <Badge variant="secondary" className="hover:border-primary/50">{g}</Badge>
+            </Link>
+          ))}
         </>
       }
       media={
@@ -62,18 +72,31 @@ export function PortDetailView({ port }: { port: PortEntry }) {
       tags={portTags(port)}
       related={
         <div className="grid gap-3 sm:grid-cols-3">
-          {related.map((item) => (
-            <Capsule
-              key={item.slug}
-              href={`/ports/${item.slug}`}
-              title={item.title}
-              subtitle={item.kind}
-              meta={item.status}
-              mark={item.originalTitle}
-              artKey={item.slug}
-              coverUrl={portCover(item)}
-            />
-          ))}
+          {crossRelated.length > 0
+            ? crossRelated.map((item) => (
+                <Capsule
+                  key={item.href}
+                  href={item.href}
+                  title={item.title}
+                  subtitle={`${item.badge} · ${item.sub}`}
+                  meta={item.badge}
+                  mark={item.sub}
+                  artKey={item.artKey}
+                  coverUrl={item.coverUrl}
+                />
+              ))
+            : fallbackRelated.map((item) => (
+                <Capsule
+                  key={item.slug}
+                  href={`/ports/${item.slug}`}
+                  title={item.title}
+                  subtitle={item.kind}
+                  meta={item.status}
+                  mark={item.originalTitle}
+                  artKey={item.slug}
+                  coverUrl={portCover(item)}
+                />
+              ))}
         </div>
       }
     />

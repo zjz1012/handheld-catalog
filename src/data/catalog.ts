@@ -21,10 +21,12 @@ import newPorts5Json from "./generated/new-ports-5.json";
 import newPorts6Json from "./generated/new-ports-6.json";
 import type { Device, HansEntry, HansGroup, PortEntry, SearchHit, VideoRef } from "./types";
 
+export { GAME_GENRES } from "./types";
 export type {
   Device,
   DeviceKind,
   FileNeed,
+  GameGenre,
   HansEntry,
   HansGroup,
   HansKind,
@@ -181,6 +183,51 @@ export function deviceCover(device: Device) {
   let hash = 0;
   for (const char of device.slug) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
   return hansCover(relatedHans[hash % relatedHans.length]);
+}
+
+export function relatedCrossEntries(title: string, excludeHref: string, limit = 6) {
+  const base = title
+    .replace(/（[^）]*）|\([^)]*\)|\[[^\]]*\]|【[^】]*】/g, "")
+    .replace(/(switch|3ds|nds|psv|psp|gba|gbc|ps2|ps1|sfc|fc|autorun|portmaster|移植版?|汉化版?|完全版?|中文版?|重制版?|remastered|hd|3d|pc|掌机版?)/gi, "")
+    .replace(/[\s·\-—:：!！?？~～+]+/g, "")
+    .toLowerCase();
+  if (base.length < 2) return [];
+  const prefix = base.slice(0, Math.min(6, base.length));
+
+  const out: Array<{ href: string; title: string; badge: string; sub: string; coverUrl?: string; artKey: string }> = [];
+  for (const p of ports) {
+    const href = `/ports/${p.slug}`;
+    if (href === excludeHref) continue;
+    const norm = `${p.title} ${p.originalTitle}`.replace(/[\s·\-—:：!！?？~～+]+/g, "").toLowerCase();
+    if (norm.includes(prefix)) {
+      out.push({
+        href,
+        title: p.title,
+        badge: "移植",
+        sub: p.systems[0] || p.kind,
+        coverUrl: portCover(p),
+        artKey: p.slug,
+      });
+      if (out.length >= limit) return out;
+    }
+  }
+  for (const h of hansEntries) {
+    const href = `/hans/${h.slug}`;
+    if (href === excludeHref) continue;
+    const norm = h.title.replace(/[\s·\-—:：!！?？~～+]+/g, "").toLowerCase();
+    if (norm.includes(prefix)) {
+      out.push({
+        href,
+        title: h.title,
+        badge: "汉化",
+        sub: h.systems[0] || h.kind,
+        coverUrl: hansCover(h),
+        artKey: h.slug,
+      });
+      if (out.length >= limit) return out;
+    }
+  }
+  return out;
 }
 
 export function searchCatalog(query: string): SearchHit[] {

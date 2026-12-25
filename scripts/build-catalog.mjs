@@ -68,6 +68,69 @@ const pmAvailMap = fs.existsSync(pmAvailMapPath)
   ? JSON.parse(fs.readFileSync(pmAvailMapPath, "utf8"))
   : {};
 
+const pmGenreMapPath = path.join(root, "content/pm-genre-map.json");
+const pmGenreMap = fs.existsSync(pmGenreMapPath)
+  ? JSON.parse(fs.readFileSync(pmGenreMapPath, "utf8"))
+  : {};
+
+const genreRules = [
+  [
+    "RPG 角色扮演",
+    /(rpg|arpg|jrpg|角色扮演|宝可梦|口袋妖怪|pokemon|最终幻想|final fantasy|\bff\d|勇者斗恶龙|dragon quest|\bdq\d|仙剑|轩辕剑|幻想三国志|武林群侠|金庸|新绝代双骄|刀剑封魔录|天河传说|重装机兵|女神异闻录|persona|真女神转生|真·女神转生|伊苏|ys\b|轨迹|英雄传说|传说|tales of|黄金太阳|格兰蒂亚|光明|露娜|世界树|怪物猎人|monster hunter|上古卷轴|辐射|fallout|无主之地|巫师|博德之门|暗黑|diablo|异度|王国之心|数码宝贝|圣剑传说|永恒传说|深渊传说|时空之轮|地球冒险|mother|炼金工房|炼金术师|法老控|宝可梦|星之海洋|神界|歧路旅人|八方旅人|梦幻之星|鲁多拉|龙战士|塞尔达|zelda)/i,
+  ],
+  [
+    "策略战棋",
+    /(srpg|slg|rts|战棋|策略|模拟战略|即时战略|火焰纹章|火焰之纹章|fire emblem|超级机器人大战|机战|皇家骑士团|天地劫|三国志|曹操传|三国群英传|魔兽争霸|红警|红色警戒|星际争霸|沙丘|英雄无敌|文明|高级战争|梦幻模拟战|风花雪月|交叉领域|魔界战记|游戏王|卡牌|卡片召唤师|尖塔奇兵|slay the spire|塔防|植物大战僵尸|超越光速|ftl|将棋|象棋|围棋|棋盘|军师|太阁立志传|信长之野望|大航海|提亚拉之泪|召唤之夜|传颂之物|圣女战旗|战国)/i,
+  ],
+  [
+    "动作平台",
+    /(动作|平台|横版|银河城|metroidvania|肉鸽|roguelike|马里奥|马力欧|mario|洛克人|megaman|星之卡比|kirby|索尼克|sonic|咚奇刚|大金刚|空洞骑士|hollow knight|蔚蓝|celeste|死亡细胞|渎神|艾希|茶杯头|战神|god of war|忍龙|忍者龙剑传|忍者|恶魔城|castlevania|密特罗德|银河战士|鬼泣|猎天使魔女|怪物猎人|蝙蝠侠|美国队长|蜘蛛侠|如龙|刺客信条|合金装备|波斯王子|古墓丽影|镜之边缘|狡狐大冒险|瑞奇与叮当|古惑狼|风之克罗诺亚|瓦里奥|路易吉|皮克敏|黑神话|悟空|只狼|黑魂|艾尔登|仁王|雨血|怒之铁拳|双截龙|恐龙快打|三国战纪|吞食天地|清版|格斗动作|冒险岛|出击飞龙|热血|魔界村|炸弹人|铲子骑士|武士零|光明旅者|信使|血污)/i,
+  ],
+  [
+    "文字冒险",
+    /(avg|galgame|gal\b|乙女|文字|视觉小说|推理解谜|推理|侦探|逆转裁判|大逆转|弹丸论破|极限脱出|命运石之门|寒蝉|海猫|白色相簿|秋之回忆|心跳回忆|爱相随|名侦探柯南|神探伽利略|流行之神|镰鼬之夜|弟切草|街\b|428|樱花大战|人狼村|千里的棋谱|谜|剧情|恋爱|美男|甜小丑|神凪|空蝉|五彩斑斓|remember11|ever17|never7|key社|air\b|clannad|kanon|夜行侦探|赤川次郎|不可思议的游戏|向日葵|小说)/i,
+  ],
+  [
+    "射击弹幕",
+    /(fps|tps|stg|射击|弹幕|飞行射击|打飞机|魂斗罗|合金弹头|东方|touhou|花映塚|星莲船|红魔乡|妖妖梦|永夜抄|雷电|斑鸠|沙罗曼蛇|宇宙巡航机|彩京|怒首领蜂|空牙|狼牙|星际火狐|皇牌空战|铁甲飞龙|毁灭战士|doom|雷神之锤|quake|半条命|half-life|反恐精英|cs\b|使命召唤|生化危机|恐龙危机|细胞分裂|007|光环|halo|死亡扳机|霰弹枪|核烈焰|火枪英雄|重装火力|重装机枪|武装雄狮|高达战斗|机甲武装|太空射击|挺进地牢|以撒)/i,
+  ],
+  [
+    "格斗竞技",
+    /(ftg|格斗|拳皇|kof|街霸|街头霸王|street fighter|少年街霸|铁拳|tekken|大乱斗|smash|侍魂|饿狼|月华剑士|罪恶装备|苍翼默示录|死或生|灵魂能力|刀魂|真人快打|龙珠|火影|海贼王|死神|圣斗士|jojo|幽游白书|乱斗|顶上决战|snk|capcom|对战|格斗家|北斗|变形金刚)/i,
+  ],
+  [
+    "竞速体育",
+    /(赛车|竞速|飙车|漂移|跑车|摩托|极品飞车|gt赛车|跑车浪漫之旅|马里奥赛车|马车|头文字d|山脊赛车|真实赛车|地平线|f-zero|四驱|迷你四驱|体育|足球|篮球|网球|棒球|高尔夫|拳击|实况足球|fifa|闪电十一人|足球小将|口袋足球|欢乐足球|nba|灌篮|网球王子|第一神拳|极限国度|极限摩托|滑板|滑雪)/i,
+  ],
+  [
+    "模拟休闲",
+    /(模拟|经营|养成|休闲|益智|解谜|音游|节奏|音乐|消除|方块|牧场物语|星露谷|符文工房|矿石镇|动物森友会|我的世界|minecraft|泰拉瑞亚|terraria|大富翁|桃太郎电铁|虚拟人生|便利店|开罗|我的暑假|节奏天国|应援团|初音|太鼓|偶活|偶像|闪耀路标|俄罗斯方块|泡泡龙|噗哟噗哟|雷顿教授|幽灵诡计|瓦里奥制造|转转瓦里奥|魔塔|推箱子|扫雷|数独|棋|钓鱼|宠物|任天狗|电子宠物|涂鸦|派对|马里奥派对|财富磨坊|风车磨坊)/i,
+  ],
+];
+
+function inferGenres(entry) {
+  if (Array.isArray(entry.genres) && entry.genres.length > 0) return entry.genres;
+  const pmHits = pmGenreMap[String(entry.slug || "").toLowerCase()];
+  if (Array.isArray(pmHits) && pmHits.length > 0) return pmHits;
+
+  const text = [
+    entry.title,
+    entry.originalTitle,
+    ...(entry.videos ?? []).map((v) => v.title),
+  ]
+    .filter(Boolean)
+    .join(" ");
+
+  const matched = [];
+  for (const [genre, re] of genreRules) {
+    if (re.test(text)) {
+      matched.push(genre);
+      if (matched.length >= 2) break;
+    }
+  }
+  return matched.length > 0 ? matched : ["其他佳作"];
+}
+
 function expandPortDeviceSlugs(entry) {
   const raw = new Set(entry.deviceSlugs ?? []);
   const systemsText = (entry.systems ?? []).join(" ");
@@ -261,6 +324,7 @@ const allPorts = readDir("content/ports").map((entry) => ({
   ...entry,
   status: normalizePortStatus(entry),
   deviceSlugs: expandPortDeviceSlugs(entry),
+  genres: inferGenres(entry),
 }));
 
 const hansGroups = readDir("content/groups").filter((group) => !group.slug.startsWith("author-"));
@@ -299,6 +363,7 @@ const allHansEntries = readDir("content/hans").map((entry) => ({
   groupSlug: resolveHansGroupSlug(entry),
   status: normalizeHansStatus(entry),
   deviceSlugs: expandHansDeviceSlugs(entry),
+  genres: inferGenres(entry),
 }));
 
 const ports = allPorts.filter((p) => !newPortSlugs.has(p.slug));
