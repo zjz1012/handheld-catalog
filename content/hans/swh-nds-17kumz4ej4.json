@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-17kumz4ej4",
+  "title": "百战天虫 开战时刻 Worms Open Warfare NDS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《百战天虫 开战时刻 Worms Open Warfare NDS》的汉化发布或演示。视频作者为 洛轩lxz。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV17kUMz4Ej4",
+      "title": "[个人汉化分享] 百战天虫 开战时刻 Worms Open Warfare NDS",
+      "author": "洛轩lxz",
+      "published": "2026-12-16",
+      "url": "https://www.bilibili.com/video/BV17kUMz4Ej4/",
+      "why": "公开标题可核对 NDS 《百战天虫 开战时刻 Worms Open Warfare NDS》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/795169c3b57ccf5c9fd027c9a7fae768f1a32585.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-16"
+}

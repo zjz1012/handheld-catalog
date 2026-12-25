@@ -1,0 +1,43 @@
+{
+  "slug": "swp-psv-1qds56tejg",
+  "title": "生化危机4 PSV 移植",
+  "originalTitle": "生化危机4 PSV 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Zarathusitra",
+  "summary": "B 站公开视频记录了《生化危机4 PSV 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 PSV 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "ps-vita"
+  ],
+  "systems": [
+    "PSV 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Qds56tEjg",
+      "title": "【移植演示】第3个版本 《生化危机4》（catchurupreto8603版） for vita（中期预览演示）",
+      "author": "Zarathusitra",
+      "published": "2026-11-14",
+      "url": "https://www.bilibili.com/video/BV1Qds56tEjg/",
+      "why": "公开视频记录了《生化危机4 PSV 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4cb35bdb4d3e437ddc83147d3192dfeb65fa18a2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-14"
+}

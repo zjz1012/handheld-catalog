@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1zw411q7qu",
+  "title": "狐狸牧场",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《狐狸牧场》的汉化发布或演示。视频作者为 好玩酱-。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ZW411Q7qu",
+      "title": "Switch上的魔物猎人GU要中文化了！！赤狐的个人对这次中文化的看法《狐狸牧场》",
+      "author": "好玩酱-",
+      "published": "2018-08-28",
+      "url": "https://www.bilibili.com/video/BV1ZW411Q7qu/",
+      "why": "公开标题可核对 Switch 《狐狸牧场》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ab5a6c883ac3dadb74d08ae217c41bc9f5d08569.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2018-08-28"
+}

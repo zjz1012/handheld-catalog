@@ -1,0 +1,43 @@
+{
+  "slug": "swp-android-1ja1lzienb",
+  "title": "安卓原生移植 v0.1.13 实机测试：辅助瞄准 + 录像带风格滤镜（拯救者Y700",
+  "originalTitle": "安卓原生移植 v0.1.13 实机测试：辅助瞄准 + 录像带风格滤镜（拯救者Y700",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "SamwiseTheBrave",
+  "summary": "B 站公开视频记录了《安卓原生移植 v0.1.13 实机测试：辅助瞄准 + 录像带风格滤镜（拯救者Y700》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Android 掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ja1LziENb",
+      "title": "【生化危机6】安卓原生移植 v0.1.13 实机测试：辅助瞄准 + 录像带风格滤镜（拯救者Y700 / 720P）",
+      "author": "SamwiseTheBrave",
+      "published": "2026-11-29",
+      "url": "https://www.bilibili.com/video/BV1ja1LziENb/",
+      "why": "公开视频记录了《安卓原生移植 v0.1.13 实机测试：辅助瞄准 + 录像带风格滤镜（拯救者Y700》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/645ff7d4dfe8411a05998e60a83bee5ad2f8b065.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-29"
+}

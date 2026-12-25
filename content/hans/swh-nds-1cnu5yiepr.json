@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1cnu5yiepr",
+  "title": "应援团2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《应援团2》的汉化发布或演示。视频作者为 没有电车的毒男。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1cnU5YiEPr",
+      "title": "苦等13年的OSU前身汉化！NDS《应援团2》汉化发布！",
+      "author": "没有电车的毒男",
+      "published": "2024-11-15",
+      "url": "https://www.bilibili.com/video/BV1cnU5YiEPr/",
+      "why": "公开标题可核对 NDS 《应援团2》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cb159f6745c5525ef37daeec294dccadb8f85c82.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-11-15"
+}

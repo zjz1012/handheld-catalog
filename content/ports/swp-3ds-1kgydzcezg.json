@@ -1,0 +1,43 @@
+{
+  "slug": "swp-3ds-1kgydzcezg",
+  "title": "3DS生化危机4(GameCube)移植版PuebloCTR项目",
+  "originalTitle": "3DS生化危机4(GameCube)移植版PuebloCTR项目",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Dean_Charpen",
+  "summary": "B 站公开视频记录了《3DS生化危机4(GameCube)移植版PuebloCTR项目》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 3DS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1kgyDzCEZG",
+      "title": "【下屏汉化】3DS生化危机4(GameCube)移植版PuebloCTR项目",
+      "author": "Dean_Charpen",
+      "published": "2026-11-23",
+      "url": "https://www.bilibili.com/video/BV1kgyDzCEZG/",
+      "why": "公开视频记录了《3DS生化危机4(GameCube)移植版PuebloCTR项目》的实机运行与移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a90c0514c9469d2f5a9d5f9bc70ab254c14ca1a2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-23"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-11u411s7k4",
+  "title": "勇者斗恶龙 怪兽篇 特瑞的神奇王国 3D",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《勇者斗恶龙 怪兽篇 特瑞的神奇王国 3D》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV11u411s7k4",
+      "title": "3DS游戏《勇者斗恶龙 怪兽篇 特瑞的神奇王国 3D》菜单汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2023-05-29",
+      "url": "https://www.bilibili.com/video/BV11u411s7k4/",
+      "why": "公开标题可核对 3DS 《勇者斗恶龙 怪兽篇 特瑞的神奇王国 3D》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/76a92c37324e8e05d81ca864974c93a2fbd5b7d2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-05-29"
+}

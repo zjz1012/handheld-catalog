@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-12f411c74c",
+  "title": "哆啦A梦 大雄的宇宙英雄记",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《哆啦A梦 大雄的宇宙英雄记》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV12F411c74c",
+      "title": "3DS游戏《哆啦A梦 大雄的宇宙英雄记》汉化发布",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-08-07",
+      "url": "https://www.bilibili.com/video/BV12F411c74c/",
+      "why": "公开标题可核对 3DS 《哆啦A梦 大雄的宇宙英雄记》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/beedb22137a0a02c9ad88d3520e8f1bf48c93e12.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-08-07"
+}

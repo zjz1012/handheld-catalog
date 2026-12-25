@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1he41157ns",
+  "title": "NS FIFA22 FIFA23传奇球员补丁 球员名汉化，22ai增强，训练加速，c",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《NS FIFA22 FIFA23传奇球员补丁 球员名汉化，22ai增强，训练加速，c》的汉化发布或演示。视频作者为 撞城车。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1He41157ns",
+      "title": "NS FIFA22 FIFA23传奇球员补丁 球员名汉化，22ai增强，训练加速，cctv5，衣服，中国传奇！留下这两个补丁我就不再做补丁了，大家自己简介下载？",
+      "author": "撞城车",
+      "published": "2022-10-10",
+      "url": "https://www.bilibili.com/video/BV1He41157ns/",
+      "why": "公开标题可核对 Switch 《NS FIFA22 FIFA23传奇球员补丁 球员名汉化，22ai增强，训练加速，c》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/22886bbecc42e850c39c068d53c52f88fb123b85.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-10-10"
+}

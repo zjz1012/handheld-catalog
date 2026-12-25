@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1cehnzkebp",
+  "title": "3DS上的爽快做饭游戏！约翰尼的疯狂打工日汉化发布！【汉化发布的地方",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《3DS上的爽快做饭游戏！约翰尼的疯狂打工日汉化发布！【汉化发布的地方》的汉化发布或演示。视频作者为 没有电车的毒男。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1CeHnzKEBp",
+      "title": "3DS上的爽快做饭游戏！约翰尼的疯狂打工日汉化发布！【汉化发布的地方#9】",
+      "author": "没有电车的毒男",
+      "published": "2025-10-01",
+      "url": "https://www.bilibili.com/video/BV1CeHnzKEBp/",
+      "why": "公开标题可核对 3DS 《3DS上的爽快做饭游戏！约翰尼的疯狂打工日汉化发布！【汉化发布的地方》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3e29fc9dd85f3128fd30b8ba3b24f0eec28e1add.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-10-01"
+}

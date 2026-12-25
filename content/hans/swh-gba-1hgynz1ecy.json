@@ -1,0 +1,34 @@
+{
+  "slug": "swh-gba-1hgynz1ecy",
+  "title": "2026年12月汉化升级的GBA游戏 黄金太阳-开启的封印中文版 发布 这次应该是完",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBA"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBA 作品《2026年12月汉化升级的GBA游戏 黄金太阳-开启的封印中文版 发布 这次应该是完》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1HGyNz1ECy",
+      "title": "【中文GBA】2026年12月汉化升级的GBA游戏 黄金太阳-开启的封印中文版 发布 这次应该是完美版了",
+      "author": "全游360",
+      "published": "2026-12-12",
+      "url": "https://www.bilibili.com/video/BV1HGyNz1ECy/",
+      "why": "公开标题可核对 GBA 《2026年12月汉化升级的GBA游戏 黄金太阳-开启的封印中文版 发布 这次应该是完》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1d70ac455747b09189dcaa6fe1a9ec21fd88fbdc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-12"
+}

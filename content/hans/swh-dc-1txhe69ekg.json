@@ -1,0 +1,34 @@
+{
+  "slug": "swh-dc-1txhe69ekg",
+  "title": "DC 纯情房东俏房客2 Love Hina - Smile Again (Japan",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "DC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 DC 作品《DC 纯情房东俏房客2 Love Hina - Smile Again (Japan》的汉化发布或演示。视频作者为 佐祐理不知道。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1TxHE69EKG",
+      "title": "【汉化发布】DC 纯情房东俏房客2 Love Hina - Smile Again (Japan) AI辅助汉化版 2026.10.5",
+      "author": "佐祐理不知道",
+      "published": "2026-10-05",
+      "url": "https://www.bilibili.com/video/BV1TxHE69EKG/",
+      "why": "公开标题可核对 DC 《DC 纯情房东俏房客2 Love Hina - Smile Again (Japan》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a5ef497f063ab0519b9df0cf5b1de2f5fdfcf4c2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-05"
+}

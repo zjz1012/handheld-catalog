@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ps1-1mfwb6ze2a",
+  "title": "安琪莉可 天空之镇魂歌 游戏汉化补丁发布(含简体和繁体) v1.0.0",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《安琪莉可 天空之镇魂歌 游戏汉化补丁发布(含简体和繁体) v1.0.0》的汉化发布或演示。视频作者为 宮晴語。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1mfWb6ZE2A",
+      "title": "[PS1] 安琪莉可 天空之镇魂歌 游戏汉化补丁发布(含简体和繁体) v1.0.0",
+      "author": "宮晴語",
+      "published": "2026-11-09",
+      "url": "https://www.bilibili.com/video/BV1mfWb6ZE2A/",
+      "why": "公开标题可核对 PS1 《安琪莉可 天空之镇魂歌 游戏汉化补丁发布(含简体和繁体) v1.0.0》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e5b4ec0ca672677412b8ad6f57ccea08a9da9887.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-09"
+}

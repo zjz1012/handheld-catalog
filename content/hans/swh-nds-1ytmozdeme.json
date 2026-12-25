@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1ytmozdeme",
+  "title": "NDS游戏／异度传说1+2汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《NDS游戏／异度传说1+2汉化版》的汉化发布或演示。视频作者为 莉琪雅-斯珀杜恩。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1YTmozDEme",
+      "title": "NDS游戏／异度传说1+2汉化版",
+      "author": "莉琪雅-斯珀杜恩",
+      "published": "2026-12-17",
+      "url": "https://www.bilibili.com/video/BV1YTmozDEme/",
+      "why": "公开标题可核对 NDS 《NDS游戏／异度传说1+2汉化版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8c67310982a3b87ca4d041347495c6f3b180723f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-17"
+}

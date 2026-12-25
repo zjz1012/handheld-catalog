@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1da411f7wm",
+  "title": "包含1-8代所有最终进化的精灵、地区形态、Mega、超极巨！开局就要去乔伊家里和她下",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《包含1-8代所有最终进化的精灵、地区形态、Mega、超极巨！开局就要去乔伊家里和她下》的汉化发布或演示。视频作者为 坐山听雨忆轮回。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1da411F7WM",
+      "title": "包含1-8代所有最终进化的精灵、地区形态、Mega、超极巨！开局就要去乔伊家里和她下象棋？启示录系列第五作！口袋妖怪NDS最新汉化改版 沉思录·序章",
+      "author": "坐山听雨忆轮回",
+      "published": "2020-12-04",
+      "url": "https://www.bilibili.com/video/BV1da411F7WM/",
+      "why": "公开标题可核对 NDS 《包含1-8代所有最终进化的精灵、地区形态、Mega、超极巨！开局就要去乔伊家里和她下》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6780fa18f9400d203a1bc33f00270bb39cec422b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2020-12-04"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-1bj411v72q",
+  "title": "古川俊太郎谈任天堂未来发展方向+Retro工作室原成员Dupree被爆已回归+任天堂",
+  "originalTitle": "古川俊太郎谈任天堂未来发展方向+Retro工作室原成员Dupree被爆已回归+任天堂",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Switch喵呱子",
+  "summary": "B 站公开视频记录了《古川俊太郎谈任天堂未来发展方向+Retro工作室原成员Dupree被爆已回归+任天堂》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BJ411V72q",
+      "title": "【Switch每日情报】古川俊太郎谈任天堂未来发展方向+Retro工作室原成员Dupree被爆已回归+任天堂计划2020年为Switch移植更多WiiU独占游戏",
+      "author": "Switch喵呱子",
+      "published": "2020-01-06",
+      "url": "https://www.bilibili.com/video/BV1BJ411V72q/",
+      "why": "公开视频记录了《古川俊太郎谈任天堂未来发展方向+Retro工作室原成员Dupree被爆已回归+任天堂》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/12211c0c3411aef4507d63ebc3326513f7e096cb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2020-01-06"
+}

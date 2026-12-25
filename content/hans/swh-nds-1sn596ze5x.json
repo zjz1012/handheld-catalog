@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1sn596ze5x",
+  "title": "SD高达三国传-真三璃纱大战",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《SD高达三国传-真三璃纱大战》的汉化发布或演示。视频作者为 aikika。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1SN596zE5X",
+      "title": "NDS《SD高达三国传-真三璃纱大战》汉化发布",
+      "author": "aikika",
+      "published": "2026-05-14",
+      "url": "https://www.bilibili.com/video/BV1SN596zE5X/",
+      "why": "公开标题可核对 NDS 《SD高达三国传-真三璃纱大战》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/96d9c45e2f38915885714cc8973f7e66971b7705.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-05-14"
+}

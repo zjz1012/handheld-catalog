@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-12w411z7vm",
+  "title": "八方旅人",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《八方旅人》的汉化发布或演示。视频作者为 Switch喵呱子。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV12W411Z7Vm",
+      "title": "【Switch每日情报】《八方旅人》：中文化请愿很多，会研讨这一问题+《命运石之门 精英版》海外版19年发售+“佣兵传说”新作本月发售",
+      "author": "Switch喵呱子",
+      "published": "2018-09-06",
+      "url": "https://www.bilibili.com/video/BV12W411Z7Vm/",
+      "why": "公开标题可核对 Switch 《八方旅人》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/066a0a6facb93c02ce966b6d4813e0c4c7409cf6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2018-09-06"
+}

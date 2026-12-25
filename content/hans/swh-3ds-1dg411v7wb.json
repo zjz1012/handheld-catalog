@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1dg411v7wb",
+  "title": "PS1大航海时代外传[汉化修复版]，附3DS&PSP格式",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《PS1大航海时代外传[汉化修复版]，附3DS&PSP格式》的汉化发布或演示。视频作者为 吃羊的155。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1DG411V7wb",
+      "title": "PS1大航海时代外传[汉化修复版]，附3DS&PSP格式",
+      "author": "吃羊的155",
+      "published": "2022-08-28",
+      "url": "https://www.bilibili.com/video/BV1DG411V7wb/",
+      "why": "公开标题可核对 3DS 《PS1大航海时代外传[汉化修复版]，附3DS&PSP格式》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/63c7daf39d38a667d6ded62f40ec5a06fa0acf2a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-08-28"
+}

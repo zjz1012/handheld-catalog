@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ws-1g8rab7e2t",
+  "title": "wsc sd高达英雄传 - 武者传说 汉化 1.0 发布 ！两部一起玩",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《wsc sd高达英雄传 - 武者传说 汉化 1.0 发布 ！两部一起玩》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1G8raB7E2T",
+      "title": "【汉化资源分享】wsc  sd高达英雄传 - 武者传说 汉化 1.0 发布 ！两部一起玩",
+      "author": "雪之舞神",
+      "published": "2026-01-12",
+      "url": "https://www.bilibili.com/video/BV1G8raB7E2T/",
+      "why": "公开标题可核对 WS 《wsc sd高达英雄传 - 武者传说 汉化 1.0 发布 ！两部一起玩》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2335d428a9b851f1d55cbc51720b2678457de6d1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-01-12"
+}

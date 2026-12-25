@@ -281,22 +281,27 @@ const newHansEntries = allHansEntries.filter((h) => newHansSlugs.has(h.slug));
 const devices = readDir("content/devices").map(normalizeDevice);
 const meta = JSON.parse(fs.readFileSync(path.join(root, "content/meta.json"), "utf8"));
 
-const chunkSize = Math.ceil(newHansEntries.length / 3);
-const newHans1 = newHansEntries.slice(0, chunkSize);
-const newHans2 = newHansEntries.slice(chunkSize, chunkSize * 2);
-const newHans3 = newHansEntries.slice(chunkSize * 2);
+const PORT_SHARDS = 6;
+const HANS_SHARDS = 5;
+
+function shardList(list, count) {
+  const size = Math.ceil(list.length / count);
+  return Array.from({ length: count }, (_, i) => list.slice(i * size, (i + 1) * size));
+}
+
+const portShards = shardList(newPorts, PORT_SHARDS);
+const hansShards = shardList(newHansEntries, HANS_SHARDS);
 
 writeJson("ports.json", ports);
 writeJson("new-ports.json", newPorts);
+portShards.forEach((chunk, i) => writeJson(`new-ports-${i + 1}.json`, chunk));
 writeJson("hans-entries.json", hansEntries);
 writeJson("new-hans.json", newHansEntries);
-writeJson("new-hans-1.json", newHans1);
-writeJson("new-hans-2.json", newHans2);
-writeJson("new-hans-3.json", newHans3);
+hansShards.forEach((chunk, i) => writeJson(`new-hans-${i + 1}.json`, chunk));
 writeJson("hans-groups.json", hansGroups);
 writeJson("devices.json", devices);
 writeJson("meta.json", meta);
 
 console.log(
-  `catalog built: ${ports.length} ports (+${newPorts.length} new), ${hansEntries.length} hans (+${newHansEntries.length} new: ${newHans1.length}/${newHans2.length}/${newHans3.length}), ${hansGroups.length} groups, ${devices.length} devices`,
+  `catalog built: ${ports.length} ports (+${newPorts.length} new: ${portShards.map((c) => c.length).join("/")}), ${hansEntries.length} hans (+${newHansEntries.length} new: ${hansShards.map((c) => c.length).join("/")}), ${hansGroups.length} groups, ${devices.length} devices`,
 );

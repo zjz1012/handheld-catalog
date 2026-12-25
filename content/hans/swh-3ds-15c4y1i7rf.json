@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-15c4y1i7rf",
+  "title": "逆转裁判4",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《逆转裁判4》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV15C4y1i7RF",
+      "title": "3DS游戏《逆转裁判4》汉化修正版版，像素点阵滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2023-12-30",
+      "url": "https://www.bilibili.com/video/BV15C4y1i7RF/",
+      "why": "公开标题可核对 3DS 《逆转裁判4》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/335b3669664b254f37c224c0e07949ad29407c96.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-12-30"
+}

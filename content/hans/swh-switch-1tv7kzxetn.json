@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1tv7kzxetn",
+  "title": "NS心跳回忆2025重置版 真·中文化片头动画",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《NS心跳回忆2025重置版 真·中文化片头动画》的汉化发布或演示。视频作者为 菜马hmzcyh。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1tV7kzxETn",
+      "title": "NS心跳回忆2025重置版 真·中文化片头动画",
+      "author": "菜马hmzcyh",
+      "published": "2025-06-01",
+      "url": "https://www.bilibili.com/video/BV1tV7kzxETn/",
+      "why": "公开标题可核对 Switch 《NS心跳回忆2025重置版 真·中文化片头动画》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b8094b04046de0e778b1f6fef6a41578ee38595a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-06-01"
+}

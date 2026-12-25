@@ -1,0 +1,34 @@
+{
+  "slug": "swh-psv-1xpsv6rewb",
+  "title": "PSV 终末世界与诞生日 AI汉化包移植测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《PSV 终末世界与诞生日 AI汉化包移植测试版》的汉化发布或演示。视频作者为 瞳神最高Official。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1xpsv6rEWb",
+      "title": "PSV 终末世界与诞生日 AI汉化包移植测试版",
+      "author": "瞳神最高Official",
+      "published": "2026-11-20",
+      "url": "https://www.bilibili.com/video/BV1xpsv6rEWb/",
+      "why": "公开标题可核对 PSV 《PSV 终末世界与诞生日 AI汉化包移植测试版》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5b331fb7229944f1ff60fb677ba78a85a1a420c8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-20"
+}

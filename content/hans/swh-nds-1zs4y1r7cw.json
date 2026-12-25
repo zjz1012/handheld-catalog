@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1zs4y1r7cw",
+  "title": "超时空之钥",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《超时空之钥》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ZS4y1r7Cw",
+      "title": "NDS游戏《超时空之钥》汉化版，日式rpg巅峰之作",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-02-22",
+      "url": "https://www.bilibili.com/video/BV1ZS4y1r7Cw/",
+      "why": "公开标题可核对 NDS 《超时空之钥》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2845b9f35db75d4882622ea7d09731761efa643f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-02-22"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1yqhezeejt",
+  "title": "新光之神话",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《新光之神话》的汉化发布或演示。视频作者为 掌机百科。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1yQhezeEJt",
+      "title": "3ds《新光之神话》民间汉化版",
+      "author": "掌机百科",
+      "published": "2025-08-30",
+      "url": "https://www.bilibili.com/video/BV1yQhezeEJt/",
+      "why": "公开标题可核对 3DS 《新光之神话》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ec7429e71dadf89c2dd0d7df35bd522ed473554f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-08-30"
+}

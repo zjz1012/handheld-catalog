@@ -1,0 +1,43 @@
+{
+  "slug": "swp-3ds-1mf4y1e7bd",
+  "title": "3ds玩移植自gbc上的塞尔达织梦岛",
+  "originalTitle": "3ds玩移植自gbc上的塞尔达织梦岛",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "欧诺林克",
+  "summary": "B 站公开视频记录了《3ds玩移植自gbc上的塞尔达织梦岛》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 3DS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Mf4y1e7Bd",
+      "title": "3ds玩移植自gbc上的塞尔达织梦岛",
+      "author": "欧诺林克",
+      "published": "2020-12-17",
+      "url": "https://www.bilibili.com/video/BV1Mf4y1e7Bd/",
+      "why": "公开视频记录了《3ds玩移植自gbc上的塞尔达织梦岛》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b872877a7556f309b26f3bfd7e936d8fcdfc05d8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2020-12-17"
+}

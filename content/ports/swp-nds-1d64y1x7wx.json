@@ -1,0 +1,45 @@
+{
+  "slug": "swp-nds-1d64y1x7wx",
+  "title": "马里奥与索尼克在北京奥运会 NDS 移植",
+  "originalTitle": "马里奥与索尼克在北京奥运会 NDS 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "爱吾游戏宝盒",
+  "summary": "B 站公开视频记录了《马里奥与索尼克在北京奥运会 NDS 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 NDS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-ds",
+    "nintendo-3ds",
+    "rg-ds"
+  ],
+  "systems": [
+    "NDS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1D64y1x7WX",
+      "title": "【爱吾游戏】《马里奥与索尼克在北京奥运会》NDS移植游戏试玩，简介附机型",
+      "author": "爱吾游戏宝盒",
+      "published": "2021-07-31",
+      "url": "https://www.bilibili.com/video/BV1D64y1x7WX/",
+      "why": "公开视频记录了《马里奥与索尼克在北京奥运会 NDS 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b23b193ca26b3b3e4539187080dd1bfba49793a4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2021-07-31"
+}

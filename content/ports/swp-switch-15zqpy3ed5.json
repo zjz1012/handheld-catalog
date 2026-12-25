@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-15zqpy3ed5",
+  "title": "SWITCH移植安卓原生【勇者斗恶龙创世小玩家V1.1.1】勇者斗恶龙版我的世界！",
+  "originalTitle": "SWITCH移植安卓原生【勇者斗恶龙创世小玩家V1.1.1】勇者斗恶龙版我的世界！",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "安卓游戏控",
+  "summary": "B 站公开视频记录了《SWITCH移植安卓原生【勇者斗恶龙创世小玩家V1.1.1】勇者斗恶龙版我的世界！》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15ZQPY3Ed5",
+      "title": "SWITCH移植安卓原生【勇者斗恶龙创世小玩家V1.1.1】勇者斗恶龙版我的世界！",
+      "author": "安卓游戏控",
+      "published": "2025-03-13",
+      "url": "https://www.bilibili.com/video/BV15ZQPY3Ed5/",
+      "why": "公开视频记录了《SWITCH移植安卓原生【勇者斗恶龙创世小玩家V1.1.1】勇者斗恶龙版我的世界！》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/352705913cd5386b745fa3b057430734705ea3ba.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2025-03-13"
+}

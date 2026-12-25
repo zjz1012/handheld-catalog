@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1jrsaz1ede",
+  "title": "我的模拟人生 空中英豪 MySims SkyHeroes NDS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《我的模拟人生 空中英豪 MySims SkyHeroes NDS》的汉化发布或演示。视频作者为 洛轩lxz。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1jrSAz1Ede",
+      "title": "[个人汉化分享] 我的模拟人生 空中英豪 MySims SkyHeroes NDS",
+      "author": "洛轩lxz",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1jrSAz1Ede/",
+      "why": "公开标题可核对 NDS 《我的模拟人生 空中英豪 MySims SkyHeroes NDS》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f7435f4b1435cef1548a7536c8a285f5df09cca6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

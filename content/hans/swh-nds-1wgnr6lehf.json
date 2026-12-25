@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1wgnr6lehf",
+  "title": "nds摩天大楼 模拟经营神作",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《nds摩天大楼 模拟经营神作》的汉化发布或演示。视频作者为 牧云foo。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1WGnR6LEhF",
+      "title": "[汉化发布]nds摩天大楼 模拟经营神作",
+      "author": "牧云foo",
+      "published": "2026-10-26",
+      "url": "https://www.bilibili.com/video/BV1WGnR6LEhF/",
+      "why": "公开标题可核对 NDS 《nds摩天大楼 模拟经营神作》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/066b9214043b4d51a8e49a7d0a690ee2a11d48b1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-26"
+}

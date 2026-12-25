@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ws-18hhd62ep1",
+  "title": "2026年10月汉化的WS游戏 超级机器人大战COMPACT2-第1部-地上激动篇中",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《2026年10月汉化的WS游戏 超级机器人大战COMPACT2-第1部-地上激动篇中》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV18HHD62EP1",
+      "title": "【中文WS】2026年10月汉化的WS游戏 超级机器人大战COMPACT2-第1部-地上激动篇中文版 发布",
+      "author": "全游360",
+      "published": "2026-10-08",
+      "url": "https://www.bilibili.com/video/BV18HHD62EP1/",
+      "why": "公开标题可核对 WS 《2026年10月汉化的WS游戏 超级机器人大战COMPACT2-第1部-地上激动篇中》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b838147cb800771bb9b94704c2ec480850736aed.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-08"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1ne4y1a7r4",
+  "title": "闪电十一人GO银河 大爆炸/超新星 汉化版游戏画面演示",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《闪电十一人GO银河 大爆炸/超新星 汉化版游戏画面演示》的汉化发布或演示。视频作者为 迪亚鲁加483。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Ne4y1A7r4",
+      "title": "【3DS】闪电十一人GO银河 大爆炸/超新星 汉化版游戏画面演示",
+      "author": "迪亚鲁加483",
+      "published": "2023-02-15",
+      "url": "https://www.bilibili.com/video/BV1Ne4y1A7r4/",
+      "why": "公开标题可核对 3DS 《闪电十一人GO银河 大爆炸/超新星 汉化版游戏画面演示》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e81c9852d113d5fec6927cc8092fbceb92bd7312.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-02-15"
+}

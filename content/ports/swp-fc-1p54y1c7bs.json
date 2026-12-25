@@ -1,0 +1,43 @@
+{
+  "slug": "swp-fc-1p54y1c7bs",
+  "title": "铁拳2 FC 移植",
+  "originalTitle": "铁拳2 FC 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "游戏人与人生客",
+  "summary": "B 站公开视频记录了《铁拳2 FC 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 FC 移植。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "FC 移植"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1P54y1C7BS",
+      "title": "《铁拳2》FC版，请问寨厂，这游戏移植的有意义吗？",
+      "author": "游戏人与人生客",
+      "published": "2020-10-12",
+      "url": "https://www.bilibili.com/video/BV1P54y1C7BS/",
+      "why": "公开视频记录了《铁拳2 FC 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7b423bc8560ab078c92fe934d5e105300325b1e0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2020-10-12"
+}

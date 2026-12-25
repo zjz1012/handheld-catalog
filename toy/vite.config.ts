@@ -34,22 +34,17 @@ export default defineConfig({
       output: {
         codeSplitting: {
           groups: [
-            {
-              name: "catalog-new-1",
-              test: /generated\/new-hans-1\.json$/,
-            },
-            {
-              name: "catalog-new-2",
-              test: /generated\/new-hans-2\.json$/,
-            },
-            {
-              name: "catalog-new-3",
-              test: /generated\/new-hans-3\.json$/,
-            },
-            {
-              name: "catalog-new",
-              test: /generated\/new-ports\.json$/,
-            },
+            { name: "catalog-new-p1", test: /generated\/new-ports-1\.json$/ },
+            { name: "catalog-new-p2", test: /generated\/new-ports-2\.json$/ },
+            { name: "catalog-new-p3", test: /generated\/new-ports-3\.json$/ },
+            { name: "catalog-new-p4", test: /generated\/new-ports-4\.json$/ },
+            { name: "catalog-new-p5", test: /generated\/new-ports-5\.json$/ },
+            { name: "catalog-new-p6", test: /generated\/new-ports-6\.json$/ },
+            { name: "catalog-new-h1", test: /generated\/new-hans-1\.json$/ },
+            { name: "catalog-new-h2", test: /generated\/new-hans-2\.json$/ },
+            { name: "catalog-new-h3", test: /generated\/new-hans-3\.json$/ },
+            { name: "catalog-new-h4", test: /generated\/new-hans-4\.json$/ },
+            { name: "catalog-new-h5", test: /generated\/new-hans-5\.json$/ },
           ],
         },
       },

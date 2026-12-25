@@ -1,0 +1,43 @@
+{
+  "slug": "swp-android-1zjva6ze9w",
+  "title": "全网首发，一人团队呕心沥血0.0001秒移植队友小翼:新秀崛起手机版，最强原生代码重",
+  "originalTitle": "全网首发，一人团队呕心沥血0.0001秒移植队友小翼:新秀崛起手机版，最强原生代码重",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "丶呆小布",
+  "summary": "B 站公开视频记录了《全网首发，一人团队呕心沥血0.0001秒移植队友小翼:新秀崛起手机版，最强原生代码重》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Android 掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zjVa6ZE9W",
+      "title": "全网首发，一人团队呕心沥血0.0001秒移植队友小翼:新秀崛起手机版，最强原生代码重写，安卓系统优化",
+      "author": "丶呆小布",
+      "published": "2026-05-29",
+      "url": "https://www.bilibili.com/video/BV1zjVa6ZE9W/",
+      "why": "公开视频记录了《全网首发，一人团队呕心沥血0.0001秒移植队友小翼:新秀崛起手机版，最强原生代码重》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/193ec18437971265cc026f7ac8e240c7f336e451.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-05-29"
+}

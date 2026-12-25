@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1yhmrzye7v",
+  "title": "我的模拟人生 王国 MySims Kingdom NDS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《我的模拟人生 王国 MySims Kingdom NDS》的汉化发布或演示。视频作者为 洛轩lxz。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1yHmRzYE7V",
+      "title": "[个人汉化分享] 我的模拟人生 王国 MySims Kingdom NDS",
+      "author": "洛轩lxz",
+      "published": "2026-12-17",
+      "url": "https://www.bilibili.com/video/BV1yHmRzYE7V/",
+      "why": "公开标题可核对 NDS 《我的模拟人生 王国 MySims Kingdom NDS》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4d15e86ea709ca60d5f2b2193e8bfff82aa66d1d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-1sl411d741",
+  "title": "塞尔达传说：旷野之息 Switch 移植",
+  "originalTitle": "塞尔达传说：旷野之息 Switch 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "游戏人与人生客",
+  "summary": "B 站公开视频记录了《塞尔达传说：旷野之息 Switch 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SL411d741",
+      "title": "时空之轮：16号废墟。2023.3.11，我希望本作移植到NS平台上。RRG发展史上最耀眼的游戏之一，本作是相当的经典，可以和《塞尔达传说：旷野之息》相提并论！",
+      "author": "游戏人与人生客",
+      "published": "2023-03-11",
+      "url": "https://www.bilibili.com/video/BV1SL411d741/",
+      "why": "公开视频记录了《塞尔达传说：旷野之息 Switch 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c4478eeac622e830b47785043cc332a567832e55.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2023-03-11"
+}

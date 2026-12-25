@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-16p411q7kt",
+  "title": "3DS DQM2 Ver.1.1升级补丁",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《3DS DQM2 Ver.1.1升级补丁》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV16P411q7KT",
+      "title": "【汉化发布】3DS DQM2 Ver.1.1升级补丁",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2023-06-21",
+      "url": "https://www.bilibili.com/video/BV16P411q7KT/",
+      "why": "公开标题可核对 3DS 《3DS DQM2 Ver.1.1升级补丁》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/465622d5cb23d0748cc2c161794244a93597b616.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-06-21"
+}

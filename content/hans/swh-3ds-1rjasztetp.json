@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1rjasztetp",
+  "title": "点心世界 藏宝猎人大冒险",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《点心世界 藏宝猎人大冒险》的汉化发布或演示。视频作者为 浅夏静听丶。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1RJasztEtP",
+      "title": "【3DS有生年系列】level5经典游戏《点心世界 藏宝猎人大冒险》 0.1汉化测试版发布，感谢汉化组大佬们的付出！",
+      "author": "浅夏静听丶",
+      "published": "2025-09-01",
+      "url": "https://www.bilibili.com/video/BV1RJasztEtP/",
+      "why": "公开标题可核对 3DS 《点心世界 藏宝猎人大冒险》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/35bfcae2fee3124231c0466d90fa2241c9e4eb54.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-09-01"
+}

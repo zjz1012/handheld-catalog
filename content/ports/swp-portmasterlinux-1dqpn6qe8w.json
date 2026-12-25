@@ -1,0 +1,43 @@
+{
+  "slug": "swp-portmasterlinux-1dqpn6qe8w",
+  "title": "新剑侠情缘移植 Switch+安卓掌机+开源掌机Ports 三端齐发！",
+  "originalTitle": "新剑侠情缘移植 Switch+安卓掌机+开源掌机Ports 三端齐发！",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "掌机宇宙",
+  "summary": "B 站公开视频记录了《新剑侠情缘移植 Switch+安卓掌机+开源掌机Ports 三端齐发！》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 开源掌机或兼容系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DQpn6qE8W",
+      "title": "新剑侠情缘移植 Switch+安卓掌机+开源掌机Ports 三端齐发！",
+      "author": "掌机宇宙",
+      "published": "2026-10-11",
+      "url": "https://www.bilibili.com/video/BV1DQpn6qE8W/",
+      "why": "公开视频记录了《新剑侠情缘移植 Switch+安卓掌机+开源掌机Ports 三端齐发！》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2909983de36daa8b7ea75c4a1461b62e013a6c0a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-14m4y1g772",
+  "title": "大家一起上！卡比猎人Z",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《大家一起上！卡比猎人Z》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14M4y1g772",
+      "title": "3DS免费氪金游戏《大家一起上！卡比猎人Z》汉化版R1.2",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-09-12",
+      "url": "https://www.bilibili.com/video/BV14M4y1g772/",
+      "why": "公开标题可核对 3DS 《大家一起上！卡比猎人Z》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e607e9de51874178e3d7579f0668be7acbe4cd4b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2021-09-12"
+}

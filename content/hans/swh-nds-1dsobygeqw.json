@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1dsobygeqw",
+  "title": "世界树迷宫3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《世界树迷宫3》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1DSoBYGEQw",
+      "title": "2025年NDS汉化游戏《世界树迷宫3》，星海我来了",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2025-03-23",
+      "url": "https://www.bilibili.com/video/BV1DSoBYGEQw/",
+      "why": "公开标题可核对 NDS 《世界树迷宫3》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ddcf435c5897c654c430a161965e1c581f7b7615.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-03-23"
+}

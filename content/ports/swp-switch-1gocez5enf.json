@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-1gocez5enf",
+  "title": "奥日与萤火意志 Switch 移植",
+  "originalTitle": "奥日与萤火意志 Switch 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "光明之子2011",
+  "summary": "B 站公开视频记录了《奥日与萤火意志 Switch 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GoCez5EnF",
+      "title": "Mac《奥日与萤火意志》Switch原生移植版试玩，每一帧都很美的游戏稳定60帧！",
+      "author": "光明之子2011",
+      "published": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV1GoCez5EnF/",
+      "why": "公开视频记录了《奥日与萤火意志 Switch 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5f47a5706d9902b12a0bb684dd69fa6368e757ec.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-09"
+}

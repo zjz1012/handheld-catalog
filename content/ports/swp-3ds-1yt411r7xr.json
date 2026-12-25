@@ -1,0 +1,43 @@
+{
+  "slug": "swp-3ds-1yt411r7xr",
+  "title": "勇者鬥惡龍 8 3DS 移植",
+  "originalTitle": "勇者鬥惡龍 8 3DS 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "游龙吧",
+  "summary": "B 站公开视频记录了《勇者鬥惡龍 8 3DS 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 3DS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Yt411R7xR",
+      "title": "《勇者鬥惡龍 8》ps2經典大作終於在3DS版移植復活登場_電玩宅速配20150515",
+      "author": "游龙吧",
+      "published": "2018-10-22",
+      "url": "https://www.bilibili.com/video/BV1Yt411R7xR/",
+      "why": "公开视频记录了《勇者鬥惡龍 8 3DS 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/avsas_i181022ws1vf6gnl55q941l1ii5q45m7_0003.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2018-10-22"
+}

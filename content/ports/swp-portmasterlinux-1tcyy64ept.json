@@ -1,0 +1,43 @@
+{
+  "slug": "swp-portmasterlinux-1tcyy64ept",
+  "title": "开源掌机Ports游戏-画质最高的移植游戏极品飞车最高通缉中文版",
+  "originalTitle": "开源掌机Ports游戏-画质最高的移植游戏极品飞车最高通缉中文版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Windstarry",
+  "summary": "B 站公开视频记录了《开源掌机Ports游戏-画质最高的移植游戏极品飞车最高通缉中文版》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 开源掌机或兼容系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tcYY64EpT",
+      "title": "开源掌机Ports游戏-画质最高的移植游戏极品飞车最高通缉中文版",
+      "author": "Windstarry",
+      "published": "2026-09-13",
+      "url": "https://www.bilibili.com/video/BV1tcYY64EpT/",
+      "why": "公开视频记录了《开源掌机Ports游戏-画质最高的移植游戏极品飞车最高通缉中文版》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/54d77f56e59d2079588b57a002b565b68000f21b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-09-13"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1sdpc6qebq",
+  "title": "NDS上最被“低估”的高达战棋，汉化后终于能看懂“历史的指挥棒”了",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《NDS上最被“低估”的高达战棋，汉化后终于能看懂“历史的指挥棒”了》的汉化发布或演示。视频作者为 罗伊sd。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1sDpc6qEbQ",
+      "title": "【粪ゲー？】NDS上最被“低估”的高达战棋，汉化后终于能看懂“历史的指挥棒”了",
+      "author": "罗伊sd",
+      "published": "2026-10-06",
+      "url": "https://www.bilibili.com/video/BV1sDpc6qEbQ/",
+      "why": "公开标题可核对 NDS 《NDS上最被“低估”的高达战棋，汉化后终于能看懂“历史的指挥棒”了》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b873a2a40cbc67b1e743988ea5627651c88d2c06.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-06"
+}

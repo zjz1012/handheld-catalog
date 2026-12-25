@@ -1,0 +1,43 @@
+{
+  "slug": "swp-android-17o3m6feaq",
+  "title": "盖瑞模组 Android 移植",
+  "originalTitle": "盖瑞模组 Android 移植",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "十方荐游",
+  "summary": "B 站公开视频记录了《盖瑞模组 Android 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Android 掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17o3m6fEaQ",
+      "title": "单机手游《盖瑞模组》手机移植版，应该是基于安卓起源引擎改的。",
+      "author": "十方荐游",
+      "published": "2026-08-01",
+      "url": "https://www.bilibili.com/video/BV17o3m6fEaQ/",
+      "why": "公开视频记录了《盖瑞模组 Android 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e4e45894259cc2dfa60ed024f341ce1d1270e1d9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-08-01"
+}

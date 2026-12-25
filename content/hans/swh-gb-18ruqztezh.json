@@ -1,0 +1,34 @@
+{
+  "slug": "swh-gb-18ruqztezh",
+  "title": "GB 洛克人4 DX 汉化加强版 现役最强版本",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《GB 洛克人4 DX 汉化加强版 现役最强版本》的汉化发布或演示。视频作者为 歡樂戰三國主公快逃。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV18RUQzTEzh",
+      "title": "GB 洛克人4 DX 汉化加强版　现役最强版本",
+      "author": "歡樂戰三國主公快逃",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV18RUQzTEzh/",
+      "why": "公开标题可核对 GB 《GB 洛克人4 DX 汉化加强版 现役最强版本》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dab269eda66facc6b8ff4a15da1a345faf5d25a4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-11ijc6secg",
+  "title": "天诛 暗影",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《天诛 暗影》的汉化发布或演示。视频作者为 aikika。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV11ijc6sEcG",
+      "title": "NDS《天诛 暗影》（《天诛DS》）汉化发布",
+      "author": "aikika",
+      "published": "2026-06-18",
+      "url": "https://www.bilibili.com/video/BV11ijc6sEcG/",
+      "why": "公开标题可核对 NDS 《天诛 暗影》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/618cab420673eca332d292bd44037be414460c29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-06-18"
+}

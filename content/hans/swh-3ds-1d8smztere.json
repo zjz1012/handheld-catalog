@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1d8smztere",
+  "title": "最新汉化版3DS绿宝石它来了！跟随、骑乘、光影，细节拉满，这版不得不爱！",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《最新汉化版3DS绿宝石它来了！跟随、骑乘、光影，细节拉满，这版不得不爱！》的汉化发布或演示。视频作者为 玩游戏的Z先生。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1d8SMztERE",
+      "title": "最新汉化版3DS绿宝石它来了！跟随、骑乘、光影，细节拉满，这版不得不爱！",
+      "author": "玩游戏的Z先生",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1d8SMztERE/",
+      "why": "公开标题可核对 3DS 《最新汉化版3DS绿宝石它来了！跟随、骑乘、光影，细节拉满，这版不得不爱！》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/970da1f82596d1e09dbba1be2e9d7f4bc5283f5b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "swp-nds-1tnumzrehe",
+  "title": "psv都有nds移植版勇者斗恶龙456，非常流畅，画面还很清晰，杯旧的是好机会，可以",
+  "originalTitle": "psv都有nds移植版勇者斗恶龙456，非常流畅，画面还很清晰，杯旧的是好机会，可以",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "任天堂索尼老玩家来了",
+  "summary": "B 站公开视频记录了《psv都有nds移植版勇者斗恶龙456，非常流畅，画面还很清晰，杯旧的是好机会，可以》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 NDS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-ds",
+    "nintendo-3ds",
+    "rg-ds"
+  ],
+  "systems": [
+    "NDS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1TnUMzrEhe",
+      "title": "psv都有nds移植版勇者斗恶龙456，非常流畅，画面还很清晰，杯旧的是好机会，可以在这一块小屏幕体验",
+      "author": "任天堂索尼老玩家来了",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1TnUMzrEhe/",
+      "why": "公开视频记录了《psv都有nds移植版勇者斗恶龙456，非常流畅，画面还很清晰，杯旧的是好机会，可以》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/30cf06a48c82c7c29a6deb30df3b8aa0b7d46623.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-15"
+}

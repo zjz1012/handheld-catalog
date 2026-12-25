@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1dugn6vehh",
+  "title": "NS卡德洞窟汉化补丁，switch首发，部分汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《NS卡德洞窟汉化补丁，switch首发，部分汉化》的汉化发布或演示。视频作者为 雾野233_已换新号。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1DUGn6VEhH",
+      "title": "NS卡德洞窟汉化补丁，switch首发，部分汉化",
+      "author": "雾野233_已换新号",
+      "published": "2026-05-24",
+      "url": "https://www.bilibili.com/video/BV1DUGn6VEhH/",
+      "why": "公开标题可核对 Switch 《NS卡德洞窟汉化补丁，switch首发，部分汉化》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4a08992d668f0650bc4be5832d429c69168e7248.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-05-24"
+}

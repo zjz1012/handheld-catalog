@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1dcma6meww",
+  "title": "Deltarune 全五章 switch汉化移植补丁【边框＋图标适配】",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《Deltarune 全五章 switch汉化移植补丁【边框＋图标适配】》的汉化发布或演示。视频作者为 xuan__w。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1DcMA6mEWw",
+      "title": "Deltarune 全五章 switch汉化移植补丁【边框＋图标适配】",
+      "author": "xuan__w",
+      "published": "2026-07-04",
+      "url": "https://www.bilibili.com/video/BV1DcMA6mEWw/",
+      "why": "公开标题可核对 Switch 《Deltarune 全五章 switch汉化移植补丁【边框＋图标适配】》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ee23044c8a1575a47daa78d5ea5de5e7c8e18c29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-04"
+}

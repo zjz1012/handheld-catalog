@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1uwfhbpe5q",
+  "title": "海猫鸣泣之时咲 猫箱与梦想的交响曲",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《海猫鸣泣之时咲 猫箱与梦想的交响曲》的汉化发布或演示。视频作者为 媛神游戏屋。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1UWfHBpE5Q",
+      "title": "Switch《海猫鸣泣之时咲 猫箱与梦想的交响曲》1.0.3+汉化补丁+XCI整合版",
+      "author": "媛神游戏屋",
+      "published": "2026-02-22",
+      "url": "https://www.bilibili.com/video/BV1UWfHBpE5Q/",
+      "why": "公开标题可核对 Switch 《海猫鸣泣之时咲 猫箱与梦想的交响曲》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/00a06a82c8731143a399f35a55d79cb34af97f17.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-02-22"
+}

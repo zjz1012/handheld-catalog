@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1suwjemewh",
+  "title": "光辉物语：完美编年史",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《光辉物语：完美编年史》的汉化发布或演示。视频作者为 白河愁ACE。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1SUWjemEwh",
+      "title": "🃏开挂男主连续穿越时空,不断逆转未来，ATLUS的JRPG《光辉物语：完美编年史》汉化版[3DS]困难难度【已弃坑断更】",
+      "author": "白河愁ACE",
+      "published": "2024-08-22",
+      "url": "https://www.bilibili.com/video/BV1SUWjemEwh/",
+      "why": "公开标题可核对 3DS 《光辉物语：完美编年史》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/10773f5a1ea226696197aad558e2d4757bac75d8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-08-22"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1dbh4e7epn",
+  "title": "数码宝贝：失落的进化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《数码宝贝：失落的进化》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1dBH4e7EPn",
+      "title": "2024年NDS汉化游戏《数码宝贝：失落的进化》机翻汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2024-09-04",
+      "url": "https://www.bilibili.com/video/BV1dBH4e7EPn/",
+      "why": "公开标题可核对 NDS 《数码宝贝：失落的进化》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/0bfc8ff8feaaa31baf264e228d6aba0f254a1c18.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-09-04"
+}

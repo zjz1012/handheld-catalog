@@ -1,0 +1,34 @@
+{
+  "slug": "swh-dc-1chwrzyen9",
+  "title": "DC 樱花大战3 汉化测试中！v3补丁开启测试(2026.3.17更CD3测试版)",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "DC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 DC 作品《DC 樱花大战3 汉化测试中！v3补丁开启测试(2026.3.17更CD3测试版)》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1cHwRzyEN9",
+      "title": "【汉化资源分享】DC  樱花大战3 汉化测试中！v3补丁开启测试(2026.3.17更CD3测试版)",
+      "author": "雪之舞神",
+      "published": "2026-03-17",
+      "url": "https://www.bilibili.com/video/BV1cHwRzyEN9/",
+      "why": "公开标题可核对 DC 《DC 樱花大战3 汉化测试中！v3补丁开启测试(2026.3.17更CD3测试版)》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/643e309fe70ec0d8e869b3988be4079cc6b0f03e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-03-17"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-16ikdzoexs",
+  "title": "最终幻想1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《最终幻想1》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV16iKdzoEXS",
+      "title": "3DS游戏《最终幻想1》汉化版，像素点阵+反射边框效果滤镜演示",
+      "author": "白金丶星",
+      "published": "2025-06-26",
+      "url": "https://www.bilibili.com/video/BV16iKdzoEXS/",
+      "why": "公开标题可核对 3DS 《最终幻想1》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3a7cc65018ab5d06184b1c6d54d57528958a8533.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-06-26"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ss-15gy7zveum",
+  "title": "超级机器人大战F（汉化版）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《超级机器人大战F（汉化版）》的汉化发布或演示。视频作者为 づ中野三玖づ。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV15gy7zvEUM",
+      "title": "【SS】超级机器人大战F（汉化版）",
+      "author": "づ中野三玖づ",
+      "published": "2026-11-22",
+      "url": "https://www.bilibili.com/video/BV15gy7zvEUM/",
+      "why": "公开标题可核对 SS 《超级机器人大战F（汉化版）》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/edad10b542c14186bfa1b5cbbee4752bdb5bdd6c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-22"
+}

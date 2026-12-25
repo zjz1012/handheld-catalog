@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-1brbl6qeqm",
+  "title": "Switch原生真移植 剑侠情缘2白金版 引擎完全重写版 非安卓WIN打包适配 演示",
+  "originalTitle": "Switch原生真移植 剑侠情缘2白金版 引擎完全重写版 非安卓WIN打包适配 演示",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "掌机宇宙",
+  "summary": "B 站公开视频记录了《Switch原生真移植 剑侠情缘2白金版 引擎完全重写版 非安卓WIN打包适配 演示》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BRbL6QEQM",
+      "title": "Switch原生真移植 剑侠情缘2白金版 引擎完全重写版 非安卓WIN打包适配 演示",
+      "author": "掌机宇宙",
+      "published": "2026-09-05",
+      "url": "https://www.bilibili.com/video/BV1BRbL6QEQM/",
+      "why": "公开视频记录了《Switch原生真移植 剑侠情缘2白金版 引擎完全重写版 非安卓WIN打包适配 演示》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/783af31b6b06b5665e2af97dfbad3fd315f37143.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-09-05"
+}

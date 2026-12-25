@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1yz4y1m73n",
+  "title": "节奏怪盗R汉化测试（已发布）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《节奏怪盗R汉化测试（已发布）》的汉化发布或演示。视频作者为 安德莉斯。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Yz4y1m73n",
+      "title": "【3ds汉化】节奏怪盗R汉化测试（已发布）",
+      "author": "安德莉斯",
+      "published": "2021-01-30",
+      "url": "https://www.bilibili.com/video/BV1Yz4y1m73n/",
+      "why": "公开标题可核对 3DS 《节奏怪盗R汉化测试（已发布）》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/13ec663abcf890d85e78e5e99fe4e32b8a173914.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2021-01-30"
+}

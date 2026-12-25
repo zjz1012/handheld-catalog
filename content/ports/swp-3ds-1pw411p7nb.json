@@ -1,0 +1,43 @@
+{
+  "slug": "swp-3ds-1pw411p7nb",
+  "title": "最终幻想：探险者 3DS 移植",
+  "originalTitle": "最终幻想：探险者 3DS 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "夜空守望熊",
+  "summary": "B 站公开视频记录了《最终幻想：探险者 3DS 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 3DS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1PW411p7NB",
+      "title": "SE打造3DS佳作《最终幻想：探险者》将移植到移动平台",
+      "author": "夜空守望熊",
+      "published": "2018-03-13",
+      "url": "https://www.bilibili.com/video/BV1PW411p7NB/",
+      "why": "公开视频记录了《最终幻想：探险者 3DS 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f6e033e584f6c7a51e6919d47e5a8d47e032c6bc.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2018-03-13"
+}

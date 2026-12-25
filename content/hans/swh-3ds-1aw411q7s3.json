@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1aw411q7s3",
+  "title": "3ds乐高蝙蝠侠飞跃哥谭市汉化版20180112",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《3ds乐高蝙蝠侠飞跃哥谭市汉化版20180112》的汉化发布或演示。视频作者为 阿侃kan。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1AW411q7S3",
+      "title": "3ds乐高蝙蝠侠飞跃哥谭市汉化版20180112",
+      "author": "阿侃kan",
+      "published": "2018-01-12",
+      "url": "https://www.bilibili.com/video/BV1AW411q7S3/",
+      "why": "公开标题可核对 3DS 《3ds乐高蝙蝠侠飞跃哥谭市汉化版20180112》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d7134b0637934b20b8196a313a55299d824f2567.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2018-01-12"
+}

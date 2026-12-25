@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-18c411c7xw",
+  "title": "魔法门：英雄交锋",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《魔法门：英雄交锋》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV18c411c7XW",
+      "title": "NDS游戏《魔法门：英雄交锋》汉化版，掌机上非常好玩的解谜游戏",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2023-07-22",
+      "url": "https://www.bilibili.com/video/BV18c411c7XW/",
+      "why": "公开标题可核对 NDS 《魔法门：英雄交锋》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8883dbf0fbcb3b3c700a5a8aca192bf528175b08.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-07-22"
+}

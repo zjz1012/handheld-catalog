@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1gzk667e4c",
+  "title": "流行之神2（2019）（J）汉化补丁的正确方法，只需要复制粘贴即可，望广而告之！！！",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《流行之神2（2019）（J）汉化补丁的正确方法，只需要复制粘贴即可，望广而告之！！！》的汉化发布或演示。视频作者为 祝大麦official。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1gZK667E4c",
+      "title": "[NS]流行之神2（2019）（J）汉化补丁的正确方法，只需要复制粘贴即可，望广而告之！！！！",
+      "author": "祝大麦official",
+      "published": "2026-07-19",
+      "url": "https://www.bilibili.com/video/BV1gZK667E4c/",
+      "why": "公开标题可核对 Switch 《流行之神2（2019）（J）汉化补丁的正确方法，只需要复制粘贴即可，望广而告之！！！》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8b5f7ebc81383cba2bc6283294fbb3ddee4f9a1e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-19"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "swp-psv-1e9wg6jenw",
+  "title": "火影忍者究极风暴2 for vita（非常早期的开发演示-已开源）",
+  "originalTitle": "火影忍者究极风暴2 for vita（非常早期的开发演示-已开源）",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Zarathusitra",
+  "summary": "B 站公开视频记录了《火影忍者究极风暴2 for vita（非常早期的开发演示-已开源）》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 PSV 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "ps-vita"
+  ],
+  "systems": [
+    "PSV 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1e9Wg6JEnw",
+      "title": "【移植演示】火影忍者究极风暴2 for vita（非常早期的开发演示-已开源）",
+      "author": "Zarathusitra",
+      "published": "2026-11-10",
+      "url": "https://www.bilibili.com/video/BV1e9Wg6JEnw/",
+      "why": "公开视频记录了《火影忍者究极风暴2 for vita（非常早期的开发演示-已开源）》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/48ad1a54edec07a204f53c96a771f3885e4e8c34.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-10"
+}

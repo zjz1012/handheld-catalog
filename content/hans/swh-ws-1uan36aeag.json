@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ws-1uan36aeag",
+  "title": "2026年10月汉化的WS游戏 超级机器人大战COMPACT2-第3部-银河决战篇中",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《2026年10月汉化的WS游戏 超级机器人大战COMPACT2-第3部-银河决战篇中》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1UAn36aEag",
+      "title": "【中文WS】2026年10月汉化的WS游戏 超级机器人大战COMPACT2-第3部-银河决战篇中文版 发布",
+      "author": "全游360",
+      "published": "2026-10-18",
+      "url": "https://www.bilibili.com/video/BV1UAn36aEag/",
+      "why": "公开标题可核对 WS 《2026年10月汉化的WS游戏 超级机器人大战COMPACT2-第3部-银河决战篇中》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0c17b982cdca6e763e4370cd3da89e8ea45643d6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-18"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "swp-psv-1pbsa67e1z",
+  "title": "旺达与巨像 PSV 移植",
+  "originalTitle": "旺达与巨像 PSV 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "西亚TAXI",
+  "summary": "B 站公开视频记录了《旺达与巨像 PSV 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 PSV 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "ps-vita"
+  ],
+  "systems": [
+    "PSV 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PbsA67E1z",
+      "title": "PSV原生PS2移植《旺达与巨像》测试版击败第一个巨像全过程演示",
+      "author": "西亚TAXI",
+      "published": "2026-11-16",
+      "url": "https://www.bilibili.com/video/BV1PbsA67E1z/",
+      "why": "公开视频记录了《旺达与巨像 PSV 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8ae4cbfa892b2c1061f91f32df3ad6336547159e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-16"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-169pj67eta",
+  "title": "移植版怪物猎人崛起！解锁高帧率安卓掌机和NS2体验差距多大",
+  "originalTitle": "移植版怪物猎人崛起！解锁高帧率安卓掌机和NS2体验差距多大",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "怀旧这个神坑",
+  "summary": "B 站公开视频记录了《移植版怪物猎人崛起！解锁高帧率安卓掌机和NS2体验差距多大》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV169pJ67EtA",
+      "title": "移植版怪物猎人崛起！解锁高帧率安卓掌机和NS2体验差距多大",
+      "author": "怀旧这个神坑",
+      "published": "2026-10-11",
+      "url": "https://www.bilibili.com/video/BV169pJ67EtA/",
+      "why": "公开视频记录了《移植版怪物猎人崛起！解锁高帧率安卓掌机和NS2体验差距多大》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4f1885882887f05a73e1a453ce6d07b3351a5259.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-11"
+}

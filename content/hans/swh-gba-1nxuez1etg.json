@@ -1,0 +1,34 @@
+{
+  "slug": "swh-gba-1nxuez1etg",
+  "title": "7723这个扎啤也是终于把GBA汉化版的血液也跟GB 27汉化版一样，也可以改血的颜",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBA"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBA 作品《7723这个扎啤也是终于把GBA汉化版的血液也跟GB 27汉化版一样，也可以改血的颜》的汉化发布或演示。视频作者为 Gorebox仙蝎。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1NXUez1ETG",
+      "title": "7723这个扎啤也是终于把GBA汉化版的血液也跟GB 27汉化版一样，也可以改血的颜色了，我无疑是兴奋的",
+      "author": "Gorebox仙蝎",
+      "published": "2026-12-18",
+      "url": "https://www.bilibili.com/video/BV1NXUez1ETG/",
+      "why": "公开标题可核对 GBA 《7723这个扎啤也是终于把GBA汉化版的血液也跟GB 27汉化版一样，也可以改血的颜》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/83dc3f440921e467967586e54b1b8763b7f041f4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-18"
+}

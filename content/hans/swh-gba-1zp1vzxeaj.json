@@ -1,0 +1,34 @@
+{
+  "slug": "swh-gba-1zp1vzxeaj",
+  "title": "GBA木乃伊汉化版第四章（完）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBA"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBA 作品《GBA木乃伊汉化版第四章（完）》的汉化发布或演示。视频作者为 实在是没办法了啊。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ZP1vzxEAJ",
+      "title": "GBA木乃伊汉化版第四章（完）",
+      "author": "实在是没办法了啊",
+      "published": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1ZP1vzxEAJ/",
+      "why": "公开标题可核对 GBA 《GBA木乃伊汉化版第四章（完）》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/16f1960f72de68fe33b8594fb3f67735587b9228.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-01"
+}

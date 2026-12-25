@@ -1,0 +1,43 @@
+{
+  "slug": "swp-3ds-1cphw6cehs",
+  "title": "马里奥赛车64 3DS移植版（修复版）演示",
+  "originalTitle": "马里奥赛车64 3DS移植版（修复版）演示",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "yukari_t0b",
+  "summary": "B 站公开视频记录了《马里奥赛车64 3DS移植版（修复版）演示》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 3DS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1CpHW6cEHs",
+      "title": "马里奥赛车64 3DS移植版（修复版）演示",
+      "author": "yukari_t0b",
+      "published": "2026-10-05",
+      "url": "https://www.bilibili.com/video/BV1CpHW6cEHs/",
+      "why": "公开视频记录了《马里奥赛车64 3DS移植版（修复版）演示》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f53c8403581e0f397f522016542b5b572525d527.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-05"
+}

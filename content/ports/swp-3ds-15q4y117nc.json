@@ -1,0 +1,43 @@
+{
+  "slug": "swp-3ds-15q4y117nc",
+  "title": "3ds移植md光明力量1+2",
+  "originalTitle": "3ds移植md光明力量1+2",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "掌机百科",
+  "summary": "B 站公开视频记录了《3ds移植md光明力量1+2》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 3DS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV15q4y117nc",
+      "title": "【掌机百科】《3ds移植md光明力量1+2》一波怀旧游戏！",
+      "author": "掌机百科",
+      "published": "2022-01-14",
+      "url": "https://www.bilibili.com/video/BV15q4y117nc/",
+      "why": "公开视频记录了《3ds移植md光明力量1+2》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ac619a71043803d47ea3427cd2715a2c5ae679f6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2022-01-14"
+}

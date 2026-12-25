@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1v8411x7hn",
+  "title": "冒险岛：命运的少女",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《冒险岛：命运的少女》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1v8411X7hN",
+      "title": "3DS游戏《冒险岛：命运的少女》汉化版，掌上的2D平板手游单机",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2023-08-16",
+      "url": "https://www.bilibili.com/video/BV1v8411X7hN/",
+      "why": "公开标题可核对 3DS 《冒险岛：命运的少女》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a108c84f72146eec1c56dff5a67e2b34e8268e3d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-08-16"
+}

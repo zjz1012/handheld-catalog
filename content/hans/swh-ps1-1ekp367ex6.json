@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ps1-1ekp367ex6",
+  "title": "<汉化发布>有生之年 PS1名侦探柯南初代汉化补丁",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《<汉化发布>有生之年 PS1名侦探柯南初代汉化补丁》的汉化发布或演示。视频作者为 麦块老爸。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1eKp367Ex6",
+      "title": "<汉化发布>有生之年 PS1名侦探柯南初代汉化补丁",
+      "author": "麦块老爸",
+      "published": "2026-10-10",
+      "url": "https://www.bilibili.com/video/BV1eKp367Ex6/",
+      "why": "公开标题可核对 PS1 《<汉化发布>有生之年 PS1名侦探柯南初代汉化补丁》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dc542dab642a5302cb7a5ac197c93417df79d0ff.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-10"
+}

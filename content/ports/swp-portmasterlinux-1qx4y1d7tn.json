@@ -1,0 +1,43 @@
+{
+  "slug": "swp-portmasterlinux-1qx4y1d7tn",
+  "title": "miyoo mini 移植程序运行演示，马里奥64，金庸群侠传，仙剑奇侠传，怒之铁拳",
+  "originalTitle": "miyoo mini 移植程序运行演示，马里奥64，金庸群侠传，仙剑奇侠传，怒之铁拳",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "背包胖熊",
+  "summary": "B 站公开视频记录了《miyoo mini 移植程序运行演示，马里奥64，金庸群侠传，仙剑奇侠传，怒之铁拳》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 开源掌机或兼容系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1qX4y1d7TN",
+      "title": "miyoo mini 移植程序运行演示，马里奥64，金庸群侠传，仙剑奇侠传，怒之铁拳重制版，暗黑破坏神，断剑2汉化版，vvvvv，小霸王卡带版",
+      "author": "背包胖熊",
+      "published": "2023-03-22",
+      "url": "https://www.bilibili.com/video/BV1qX4y1d7TN/",
+      "why": "公开视频记录了《miyoo mini 移植程序运行演示，马里奥64，金庸群侠传，仙剑奇侠传，怒之铁拳》的实机运行与移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8b3032d133471e7ee14694f4c32e6459fe6e8c79.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2023-03-22"
+}

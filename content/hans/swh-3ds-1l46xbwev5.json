@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1l46xbwev5",
+  "title": "3DS汉化 Codename S.T.E.A.M. 代号蒸汽 公测版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《3DS汉化 Codename S.T.E.A.M. 代号蒸汽 公测版》的汉化发布或演示。视频作者为 081944。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1L46xBwEv5",
+      "title": "3DS汉化 Codename S.T.E.A.M. 代号蒸汽 公测版",
+      "author": "081944",
+      "published": "2026-02-02",
+      "url": "https://www.bilibili.com/video/BV1L46xBwEv5/",
+      "why": "公开标题可核对 3DS 《3DS汉化 Codename S.T.E.A.M. 代号蒸汽 公测版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/528c90db53972939066cc465451d9dac7ed084f0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-02-02"
+}

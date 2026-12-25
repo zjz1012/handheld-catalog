@@ -1,0 +1,34 @@
+{
+  "slug": "swh-psp-1g3sxzvehw",
+  "title": "PSP游戏 审判之眼 神谕的巫师汉化版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP游戏 审判之眼 神谕的巫师汉化版发布》的汉化发布或演示。视频作者为 蝉师_x。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1G3SxzvEhw",
+      "title": "PSP游戏  审判之眼  神谕的巫师汉化版发布",
+      "author": "蝉师_x",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1G3SxzvEhw/",
+      "why": "公开标题可核对 PSP 《PSP游戏 审判之眼 神谕的巫师汉化版发布》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c9e629d2e985e33ef1cc7f6a663283425da4f1aa.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

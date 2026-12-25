@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1xqkazxe4d",
+  "title": "皋月物语",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《皋月物语》的汉化发布或演示。视频作者为 阿鑫君吧唧。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1xqkazxE4d",
+      "title": "NS版《皋月物语》 AI汉化补丁",
+      "author": "阿鑫君吧唧",
+      "published": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV1xqkazxE4d/",
+      "why": "公开标题可核对 Switch 《皋月物语》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9e61acd7ff8c3cf8ff407f7c41ab2b31194ac98d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-05"
+}

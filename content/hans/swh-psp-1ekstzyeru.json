@@ -1,0 +1,34 @@
+{
+  "slug": "swh-psp-1ekstzyeru",
+  "title": "PSP游戏-FIFA德国世界杯2006简体中文汉化版正式发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP游戏-FIFA德国世界杯2006简体中文汉化版正式发布》的汉化发布或演示。视频作者为 solidrx。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1eKStzyERu",
+      "title": "PSP游戏-FIFA德国世界杯2006简体中文汉化版正式发布",
+      "author": "solidrx",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1eKStzyERu/",
+      "why": "公开标题可核对 PSP 《PSP游戏-FIFA德国世界杯2006简体中文汉化版正式发布》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d5890f93c6cd920abf67e3ed490c1295d71d4e75.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

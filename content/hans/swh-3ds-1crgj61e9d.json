@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1crgj61e9d",
+  "title": "3DS 版小丑牌",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《3DS 版小丑牌》的汉化发布或演示。视频作者为 FuSsy1Nk。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1crgj61E9d",
+      "title": "【汉化】3DS 版小丑牌",
+      "author": "FuSsy1Nk",
+      "published": "2026-08-12",
+      "url": "https://www.bilibili.com/video/BV1crgj61E9d/",
+      "why": "公开标题可核对 3DS 《3DS 版小丑牌》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/65c1dd7528ee127b28f7c47af8fc408c11bffbe6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-12"
+}

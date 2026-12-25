@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1ucaf6bess",
+  "title": "YU-NO 在这世界尽头咏唱恋曲的少女 重制版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《YU-NO 在这世界尽头咏唱恋曲的少女 重制版》的汉化发布或演示。视频作者为 阿鑫君吧唧。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Ucaf6bESS",
+      "title": "《YU-NO 在这世界尽头咏唱恋曲的少女 重制版》NS 汉化补丁发布",
+      "author": "阿鑫君吧唧",
+      "published": "2026-10-01",
+      "url": "https://www.bilibili.com/video/BV1Ucaf6bESS/",
+      "why": "公开标题可核对 Switch 《YU-NO 在这世界尽头咏唱恋曲的少女 重制版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6014f53bdc33d72eac7ab81629ea67fcedaba029.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-01"
+}

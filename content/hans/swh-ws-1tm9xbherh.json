@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ws-1tm9xbherh",
+  "title": "数码宝贝大冒险_阳极_阴极_冠军",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《数码宝贝大冒险_阳极_阴极_冠军》的汉化发布或演示。视频作者为 LPZ的饭团。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1TM9xBHErh",
+      "title": "WS《数码宝贝大冒险_阳极_阴极_冠军》三版1.2汉化发布",
+      "author": "LPZ的饭团",
+      "published": "2026-04-30",
+      "url": "https://www.bilibili.com/video/BV1TM9xBHErh/",
+      "why": "公开标题可核对 WS 《数码宝贝大冒险_阳极_阴极_冠军》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/caf86d83060efee12225a563deb6d4cf8737ecbd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-04-30"
+}

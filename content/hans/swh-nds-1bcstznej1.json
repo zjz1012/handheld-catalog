@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1bcstznej1",
+  "title": "NDS汉化-装星机器人测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《NDS汉化-装星机器人测试版》的汉化发布或演示。视频作者为 白猪天子。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1BCStznEJ1",
+      "title": "NDS汉化-装星机器人测试版",
+      "author": "白猪天子",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1BCStznEJ1/",
+      "why": "公开标题可核对 NDS 《NDS汉化-装星机器人测试版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/43b8831120a28d6f45a761f05abbbe7bd40f6d6b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

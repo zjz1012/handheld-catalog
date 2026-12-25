@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-15b4y1v7ka",
+  "title": "出击！卡比斗士Z",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《出击！卡比斗士Z》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV15b4y1v7kA",
+      "title": "3DS游戏《出击！卡比斗士Z》汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-12-20",
+      "url": "https://www.bilibili.com/video/BV15b4y1v7kA/",
+      "why": "公开标题可核对 3DS 《出击！卡比斗士Z》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6f2aefcfad73da9df2032c8de69d462fa7588e29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2021-12-20"
+}

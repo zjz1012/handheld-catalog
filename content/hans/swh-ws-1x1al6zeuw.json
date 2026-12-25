@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ws-1x1al6zeuw",
+  "title": "WS 游戏 机动战士高达 MSVS ·汉化预览",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《WS 游戏 机动战士高达 MSVS ·汉化预览》的汉化发布或演示。视频作者为 果思水。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1x1aL6zEUW",
+      "title": "WS 游戏 机动战士高达 MSVS ·汉化预览",
+      "author": "果思水",
+      "published": "2026-09-28",
+      "url": "https://www.bilibili.com/video/BV1x1aL6zEUW/",
+      "why": "公开标题可核对 WS 《WS 游戏 机动战士高达 MSVS ·汉化预览》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/664fc684a3b1f2a16aab751925bf32ace4dd822f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-28"
+}

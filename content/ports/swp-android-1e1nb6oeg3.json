@@ -1,0 +1,43 @@
+{
+  "slug": "swp-android-1e1nb6oeg3",
+  "title": "我要把 LovePlus 移植到手机上！",
+  "originalTitle": "我要把 LovePlus 移植到手机上！",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "yseternal",
+  "summary": "B 站公开视频记录了《我要把 LovePlus 移植到手机上！》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Android 掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1e1nb6oEg3",
+      "title": "我要把 LovePlus 移植到手机上！",
+      "author": "yseternal",
+      "published": "2026-10-23",
+      "url": "https://www.bilibili.com/video/BV1e1nb6oEg3/",
+      "why": "公开视频记录了《我要把 LovePlus 移植到手机上！》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/85dc4431b2573ce152d2fcb2e4f6f479302ce538.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-23"
+}

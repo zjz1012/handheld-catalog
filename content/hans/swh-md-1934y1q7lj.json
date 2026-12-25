@@ -1,0 +1,34 @@
+{
+  "slug": "swh-md-1934y1q7lj",
+  "title": "梦幻之星4",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "MD"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 MD 作品《梦幻之星4》的汉化发布或演示。视频作者为 痛苦の博士。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1934y1q7Lj",
+      "title": "【花屏修复】MD意志之路《梦幻之星4》汉化强化版v1.4发布",
+      "author": "痛苦の博士",
+      "published": "2022-01-10",
+      "url": "https://www.bilibili.com/video/BV1934y1q7Lj/",
+      "why": "公开标题可核对 MD 《梦幻之星4》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6cc553d56b0a46348b758afef34862703f6dd180.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-01-10"
+}

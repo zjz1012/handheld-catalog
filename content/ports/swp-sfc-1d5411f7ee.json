@@ -1,0 +1,43 @@
+{
+  "slug": "swp-sfc-1d5411f7ee",
+  "title": "日字【纹章之谜】FC版暗黑龙移植SFC后因容量问题被删除，之后又在DS复刻版中登场的",
+  "originalTitle": "日字【纹章之谜】FC版暗黑龙移植SFC后因容量问题被删除，之后又在DS复刻版中登场的",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "江東橋--コウトウバシ",
+  "summary": "B 站公开视频记录了《日字【纹章之谜】FC版暗黑龙移植SFC后因容量问题被删除，之后又在DS复刻版中登场的》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 SFC 移植。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "SFC 移植"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1D5411f7ee",
+      "title": "日字【纹章之谜】FC版暗黑龙移植SFC后因容量问题被删除，之后又在DS复刻版中登场的人物6位！！【火焰纹章历代】",
+      "author": "江東橋--コウトウバシ",
+      "published": "2022-01-19",
+      "url": "https://www.bilibili.com/video/BV1D5411f7ee/",
+      "why": "公开视频记录了《日字【纹章之谜】FC版暗黑龙移植SFC后因容量问题被删除，之后又在DS复刻版中登场的》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/60784465524b8ad55fb46ff7858b964bdf9bbe7a.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2022-01-19"
+}

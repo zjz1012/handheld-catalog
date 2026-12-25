@@ -16,6 +16,7 @@
     "video:check": "node scripts/video-tool.mjs check",
     "video:add": "node scripts/video-tool.mjs add",
     "video:search": "node scripts/video-tool.mjs search",
+    "video:sweep": "node scripts/sweep-bilibili.mjs",
     "catalog:promote": "node scripts/video-tool.mjs promote",
     "toy:pack": "node scripts/pack-toy.mjs"
   },

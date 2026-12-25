@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ws-1xd4n6zepp",
+  "title": "超级机器人大战 Compact",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《超级机器人大战 Compact》的汉化发布或演示。视频作者为 LPZ的饭团。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1xd4n6zEPp",
+      "title": "WS《超级机器人大战 Compact 》 汉化1.1正式版发布",
+      "author": "LPZ的饭团",
+      "published": "2026-11-07",
+      "url": "https://www.bilibili.com/video/BV1xd4n6zEPp/",
+      "why": "公开标题可核对 WS 《超级机器人大战 Compact》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/59ddb579264c7d777166a54c763f798977b22d7a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-07"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-psp-1umshzle86",
+  "title": "PSP 赛车游戏 GTI Club 世界城市赛车 汉化发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP 赛车游戏 GTI Club 世界城市赛车 汉化发布》的汉化发布或演示。视频作者为 九亩稻。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1umShzLE86",
+      "title": "PSP 赛车游戏 GTI Club 世界城市赛车 汉化发布",
+      "author": "九亩稻",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1umShzLE86/",
+      "why": "公开标题可核对 PSP 《PSP 赛车游戏 GTI Club 世界城市赛车 汉化发布》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ce8db5763f8a81ab730295dc7e83a0377a45cad6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "swp-portmasterlinux-1q6idysee4",
+  "title": "miyoo flip MAME中文菜单，PSP战神斯巴达幽灵，圣母贞德测试，名将联机",
+  "originalTitle": "miyoo flip MAME中文菜单，PSP战神斯巴达幽灵，圣母贞德测试，名将联机",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "背包胖熊",
+  "summary": "B 站公开视频记录了《miyoo flip MAME中文菜单，PSP战神斯巴达幽灵，圣母贞德测试，名将联机》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 开源掌机或兼容系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1q6idYSEE4",
+      "title": "miyoo flip MAME中文菜单，PSP战神斯巴达幽灵，圣母贞德测试，名将联机测试，目前已移植游戏列表展示，Mugen游戏测试",
+      "author": "背包胖熊",
+      "published": "2024-12-05",
+      "url": "https://www.bilibili.com/video/BV1q6idYSEE4/",
+      "why": "公开视频记录了《miyoo flip MAME中文菜单，PSP战神斯巴达幽灵，圣母贞德测试，名将联机》的实机运行与移植演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/91e58e0aa5d4a3825fa8f96a759bf4e509a0f587.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2024-12-05"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1q4411m7z3",
+  "title": "歧路旅人",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《歧路旅人》的汉化发布或演示。视频作者为 主机游戏速报。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1q4411M7Z3",
+      "title": "NS《歧路旅人》（八方旅人）官方中文版试玩，期待许久的中文化大作终于来啦！",
+      "author": "主机游戏速报",
+      "published": "2019-06-06",
+      "url": "https://www.bilibili.com/video/BV1q4411M7Z3/",
+      "why": "公开标题可核对 Switch 《歧路旅人》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/666a1bf5aecf5fede031d7c0b342dd7101f172d7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2019-06-06"
+}

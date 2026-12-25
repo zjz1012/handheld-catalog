@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-16r4y187pa",
+  "title": "3DS超级机器人大战BX完全汉化v1.2发布，下载演示[Advance汉化组+星组]",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《3DS超级机器人大战BX完全汉化v1.2发布，下载演示[Advance汉化组+星组]》的汉化发布或演示。视频作者为 吃羊的155。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV16r4y187PA",
+      "title": "3DS超级机器人大战BX完全汉化v1.2发布，下载演示[Advance汉化组+星组]",
+      "author": "吃羊的155",
+      "published": "2022-05-07",
+      "url": "https://www.bilibili.com/video/BV16r4y187PA/",
+      "why": "公开标题可核对 3DS 《3DS超级机器人大战BX完全汉化v1.2发布，下载演示[Advance汉化组+星组]》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1fcca0e856b36a146b4681732b7ba4b0f58aa182.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-05-07"
+}

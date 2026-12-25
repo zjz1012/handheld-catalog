@@ -1,0 +1,34 @@
+{
+  "slug": "swh-gba-1tksbzievh",
+  "title": "GBA汉化-X战警启示录",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBA"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBA 作品《GBA汉化-X战警启示录》的汉化发布或演示。视频作者为 白猪天子。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1TKSbziEVh",
+      "title": "GBA汉化-X战警启示录",
+      "author": "白猪天子",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1TKSbziEVh/",
+      "why": "公开标题可核对 GBA 《GBA汉化-X战警启示录》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c1561c8dcc6a5178f195b086e57216b9aa79cc33.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

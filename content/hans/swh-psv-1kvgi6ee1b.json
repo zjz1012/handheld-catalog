@@ -1,0 +1,34 @@
+{
+  "slug": "swh-psv-1kvgi6ee1b",
+  "title": "アストラエアの白き永遠 White Eternity/星辰恋曲的白色永恒 White",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《アストラエアの白き永遠 White Eternity/星辰恋曲的白色永恒 White》的汉化发布或演示。视频作者为 KanadeKuro。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1kVgi6eE1b",
+      "title": "【PSVita|补丁发布】アストラエアの白き永遠 White Eternity/星辰恋曲的白色永恒 White Eternity 汉化补丁",
+      "author": "KanadeKuro",
+      "published": "2026-07-24",
+      "url": "https://www.bilibili.com/video/BV1kVgi6eE1b/",
+      "why": "公开标题可核对 PSV 《アストラエアの白き永遠 White Eternity/星辰恋曲的白色永恒 White》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9a697aed834c9e642d37a7183ff2bf4f98309b11.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-24"
+}

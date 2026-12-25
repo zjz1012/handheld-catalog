@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ps2-1qfdcbbee9",
+  "title": "PS2 纯爱物语3 汉化公测版！本次只提供补丁，镜像自备（BY: 开心冲大浪）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《PS2 纯爱物语3 汉化公测版！本次只提供补丁，镜像自备（BY: 开心冲大浪）》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1qfDcBbEE9",
+      "title": "【汉化资源分享】PS2 纯爱物语3 汉化公测版！本次只提供补丁，镜像自备（BY: 开心冲大浪）",
+      "author": "雪之舞神",
+      "published": "2026-04-06",
+      "url": "https://www.bilibili.com/video/BV1qfDcBbEE9/",
+      "why": "公开标题可核对 PS2 《PS2 纯爱物语3 汉化公测版！本次只提供补丁，镜像自备（BY: 开心冲大浪）》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ed1943577f8e2c2d2142d4ab3d6ad02df22c35b2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-04-06"
+}

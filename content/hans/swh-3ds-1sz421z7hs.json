@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1sz421z7hs",
+  "title": "勇者斗恶龙7",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《勇者斗恶龙7》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Sz421Z7HS",
+      "title": "3DS游戏《勇者斗恶龙7》2024年汉化更新，DQ系列销量最高作的重制版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2024-03-23",
+      "url": "https://www.bilibili.com/video/BV1Sz421Z7HS/",
+      "why": "公开标题可核对 3DS 《勇者斗恶龙7》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/044fb0043802646edae7fc30d5dd9a9a95ecdacd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-03-23"
+}

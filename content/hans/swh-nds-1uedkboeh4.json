@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1uedkboeh4",
+  "title": "游戏王 决斗怪兽 世界冠军大赛2008",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《游戏王 决斗怪兽 世界冠军大赛2008》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1UeDkBoEh4",
+      "title": "2026年NDS汉化游戏《游戏王 决斗怪兽 世界冠军大赛2008》剧情汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-04-11",
+      "url": "https://www.bilibili.com/video/BV1UeDkBoEh4/",
+      "why": "公开标题可核对 NDS 《游戏王 决斗怪兽 世界冠军大赛2008》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c47a84399664373f3fa9ee3f9cb75bfa159c93c5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-04-11"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-15q4y177pp",
+  "title": "勇者斗恶龙怪兽篇 Joker3：专家版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《勇者斗恶龙怪兽篇 Joker3：专家版》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV15q4y177PP",
+      "title": "开局送魔王，3DS游戏《勇者斗恶龙怪兽篇 Joker3：专家版》汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-06-07",
+      "url": "https://www.bilibili.com/video/BV15q4y177PP/",
+      "why": "公开标题可核对 3DS 《勇者斗恶龙怪兽篇 Joker3：专家版》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/11beef6c836e10313db2f7d0e8a989ac9f1fcb88.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2021-06-07"
+}

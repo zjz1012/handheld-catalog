@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1vvfcbzedp",
+  "title": "switch版的fm26怎么汉化？ns版足球经理26汉化补丁去哪下载？足球经理202",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《switch版的fm26怎么汉化？ns版足球经理26汉化补丁去哪下载？足球经理202》的汉化发布或演示。视频作者为 宁波贺道华数码。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1VVfcBzEDP",
+      "title": "switch版的fm26怎么汉化？ns版足球经理26汉化补丁去哪下载？足球经理2026在switch上怎么安装汉化包？fm26不支持中文怎么办？fm2026汉化",
+      "author": "宁波贺道华数码",
+      "published": "2026-02-22",
+      "url": "https://www.bilibili.com/video/BV1VVfcBzEDP/",
+      "why": "公开标题可核对 Switch 《switch版的fm26怎么汉化？ns版足球经理26汉化补丁去哪下载？足球经理202》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b5c67992a6446e7e032e26b4cc6561eff23a8fb8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-02-22"
+}

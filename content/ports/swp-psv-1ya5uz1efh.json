@@ -1,0 +1,43 @@
+{
+  "slug": "swp-psv-1ya5uz1efh",
+  "title": "蔚蓝 PSV 移植",
+  "originalTitle": "蔚蓝 PSV 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Zarathusitra",
+  "summary": "B 站公开视频记录了《蔚蓝 PSV 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 PSV 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "ps-vita"
+  ],
+  "systems": [
+    "PSV 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YA5Uz1Efh",
+      "title": "【移植pv】PSV民间移植版 《蔚蓝》（作者已放弃）",
+      "author": "Zarathusitra",
+      "published": "2025-04-21",
+      "url": "https://www.bilibili.com/video/BV1YA5Uz1Efh/",
+      "why": "公开视频记录了《蔚蓝 PSV 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/172986317a61b8489fa2e0dc77d1d0be793907fc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2025-04-21"
+}

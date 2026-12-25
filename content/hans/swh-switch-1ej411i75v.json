@@ -1,0 +1,34 @@
+{
+  "slug": "swh-switch-1ej411i75v",
+  "title": "系列首次中文化！Switch妖怪手表4++上手实机试玩",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《系列首次中文化！Switch妖怪手表4++上手实机试玩》的汉化发布或演示。视频作者为 蓝橘子老艺术家。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1EJ411i75v",
+      "title": "系列首次中文化！Switch妖怪手表4++上手实机试玩",
+      "author": "蓝橘子老艺术家",
+      "published": "2019-12-05",
+      "url": "https://www.bilibili.com/video/BV1EJ411i75v/",
+      "why": "公开标题可核对 Switch 《系列首次中文化！Switch妖怪手表4++上手实机试玩》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6c85afa00cd5466e6682cf36a564daa56e1b21ae.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2019-12-05"
+}

@@ -98,31 +98,40 @@ function sanitizeEntry(entry) {
 
 fs.mkdirSync(outDir, { recursive: true });
 
+const PORT_SHARDS = 6;
+const HANS_SHARDS = 5;
+
 const ports = readJson("ports.json");
-const newPortsRaw = fs.existsSync(path.join(sourceDir, "new-ports.json")) ? readJson("new-ports.json") : [];
+const newPortShardsRaw = Array.from({ length: PORT_SHARDS }, (_, i) => {
+  const f = `new-ports-${i + 1}.json`;
+  return fs.existsSync(path.join(sourceDir, f)) ? readJson(f) : [];
+});
 const hansEntries = readJson("hans-entries.json");
-const newHans1Raw = fs.existsSync(path.join(sourceDir, "new-hans-1.json")) ? readJson("new-hans-1.json") : [];
-const newHans2Raw = fs.existsSync(path.join(sourceDir, "new-hans-2.json")) ? readJson("new-hans-2.json") : [];
-const newHans3Raw = fs.existsSync(path.join(sourceDir, "new-hans-3.json")) ? readJson("new-hans-3.json") : [];
+const newHansShardsRaw = Array.from({ length: HANS_SHARDS }, (_, i) => {
+  const f = `new-hans-${i + 1}.json`;
+  return fs.existsSync(path.join(sourceDir, f)) ? readJson(f) : [];
+});
 const hansGroups = readJson("hans-groups.json");
 const devices = readJson("devices.json");
 const meta = readJson("meta.json");
 
 const keptPorts = ports.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
-const keptNewPorts = newPortsRaw.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
+const keptNewPortShards = newPortShardsRaw.map((chunk) =>
+  chunk.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry),
+);
+const keptNewPorts = keptNewPortShards.flat();
 const keptHans = hansEntries.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
-const keptNewHans1 = newHans1Raw.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
-const keptNewHans2 = newHans2Raw.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
-const keptNewHans3 = newHans3Raw.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
-const keptNewHans = [...keptNewHans1, ...keptNewHans2, ...keptNewHans3];
+const keptNewHansShards = newHansShardsRaw.map((chunk) =>
+  chunk.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry),
+);
+const keptNewHans = keptNewHansShards.flat();
 
 writeJson("ports.json", keptPorts);
 writeJson("new-ports.json", keptNewPorts);
+keptNewPortShards.forEach((chunk, i) => writeJson(`new-ports-${i + 1}.json`, chunk));
 writeJson("hans-entries.json", keptHans);
 writeJson("new-hans.json", keptNewHans);
-writeJson("new-hans-1.json", keptNewHans1);
-writeJson("new-hans-2.json", keptNewHans2);
-writeJson("new-hans-3.json", keptNewHans3);
+keptNewHansShards.forEach((chunk, i) => writeJson(`new-hans-${i + 1}.json`, chunk));
 writeJson("hans-groups.json", hansGroups.map(sanitizeEntry));
 writeJson("devices.json", devices.map(sanitizeEntry));
 writeJson("meta.json", sanitizeEntry(meta));

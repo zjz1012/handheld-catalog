@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-1m5kyzcecf",
+  "title": "211 款游戏、95% 出包率：又一个安卓 Switch 原生移植引擎来了 - S2",
+  "originalTitle": "211 款游戏、95% 出包率：又一个安卓 Switch 原生移植引擎来了 - S2",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "妖妖的夜",
+  "summary": "B 站公开视频记录了《211 款游戏、95% 出包率：又一个安卓 Switch 原生移植引擎来了 - S2》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1M5kYzcECf",
+      "title": "211 款游戏、95% 出包率：又一个安卓 Switch 原生移植引擎来了 - S2Arm",
+      "author": "妖妖的夜",
+      "published": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV1M5kYzcECf/",
+      "why": "公开视频记录了《211 款游戏、95% 出包率：又一个安卓 Switch 原生移植引擎来了 - S2》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7e7490de69ace6af8c7207bcc6eb392fa934c572.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-05"
+}

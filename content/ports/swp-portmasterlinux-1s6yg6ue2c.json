@@ -1,0 +1,43 @@
+{
+  "slug": "swp-portmasterlinux-1s6yg6ue2c",
+  "title": "丝之歌移植到PORTS啦-开源掌机2G内存的直接玩-1G看运气，AP屏的画面含金量就",
+  "originalTitle": "丝之歌移植到PORTS啦-开源掌机2G内存的直接玩-1G看运气，AP屏的画面含金量就",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "什么都不会的傻强",
+  "summary": "B 站公开视频记录了《丝之歌移植到PORTS啦-开源掌机2G内存的直接玩-1G看运气，AP屏的画面含金量就》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 开源掌机或兼容系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1S6YG6uE2C",
+      "title": "丝之歌移植到PORTS啦-开源掌机2G内存的直接玩-1G看运气，AP屏的画面含金量就是爽。",
+      "author": "什么都不会的傻强",
+      "published": "2026-09-10",
+      "url": "https://www.bilibili.com/video/BV1S6YG6uE2C/",
+      "why": "公开视频记录了《丝之歌移植到PORTS啦-开源掌机2G内存的直接玩-1G看运气，AP屏的画面含金量就》的实机运行与移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a59060dcfd842ce385ced3aced90cbac689300ef.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-09-10"
+}

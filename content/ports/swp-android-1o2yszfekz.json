@@ -1,0 +1,43 @@
+{
+  "slug": "swp-android-1o2yszfekz",
+  "title": "GitHub 届又炸了！狂揽 4.1k stars，主机游戏原生移植这块又传来喜讯！",
+  "originalTitle": "GitHub 届又炸了！狂揽 4.1k stars，主机游戏原生移植这块又传来喜讯！",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "次元游戏馆",
+  "summary": "B 站公开视频记录了《GitHub 届又炸了！狂揽 4.1k stars，主机游戏原生移植这块又传来喜讯！》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Android 掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1o2ySzFEKZ",
+      "title": "GitHub 届又炸了！狂揽 4.1k stars，主机游戏原生移植这块又传来喜讯！！把各类主机、掌机游戏，原生搬到电脑和手机上玩",
+      "author": "次元游戏馆",
+      "published": "2026-11-23",
+      "url": "https://www.bilibili.com/video/BV1o2ySzFEKZ/",
+      "why": "公开视频记录了《GitHub 届又炸了！狂揽 4.1k stars，主机游戏原生移植这块又传来喜讯！》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/336f6cb660c5cd55157cfeba3ad69c96bd2e6ac9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-23"
+}

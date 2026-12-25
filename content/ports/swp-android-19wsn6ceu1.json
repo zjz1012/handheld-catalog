@@ -1,0 +1,43 @@
+{
+  "slug": "swp-android-19wsn6ceu1",
+  "title": "海之号角2：失落王国的骑士 Android 移植",
+  "originalTitle": "海之号角2：失落王国的骑士 Android 移植",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "小风游戏王",
+  "summary": "B 站公开视频记录了《海之号角2：失落王国的骑士 Android 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Android 掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19Wsn6CEu1",
+      "title": "安卓《海之号角2：失落王国的骑士》移植版！原生120帧+超高画质，掌机沉浸式体验！",
+      "author": "小风游戏王",
+      "published": "2026-11-15",
+      "url": "https://www.bilibili.com/video/BV19Wsn6CEu1/",
+      "why": "公开视频记录了《海之号角2：失落王国的骑士 Android 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c982071609e3154339c0250902049c06ee3ae61c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-15"
+}

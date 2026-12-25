@@ -1,0 +1,34 @@
+{
+  "slug": "swh-gba-1k8uyz3ejz",
+  "title": "马里奥聚会 Advance",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBA"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBA 作品《马里奥聚会 Advance》的汉化发布或演示。视频作者为 媗媗她爸。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1K8Uyz3EjZ",
+      "title": "【AI汉化】《马里奥聚会 Advance》最终正式完整版汉化发布！简繁双版本+四份ROM｜双GBA单卡联机实机通过",
+      "author": "媗媗她爸",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1K8Uyz3EjZ/",
+      "why": "公开标题可核对 GBA 《马里奥聚会 Advance》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/952e0760bb29e0ea2aae1cddf29be7ca76c71766.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-22"
+}

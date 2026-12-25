@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-12d4y1m7ff",
+  "title": "VRay 6.00.08 汉化包|全汉化补丁|简体中文版 for 3ds max 2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《VRay 6.00.08 汉化包|全汉化补丁|简体中文版 for 3ds max 2》的汉化发布或演示。视频作者为 Ma5老师。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV12d4y1m7ff",
+      "title": "VRay 6.00.08 汉化包|全汉化补丁|简体中文版 for 3ds max 2023|2022|2021|2020|2019|2018-Ma5老师汉化",
+      "author": "Ma5老师",
+      "published": "2022-08-12",
+      "url": "https://www.bilibili.com/video/BV12d4y1m7ff/",
+      "why": "公开标题可核对 3DS 《VRay 6.00.08 汉化包|全汉化补丁|简体中文版 for 3ds max 2》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4e1422340c3cae7d1547408b363281456e158b17.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-08-12"
+}

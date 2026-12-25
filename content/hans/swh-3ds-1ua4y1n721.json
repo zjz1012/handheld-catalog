@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1ua4y1n721",
+  "title": "火焰之纹章—回声（3DS复刻）汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《火焰之纹章—回声（3DS复刻）汉化版》的汉化发布或演示。视频作者为 素昼z。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Ua4y1N721",
+      "title": "火焰之纹章—回声（3DS复刻）汉化版",
+      "author": "素昼z",
+      "published": "2023-04-15",
+      "url": "https://www.bilibili.com/video/BV1Ua4y1N721/",
+      "why": "公开标题可核对 3DS 《火焰之纹章—回声（3DS复刻）汉化版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f06dd7dcee3e0c899615b3e4163099e2a844d4c5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-04-15"
+}

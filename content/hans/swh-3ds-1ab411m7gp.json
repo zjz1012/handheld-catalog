@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1ab411m7gp",
+  "title": "逆转裁判5",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《逆转裁判5》的汉化发布或演示。视频作者为 天地无用8。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ab411M7Gp",
+      "title": "《逆转裁判5》3DS汉化版 逆转的倒计时",
+      "author": "天地无用8",
+      "published": "2019-04-11",
+      "url": "https://www.bilibili.com/video/BV1ab411M7Gp/",
+      "why": "公开标题可核对 3DS 《逆转裁判5》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cb6311ceb99f263c9552525c410a39e94e0696f1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2019-04-11"
+}

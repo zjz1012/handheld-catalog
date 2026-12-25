@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-14kkmbzegd",
+  "title": "3ds 交叉领域计划2 汉化1.2 发布！【by:毒舌的Shimon】",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《3ds 交叉领域计划2 汉化1.2 发布！【by:毒舌的Shimon】》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14KkMBzEgD",
+      "title": "【汉化资源分享】3ds 交叉领域计划2 汉化1.2 发布！【by:毒舌的Shimon】",
+      "author": "雪之舞神",
+      "published": "2026-01-19",
+      "url": "https://www.bilibili.com/video/BV14KkMBzEgD/",
+      "why": "公开标题可核对 3DS 《3ds 交叉领域计划2 汉化1.2 发布！【by:毒舌的Shimon】》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/35a276dcc98f9e08557e3fc72699648b3a64af4a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-01-19"
+}

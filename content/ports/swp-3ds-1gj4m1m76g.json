@@ -1,0 +1,43 @@
+{
+  "slug": "swp-3ds-1gj4m1m76g",
+  "title": "3DS上移植最好的游戏，音乐复古又清晰",
+  "originalTitle": "3DS上移植最好的游戏，音乐复古又清晰",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "小艺游戏",
+  "summary": "B 站公开视频记录了《3DS上移植最好的游戏，音乐复古又清晰》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 3DS 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1GJ4m1M76G",
+      "title": "3DS上移植最好的游戏，音乐复古又清晰",
+      "author": "小艺游戏",
+      "published": "2024-07-12",
+      "url": "https://www.bilibili.com/video/BV1GJ4m1M76G/",
+      "why": "公开视频记录了《3DS上移植最好的游戏，音乐复古又清晰》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7e4225571a8376a591c8e27a17a41b25442c983e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2024-07-12"
+}

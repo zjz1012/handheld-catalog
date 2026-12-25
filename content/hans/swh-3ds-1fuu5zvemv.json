@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1fuu5zvemv",
+  "title": "安卓原生运行3DS游戏工具Pocket Native 0.7.0汉化版发布获取方式请",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《安卓原生运行3DS游戏工具Pocket Native 0.7.0汉化版发布获取方式请》的汉化发布或演示。视频作者为 疑车無据。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1fuU5zVEMV",
+      "title": "安卓原生运行3DS游戏工具Pocket Native 0.7.0汉化版发布获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1fuU5zVEMV/",
+      "why": "公开标题可核对 3DS 《安卓原生运行3DS游戏工具Pocket Native 0.7.0汉化版发布获取方式请》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9323a63bc60ec586d756c95e8d2ce8bdf1e3868e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1ry411h78k",
+  "title": "NDS：生化危机：死寂【日版汉化】",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《NDS：生化危机：死寂【日版汉化】》的汉化发布或演示。视频作者为 JFlawang。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1rY411h78k",
+      "title": "【JFlawang】NDS：生化危机：死寂【日版汉化】",
+      "author": "JFlawang",
+      "published": "2021-12-28",
+      "url": "https://www.bilibili.com/video/BV1rY411h78k/",
+      "why": "公开标题可核对 NDS 《NDS：生化危机：死寂【日版汉化】》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e19200a4e22e076744f0c071d63b3a9c62382e3c.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2021-12-28"
+}

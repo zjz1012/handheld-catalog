@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-1xdhy68e9o",
+  "title": "Elona+ Switch 移植",
+  "originalTitle": "Elona+ Switch 移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "江残月",
+  "summary": "B 站公开视频记录了《Elona+ Switch 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xdHY68E9o",
+      "title": "【预告】Switch原生移植《Elona+》2.32 画面预览 （代码方面由DeepSeek完成）",
+      "author": "江残月",
+      "published": "2026-10-03",
+      "url": "https://www.bilibili.com/video/BV1xdHY68E9o/",
+      "why": "公开视频记录了《Elona+ Switch 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6b8d342a29ab67cf3ffd9d657fabce93cb98a86a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-10-03"
+}

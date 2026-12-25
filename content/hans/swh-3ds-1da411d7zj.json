@@ -1,0 +1,34 @@
+{
+  "slug": "swh-3ds-1da411d7zj",
+  "title": "世界树迷宫4",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "3DS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 3DS 作品《世界树迷宫4》的汉化发布或演示。视频作者为 主机游戏速报。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1da411D7zJ",
+      "title": "3DS《世界树迷宫4》汉化版中文试玩，又一个经典游戏汉化啦！",
+      "author": "主机游戏速报",
+      "published": "2022-07-11",
+      "url": "https://www.bilibili.com/video/BV1da411D7zJ/",
+      "why": "公开标题可核对 3DS 《世界树迷宫4》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c2c104953cacde01ec18a56c00f5f38385a7e30b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-07-11"
+}

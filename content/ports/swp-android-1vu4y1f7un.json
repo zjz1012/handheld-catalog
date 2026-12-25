@@ -1,0 +1,43 @@
+{
+  "slug": "swp-android-1vu4y1f7un",
+  "title": "原生引擎移植CSGO至安卓？模型细节光影高画质还原！CS WgES V1试玩视频",
+  "originalTitle": "原生引擎移植CSGO至安卓？模型细节光影高画质还原！CS WgES V1试玩视频",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "冰块而已JustIce",
+  "summary": "B 站公开视频记录了《原生引擎移植CSGO至安卓？模型细节光影高画质还原！CS WgES V1试玩视频》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Android 掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vU4y1f7UN",
+      "title": "原生引擎移植CSGO至安卓？模型细节光影高画质还原！CS WgES V1试玩视频",
+      "author": "冰块而已JustIce",
+      "published": "2022-03-08",
+      "url": "https://www.bilibili.com/video/BV1vU4y1f7UN/",
+      "why": "公开视频记录了《原生引擎移植CSGO至安卓？模型细节光影高画质还原！CS WgES V1试玩视频》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a40c69fa6fedbc53c76e6e4665ce54b9ccefb813.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2022-03-08"
+}

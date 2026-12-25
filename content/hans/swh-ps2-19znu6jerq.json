@@ -1,0 +1,34 @@
+{
+  "slug": "swh-ps2-19znu6jerq",
+  "title": "前线任务4",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《前线任务4》的汉化发布或演示。视频作者为 yezizhong。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV19ZnU6JErQ",
+      "title": "【汉化发布】PS2《前线任务4》全繁体中文化 V20261126Cn_1 2026年11月26日",
+      "author": "yezizhong",
+      "published": "2026-10-25",
+      "url": "https://www.bilibili.com/video/BV19ZnU6JErQ/",
+      "why": "公开标题可核对 PS2 《前线任务4》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3eb836debae20ae40501c1a3ea1eae45dcba4a3c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-25"
+}

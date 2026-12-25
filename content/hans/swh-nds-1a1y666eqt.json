@@ -1,0 +1,34 @@
+{
+  "slug": "swh-nds-1a1y666eqt",
+  "title": "NDS 三国志大战天 汉化发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《NDS 三国志大战天 汉化发布》的汉化发布或演示。视频作者为 风语无心。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1A1Y666Eqt",
+      "title": "NDS 三国志大战天 汉化发布",
+      "author": "风语无心",
+      "published": "2026-09-14",
+      "url": "https://www.bilibili.com/video/BV1A1Y666Eqt/",
+      "why": "公开标题可核对 NDS 《NDS 三国志大战天 汉化发布》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0e21b4d019f7788cf50bb48446a09ca32029a433.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-14"
+}

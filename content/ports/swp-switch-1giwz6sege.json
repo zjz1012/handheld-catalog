@@ -1,0 +1,43 @@
+{
+  "slug": "swp-switch-1giwz6sege",
+  "title": "夯到爆！Github又出狠活神器！斩获1.5k Stars，Switch游戏移植这块",
+  "originalTitle": "夯到爆！Github又出狠活神器！斩获1.5k Stars，Switch游戏移植这块",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "宝藏研究社",
+  "summary": "B 站公开视频记录了《夯到爆！Github又出狠活神器！斩获1.5k Stars，Switch游戏移植这块》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Switch 原厂系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "nintendo-switch"
+  ],
+  "systems": [
+    "Switch 原厂系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1giWz6sEgE",
+      "title": "夯到爆！Github又出狠活神器！斩获1.5k Stars，Switch游戏移植这块最高的山来了。一键生成安卓APK、手机原生运行、虚拟手柄、存档互通最高60帧",
+      "author": "宝藏研究社",
+      "published": "2026-11-13",
+      "url": "https://www.bilibili.com/video/BV1giWz6sEgE/",
+      "why": "公开视频记录了《夯到爆！Github又出狠活神器！斩获1.5k Stars，Switch游戏移植这块》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/00ced771d96f8885cef6fec1b976d09660f90753.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-11-13"
+}
