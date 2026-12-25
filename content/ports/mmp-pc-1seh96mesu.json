@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1seh96mesu",
+  "title": "生化危机3（PC 掌机版）",
+  "originalTitle": "生化危机3",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《生化危机3》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SEh96mEsU",
+      "title": "《生化危机3》 JUANCHOTEX高清材质中文典藏版，REbirth+J大高清贴图，重返浣熊市",
+      "author": "默默的春华秋实",
+      "published": "2026-09-26",
+      "url": "https://www.bilibili.com/video/BV1SEh96mEsU/",
+      "why": "公开视频记录了《生化危机3》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d5ab9a3bc48ad3f52824a72dd7308ec316588ddf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-09-26"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1z1kd66er5",
+  "title": "【深渊之潮】新区域+新 Boss+跨平台联机，4 人盐水朋克肉鸽爽爆！(（PC 掌机版）",
+  "originalTitle": "【深渊之潮】新区域+新 Boss+跨平台联机，4 人盐水朋克肉鸽爽爆！(",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《【深渊之潮】新区域+新 Boss+跨平台联机，4 人盐水朋克肉鸽爽爆！(》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Z1Kd66ER5",
+      "title": "【深渊之潮】新区域+新 Boss+跨平台联机，4 人盐水朋克肉鸽爽爆！(游戏推荐)",
+      "author": "默默的春华秋实",
+      "published": "2026-06-30",
+      "url": "https://www.bilibili.com/video/BV1Z1Kd66ER5/",
+      "why": "公开视频记录了《【深渊之潮】新区域+新 Boss+跨平台联机，4 人盐水朋克肉鸽爽爆！(》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f67fe22617d34c0c01778f72cbb1ed1aff67880b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-06-30"
+}

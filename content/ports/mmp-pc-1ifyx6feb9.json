@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1ifyx6feb9",
+  "title": "拳皇特別版（PC 掌机版）",
+  "originalTitle": "拳皇特別版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《拳皇特別版》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1iFYX6fEB9",
+      "title": "《拳皇特別版》kkkeee1311版，深度改版整合，99% 角色可连、新手零压力，拳皇优质改版",
+      "author": "默默的春华秋实",
+      "published": "2026-09-12",
+      "url": "https://www.bilibili.com/video/BV1iFYX6fEB9/",
+      "why": "公开视频记录了《拳皇特別版》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bd3308ed82b4bdd614e2e3ca7821a7c0b038c8f6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-09-12"
+}

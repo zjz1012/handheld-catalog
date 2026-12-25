@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-fc-1n7yy62ewp",
+  "title": "超级马里奥兄弟：跨界大冒险",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "FC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 FC 作品《超级马里奥兄弟：跨界大冒险》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1n7YY62EWp",
+      "title": "《超级马里奥兄弟：跨界大冒险》豪华版，FC角色大乱斗，魂斗罗比尔拿枪横扫马里奥世界",
+      "author": "默默的春华秋实",
+      "published": "2026-09-13",
+      "url": "https://www.bilibili.com/video/BV1n7YY62EWp/",
+      "why": "公开视频记录了 FC 《超级马里奥兄弟：跨界大冒险》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/49b7c4df829e69bf6b55d9fe8612891673cc0c0b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-09-13"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-ss-1qpnr6be2f",
+  "title": "仙剑奇侠传",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《仙剑奇侠传》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1qpnR6BE2F",
+      "title": "《仙剑奇侠传》土星PC移植版，免模拟器+手柄支持+倍速动画，PC重温土星仙剑",
+      "author": "默默的春华秋实",
+      "published": "2026-10-26",
+      "url": "https://www.bilibili.com/video/BV1qpnR6BE2F/",
+      "why": "公开视频记录了 SS 《仙剑奇侠传》的中文版本演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c151e6144b42003ab8551807a16b919d853667f2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-10-26"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-fc-1bmwe6rerc",
+  "title": "沙罗曼蛇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "FC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 FC 作品《沙罗曼蛇》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1bmWe6rERc",
+      "title": "X68000《沙罗曼蛇》实测版，别只记得FC版，X68K原版才是当年的天花板移植",
+      "author": "默默的春华秋实",
+      "published": "2026-11-13",
+      "url": "https://www.bilibili.com/video/BV1bmWe6rERc/",
+      "why": "公开视频记录了 FC 《沙罗曼蛇》的中文版本演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/938df46b51001bd6eb1dbc664792caf3e448bc79.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-11-13"
+}

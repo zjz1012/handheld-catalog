@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-sfc-1pawj6ueec",
+  "title": "贫民街霸王2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《贫民街霸王2》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1PAWj6UEeC",
+      "title": "SFC《贫民街霸王2》大师合集实测版，源自街霸2的粉丝魔改，承载巴西一代人的剧集回忆",
+      "author": "默默的春华秋实",
+      "published": "2026-11-11",
+      "url": "https://www.bilibili.com/video/BV1PAWj6UEeC/",
+      "why": "公开视频记录了 SFC 《贫民街霸王2》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/643e54a8681719a747c993cf253341b5c2267947.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-11-11"
+}

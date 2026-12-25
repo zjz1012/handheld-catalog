@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-switch-1agu46xeez",
+  "title": "超级忍：反攻的斩击",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《超级忍：反攻的斩击》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1agu46XEEz",
+      "title": "NS《超级忍：反攻的斩击》V1.21实测版，超级忍续作归来！硬核忍者斩击梦回世嘉时代",
+      "author": "默默的春华秋实",
+      "published": "2026-08-07",
+      "url": "https://www.bilibili.com/video/BV1agu46XEEz/",
+      "why": "公开视频记录了 Switch 《超级忍：反攻的斩击》的中文版本演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9f629cc47c237e23afc2cd0908b74676794c7b89.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-08-07"
+}

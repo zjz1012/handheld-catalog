@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-11mamzieyp",
+  "title": "金庸群侠传 20 合 1 终极典藏版，这才是真正的武侠宇宙（PC 掌机版）",
+  "originalTitle": "金庸群侠传 20 合 1 终极典藏版，这才是真正的武侠宇宙",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《金庸群侠传 20 合 1 终极典藏版，这才是真正的武侠宇宙》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11mAmziEYp",
+      "title": "金庸群侠传 20 合 1 终极典藏版，这才是真正的武侠宇宙",
+      "author": "默默的春华秋实",
+      "published": "2026-02-27",
+      "url": "https://www.bilibili.com/video/BV11mAmziEYp/",
+      "why": "公开视频记录了《金庸群侠传 20 合 1 终极典藏版，这才是真正的武侠宇宙》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4a633a31ef9f2f3a7d1fd5e8fc8a4bb30f958ee3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-02-27"
+}

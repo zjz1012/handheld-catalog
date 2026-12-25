@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-fc-1kyv964enw",
+  "title": "正宗十二人街霸",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "FC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 FC 作品《正宗十二人街霸》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1kYV964ENw",
+      "title": "FC《正宗十二人街霸》红白机终极街霸改版，告别 4 人阉割，全员 12 人选角",
+      "author": "默默的春华秋实",
+      "published": "2026-06-01",
+      "url": "https://www.bilibili.com/video/BV1kYV964ENw/",
+      "why": "公开视频记录了 FC 《正宗十二人街霸》的中文版本演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a116419f29e7bd1dfad1437a608680178b7a9196.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-06-01"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1xysg6jeda",
+  "title": "根源：混沌之门（PC 掌机版）",
+  "originalTitle": "根源：混沌之门",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《根源：混沌之门》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Xysg6JEdA",
+      "title": "N-GAGE《根源：混沌之门》汉化版，QD版暗黑，可以变身野兽的刷宝ARPG",
+      "author": "默默的春华秋实",
+      "published": "2026-11-17",
+      "url": "https://www.bilibili.com/video/BV1Xysg6JEdA/",
+      "why": "公开视频记录了《根源：混沌之门》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9c0ab72097a28566cfbec8b3a18fee3c120ee9db.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-11-17"
+}

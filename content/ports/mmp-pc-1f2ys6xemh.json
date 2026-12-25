@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1f2ys6xemh",
+  "title": "波斯王子：失落的王冠（PC 掌机版）",
+  "originalTitle": "波斯王子：失落的王冠",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《波斯王子：失落的王冠》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1f2Ys6XEMh",
+      "title": "《波斯王子：失落的王冠》中文免D版，2.5D 横版动作，战斗、跑酷、解谜三位一体",
+      "author": "默默的春华秋实",
+      "published": "2026-09-09",
+      "url": "https://www.bilibili.com/video/BV1f2Ys6XEMh/",
+      "why": "公开视频记录了《波斯王子：失落的王冠》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/44f44c4a20abe01de36c0e2c5867cf45c8673ec4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-09-09"
+}

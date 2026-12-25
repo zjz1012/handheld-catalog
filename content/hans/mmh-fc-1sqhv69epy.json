@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-fc-1sqhv69epy",
+  "title": "魂斗罗：水下八关",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "FC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 FC 作品《魂斗罗：水下八关》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1sqhv69Epy",
+      "title": "FC《魂斗罗：水下八关》多国语言实测版，FC魂斗罗最大传说，圆梦时刻",
+      "author": "默默的春华秋实",
+      "published": "2026-09-21",
+      "url": "https://www.bilibili.com/video/BV1sqhv69Epy/",
+      "why": "公开视频记录了 FC 《魂斗罗：水下八关》的中文版本演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7b64416383da0933d8b3dbf745d71809b01d4d34.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-09-21"
+}

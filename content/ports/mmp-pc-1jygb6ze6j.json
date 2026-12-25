@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1jygb6ze6j",
+  "title": "金庸水浒传（PC 掌机版）",
+  "originalTitle": "金庸水浒传",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《金庸水浒传》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jYgb6zE6j",
+      "title": "《金庸水浒传》中文典藏版，一百单八将群侠齐聚武林，融合双名著打造独特武侠世界",
+      "author": "默默的春华秋实",
+      "published": "2026-07-24",
+      "url": "https://www.bilibili.com/video/BV1jYgb6zE6j/",
+      "why": "公开视频记录了《金庸水浒传》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/32d1fb8c36e6fc94bc6a939d44a2b50e73b3406e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-07-24"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "mmh--12ssb6ze2o",
+  "title": "恐龙新世纪",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "街机"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 街机 作品《恐龙新世纪》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV12Ssb6ZE2o",
+      "title": "ARC《恐龙新世纪》简繁英三语宽屏版实测版，街机经典游戏新体验",
+      "author": "默默的春华秋实",
+      "published": "2026-11-19",
+      "url": "https://www.bilibili.com/video/BV12Ssb6ZE2o/",
+      "why": "公开视频记录了 街机 《恐龙新世纪》的中文版本演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/bfb18c353e3e5f27b08574383a71ec5e5f143a5c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-11-19"
+}

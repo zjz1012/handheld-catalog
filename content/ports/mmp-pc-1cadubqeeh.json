@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1cadubqeeh",
+  "title": "伊苏6：纳比斯汀的方舟（PC 掌机版）",
+  "originalTitle": "伊苏6：纳比斯汀的方舟",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《伊苏6：纳比斯汀的方舟》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CAduBqEEH",
+      "title": "《伊苏6：纳比斯汀的方舟》经典怀旧版，3D化第一作，从此红发有了背影",
+      "author": "默默的春华秋实",
+      "published": "2026-05-08",
+      "url": "https://www.bilibili.com/video/BV1CAduBqEEH/",
+      "why": "公开视频记录了《伊苏6：纳比斯汀的方舟》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/45a0e782fb87f0871b50a6e6afa6b6fc1dfb38b5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-05-08"
+}

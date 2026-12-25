@@ -1,0 +1,34 @@
+{
+  "slug": "mmh--14ggr6begn",
+  "title": "忍者神龟：施莱德的复仇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "街机"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 街机 作品《忍者神龟：施莱德的复仇》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14GGr6bEgN",
+      "title": "《忍者神龟：施莱德的复仇》中文语音版，重回街机时代，老玩家的童年神作回归",
+      "author": "默默的春华秋实",
+      "published": "2026-05-27",
+      "url": "https://www.bilibili.com/video/BV14GGr6bEgN/",
+      "why": "公开视频记录了 街机 《忍者神龟：施莱德的复仇》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ce194482e7e749daadb51a553adf13eaca9112bc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-05-27"
+}

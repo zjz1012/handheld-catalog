@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-sfc-1z6wm6nehb",
+  "title": "勇者斗恶龙64",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《勇者斗恶龙64》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1z6WM6nEhb",
+      "title": "SFC《勇者斗恶龙64》中文版，SFC时代的DQ圆梦改版，历代魔王全部集结",
+      "author": "默默的春华秋实",
+      "published": "2026-11-10",
+      "url": "https://www.bilibili.com/video/BV1z6WM6nEhb/",
+      "why": "公开视频记录了 SFC 《勇者斗恶龙64》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5824d7d268b8e1e60bfc7ded311817c06f60e675.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-11-10"
+}

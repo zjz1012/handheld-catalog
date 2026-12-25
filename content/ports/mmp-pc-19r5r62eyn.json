@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-19r5r62eyn",
+  "title": "加雷利亚的地下迷宫与魔女的旅团（PC 掌机版）",
+  "originalTitle": "加雷利亚的地下迷宫与魔女的旅团",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《加雷利亚的地下迷宫与魔女的旅团》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19R5r62EYN",
+      "title": "《加雷利亚的地下迷宫与魔女的旅团》汉化版，致郁又上头，老玩家的迷宫情怀归宿",
+      "author": "默默的春华秋实",
+      "published": "2026-05-16",
+      "url": "https://www.bilibili.com/video/BV19R5r62EYN/",
+      "why": "公开视频记录了《加雷利亚的地下迷宫与魔女的旅团》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a5615cf10ea2a5dc6a4ca8898a243f1a59e171f3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-05-16"
+}

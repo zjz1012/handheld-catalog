@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-xbox-13gyszweuc",
+  "title": "北斗无双",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "XBOX"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 XBOX 作品《北斗无双》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV13GySzWEUC",
+      "title": "Xbox360《北斗无双》美版中文版，把北斗神拳和无双割草融为一体",
+      "author": "默默的春华秋实",
+      "published": "2026-11-26",
+      "url": "https://www.bilibili.com/video/BV13GySzWEUC/",
+      "why": "公开视频记录了 XBOX 《北斗无双》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c41852f44453641dcb0aaca8d501287f1ebd1d95.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-11-26"
+}

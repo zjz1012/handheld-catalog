@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1t2kf6yecw",
+  "title": "QQ堂（PC 掌机版）",
+  "originalTitle": "QQ堂",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《QQ堂》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1T2KF6YECw",
+      "title": "《QQ堂》中文单机复刻版，爷的青春回来了！高质量同人复刻，完成度超高",
+      "author": "默默的春华秋实",
+      "published": "2026-07-18",
+      "url": "https://www.bilibili.com/video/BV1T2KF6YECw/",
+      "why": "公开视频记录了《QQ堂》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1d841c07f9b68bcf791c7ec0463ee20b117f14c6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-07-18"
+}

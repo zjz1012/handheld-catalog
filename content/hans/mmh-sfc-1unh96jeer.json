@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-sfc-1unh96jeer",
+  "title": "勇者斗恶龙 6 幻之大地",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《勇者斗恶龙 6 幻之大地》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Unh96jEEr",
+      "title": "SFC《勇者斗恶龙 6 幻之大地》全中文汉化版，时隔多年重温当年没看懂的双世界真相",
+      "author": "默默的春华秋实",
+      "published": "2026-09-26",
+      "url": "https://www.bilibili.com/video/BV1Unh96jEEr/",
+      "why": "公开视频记录了 SFC 《勇者斗恶龙 6 幻之大地》的中文版本演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1fea66fa40ba8d4656b0eaacfd3f8e45f11409fc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-09-26"
+}

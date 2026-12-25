@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-md-1x6bp6ye6r",
+  "title": "怒铁神龟：史莱德的复仇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "MD"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 MD 作品《怒铁神龟：史莱德的复仇》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1x6bP6YE6R",
+      "title": "MD《怒铁神龟：史莱德的复仇》实测版，怒铁2顶级魔改，7名忍者龟角色可玩，全敌人 BOSS 全新招式",
+      "author": "默默的春华秋实",
+      "published": "2026-09-07",
+      "url": "https://www.bilibili.com/video/BV1x6bP6YE6R/",
+      "why": "公开视频记录了 MD 《怒铁神龟：史莱德的复仇》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d955a92bbfefd6863bb1bc794001492e0c7e35da.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-09-07"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-gba-14m1sz7e5p",
+  "title": "战神：背叛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBA"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBA 作品《战神：背叛》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14m1sz7E5p",
+      "title": "GBA《战神：背叛》移植实测版，战神唯一 2D 横版作品，老玩家才知道的冷门篇章",
+      "author": "默默的春华秋实",
+      "published": "2026-11-27",
+      "url": "https://www.bilibili.com/video/BV14m1sz7E5p/",
+      "why": "公开视频记录了 GBA 《战神：背叛》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d025a3a3bdcc4047bd92195759e7f480476889df.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-11-27"
+}

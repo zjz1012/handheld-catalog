@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-switch-17kn267edd",
+  "title": "洛克人Zero/ZX遗产合集",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《洛克人Zero/ZX遗产合集》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV17Kn267EDd",
+      "title": "NS《洛克人Zero/ZX遗产合集》完全汉化版，ZX生物金属变身，多形态探索闯关，赤色战神归来",
+      "author": "默默的春华秋实",
+      "published": "2026-10-22",
+      "url": "https://www.bilibili.com/video/BV17Kn267EDd/",
+      "why": "公开视频记录了 Switch 《洛克人Zero/ZX遗产合集》的中文版本演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/0f31a256e2bcd4c2416ae24d4a45216b2e354448.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-10-22"
+}

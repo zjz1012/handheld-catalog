@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-ps2-12xuq6uej1",
+  "title": "真魂斗罗：破碎战士",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《真魂斗罗：破碎战士》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV12xuQ6UEj1",
+      "title": "PS2《真魂斗罗：破碎战士》高清中文版，比尔蒙冤兰斯黑化，魂斗罗系列剧情深度最高一作",
+      "author": "默默的春华秋实",
+      "published": "2026-08-10",
+      "url": "https://www.bilibili.com/video/BV12xuQ6UEj1/",
+      "why": "公开视频记录了 PS2 《真魂斗罗：破碎战士》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/06ea3f55c1a007325ad30c170f566b31384ff0fe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-08-10"
+}

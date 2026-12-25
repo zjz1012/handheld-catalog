@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1c1dhbdemm",
+  "title": "古龙群侠传（PC 掌机版）",
+  "originalTitle": "古龙群侠传",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《古龙群侠传》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1c1DhBDEMM",
+      "title": "《古龙群侠传》楚留香陆小凤齐聚，重温古龙笔下江湖",
+      "author": "默默的春华秋实",
+      "published": "2026-04-07",
+      "url": "https://www.bilibili.com/video/BV1c1DhBDEMM/",
+      "why": "公开视频记录了《古龙群侠传》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/06b407e51186c973e50885a1d9421b5d41f7e791.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-04-07"
+}

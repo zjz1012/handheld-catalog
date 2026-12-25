@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1s8ga61eek",
+  "title": "龙与地下城：秘影历代记（PC 掌机版）",
+  "originalTitle": "龙与地下城：秘影历代记",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《龙与地下城：秘影历代记》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1s8gA61EEK",
+      "title": "《龙与地下城：秘影历代记》中文典藏版，曾被三国战纪借鉴的鼻祖游戏，两代合集重温童年闯关时光",
+      "author": "默默的春华秋实",
+      "published": "2026-08-14",
+      "url": "https://www.bilibili.com/video/BV1s8gA61EEK/",
+      "why": "公开视频记录了《龙与地下城：秘影历代记》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/387eeb36ea9c00b41ca0ec09dcb725aebb3e137c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-08-14"
+}

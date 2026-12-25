@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-fc-1mm1szwe2h",
+  "title": "绿色兵团：前爱国者",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "FC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 FC 作品《绿色兵团：前爱国者》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Mm1SzWE2h",
+      "title": "Xbox360《绿色兵团：前爱国者》中文版，童年 FC 绿色兵团的正统续作，情怀党必看",
+      "author": "默默的春华秋实",
+      "published": "2026-11-30",
+      "url": "https://www.bilibili.com/video/BV1Mm1SzWE2h/",
+      "why": "公开视频记录了 FC 《绿色兵团：前爱国者》的中文版本演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b121c4801520ff35f20938fef6e30892b7690da8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-11-30"
+}

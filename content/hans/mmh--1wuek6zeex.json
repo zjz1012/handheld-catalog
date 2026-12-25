@@ -1,0 +1,34 @@
+{
+  "slug": "mmh--1wuek6zeex",
+  "title": "卡普空复古格斗游戏收藏集1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "街机"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 街机 作品《卡普空复古格斗游戏收藏集1》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1wUEK6zEex",
+      "title": "《卡普空复古格斗游戏收藏集1》中文版，梦回街机厅，十款名作一次玩够",
+      "author": "默默的春华秋实",
+      "published": "2026-06-08",
+      "url": "https://www.bilibili.com/video/BV1wUEK6zEex/",
+      "why": "公开视频记录了 街机 《卡普空复古格斗游戏收藏集1》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7245231fd60fa23cd61a853b9a67b60d3974ca34.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-06-08"
+}

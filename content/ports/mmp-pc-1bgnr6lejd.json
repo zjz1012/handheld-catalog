@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1bgnr6lejd",
+  "title": "快打旋风之永恒格斗（PC 掌机版）",
+  "originalTitle": "快打旋风之永恒格斗",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《快打旋风之永恒格斗》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bgNr6LEJd",
+      "title": "《快打旋风之永恒格斗》DEMO版，良心同人佳作，超强连招系统爽感拉满",
+      "author": "默默的春华秋实",
+      "published": "2026-07-13",
+      "url": "https://www.bilibili.com/video/BV1bgNr6LEJd/",
+      "why": "公开视频记录了《快打旋风之永恒格斗》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6d4b391759993d5a05dc1d564d5240a1d1629765.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-07-13"
+}

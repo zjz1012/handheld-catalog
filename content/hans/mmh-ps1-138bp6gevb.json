@@ -1,0 +1,34 @@
+{
+  "slug": "mmh-ps1-138bp6gevb",
+  "title": "梦回 PS1 原版！AI 重绘生化危机 3：完整浣熊市体验（视频）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《梦回 PS1 原版！AI 重绘生化危机 3：完整浣熊市体验（视频）》的中文版本或实测演示。视频作者为 默默的春华秋实。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV138bP6gEVb",
+      "title": "梦回 PS1 原版！AI 重绘生化危机 3：完整浣熊市体验（视频）",
+      "author": "默默的春华秋实",
+      "published": "2026-09-07",
+      "url": "https://www.bilibili.com/video/BV138bP6gEVb/",
+      "why": "公开视频记录了 PS1 《梦回 PS1 原版！AI 重绘生化危机 3：完整浣熊市体验（视频）》的中文版本演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a4886858e434d8914db4ad94f93bf904ba899de1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-09-07"
+}

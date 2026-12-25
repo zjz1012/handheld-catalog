@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-18gkb6reva",
+  "title": "美国狼人在洛杉矶（PC 掌机版）",
+  "originalTitle": "美国狼人在洛杉矶",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《美国狼人在洛杉矶》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18gKB6rEVa",
+      "title": "《美国狼人在洛杉矶》中文版，致敬经典狼人电影，独特横版另类塔防游戏",
+      "author": "默默的春华秋实",
+      "published": "2026-07-19",
+      "url": "https://www.bilibili.com/video/BV18gKB6rEVa/",
+      "why": "公开视频记录了《美国狼人在洛杉矶》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/74514ba19b412e7e7b45992d8ec732dfc637be1b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-07-19"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "mmp-pc-1esoabteza",
+  "title": "X战警金刚狼前传（PC 掌机版）",
+  "originalTitle": "X战警金刚狼前传",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了经典 PC 作品 / 同人重制《X战警金刚狼前传》的现代系统适配与演示，适合 Steam Deck / ROG Ally 等 PC 掌机游玩。图鉴只整理公开视频和作品信息。",
+  "requirements": [
+    "面向 SteamOS / Windows PC 掌机（Steam Deck、ROG Ally 等）。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "部分老 PC 游戏在 SteamOS 下可能需要通过 Proton 兼容层并配置手柄映射。"
+  ],
+  "deviceSlugs": [
+    "steam-deck",
+    "rog-ally"
+  ],
+  "systems": [
+    "SteamOS / Windows PC 掌机"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eSoaBtEZa",
+      "title": "《X战警金刚狼前传》汉化版，满屏断肢+狂暴处决，这才是真正的金刚狼",
+      "author": "默默的春华秋实",
+      "published": "2026-04-23",
+      "url": "https://www.bilibili.com/video/BV1eSoaBtEZa/",
+      "why": "公开视频记录了《X战警金刚狼前传》的 PC 适配/同人重制演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/432146ae4828cd7aaf0f59f9e43e0d95933ed213.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与演示内容。"
+    }
+  ],
+  "updated": "2026-04-23"
+}
