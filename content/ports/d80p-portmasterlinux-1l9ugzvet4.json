@@ -1,0 +1,43 @@
+{
+  "slug": "d80p-portmasterlinux-1l9ugzvet4",
+  "title": "开源掌机玩渎神2，Ports移植游戏，稀范NGP45HT",
+  "originalTitle": "开源掌机玩渎神2，Ports移植游戏，稀范NGP45HT",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "LoopZZ",
+  "summary": "B 站公开视频记录了《开源掌机玩渎神2，Ports移植游戏，稀范NGP45HT》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 开源掌机或兼容系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "rg35xx-h"
+  ],
+  "systems": [
+    "开源掌机或兼容系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1L9UGzvET4",
+      "title": "开源掌机玩渎神2，Ports移植游戏，稀范NGP45HT",
+      "author": "LoopZZ",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1L9UGzvET4/",
+      "why": "公开视频记录了《开源掌机玩渎神2，Ports移植游戏，稀范NGP45HT》的实机运行与移植演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1492d177b21b21822464e59a9c1270681abe4766.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2026-12-19"
+}

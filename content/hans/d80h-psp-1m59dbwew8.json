@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1m59dbwew8",
+  "title": "艾露猫方块",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《艾露猫方块》的汉化发布或演示。视频作者为 aikika。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1m59DBWEw8",
+      "title": "PSP《艾露猫方块》汉化发布",
+      "author": "aikika",
+      "published": "2026-04-29",
+      "url": "https://www.bilibili.com/video/BV1m59DBWEw8/",
+      "why": "公开标题可核对 PSP 《艾露猫方块》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3a230b1ec3b8dabecefa88904434476651f5e66f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-04-29"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1vl41147cv",
+  "title": "流行之神2携带版：警视厅怪异事件档案",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《流行之神2携带版：警视厅怪异事件档案》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1vL41147cv",
+      "title": "PSP游戏《流行之神2携带版：警视厅怪异事件档案》第零话及第一话汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-08-31",
+      "url": "https://www.bilibili.com/video/BV1vL41147cv/",
+      "why": "公开标题可核对 PSP 《流行之神2携带版：警视厅怪异事件档案》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/707094a103ba32c189c528610c549c30ffb9fdb7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2021-08-31"
+}

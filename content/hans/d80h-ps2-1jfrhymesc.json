@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1jfrhymesc",
+  "title": "光明力量EXA",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《光明力量EXA》的汉化发布或演示。视频作者为 阿刃mk2。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1JfrHYMEsc",
+      "title": "【别问 问就是又被和谐了在测试】【PS2游戏】《光明力量EXA》简繁双版汉化发布",
+      "author": "阿刃mk2",
+      "published": "2025-01-04",
+      "url": "https://www.bilibili.com/video/BV1JfrHYMEsc/",
+      "why": "公开标题可核对 PS2 《光明力量EXA》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ce5f66c98bdc44c32ea4a7b7404e21cce16d9513.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-01-04"
+}

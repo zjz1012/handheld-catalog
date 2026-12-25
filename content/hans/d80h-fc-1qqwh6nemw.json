@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-fc-1qqwh6nemw",
+  "title": "AI汉化 FC北斗神拳没有发布测试版的最大bug，正在加紧调试中。。。当然，这是我能",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "FC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 FC 作品《AI汉化 FC北斗神拳没有发布测试版的最大bug，正在加紧调试中。。。当然，这是我能》的汉化发布或演示。视频作者为 兴趣使然的瞎研究者。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1qQWH6nEMw",
+      "title": "AI汉化 FC北斗神拳没有发布测试版的最大bug，正在加紧调试中。。。当然，这是我能测试到的目前最大bug。",
+      "author": "兴趣使然的瞎研究者",
+      "published": "2026-11-08",
+      "url": "https://www.bilibili.com/video/BV1qQWH6nEMw/",
+      "why": "公开标题可核对 FC 《AI汉化 FC北斗神拳没有发布测试版的最大bug，正在加紧调试中。。。当然，这是我能》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7d94108df5710b11c5a9093fd3c2301bdd00552c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-08"
+}

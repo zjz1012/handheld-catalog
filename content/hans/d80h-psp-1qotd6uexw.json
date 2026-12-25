@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1qotd6uexw",
+  "title": "PSP 太阁立志传 4 汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP 太阁立志传 4 汉化》的汉化发布或演示。视频作者为 流水十年。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Qotd6UExw",
+      "title": "PSP 太阁立志传 4 汉化",
+      "author": "流水十年",
+      "published": "2026-09-03",
+      "url": "https://www.bilibili.com/video/BV1Qotd6UExw/",
+      "why": "公开标题可核对 PSP 《PSP 太阁立志传 4 汉化》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/25ac091343baaad098760f3f6a8db3954874eef6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-03"
+}

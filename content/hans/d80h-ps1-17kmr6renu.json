@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-17kmr6renu",
+  "title": "PS1 高达决斗大师2 汉化发布中 ！强强联手",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《PS1 高达决斗大师2 汉化发布中 ！强强联手》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV17kMR6rENu",
+      "title": "【汉化游戏分享】PS1 高达决斗大师2 汉化发布中 ！强强联手",
+      "author": "雪之舞神",
+      "published": "2026-08-03",
+      "url": "https://www.bilibili.com/video/BV17kMR6rENu/",
+      "why": "公开标题可核对 PS1 《PS1 高达决斗大师2 汉化发布中 ！强强联手》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/feff37c4ff4c46776b7ce6b67105b41be62a1722.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-03"
+}

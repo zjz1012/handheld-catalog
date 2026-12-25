@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gb-1rk4y1h789",
+  "title": "GB游戏好像日版叫幻想世界诞生，打最终大魔王！汉化有叫哈利波特，有叫太空战士X，还有",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《GB游戏好像日版叫幻想世界诞生，打最终大魔王！汉化有叫哈利波特，有叫太空战士X，还有》的汉化发布或演示。视频作者为 GBA掌机。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Rk4y1H789",
+      "title": "GB游戏好像日版叫幻想世界诞生，打最终大魔王！汉化有叫哈利波特，有叫太空战士X，还有叫天外魔境。",
+      "author": "GBA掌机",
+      "published": "2023-06-04",
+      "url": "https://www.bilibili.com/video/BV1Rk4y1H789/",
+      "why": "公开标题可核对 GB 《GB游戏好像日版叫幻想世界诞生，打最终大魔王！汉化有叫哈利波特，有叫太空战士X，还有》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/84e3f098da78a851818dcdf3a4157e9a2c79fc50.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-06-04"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1enrgbwenr",
+  "title": "世界传说：光明神话3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《世界传说：光明神话3》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ENRgBwEnr",
+      "title": "PSP游戏《世界传说：光明神话3》汉化版，2D抗锯齿柔和+反射边框滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2026-05-01",
+      "url": "https://www.bilibili.com/video/BV1ENRgBwEnr/",
+      "why": "公开标题可核对 PSP 《世界传说：光明神话3》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a247444be5b388c8bf46edcce8a5fcdddb1178c7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-05-01"
+}

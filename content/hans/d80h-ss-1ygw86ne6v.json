@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1ygw86ne6v",
+  "title": "空想科学世界",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《空想科学世界》的汉化发布或演示。视频作者为 逍遥卡哥。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ygW86nE6V",
+      "title": "[SS]《空想科学世界》汉化公开测试版-广井王子的魔法与科学冒险",
+      "author": "逍遥卡哥",
+      "published": "2026-11-09",
+      "url": "https://www.bilibili.com/video/BV1ygW86nE6V/",
+      "why": "公开标题可核对 SS 《空想科学世界》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f5c41ddf9163de2c42e8c78df6954305d2aed793.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-09"
+}

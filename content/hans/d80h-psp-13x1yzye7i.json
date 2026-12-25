@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-13x1yzye7i",
+  "title": "星之海洋 二次进化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《星之海洋 二次进化》的汉化发布或演示。视频作者为 psp之魂。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV13X1yzyE7i",
+      "title": "PSP《星之海洋 二次进化》汉化启动",
+      "author": "psp之魂",
+      "published": "2026-11-29",
+      "url": "https://www.bilibili.com/video/BV13X1yzyE7i/",
+      "why": "公开标题可核对 PSP 《星之海洋 二次进化》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7735c26198c3c5c5fb36ca6ce0cf72e7c7702f02.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-29"
+}

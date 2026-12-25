@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1awe7zdesc",
+  "title": "龙之力量",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《龙之力量》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1AwE7zDEsC",
+      "title": "SS游戏《龙之力量》29周年纪念汉化测试版(韦恩限定版)，仿CRT扫描线+反射边框滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2025-05-12",
+      "url": "https://www.bilibili.com/video/BV1AwE7zDEsC/",
+      "why": "公开标题可核对 SS 《龙之力量》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/402b6eaf66df4936d4b114d9c08dff154d1a08f9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-05-12"
+}

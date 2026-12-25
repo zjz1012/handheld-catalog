@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gb-1pjgqzfech",
+  "title": "热血硬派",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《热血硬派》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1pjgQzfECh",
+      "title": "【汉化资源分享】GB《热血硬派》汉化测试1.0修正版",
+      "author": "雪之舞神",
+      "published": "2025-07-01",
+      "url": "https://www.bilibili.com/video/BV1pjgQzfECh/",
+      "why": "公开标题可核对 GB 《热血硬派》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c8828c877c8967273ba691b203616f6ec6497aa1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-07-01"
+}

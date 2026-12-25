@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gb-1tp4y1e7fk",
+  "title": "星之海洋（Star Ocean）之蔚蓝星球汉化版人物介绍，GB平台游戏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《星之海洋（Star Ocean）之蔚蓝星球汉化版人物介绍，GB平台游戏》的汉化发布或演示。视频作者为 无双道哥。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1TP4y1e7fk",
+      "title": "星之海洋（Star Ocean）之蔚蓝星球汉化版人物介绍，GB平台游戏",
+      "author": "无双道哥",
+      "published": "2023-01-04",
+      "url": "https://www.bilibili.com/video/BV1TP4y1e7fk/",
+      "why": "公开标题可核对 GB 《星之海洋（Star Ocean）之蔚蓝星球汉化版人物介绍，GB平台游戏》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/02ca3617577ae3f19b5381306847c31d4d1721a6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-01-04"
+}

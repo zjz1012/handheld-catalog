@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gb-1nqlizzevp",
+  "title": "圣剑传说",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《圣剑传说》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1nqLizZEVp",
+      "title": "GB游戏《圣剑传说》简体汉化版v1.0，仿GB单色液晶屏效果滤镜演示",
+      "author": "白金丶星",
+      "published": "2025-04-24",
+      "url": "https://www.bilibili.com/video/BV1nqLizZEVp/",
+      "why": "公开标题可核对 GB 《圣剑传说》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d39e2589d28dc135dc08e7b8a803dbec895a0932.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-04-24"
+}

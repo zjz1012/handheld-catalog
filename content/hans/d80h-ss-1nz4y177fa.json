@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1nz4y177fa",
+  "title": "骨头先生",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《骨头先生》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1nz4y177FA",
+      "title": "是男人就坚持3分钟？世嘉土星硬核游戏《骨头先生》汉化版，反射边框CRT曲面滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2023-07-14",
+      "url": "https://www.bilibili.com/video/BV1nz4y177FA/",
+      "why": "公开标题可核对 SS 《骨头先生》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/11a9f86d3145ee880c31eacf2a3d8f65440d75fc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-07-14"
+}

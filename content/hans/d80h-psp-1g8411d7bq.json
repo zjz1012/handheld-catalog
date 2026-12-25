@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1g8411d7bq",
+  "title": "偶像大师SP-完美之日",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《偶像大师SP-完美之日》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1G8411D7bq",
+      "title": "2023年PSP汉化游戏《偶像大师SP-完美之日》天海春香线 演示",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2023-07-12",
+      "url": "https://www.bilibili.com/video/BV1G8411D7bq/",
+      "why": "公开标题可核对 PSP 《偶像大师SP-完美之日》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a3a8d7919842d51b900bb15cb2522eaa07c7d2ef.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-07-12"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1mk4y1g7ss",
+  "title": "ss土星机战F汉化版超级系39话-夺回阿德莱德（前）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《ss土星机战F汉化版超级系39话-夺回阿德莱德（前）》的汉化发布或演示。视频作者为 Triso523。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1mk4y1g7Ss",
+      "title": "ss土星机战F汉化版超级系39话-夺回阿德莱德（前）",
+      "author": "Triso523",
+      "published": "2023-08-05",
+      "url": "https://www.bilibili.com/video/BV1mk4y1g7Ss/",
+      "why": "公开标题可核对 SS 《ss土星机战F汉化版超级系39话-夺回阿德莱德（前）》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7d87872a6167350be656c7bc2236a97819e113c4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-08-05"
+}

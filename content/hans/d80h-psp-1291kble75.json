@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1291kble75",
+  "title": "幸运☆星~陵樱学园 樱藤祭~",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《幸运☆星~陵樱学园 樱藤祭~》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1291kBLE75",
+      "title": "【汉化资源测试】PSP《 幸运☆星~陵樱学园 樱藤祭~》携带版 公开测试汉化版",
+      "author": "雪之舞神",
+      "published": "2025-11-04",
+      "url": "https://www.bilibili.com/video/BV1291kBLE75/",
+      "why": "公开标题可核对 PSP 《幸运☆星~陵樱学园 樱藤祭~》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/904986540670c407a76ee205e15eaa9e2d47c1ef.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-11-04"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-14eje6oefp",
+  "title": "海钓太郎：迎向宝岛汉化版|PS1游戏汉化发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《海钓太郎：迎向宝岛汉化版|PS1游戏汉化发布》的汉化发布或演示。视频作者为 Dracula2999。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14EJe6oEFp",
+      "title": "海钓太郎：迎向宝岛汉化版|PS1游戏汉化发布",
+      "author": "Dracula2999",
+      "published": "2026-10-17",
+      "url": "https://www.bilibili.com/video/BV14EJe6oEFp/",
+      "why": "公开标题可核对 PS1 《海钓太郎：迎向宝岛汉化版|PS1游戏汉化发布》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/07c6316c9aaea6fd8a76a94e128ba21c43cee850.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-17"
+}

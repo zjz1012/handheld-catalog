@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gb-1tiemzieva",
+  "title": "圣剑传说中文版（GB）这个汉化真的是等得好苦!（终章）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《圣剑传说中文版（GB）这个汉化真的是等得好苦!（终章）》的汉化发布或演示。视频作者为 LPZ的饭团。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1tiEMziEvA",
+      "title": "圣剑传说中文版（GB）这个汉化真的是等得好苦!（终章）",
+      "author": "LPZ的饭团",
+      "published": "2025-05-11",
+      "url": "https://www.bilibili.com/video/BV1tiEMziEvA/",
+      "why": "公开标题可核对 GB 《圣剑传说中文版（GB）这个汉化真的是等得好苦!（终章）》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f9b375107f30473c29537550304c356ddd04fdbd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-05-11"
+}

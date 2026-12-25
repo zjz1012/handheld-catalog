@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1xake6rew5",
+  "title": "天外魔境III：南弥陀",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《天外魔境III：南弥陀》的汉化发布或演示。视频作者为 Mr_飞云。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1XaKE6REW5",
+      "title": "PS2游戏《天外魔境III：南弥陀》简繁中文汉化版发布~该系列最后一部正统续作",
+      "author": "Mr_飞云",
+      "published": "2026-07-17",
+      "url": "https://www.bilibili.com/video/BV1XaKE6REW5/",
+      "why": "公开标题可核对 PS2 《天外魔境III：南弥陀》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c807e9b511c2810843b6b9bd1bb3710da130713d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-17"
+}

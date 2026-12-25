@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1y8j46ke7s",
+  "title": "太阁立志传1汉化测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《太阁立志传1汉化测试版》的汉化发布或演示。视频作者为 吴蒙LEON。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1y8J46KE7s",
+      "title": "〖2026年SFC经典汉化游戏测试版发布〗《太阁立志传1汉化测试版》经典无需多言，欢迎体验测试，建言完善～",
+      "author": "吴蒙LEON",
+      "published": "2026-10-16",
+      "url": "https://www.bilibili.com/video/BV1y8J46KE7s/",
+      "why": "公开标题可核对 SFC 《太阁立志传1汉化测试版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7be6097780dd3a0f734dd7e424b43cec0bcc6ea7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-16"
+}

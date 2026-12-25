@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1xzw36ueum",
+  "title": "SFC游戏：一千零一夜-沙漠的精灵王-汉化正式发布。bug均已修复。大家放心玩。",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《SFC游戏：一千零一夜-沙漠的精灵王-汉化正式发布。bug均已修复。大家放心玩。》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1XzW36UEuM",
+      "title": "SFC游戏：一千零一夜-沙漠的精灵王-汉化正式发布。bug均已修复。大家放心玩。",
+      "author": "什么都不会的傻强",
+      "published": "2026-11-10",
+      "url": "https://www.bilibili.com/video/BV1XzW36UEuM/",
+      "why": "公开标题可核对 SFC 《SFC游戏：一千零一夜-沙漠的精灵王-汉化正式发布。bug均已修复。大家放心玩。》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7f1bfc8b422b1bfd4bee0ec7a83f5aec1be04574.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-10"
+}

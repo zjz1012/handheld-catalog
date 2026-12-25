@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-19rday8ey4",
+  "title": "SS土星龙之力量汉化版剧情测试",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《SS土星龙之力量汉化版剧情测试》的汉化发布或演示。视频作者为 comic行者。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV19rdaY8Ey4",
+      "title": "SS土星龙之力量汉化版剧情测试",
+      "author": "comic行者",
+      "published": "2025-04-12",
+      "url": "https://www.bilibili.com/video/BV19rdaY8Ey4/",
+      "why": "公开标题可核对 SS 《SS土星龙之力量汉化版剧情测试》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/88ab09f7af4d20414cdb0ce0a62e68faf6e1fb88.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-04-12"
+}

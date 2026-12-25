@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1y8x96kekg",
+  "title": "苍狼与白鹿4（PS1）有生之年系列又一汉化力作即将发布！汉化版目前进度约70%，进入",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《苍狼与白鹿4（PS1）有生之年系列又一汉化力作即将发布！汉化版目前进度约70%，进入》的汉化发布或演示。视频作者为 江南烟雨飘摇。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Y8x96kEkg",
+      "title": "苍狼与白鹿4（PS1）有生之年系列又一汉化力作即将发布！汉化版目前进度约70%，进入最耗费时间的找BUG阶段，敬请期待。这游戏汉化难度极大，难怪这么多年没人碰。",
+      "author": "江南烟雨飘摇",
+      "published": "2026-11-04",
+      "url": "https://www.bilibili.com/video/BV1Y8x96kEkg/",
+      "why": "公开标题可核对 PS1 《苍狼与白鹿4（PS1）有生之年系列又一汉化力作即将发布！汉化版目前进度约70%，进入》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ad082b896b81eb0c67a2c7c879e45c9c9a64c5b6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-04"
+}

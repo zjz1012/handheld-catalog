@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1xhse6tevy",
+  "title": "逮捕令：你已被捕",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《逮捕令：你已被捕》的汉化发布或演示。视频作者为 神喜009。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1XHsE6TEVy",
+      "title": "PS1汉化游戏《逮捕令：你已被捕》完美汉化版2.0发布",
+      "author": "神喜009",
+      "published": "2026-11-15",
+      "url": "https://www.bilibili.com/video/BV1XHsE6TEVy/",
+      "why": "公开标题可核对 PS1 《逮捕令：你已被捕》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6a47e3d8b6927a787ea76118a5e8b0bff109ba71.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-15"
+}

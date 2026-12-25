@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1evn2zxeff",
+  "title": "PS1 时间飞船系列 轰隆时间 （小双侠2）汉化版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《PS1 时间飞船系列 轰隆时间 （小双侠2）汉化版发布》的汉化发布或演示。视频作者为 哈士奇狸克。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1eVn2zXEFF",
+      "title": "PS1 时间飞船系列 轰隆时间 （小双侠2）汉化版发布",
+      "author": "哈士奇狸克",
+      "published": "2025-10-01",
+      "url": "https://www.bilibili.com/video/BV1eVn2zXEFF/",
+      "why": "公开标题可核对 PS1 《PS1 时间飞船系列 轰隆时间 （小双侠2）汉化版发布》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e6627e0209f2f7b01f8797d4e7d0c9de7445f492.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-10-01"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1pk6oyqeaw",
+  "title": "噬神者：爆裂",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《噬神者：爆裂》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1pK6oYqEaw",
+      "title": "PSP游戏《噬神者：爆裂》2024年汉化更新1.01升级补丁&内置1.61DLC汉化",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2025-01-01",
+      "url": "https://www.bilibili.com/video/BV1pK6oYqEaw/",
+      "why": "公开标题可核对 PSP 《噬神者：爆裂》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0564f1328c514a4dbcd7592884dd6502d72cf01d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-01-01"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1e3gi6revs",
+  "title": "新世纪福音战士：机密档案",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《新世纪福音战士：机密档案》的汉化发布或演示。视频作者为 main_void。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1e3Gi6REVS",
+      "title": "《新世纪福音战士：机密档案》PSP汉化测试版发布",
+      "author": "main_void",
+      "published": "2026-05-23",
+      "url": "https://www.bilibili.com/video/BV1e3Gi6REVS/",
+      "why": "公开标题可核对 PSP 《新世纪福音战士：机密档案》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/63184cc22133a3bd62b4a38cc6f07ccb4a3872ef.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-05-23"
+}

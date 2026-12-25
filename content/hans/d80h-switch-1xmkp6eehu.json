@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-switch-1xmkp6eehu",
+  "title": "星之海洋：初次启航R",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《星之海洋：初次启航R》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1XmKP6EEhU",
+      "title": "2026年NS汉化游戏《星之海洋：初次启航R》，从SFC到PSP再到如今三次启航",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-07-18",
+      "url": "https://www.bilibili.com/video/BV1XmKP6EEhU/",
+      "why": "公开标题可核对 Switch 《星之海洋：初次启航R》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b43ac3685d2eb5ae0c3661f3fd5919b23af08e3f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-18"
+}

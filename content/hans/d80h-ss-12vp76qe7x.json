@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-12vp76qe7x",
+  "title": "英雄传说3 白发魔女",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《英雄传说3 白发魔女》的汉化发布或演示。视频作者为 安达充_bili。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV12vp76QE7X",
+      "title": "SS 《英雄传说3 白发魔女》 简/繁AI汉化版发布",
+      "author": "安达充_bili",
+      "published": "2026-10-11",
+      "url": "https://www.bilibili.com/video/BV12vp76QE7X/",
+      "why": "公开标题可核对 SS 《英雄传说3 白发魔女》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ae306cae1bdba6f1f349699a971b47071926d7c8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-11"
+}

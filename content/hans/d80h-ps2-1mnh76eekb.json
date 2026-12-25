@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1mnh76eekb",
+  "title": "真人快打：少林武僧",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《真人快打：少林武僧》的汉化发布或演示。视频作者为 编号46-。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1mNH76EEkB",
+      "title": "PS2《真人快打：少林武僧》简体中文汉化版 v1.1汉化发布",
+      "author": "编号46-",
+      "published": "2026-10-04",
+      "url": "https://www.bilibili.com/video/BV1mNH76EEkB/",
+      "why": "公开标题可核对 PS2 《真人快打：少林武僧》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ce861cef19f62b4b8679c6abca63796482d9413f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-04"
+}

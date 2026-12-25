@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-1u34y187ik",
+  "title": "PSV经典RPG游戏浪漫沙加3汉化版分享",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《PSV经典RPG游戏浪漫沙加3汉化版分享》的汉化发布或演示。视频作者为 DBvan游戏。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1U34y187ik",
+      "title": "PSV经典RPG游戏浪漫沙加3汉化版分享",
+      "author": "DBvan游戏",
+      "published": "2022-05-06",
+      "url": "https://www.bilibili.com/video/BV1U34y187ik/",
+      "why": "公开标题可核对 PSV 《PSV经典RPG游戏浪漫沙加3汉化版分享》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/064b3465b5d0cdbb812fc7da684519938ea51eba.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-05-06"
+}

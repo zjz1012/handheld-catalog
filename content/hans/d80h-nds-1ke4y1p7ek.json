@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-nds-1ke4y1p7ek",
+  "title": "D哥PSVITA演示模拟NDS版口袋妖怪青之救助队汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《D哥PSVITA演示模拟NDS版口袋妖怪青之救助队汉化版》的汉化发布或演示。视频作者为 龍門动漫游戏频道。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ke4y1P7ek",
+      "title": "D哥PSVITA演示模拟NDS版口袋妖怪青之救助队汉化版",
+      "author": "龍門动漫游戏频道",
+      "published": "2023-02-01",
+      "url": "https://www.bilibili.com/video/BV1ke4y1P7ek/",
+      "why": "公开标题可核对 NDS 《D哥PSVITA演示模拟NDS版口袋妖怪青之救助队汉化版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e5ebf7c123492e2e28783999fc497fdab5a53ae6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-02-01"
+}

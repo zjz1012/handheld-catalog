@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-1me4y1x7hs",
+  "title": "无夜之国2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《无夜之国2》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Me4y1x7Hs",
+      "title": "PSVITA游戏《无夜之国2》汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-11-07",
+      "url": "https://www.bilibili.com/video/BV1Me4y1x7Hs/",
+      "why": "公开标题可核对 PSV 《无夜之国2》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/15c0e81c92ecab5eedc7722eaa3e3ce9d4c5176c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-11-07"
+}

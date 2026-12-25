@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-1ekbxzierd",
+  "title": "psv 第三次超级机器人大战z天狱篇汉化版 真唱补丁",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《psv 第三次超级机器人大战z天狱篇汉化版 真唱补丁》的汉化发布或演示。视频作者为 Mr_fan_206。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1EkbXziErD",
+      "title": "psv 第三次超级机器人大战z天狱篇汉化版 真唱补丁",
+      "author": "Mr_fan_206",
+      "published": "2025-07-25",
+      "url": "https://www.bilibili.com/video/BV1EkbXziErD/",
+      "why": "公开标题可核对 PSV 《psv 第三次超级机器人大战z天狱篇汉化版 真唱补丁》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/84be7b9bfae6065a5b06829214448fa3b7b4adb2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-07-25"
+}

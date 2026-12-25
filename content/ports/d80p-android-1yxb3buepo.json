@@ -1,0 +1,43 @@
+{
+  "slug": "d80p-android-1yxb3buepo",
+  "title": "传送门2 Android 移植",
+  "originalTitle": "传送门2 Android 移植",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "dreamboyn81",
+  "summary": "B 站公开视频记录了《传送门2 Android 移植》在掌机上的移植与实测演示。图鉴只整理移植情况和视频出处。",
+  "requirements": [
+    "面向 Android 掌机系统。",
+    "商业游戏需自备正版文件，本图鉴只整理公开视频和作品信息。"
+  ],
+  "knownIssues": [
+    "公开视频只能说明当时版本的表现。",
+    "后续版本更新建议复测。"
+  ],
+  "deviceSlugs": [
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android 掌机系统"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YxB3BUEpo",
+      "title": "[开发中]《传送门2》安卓移植版 ｜ P2GO/P2ASW项目",
+      "author": "dreamboyn81",
+      "published": "2025-12-23",
+      "url": "https://www.bilibili.com/video/BV1YxB3BUEpo/",
+      "why": "公开视频记录了《传送门2 Android 移植》的实机运行与移植演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9a289f289f5a83d62a3483cc53d5feaefbcbd825.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与移植演示。"
+    }
+  ],
+  "updated": "2025-12-23"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-1ft41127yy",
+  "title": "重力眩晕少女",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《重力眩晕少女》的汉化发布或演示。视频作者为 灰烬的大地。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1fT41127YY",
+      "title": "2023年近期PSV汉化游戏汇总，更新《重力眩晕少女》高清CG动画替换版！",
+      "author": "灰烬的大地",
+      "published": "2023-01-15",
+      "url": "https://www.bilibili.com/video/BV1fT41127YY/",
+      "why": "公开标题可核对 PSV 《重力眩晕少女》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0cf22daca32a217d9918dfbadd839b308523f5f3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-01-15"
+}

@@ -132,16 +132,27 @@ async function searchKeyword(kw, pages, order, pageSize, state) {
       kw,
     )}&order=${order}&page=${page}&page_size=${pageSize}`;
     let json = null;
-    for (let attempt = 0; attempt < 2; attempt++) {
-      const res = await fetch(url, { headers: state.headers });
-      if (res.status === 412) {
-        await new Promise((r) => setTimeout(r, 1500));
-        const cookie = await getCookie();
-        state.headers = { ...state.headers, Cookie: cookie };
-        continue;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const res = await fetch(url, { headers: state.headers });
+        if (res.status === 412 || res.status === 429) {
+          await new Promise((r) => setTimeout(r, 3000 * (attempt + 1)));
+          const cookie = await getCookie();
+          state.headers = { ...state.headers, Cookie: cookie };
+          continue;
+        }
+        const data = await res.json();
+        if (data.code === -412 || data.code === -352) {
+          await new Promise((r) => setTimeout(r, 3000 * (attempt + 1)));
+          const cookie = await getCookie();
+          state.headers = { ...state.headers, Cookie: cookie };
+          continue;
+        }
+        json = data;
+        break;
+      } catch {
+        await new Promise((r) => setTimeout(r, 2000 * (attempt + 1)));
       }
-      json = await res.json();
-      break;
     }
     if (!json || json.code !== 0) break;
     const list = json.data?.result || [];
@@ -162,7 +173,7 @@ async function searchKeyword(kw, pages, order, pageSize, state) {
       });
     }
     if (page >= numPages || list.length < pageSize) break;
-    await new Promise((r) => setTimeout(r, 180));
+    await new Promise((r) => setTimeout(r, 240));
   }
   return out;
 }
@@ -220,6 +231,12 @@ async function main() {
       }
     }
     done++;
+    if (done % 8 === 0) {
+      // Proactive cookie refresh to avoid 412 throttling on long sweeps
+      await new Promise((r) => setTimeout(r, 1200));
+      const fresh = await getCookie();
+      if (fresh) state.headers = { ...state.headers, Cookie: fresh };
+    }
     if (done % 10 === 0 || done === tasks.length) {
       console.log(`进度: ${done}/${tasks.length} 词 | 原始命中 ${rawCount} | 去重新候选 ${seen.size}`);
     }

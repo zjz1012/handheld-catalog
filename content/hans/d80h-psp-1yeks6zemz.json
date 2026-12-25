@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1yeks6zemz",
+  "title": "psp冬宫2汉化发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《psp冬宫2汉化发布》的汉化发布或演示。视频作者为 soulgainx。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1yEKs6ZEmz",
+      "title": "psp冬宫2汉化发布",
+      "author": "soulgainx",
+      "published": "2026-07-20",
+      "url": "https://www.bilibili.com/video/BV1yEKs6ZEmz/",
+      "why": "公开标题可核对 PSP 《psp冬宫2汉化发布》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/383fb5164c784b53ab6a2d3b9eb1b91150f27a69.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-20"
+}

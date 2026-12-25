@@ -282,7 +282,7 @@ const devices = readDir("content/devices").map(normalizeDevice);
 const meta = JSON.parse(fs.readFileSync(path.join(root, "content/meta.json"), "utf8"));
 
 const PORT_SHARDS = 6;
-const HANS_SHARDS = 5;
+const HANS_SHARDS = 10;
 
 function shardList(list, count) {
   const size = Math.ceil(list.length / count);

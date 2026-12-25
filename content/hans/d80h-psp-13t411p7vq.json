@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-13t411p7vq",
+  "title": "PSP游戏-第二次超级机器人大战Z-再世篇(汉化)-(朱劳德,维恩,玛莉琳,次元兽战",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP游戏-第二次超级机器人大战Z-再世篇(汉化)-(朱劳德,维恩,玛莉琳,次元兽战》的汉化发布或演示。视频作者为 踩胖的喵脸。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV13T411p7Vq",
+      "title": "PSP游戏-第二次超级机器人大战Z-再世篇(汉化)-(朱劳德,维恩,玛莉琳,次元兽战斗动画)",
+      "author": "踩胖的喵脸",
+      "published": "2023-04-17",
+      "url": "https://www.bilibili.com/video/BV13T411p7Vq/",
+      "why": "公开标题可核对 PSP 《PSP游戏-第二次超级机器人大战Z-再世篇(汉化)-(朱劳德,维恩,玛莉琳,次元兽战》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7d38d72ea6e9651f520b6940fc5885d15fe046bc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-04-17"
+}

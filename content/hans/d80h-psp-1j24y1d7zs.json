@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1j24y1d7zs",
+  "title": "北斗神拳拉欧外传：天之霸王",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《北斗神拳拉欧外传：天之霸王》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1J24y1d7ZS",
+      "title": "PSP游戏《北斗神拳拉欧外传：天之霸王》汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-09-17",
+      "url": "https://www.bilibili.com/video/BV1J24y1d7ZS/",
+      "why": "公开标题可核对 PSP 《北斗神拳拉欧外传：天之霸王》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8792f8f5b3157d3b0a2c2433e1bee78c76edb760.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-09-17"
+}

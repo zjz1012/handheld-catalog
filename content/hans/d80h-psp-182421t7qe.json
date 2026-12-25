@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-182421t7qe",
+  "title": "2024年PSP最新汉化游戏“Fate extra ccc”",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《2024年PSP最新汉化游戏“Fate extra ccc”》的汉化发布或演示。视频作者为 玩機社。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV182421T7qe",
+      "title": "2024年PSP最新汉化游戏“Fate extra ccc”",
+      "author": "玩機社",
+      "published": "2024-03-09",
+      "url": "https://www.bilibili.com/video/BV182421T7qe/",
+      "why": "公开标题可核对 PSP 《2024年PSP最新汉化游戏“Fate extra ccc”》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2694a266152ea874de051b3f1a916fde0226c3e7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-03-09"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-11z7c6jedk",
+  "title": "合金弹头XX",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《合金弹头XX》的汉化发布或演示。视频作者为 wyz_2015。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV11z7C6jEDk",
+      "title": "PSP《合金弹头XX》神秘的文本汉化测试",
+      "author": "wyz_2015",
+      "published": "2026-06-05",
+      "url": "https://www.bilibili.com/video/BV11z7C6jEDk/",
+      "why": "公开标题可核对 PSP 《合金弹头XX》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/690c6ae8cc7a32a5945946a661ab03f6955c5fa5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-06-05"
+}

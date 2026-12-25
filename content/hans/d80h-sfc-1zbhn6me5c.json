@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1zbhn6me5c",
+  "title": "木强汉化组成立-有生之年系列：SFC游戏-FEDA-正义纹章汉化测试版发布。在大木的",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《木强汉化组成立-有生之年系列：SFC游戏-FEDA-正义纹章汉化测试版发布。在大木的》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1zBHN6ME5C",
+      "title": "木强汉化组成立-有生之年系列：SFC游戏-FEDA-正义纹章汉化测试版发布。在大木的指导下，汉化就那么回事。但是打击汉化收费-我是认真的！！！感谢大木的付出。",
+      "author": "什么都不会的傻强",
+      "published": "2026-10-24",
+      "url": "https://www.bilibili.com/video/BV1zBHN6ME5C/",
+      "why": "公开标题可核对 SFC 《木强汉化组成立-有生之年系列：SFC游戏-FEDA-正义纹章汉化测试版发布。在大木的》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6ab86347a834e167c9165c3533d0ca40db4e56ec.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-24"
+}

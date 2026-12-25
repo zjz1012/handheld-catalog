@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1hs8hz6era",
+  "title": "换装迷宫X",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《换装迷宫X》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1hs8Hz6ERa",
+      "title": "PSP游戏《换装迷宫X》汉化版，LCD点阵+反射边框滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2025-07-28",
+      "url": "https://www.bilibili.com/video/BV1hs8Hz6ERa/",
+      "why": "公开标题可核对 PSP 《换装迷宫X》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2971edb4399d6105759290e1819c81b0c5b07477.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-07-28"
+}

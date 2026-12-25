@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1wqnn6deqh",
+  "title": "PS1-洛克人X4 简体中文版v1.1 更新！",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《PS1-洛克人X4 简体中文版v1.1 更新！》的汉化发布或演示。视频作者为 立直一發ツモ。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1wQnn6DEqH",
+      "title": "【汉化更新】PS1-洛克人X4 简体中文版v1.1 更新！",
+      "author": "立直一發ツモ",
+      "published": "2026-10-22",
+      "url": "https://www.bilibili.com/video/BV1wQnn6DEqH/",
+      "why": "公开标题可核对 PS1 《PS1-洛克人X4 简体中文版v1.1 更新！》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6f39905bbb866a4f9eace8989b1dcb88496d5d87.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-22"
+}

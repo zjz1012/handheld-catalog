@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1v8jz69e89",
+  "title": "今日分享来啦~psp梦幻之星2无限汉化发布，全内容解锁 包你玩上！三端直装神器，手机",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《今日分享来啦~psp梦幻之星2无限汉化发布，全内容解锁 包你玩上！三端直装神器，手机》的汉化发布或演示。视频作者为 李芮雅YV。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1v8Jz69E89",
+      "title": "今日分享来啦~psp梦幻之星2无限汉化发布，全内容解锁 包你玩上！三端直装神器，手机机型全部兼容",
+      "author": "李芮雅YV",
+      "published": "2026-10-17",
+      "url": "https://www.bilibili.com/video/BV1v8Jz69E89/",
+      "why": "公开标题可核对 PSP 《今日分享来啦~psp梦幻之星2无限汉化发布，全内容解锁 包你玩上！三端直装神器，手机》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d41dc38e0b1c7794fc149d699fd8ad17bd3641d3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-17"
+}

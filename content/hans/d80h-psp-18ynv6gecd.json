@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-18ynv6gecd",
+  "title": "王国之心梦中降生最终混合版PSP版汉化演示发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《王国之心梦中降生最终混合版PSP版汉化演示发布》的汉化发布或演示。视频作者为 Hosama_-帆-。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV18ynV6GECD",
+      "title": "[王国之心梦中降生FM PSP汉化]王国之心梦中降生最终混合版PSP版汉化演示发布",
+      "author": "Hosama_-帆-",
+      "published": "2026-10-18",
+      "url": "https://www.bilibili.com/video/BV18ynV6GECD/",
+      "why": "公开标题可核对 PSP 《王国之心梦中降生最终混合版PSP版汉化演示发布》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/dcb8ab27428d22db9201b2846ba15c8259c4bee3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-18"
+}

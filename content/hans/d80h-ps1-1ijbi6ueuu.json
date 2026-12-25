@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1ijbi6ueuu",
+  "title": "PS1 真·女神转生if 汉化发布！真女神系列巅峰游戏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《PS1 真·女神转生if 汉化发布！真女神系列巅峰游戏》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ijbi6uEUu",
+      "title": "【汉化游戏分享】PS1 真·女神转生if 汉化发布！真女神系列巅峰游戏",
+      "author": "雪之舞神",
+      "published": "2026-08-17",
+      "url": "https://www.bilibili.com/video/BV1ijbi6uEUu/",
+      "why": "公开标题可核对 PS1 《PS1 真·女神转生if 汉化发布！真女神系列巅峰游戏》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c8223e8ed2d7a33a0a4d9a3eca45b7f77cd98561.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-17"
+}

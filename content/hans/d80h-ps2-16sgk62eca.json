@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-16sgk62eca",
+  "title": "PS2战神1全新民间重制汉化版，已经制作完成，已经正式发布！",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《PS2战神1全新民间重制汉化版，已经制作完成，已经正式发布！》的汉化发布或演示。视频作者为 全能灯光工程师-Hope007。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV16sgK62ECA",
+      "title": "PS2战神1全新民间重制汉化版，已经制作完成，已经正式发布！",
+      "author": "全能灯光工程师-Hope007",
+      "published": "2026-08-14",
+      "url": "https://www.bilibili.com/video/BV16sgK62ECA/",
+      "why": "公开标题可核对 PS2 《PS2战神1全新民间重制汉化版，已经制作完成，已经正式发布！》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/179b34193c09019e45fd81ad7779366c68b49943.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-14"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1sx72z5e6m",
+  "title": "ss土星冒险活剧汉化版道具图鉴赏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《ss土星冒险活剧汉化版道具图鉴赏》的汉化发布或演示。视频作者为 comic行者。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1SX72z5E6m",
+      "title": "ss土星冒险活剧汉化版道具图鉴赏",
+      "author": "comic行者",
+      "published": "2025-06-02",
+      "url": "https://www.bilibili.com/video/BV1SX72z5E6m/",
+      "why": "公开标题可核对 SS 《ss土星冒险活剧汉化版道具图鉴赏》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d04c86b5e1b01e4a1e66b204edc4bef866469087.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-06-02"
+}

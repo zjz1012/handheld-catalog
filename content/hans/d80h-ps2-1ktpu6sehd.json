@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1ktpu6sehd",
+  "title": "王国之心Re:记忆之链PS2汉化发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《王国之心Re:记忆之链PS2汉化发布》的汉化发布或演示。视频作者为 鸿辉社。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ktpu6sEHD",
+      "title": "王国之心Re:记忆之链PS2汉化发布",
+      "author": "鸿辉社",
+      "published": "2026-10-07",
+      "url": "https://www.bilibili.com/video/BV1ktpu6sEHD/",
+      "why": "公开标题可核对 PS2 《王国之心Re:记忆之链PS2汉化发布》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6fe58498f4904f64d5249b160352094c6c2148cd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-07"
+}

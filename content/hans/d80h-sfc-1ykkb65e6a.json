@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1ykkb65e6a",
+  "title": "四狂神战记2-活着就会发生好事哦",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《四狂神战记2-活着就会发生好事哦》的汉化发布或演示。视频作者为 agugu2000。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1YKKB65E6A",
+      "title": "[SFC个人汉化发布预告] 四狂神战记2-活着就会发生好事哦",
+      "author": "agugu2000",
+      "published": "2026-07-19",
+      "url": "https://www.bilibili.com/video/BV1YKKB65E6A/",
+      "why": "公开标题可核对 SFC 《四狂神战记2-活着就会发生好事哦》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b5de8cf9b66572027e74f4a2dc56bb3b1d6854be.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-19"
+}

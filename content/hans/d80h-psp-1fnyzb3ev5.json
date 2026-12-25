@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1fnyzb3ev5",
+  "title": "幸运☆星~陵樱学园 樱藤祭~携带版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《幸运☆星~陵樱学园 樱藤祭~携带版》的汉化发布或演示。视频作者为 眼镜娘激LOVE丶。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1FNyZB3EV5",
+      "title": "PSP游戏《幸运☆星~陵樱学园 樱藤祭~携带版》一周目汉化",
+      "author": "眼镜娘激LOVE丶",
+      "published": "2025-11-02",
+      "url": "https://www.bilibili.com/video/BV1FNyZB3EV5/",
+      "why": "公开标题可核对 PSP 《幸运☆星~陵樱学园 樱藤祭~携带版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ea9ede6fa743ec5546ccb9590d7c1607c1745536.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-11-02"
+}

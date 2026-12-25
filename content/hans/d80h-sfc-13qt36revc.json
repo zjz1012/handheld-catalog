@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-13qt36revc",
+  "title": "2026年汉化的SFC游戏 Der梦幻模拟战中文版 繁体版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《2026年汉化的SFC游戏 Der梦幻模拟战中文版 繁体版发布》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV13qt36REvC",
+      "title": "【中文SFC】2026年汉化的SFC游戏 Der梦幻模拟战中文版 繁体版发布",
+      "author": "全游360",
+      "published": "2026-09-01",
+      "url": "https://www.bilibili.com/video/BV13qt36REvC/",
+      "why": "公开标题可核对 SFC 《2026年汉化的SFC游戏 Der梦幻模拟战中文版 繁体版发布》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e1487c802efaa4f6fecdf113d00f3f931c0c8522.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-01"
+}

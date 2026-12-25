@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-13xyu6eebz",
+  "title": "九怨 小说版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《九怨 小说版》的汉化发布或演示。视频作者为 aikika。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV13XYu6eEbZ",
+      "title": "从PSP《九怨 小说版》汉化说起，Fromsoftware曾经的游戏平台梦",
+      "author": "aikika",
+      "published": "2026-09-10",
+      "url": "https://www.bilibili.com/video/BV13XYu6eEbZ/",
+      "why": "公开标题可核对 PSP 《九怨 小说版》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e9c5c9f1fddaf7dfa04df83d03ab37935bc4bfbb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-10"
+}

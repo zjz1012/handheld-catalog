@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1cma16jegw",
+  "title": "2026年汉化的SFC游戏 超任上哆拉A梦四部曲中文版 发布 其中的月之王国优化了早",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《2026年汉化的SFC游戏 超任上哆拉A梦四部曲中文版 发布 其中的月之王国优化了早》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1CMa16jEGw",
+      "title": "【中文SFC】2026年汉化的SFC游戏 超任上哆拉A梦四部曲中文版 发布 其中的月之王国优化了早期汉化的一个版本",
+      "author": "全游360",
+      "published": "2026-10-02",
+      "url": "https://www.bilibili.com/video/BV1CMa16jEGw/",
+      "why": "公开标题可核对 SFC 《2026年汉化的SFC游戏 超任上哆拉A梦四部曲中文版 发布 其中的月之王国优化了早》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7307cb67dd34d2b9522d673915ac96133c19a97c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-02"
+}

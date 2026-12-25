@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1q94y1i7mx",
+  "title": "机战z2再世篇完美中文汉化版正式发布【PSP第二次超级机器人大战z高清纹理真唱BGM",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《机战z2再世篇完美中文汉化版正式发布【PSP第二次超级机器人大战z高清纹理真唱BGM》的汉化发布或演示。视频作者为 萌遁。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Q94y1i7Mx",
+      "title": "机战z2再世篇完美中文汉化版正式发布【PSP第二次超级机器人大战z高清纹理真唱BGM无限狱典藏版】",
+      "author": "萌遁",
+      "published": "2023-07-17",
+      "url": "https://www.bilibili.com/video/BV1Q94y1i7Mx/",
+      "why": "公开标题可核对 PSP 《机战z2再世篇完美中文汉化版正式发布【PSP第二次超级机器人大战z高清纹理真唱BGM》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6d605b8bc70fd69799fd8a73396b30a4947f5127.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-07-17"
+}

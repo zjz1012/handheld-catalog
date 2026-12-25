@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1j8pn6qecj",
+  "title": "PS2 超级机器人大战MX V4汉化(木原正树扩容)+超清纹理V2发布！（2026第",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《PS2 超级机器人大战MX V4汉化(木原正树扩容)+超清纹理V2发布！（2026第》的汉化发布或演示。视频作者为 大灰鹅。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1j8pN6qECj",
+      "title": "PS2 超级机器人大战MX V4汉化(木原正树扩容)+超清纹理V2发布！（2026第二款超清纹理）",
+      "author": "大灰鹅",
+      "published": "2026-10-06",
+      "url": "https://www.bilibili.com/video/BV1j8pN6qECj/",
+      "why": "公开标题可核对 PS2 《PS2 超级机器人大战MX V4汉化(木原正树扩容)+超清纹理V2发布！（2026第》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b26e7aaa754021c6652a44d7318f3ef7e8432d7e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-06"
+}

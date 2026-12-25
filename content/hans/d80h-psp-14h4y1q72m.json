@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-14h4y1q72m",
+  "title": "我来救你啦！！PSP無双OROCHI２Special 汉化菜单",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《我来救你啦！！PSP無双OROCHI２Special 汉化菜单》的汉化发布或演示。视频作者为 零無Gongi。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14h4y1q72m",
+      "title": "我来救你啦！！PSP無双OROCHI２Special 汉化菜单",
+      "author": "零無Gongi",
+      "published": "2023-10-14",
+      "url": "https://www.bilibili.com/video/BV14h4y1q72m/",
+      "why": "公开标题可核对 PSP 《我来救你啦！！PSP無双OROCHI２Special 汉化菜单》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/914b8bdb93797a8ab62cf15cbacd4a556e76652c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-10-14"
+}

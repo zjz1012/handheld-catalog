@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1nb4y1a7mi",
+  "title": "异世界舅舅原捏他集ver2.00（世嘉土星）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《异世界舅舅原捏他集ver2.00（世嘉土星）》的汉化发布或演示。视频作者为 辰志朗。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1NB4y1a7Mi",
+      "title": "【个人汉化】异世界舅舅原捏他集ver2.00（世嘉土星）",
+      "author": "辰志朗",
+      "published": "2022-07-16",
+      "url": "https://www.bilibili.com/video/BV1NB4y1a7Mi/",
+      "why": "公开标题可核对 SS 《异世界舅舅原捏他集ver2.00（世嘉土星）》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/916c0d6bf4297f22cec5a9436406b6d450e23f20.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-07-16"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1zs4y1s7zn",
+  "title": "合金装备",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《合金装备》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1zS4y1s7Zn",
+      "title": "终于来了！终于来啦！PS1版《合金装备》汉化版发布！Duckstation运行，反射边框滤镜效果演示【第四期】",
+      "author": "白金丶星",
+      "published": "2022-08-12",
+      "url": "https://www.bilibili.com/video/BV1zS4y1s7Zn/",
+      "why": "公开标题可核对 PS1 《合金装备》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fdf03152f31d13ffa8913a4ed7e248d7c03e1169.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-08-12"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1k5n56oecs",
+  "title": "柏青客风云录5",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《柏青客风云录5》的汉化发布或演示。视频作者为 美希命。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1k5N56oECs",
+      "title": "PS2冷门神作《柏青客风云录5》汉化发布",
+      "author": "美希命",
+      "published": "2026-07-10",
+      "url": "https://www.bilibili.com/video/BV1k5N56oECs/",
+      "why": "公开标题可核对 PS2 《柏青客风云录5》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ca4c8c3a0320fbd424dbca0d49ecb9457d7d8276.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-10"
+}

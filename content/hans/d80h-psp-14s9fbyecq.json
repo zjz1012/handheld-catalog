@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-14s9fbyecq",
+  "title": "龙战士3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《龙战士3》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14s9FByECq",
+      "title": "PSP游戏《龙战士3》汉化版修复黑船卡死BUG，开局一条龙，幻化成儿童，原名《火焰的气息3》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-04-02",
+      "url": "https://www.bilibili.com/video/BV14s9FByECq/",
+      "why": "公开标题可核对 PSP 《龙战士3》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1cd345caab84be314ad3f6c86cc9c58ea9550eda.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-04-02"
+}

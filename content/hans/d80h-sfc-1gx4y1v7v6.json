@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1gx4y1v7v6",
+  "title": "地底魔神",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《地底魔神》的汉化发布或演示。视频作者为 阿刃。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Gx4y1v7v6",
+      "title": "【SFC游戏】《地底魔神》（アルカエスト）汉化发布",
+      "author": "阿刃",
+      "published": "2024-04-03",
+      "url": "https://www.bilibili.com/video/BV1Gx4y1v7v6/",
+      "why": "公开标题可核对 SFC 《地底魔神》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5cdf09000db3c0e163090e49eeaac2c4ea7785be.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-04-03"
+}

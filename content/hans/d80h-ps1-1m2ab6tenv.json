@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1m2ab6tenv",
+  "title": "机甲战士 电童",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《机甲战士 电童》的汉化发布或演示。视频作者为 逆华君。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1m2aB6TENV",
+      "title": "汉化发布PS1《机甲战士 电童》中文汉化版发布！白甲工坊 RE:WRITE祝福祖国节日快乐",
+      "author": "逆华君",
+      "published": "2026-10-01",
+      "url": "https://www.bilibili.com/video/BV1m2aB6TENV/",
+      "why": "公开标题可核对 PS1 《机甲战士 电童》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f4f319b8bb054935999dc87ceee1db713c663948.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-01"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-18l411u7pc",
+  "title": "幻想传说（PSP）高清重制全程语音汉化典藏版-8（过去-打石化鱼刷5个任务道具鳞片）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《幻想传说（PSP）高清重制全程语音汉化典藏版-8（过去-打石化鱼刷5个任务道具鳞片）》的汉化发布或演示。视频作者为 北田晴妍。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV18L411U7pC",
+      "title": "幻想传说（PSP）高清重制全程语音汉化典藏版-8（过去-打石化鱼刷5个任务道具鳞片）",
+      "author": "北田晴妍",
+      "published": "2023-04-08",
+      "url": "https://www.bilibili.com/video/BV18L411U7pC/",
+      "why": "公开标题可核对 PSP 《幻想传说（PSP）高清重制全程语音汉化典藏版-8（过去-打石化鱼刷5个任务道具鳞片）》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/46069d16ecb8bd5a6f8b5b73506ac70fd96c2fd4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-04-08"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1ysxrevesk",
+  "title": "火影忍者疾风传：究极冲击",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《火影忍者疾风传：究极冲击》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1YsxRevESk",
+      "title": "汉化上新，PSP游戏《火影忍者疾风传：究极冲击》中文汉化版，柔化+反射边框滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2024-10-03",
+      "url": "https://www.bilibili.com/video/BV1YsxRevESk/",
+      "why": "公开标题可核对 PSP 《火影忍者疾风传：究极冲击》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/89fd9089ea28c2bc8d83c383c069073b68253adb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-10-03"
+}

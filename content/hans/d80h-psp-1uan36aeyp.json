@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1uan36aeyp",
+  "title": "PSP游戏【彼岸岛】汉化版正式版 V1.0！",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP游戏【彼岸岛】汉化版正式版 V1.0！》的汉化发布或演示。视频作者为 哈密大南瓜。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1UAn36aEyp",
+      "title": "PSP游戏【彼岸岛】汉化版正式版 V1.0！",
+      "author": "哈密大南瓜",
+      "published": "2026-10-18",
+      "url": "https://www.bilibili.com/video/BV1UAn36aEyp/",
+      "why": "公开标题可核对 PSP 《PSP游戏【彼岸岛】汉化版正式版 V1.0！》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4f5bcff394c9072942c000a82ce5800dd03a595c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-18"
+}

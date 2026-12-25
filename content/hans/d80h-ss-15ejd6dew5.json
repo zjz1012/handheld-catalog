@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-15ejd6dew5",
+  "title": "分享2026年新汉化世嘉土星游戏：Ronde -轮舞曲。感谢汉化作者喜欢的可以试试",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《分享2026年新汉化世嘉土星游戏：Ronde -轮舞曲。感谢汉化作者喜欢的可以试试》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV15eJD6DEw5",
+      "title": "分享2026年新汉化世嘉土星游戏：Ronde -轮舞曲。感谢汉化作者喜欢的可以试试",
+      "author": "什么都不会的傻强",
+      "published": "2026-10-16",
+      "url": "https://www.bilibili.com/video/BV15eJD6DEw5/",
+      "why": "公开标题可核对 SS 《分享2026年新汉化世嘉土星游戏：Ronde -轮舞曲。感谢汉化作者喜欢的可以试试》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6770be2fad9b5be3825593c2d9342689b37d261c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-16"
+}

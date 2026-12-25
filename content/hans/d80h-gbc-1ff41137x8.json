@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gbc-1ff41137x8",
+  "title": "风来之西林GB2-沙漠之魔城",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBC 作品《风来之西林GB2-沙漠之魔城》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1FF41137x8",
+      "title": "GBC游戏《风来之西林GB2-沙漠之魔城》2022年汉化更新0.90版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-04-18",
+      "url": "https://www.bilibili.com/video/BV1FF41137x8/",
+      "why": "公开标题可核对 GBC 《风来之西林GB2-沙漠之魔城》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7deddf32c927968e856d848af94db71c5898cc5b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-04-18"
+}

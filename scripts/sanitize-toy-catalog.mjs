@@ -99,7 +99,7 @@ function sanitizeEntry(entry) {
 fs.mkdirSync(outDir, { recursive: true });
 
 const PORT_SHARDS = 6;
-const HANS_SHARDS = 5;
+const HANS_SHARDS = 10;
 
 const ports = readJson("ports.json");
 const newPortShardsRaw = Array.from({ length: PORT_SHARDS }, (_, i) => {

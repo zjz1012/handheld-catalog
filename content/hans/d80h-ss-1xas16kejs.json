@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1xas16kejs",
+  "title": "SS版皇家骑士团2汉化版 L线三章 救剑圣战奥兹玛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《SS版皇家骑士团2汉化版 L线三章 救剑圣战奥兹玛》的汉化发布或演示。视频作者为 -zainian-。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1xAs16KEjs",
+      "title": "SS版皇家骑士团2汉化版 L线三章 救剑圣战奥兹玛",
+      "author": "-zainian-",
+      "published": "2026-11-18",
+      "url": "https://www.bilibili.com/video/BV1xAs16KEjs/",
+      "why": "公开标题可核对 SS 《SS版皇家骑士团2汉化版 L线三章 救剑圣战奥兹玛》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/42428bc1e0aca47e0a784656c8033af9e42c4b74.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-18"
+}

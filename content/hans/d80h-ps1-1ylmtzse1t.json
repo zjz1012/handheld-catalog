@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1ylmtzse1t",
+  "title": "PS1东京魔人学园剑风帖没汉化剧情的汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《PS1东京魔人学园剑风帖没汉化剧情的汉化版》的汉化发布或演示。视频作者为 信桃草-得永生。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1yLMtzsE1t",
+      "title": "【重磅发布】PS1东京魔人学园剑风帖没汉化剧情的汉化版",
+      "author": "信桃草-得永生",
+      "published": "2025-06-15",
+      "url": "https://www.bilibili.com/video/BV1yLMtzsE1t/",
+      "why": "公开标题可核对 PS1 《PS1东京魔人学园剑风帖没汉化剧情的汉化版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/759bd8883255fece321844a21d6eb422c3a51975.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-06-15"
+}

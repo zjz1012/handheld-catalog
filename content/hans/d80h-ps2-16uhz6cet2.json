@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-16uhz6cet2",
+  "title": "PS2 机动战士高达SEED 命运 C.E.世纪 汉化测试版 发布说明",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《PS2 机动战士高达SEED 命运 C.E.世纪 汉化测试版 发布说明》的汉化发布或演示。视频作者为 love18dmkj。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV16UhZ6CET2",
+      "title": "PS2 机动战士高达SEED 命运 C.E.世纪 汉化测试版 发布说明",
+      "author": "love18dmkj",
+      "published": "2026-09-23",
+      "url": "https://www.bilibili.com/video/BV16UhZ6CET2/",
+      "why": "公开标题可核对 PS2 《PS2 机动战士高达SEED 命运 C.E.世纪 汉化测试版 发布说明》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b5cccbee99dd10b9aeb62fa0e770df87c32e24a2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-23"
+}

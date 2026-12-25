@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1nk421k78w",
+  "title": "生化危机1代 SS汉化版 极限战斗",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《生化危机1代 SS汉化版 极限战斗》的汉化发布或演示。视频作者为 青春草苺蛋。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1NK421k78W",
+      "title": "生化危机1代 SS汉化版 极限战斗",
+      "author": "青春草苺蛋",
+      "published": "2024-02-13",
+      "url": "https://www.bilibili.com/video/BV1NK421k78W/",
+      "why": "公开标题可核对 SS 《生化危机1代 SS汉化版 极限战斗》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fc0b165dad1fe766005429bd5f674f2df053ef36.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-02-13"
+}

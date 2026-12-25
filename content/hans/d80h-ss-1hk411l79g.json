@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1hk411l79g",
+  "title": "上古神秘组织再现—2020年的土星SS汉化游戏2连发（2020.4.12）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《上古神秘组织再现—2020年的土星SS汉化游戏2连发（2020.4.12）》的汉化发布或演示。视频作者为 充满游戏君。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1hK411L79g",
+      "title": "上古神秘组织再现—2020年的土星SS汉化游戏2连发（2020.4.12）",
+      "author": "充满游戏君",
+      "published": "2020-04-12",
+      "url": "https://www.bilibili.com/video/BV1hK411L79g/",
+      "why": "公开标题可核对 SS 《上古神秘组织再现—2020年的土星SS汉化游戏2连发（2020.4.12）》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3937fc48da4c9bf5d8a82caaf076d592d272c1c7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2020-04-12"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-14mrpbzexv",
+  "title": "PSV 使命召唤解密 汉化发布！收费转免 【BY:imjinjia】",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《PSV 使命召唤解密 汉化发布！收费转免 【BY:imjinjia】》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14MrPBZExv",
+      "title": "【汉化资源分享】PSV 使命召唤解密 汉化发布！收费转免 【BY:imjinjia】",
+      "author": "雪之舞神",
+      "published": "2026-01-09",
+      "url": "https://www.bilibili.com/video/BV14MrPBZExv/",
+      "why": "公开标题可核对 PSV 《PSV 使命召唤解密 汉化发布！收费转免 【BY:imjinjia】》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2a1271b8a52e847c2d7a6915adfa4ceff4a0d10f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-01-09"
+}

@@ -5,6 +5,11 @@ import newHans2Json from "./generated/new-hans-2.json";
 import newHans3Json from "./generated/new-hans-3.json";
 import newHans4Json from "./generated/new-hans-4.json";
 import newHans5Json from "./generated/new-hans-5.json";
+import newHans6Json from "./generated/new-hans-6.json";
+import newHans7Json from "./generated/new-hans-7.json";
+import newHans8Json from "./generated/new-hans-8.json";
+import newHans9Json from "./generated/new-hans-9.json";
+import newHans10Json from "./generated/new-hans-10.json";
 import hansGroupsJson from "./generated/hans-groups.json";
 import metaJson from "./generated/meta.json";
 import portsJson from "./generated/ports.json";
@@ -39,6 +44,11 @@ export const hansEntries = [
   ...(newHans3Json as HansEntry[]),
   ...(newHans4Json as HansEntry[]),
   ...(newHans5Json as HansEntry[]),
+  ...(newHans6Json as HansEntry[]),
+  ...(newHans7Json as HansEntry[]),
+  ...(newHans8Json as HansEntry[]),
+  ...(newHans9Json as HansEntry[]),
+  ...(newHans10Json as HansEntry[]),
   ...(hansEntriesJson as HansEntry[]),
 ];
 export const hansGroups = hansGroupsJson as HansGroup[];

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1rvuwb4eyc",
+  "title": "sfc 最终幻想5 乱码修复版！（BY：飞雨影）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《sfc 最终幻想5 乱码修复版！（BY：飞雨影）》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1rvUWB4EYc",
+      "title": "【汉化资源分享】sfc 最终幻想5 乱码修复版！（BY：飞雨影）",
+      "author": "雪之舞神",
+      "published": "2025-11-22",
+      "url": "https://www.bilibili.com/video/BV1rvUWB4EYc/",
+      "why": "公开标题可核对 SFC 《sfc 最终幻想5 乱码修复版！（BY：飞雨影）》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/87b63e3302f612048c855d7ae3dd92c2ff874e5d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-11-22"
+}

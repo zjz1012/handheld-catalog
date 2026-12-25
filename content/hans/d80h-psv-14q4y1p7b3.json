@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-14q4y1p7b3",
+  "title": "蓝色反射 幻舞少女之剑",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《蓝色反射 幻舞少女之剑》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14q4y1p7b3",
+      "title": "PSVITA游戏《蓝色反射 幻舞少女之剑》缺字汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-08-04",
+      "url": "https://www.bilibili.com/video/BV14q4y1p7b3/",
+      "why": "公开标题可核对 PSV 《蓝色反射 幻舞少女之剑》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a6dab08c9d674991ea03759c84379142f8c95e11.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2021-08-04"
+}

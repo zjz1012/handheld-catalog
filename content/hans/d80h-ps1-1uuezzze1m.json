@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1uuezzze1m",
+  "title": "波波罗克洛伊斯物语",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《波波罗克洛伊斯物语》的汉化发布或演示。视频作者为 彤语彤心。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1uUEzzZE1M",
+      "title": "【2025.5】《波波罗克洛伊斯物语》PS1汉化版发布【星龙八战士汉化组】",
+      "author": "彤语彤心",
+      "published": "2025-05-14",
+      "url": "https://www.bilibili.com/video/BV1uUEzzZE1M/",
+      "why": "公开标题可核对 PS1 《波波罗克洛伊斯物语》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f07cf016913b2366369e25dbc82b4a093ee8bf10.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-05-14"
+}

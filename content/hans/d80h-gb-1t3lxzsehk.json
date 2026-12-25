@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gb-1t3lxzsehk",
+  "title": "塞尔达传说：梦见岛DX",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《塞尔达传说：梦见岛DX》的汉化发布或演示。视频作者为 白金丶星。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1t3LXzSEHk",
+      "title": "GB游戏《塞尔达传说：梦见岛DX》简体汉化版v2.0，像素拼贴+反射边框效果滤镜演示",
+      "author": "白金丶星",
+      "published": "2025-04-25",
+      "url": "https://www.bilibili.com/video/BV1t3LXzSEHk/",
+      "why": "公开标题可核对 GB 《塞尔达传说：梦见岛DX》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4850d410302d768cceba0bac2033fdab8b46e3c1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-04-25"
+}

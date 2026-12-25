@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1vgykzgez7",
+  "title": "SFC 隊長小翼V | 足球小將V | v0.7 重点修复汉化版｜资源置顶",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《SFC 隊長小翼V | 足球小將V | v0.7 重点修复汉化版｜资源置顶》的汉化发布或演示。视频作者为 亚凡Alpha。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1vGykzgEZ7",
+      "title": "【发布】SFC 隊長小翼V | 足球小將V | v0.7 重点修复汉化版｜资源置顶",
+      "author": "亚凡Alpha",
+      "published": "2026-11-25",
+      "url": "https://www.bilibili.com/video/BV1vGykzgEZ7/",
+      "why": "公开标题可核对 SFC 《SFC 隊長小翼V | 足球小將V | v0.7 重点修复汉化版｜资源置顶》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a049841050910df44077377f695362cff7a6323d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-25"
+}

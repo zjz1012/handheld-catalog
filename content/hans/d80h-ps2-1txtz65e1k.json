@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1txtz65e1k",
+  "title": "PS2 龙珠Z 电光火石3 汉化发布中！完美重现漫画剧情",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《PS2 龙珠Z 电光火石3 汉化发布中！完美重现漫画剧情》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1TxTz65E1K",
+      "title": "【汉化游戏分享】PS2 龙珠Z 电光火石3 汉化发布中！完美重现漫画剧情",
+      "author": "雪之舞神",
+      "published": "2026-07-01",
+      "url": "https://www.bilibili.com/video/BV1TxTz65E1K/",
+      "why": "公开标题可核对 PS2 《PS2 龙珠Z 电光火石3 汉化发布中！完美重现漫画剧情》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/503817e40afd3f38a6f3c3b9ec859795429cd359.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-01"
+}

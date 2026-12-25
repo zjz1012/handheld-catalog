@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-11l8j6wep2",
+  "title": "女忍者捕物贴",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《女忍者捕物贴》的汉化发布或演示。视频作者为 滨崎步迷宫。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV11L8j6wEp2",
+      "title": "【P6】赌场玩大变土豪，双人木马计过关！世嘉土星SS《女忍者捕物贴》实时汉化版",
+      "author": "滨崎步迷宫",
+      "published": "2026-08-21",
+      "url": "https://www.bilibili.com/video/BV11L8j6wEp2/",
+      "why": "公开标题可核对 SS 《女忍者捕物贴》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a10f62039c722df2fc0a6f8f7c51e4cf5a0f29c4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-21"
+}

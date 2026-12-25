@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-1fs411h7hk",
+  "title": "新弹丸论破V3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《新弹丸论破V3》的汉化发布或演示。视频作者为 博格巴。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1fs411h7Hk",
+      "title": "【PS4/PSV】《新弹丸论破V3》繁体中文版制作决定 PV公开",
+      "author": "博格巴",
+      "published": "2017-01-20",
+      "url": "https://www.bilibili.com/video/BV1fs411h7Hk/",
+      "why": "公开标题可核对 PSV 《新弹丸论破V3》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dbf5512e829a4e56fd3385d448efb387f2db605d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2017-01-20"
+}

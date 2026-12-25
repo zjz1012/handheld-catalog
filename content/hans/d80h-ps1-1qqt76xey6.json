@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1qqt76xey6",
+  "title": "PS1 皇牌空战 初代 汉化发布！ 最初的感动",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《PS1 皇牌空战 初代 汉化发布！ 最初的感动》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1QqT76xEy6",
+      "title": "【汉化游戏分享】PS1 皇牌空战 初代 汉化发布！ 最初的感动",
+      "author": "雪之舞神",
+      "published": "2026-07-02",
+      "url": "https://www.bilibili.com/video/BV1QqT76xEy6/",
+      "why": "公开标题可核对 PS1 《PS1 皇牌空战 初代 汉化发布！ 最初的感动》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/606113b22a677c3d7f458fe918e969f5ff906819.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-02"
+}

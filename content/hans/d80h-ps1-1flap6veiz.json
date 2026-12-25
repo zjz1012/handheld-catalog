@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1flap6veiz",
+  "title": "有生之年系列 2026年9月汉化的PS游戏 大航海时代2中文版 发布 非常经典的一代",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《有生之年系列 2026年9月汉化的PS游戏 大航海时代2中文版 发布 非常经典的一代》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1fLap6VEiz",
+      "title": "【中文PS】有生之年系列 2026年9月汉化的PS游戏 大航海时代2中文版 发布 非常经典的一代大航海时代",
+      "author": "全游360",
+      "published": "2026-09-29",
+      "url": "https://www.bilibili.com/video/BV1fLap6VEiz/",
+      "why": "公开标题可核对 PS1 《有生之年系列 2026年9月汉化的PS游戏 大航海时代2中文版 发布 非常经典的一代》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/29f29ce1fb1dd7641d0928c54add00645118d3a9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-29"
+}

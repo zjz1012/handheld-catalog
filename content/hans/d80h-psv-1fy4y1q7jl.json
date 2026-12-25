@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-1fy4y1q7jl",
+  "title": "心灵传说R汉化修正版（含众多dlc）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《心灵传说R汉化修正版（含众多dlc）》的汉化发布或演示。视频作者为 痛苦の博士。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1fy4y1Q7jL",
+      "title": "【PSV】心灵传说R汉化修正版（含众多dlc）",
+      "author": "痛苦の博士",
+      "published": "2023-01-31",
+      "url": "https://www.bilibili.com/video/BV1fy4y1Q7jL/",
+      "why": "公开标题可核对 PSV 《心灵传说R汉化修正版（含众多dlc）》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/40096fd478d446a7bdfe0dc63135ccd011a4483b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-01-31"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ws-1wjmeb3ef3",
+  "title": "风之克罗诺亚 - 月光美术馆汉化版全收集流程（WS）下篇-EX关！真是令人白头的游戏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《风之克罗诺亚 - 月光美术馆汉化版全收集流程（WS）下篇-EX关！真是令人白头的游戏》的汉化发布或演示。视频作者为 LPZ的饭团。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1wjmEB3EF3",
+      "title": "风之克罗诺亚 - 月光美术馆汉化版全收集流程（WS）下篇-EX关！真是令人白头的游戏啊！",
+      "author": "LPZ的饭团",
+      "published": "2025-12-13",
+      "url": "https://www.bilibili.com/video/BV1wjmEB3EF3/",
+      "why": "公开标题可核对 WS 《风之克罗诺亚 - 月光美术馆汉化版全收集流程（WS）下篇-EX关！真是令人白头的游戏》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e1780a68b25ce87ad5616b5b319795db089ef634.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-12-13"
+}

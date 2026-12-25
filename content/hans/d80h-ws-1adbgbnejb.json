@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ws-1adbgbnejb",
+  "title": "WS 恐惧 汉化发布 典型的文字小说游戏（BY;LPZ的饭团）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《WS 恐惧 汉化发布 典型的文字小说游戏（BY;LPZ的饭团）》的汉化发布或演示。视频作者为 雪之舞神。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1aDBGBnEJB",
+      "title": "【汉化游戏分享】WS 恐惧 汉化发布 典型的文字小说游戏（BY;LPZ的饭团）",
+      "author": "雪之舞神",
+      "published": "2025-12-24",
+      "url": "https://www.bilibili.com/video/BV1aDBGBnEJB/",
+      "why": "公开标题可核对 WS 《WS 恐惧 汉化发布 典型的文字小说游戏（BY;LPZ的饭团）》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/737f8748184775f3ae131f8b6ee1b55c0d872eda.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-12-24"
+}

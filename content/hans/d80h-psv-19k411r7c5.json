@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-19k411r7c5",
+  "title": "D哥PSVITA演示模拟世嘉DC经典圣魔大战汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《D哥PSVITA演示模拟世嘉DC经典圣魔大战汉化版》的汉化发布或演示。视频作者为 龍門动漫游戏频道。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV19K411R7c5",
+      "title": "D哥PSVITA演示模拟世嘉DC经典圣魔大战汉化版",
+      "author": "龍門动漫游戏频道",
+      "published": "2022-12-04",
+      "url": "https://www.bilibili.com/video/BV19K411R7c5/",
+      "why": "公开标题可核对 PSV 《D哥PSVITA演示模拟世嘉DC经典圣魔大战汉化版》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a68d54a8bf2f7734c967a4a9896d9a5e7dd02a04.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-12-04"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1sapseqezb",
+  "title": "索利德行者（暗龙传说）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《索利德行者（暗龙传说）》的汉化发布或演示。视频作者为 1d4444。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1SAPseQEZb",
+      "title": "【发布】SFC角色扮演《索利德行者（暗龙传说）》汉化1.1",
+      "author": "1d4444",
+      "published": "2025-02-24",
+      "url": "https://www.bilibili.com/video/BV1SAPseQEZb/",
+      "why": "公开标题可核对 SFC 《索利德行者（暗龙传说）》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/aec5e6556272f546304d05eefd5e3ae209d75985.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-02-24"
+}

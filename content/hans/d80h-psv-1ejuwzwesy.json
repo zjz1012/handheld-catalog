@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-1ejuwzwesy",
+  "title": "第三次超级机器人大战Z天狱篇(简体汉化) 高清纹理(完整版) 极致画质 真唱版 ·回",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《第三次超级机器人大战Z天狱篇(简体汉化) 高清纹理(完整版) 极致画质 真唱版 ·回》的汉化发布或演示。视频作者为 最初的初衷か。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ejuWzwESY",
+      "title": "[PSV]第三次超级机器人大战Z天狱篇(简体汉化) 高清纹理(完整版) 极致画质 真唱版 ·回味久违的 钢之魂！",
+      "author": "最初的初衷か",
+      "published": "2025-07-16",
+      "url": "https://www.bilibili.com/video/BV1ejuWzwESY/",
+      "why": "公开标题可核对 PSV 《第三次超级机器人大战Z天狱篇(简体汉化) 高清纹理(完整版) 极致画质 真唱版 ·回》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/93345b25ed983701517097d40166591d411a7d4e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-07-16"
+}

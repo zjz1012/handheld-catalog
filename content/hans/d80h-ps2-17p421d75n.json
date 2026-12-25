@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-17p421d75n",
+  "title": "庆PS2版勇者斗恶龙5汉化发布 特此分享一个秘籍～",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《庆PS2版勇者斗恶龙5汉化发布 特此分享一个秘籍～》的汉化发布或演示。视频作者为 罗青杨。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV17p421d75n",
+      "title": "庆PS2版勇者斗恶龙5汉化发布 特此分享一个秘籍～",
+      "author": "罗青杨",
+      "published": "2024-02-11",
+      "url": "https://www.bilibili.com/video/BV17p421d75n/",
+      "why": "公开标题可核对 PS2 《庆PS2版勇者斗恶龙5汉化发布 特此分享一个秘籍～》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7d51b42fd48263da46c03490824fce81fceb979e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-02-11"
+}

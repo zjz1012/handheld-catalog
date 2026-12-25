@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-17q4y127cr",
+  "title": "炒鸡好玩的psv游戏真田丸汉化版试玩手机录制视频",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《炒鸡好玩的psv游戏真田丸汉化版试玩手机录制视频》的汉化发布或演示。视频作者为 殇华求个赞。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV17q4y127cR",
+      "title": "炒鸡好玩的psv游戏真田丸汉化版试玩手机录制视频",
+      "author": "殇华求个赞",
+      "published": "2022-01-03",
+      "url": "https://www.bilibili.com/video/BV17q4y127cR/",
+      "why": "公开标题可核对 PSV 《炒鸡好玩的psv游戏真田丸汉化版试玩手机录制视频》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3c7b3093aabf0d107522801d190ccf84f40d9fd9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-01-03"
+}

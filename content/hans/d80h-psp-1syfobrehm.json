@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1syfobrehm",
+  "title": "真嗣大战渚薰【EVA2】",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《真嗣大战渚薰【EVA2】》的汉化发布或演示。视频作者为 main_void。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1SyfoBREhm",
+      "title": "【PSP汉化测试】真嗣大战渚薰【EVA2】",
+      "author": "main_void",
+      "published": "2026-02-04",
+      "url": "https://www.bilibili.com/video/BV1SyfoBREhm/",
+      "why": "公开标题可核对 PSP 《真嗣大战渚薰【EVA2】》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/05017873758f5a4d2e793660d87fdad02e6be3b4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-02-04"
+}

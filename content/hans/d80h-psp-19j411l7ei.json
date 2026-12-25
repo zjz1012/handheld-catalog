@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-19j411l7ei",
+  "title": "那由多之轨迹",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《那由多之轨迹》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV19J411L7Ei",
+      "title": "有生之年！《那由多之轨迹》完全汉化版，2020年终于汉化了，我的psp早已饥渴难耐",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2020-01-05",
+      "url": "https://www.bilibili.com/video/BV19J411L7Ei/",
+      "why": "公开标题可核对 PSP 《那由多之轨迹》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a00134c1bc53269321c72a567541bd363ed61fcb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2020-01-05"
+}

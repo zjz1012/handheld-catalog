@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1f3411e73w",
+  "title": "樱花大战 花组方块",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《樱花大战 花组方块》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1F3411E73W",
+      "title": "2022年SS汉化游戏《樱花大战 花组方块》BETA0.1汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-02-02",
+      "url": "https://www.bilibili.com/video/BV1F3411E73W/",
+      "why": "公开标题可核对 SS 《樱花大战 花组方块》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3849f7c81802ebac5ea03f73cd30c99b2d0599fd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-02-02"
+}

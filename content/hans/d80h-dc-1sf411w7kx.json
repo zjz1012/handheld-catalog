@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-dc-1sf411w7kx",
+  "title": "索尼克大冒险2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "DC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 DC 作品《索尼克大冒险2》的汉化发布或演示。视频作者为 霹雳凤凰觉醒新人类。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1SF411W7kX",
+      "title": "DC《索尼克大冒险2》音速小子3D汉化版",
+      "author": "霹雳凤凰觉醒新人类",
+      "published": "2022-03-29",
+      "url": "https://www.bilibili.com/video/BV1SF411W7kX/",
+      "why": "公开标题可核对 DC 《索尼克大冒险2》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f69bae82cd587c10be51e964ccdff259998e3a26.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-03-29"
+}

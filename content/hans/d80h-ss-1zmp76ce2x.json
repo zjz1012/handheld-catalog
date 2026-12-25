@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1zmp76ce2x",
+  "title": "APM2玩2026年世嘉土星新汉化游戏：白发魔女3。感谢汉化的大佬。",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《APM2玩2026年世嘉土星新汉化游戏：白发魔女3。感谢汉化的大佬。》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1zmp76CE2x",
+      "title": "APM2玩2026年世嘉土星新汉化游戏：白发魔女3。感谢汉化的大佬。",
+      "author": "什么都不会的傻强",
+      "published": "2026-10-11",
+      "url": "https://www.bilibili.com/video/BV1zmp76CE2x/",
+      "why": "公开标题可核对 SS 《APM2玩2026年世嘉土星新汉化游戏：白发魔女3。感谢汉化的大佬。》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b079f013b475521e77daec68a2d366daf197db56.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-11"
+}

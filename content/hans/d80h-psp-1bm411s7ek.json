@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1bm411s7ek",
+  "title": "梦幻骑士4（光之救世主4）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《梦幻骑士4（光之救世主4）》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Bm411S7Ek",
+      "title": "2024年PSP汉化游戏《梦幻骑士4（光之救世主4）》公测版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2024-03-01",
+      "url": "https://www.bilibili.com/video/BV1Bm411S7Ek/",
+      "why": "公开标题可核对 PSP 《梦幻骑士4（光之救世主4）》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0651996f2806aed6266aa48362cdb786ad3248f5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-03-01"
+}

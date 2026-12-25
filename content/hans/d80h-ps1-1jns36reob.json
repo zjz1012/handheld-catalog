@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1jns36reob",
+  "title": "<汉化发布>PS1 飞鸟120%最终版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《<汉化发布>PS1 飞鸟120%最终版》的汉化发布或演示。视频作者为 自在汉化の王一点。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1jns36REoB",
+      "title": "<汉化发布>PS1 飞鸟120%最终版",
+      "author": "自在汉化の王一点",
+      "published": "2026-11-14",
+      "url": "https://www.bilibili.com/video/BV1jns36REoB/",
+      "why": "公开标题可核对 PS1 《<汉化发布>PS1 飞鸟120%最终版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0eb4fa4ecc589eade5e3a31fab5aec8fc9671314.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-14"
+}

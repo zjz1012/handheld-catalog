@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gbc-13a4y1b7qt",
+  "title": "GBC DQM2 繁体汉化版 修正死机问题",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBC 作品《GBC DQM2 繁体汉化版 修正死机问题》的汉化发布或演示。视频作者为 hqqqqtv4。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV13a4y1B7qT",
+      "title": "GBC DQM2 繁体汉化版 修正死机问题",
+      "author": "hqqqqtv4",
+      "published": "2024-01-05",
+      "url": "https://www.bilibili.com/video/BV13a4y1B7qT/",
+      "why": "公开标题可核对 GBC 《GBC DQM2 繁体汉化版 修正死机问题》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/09ea084b968be6e3be08cc77ba1bc4b575f57788.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-01-05"
+}

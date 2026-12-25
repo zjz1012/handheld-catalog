@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1zrnh6je2w",
+  "title": "SFC 少年忍者v2修复版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《SFC 少年忍者v2修复版》的汉化发布或演示。视频作者为 棒豌豆。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ZrnH6jE2W",
+      "title": "【汉化发布】SFC 少年忍者v2修复版",
+      "author": "棒豌豆",
+      "published": "2026-10-22",
+      "url": "https://www.bilibili.com/video/BV1ZrnH6jE2W/",
+      "why": "公开标题可核对 SFC 《SFC 少年忍者v2修复版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/35126164833880b8ed0f3260bb0b6a5a4a5be461.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-22"
+}

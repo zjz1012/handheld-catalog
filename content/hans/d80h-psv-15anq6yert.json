@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psv-15anq6yert",
+  "title": "镜月铃音汉化组：请问您今天要来点兔子吗 ？Wonderful Party! PSV",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《镜月铃音汉化组：请问您今天要来点兔子吗 ？Wonderful Party! PSV》的汉化发布或演示。视频作者为 镜月月月。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV15aNq6yErT",
+      "title": "镜月铃音汉化组：请问您今天要来点兔子吗 ？Wonderful Party! PSV 汉化发布",
+      "author": "镜月月月",
+      "published": "2026-07-15",
+      "url": "https://www.bilibili.com/video/BV15aNq6yErT/",
+      "why": "公开标题可核对 PSV 《镜月铃音汉化组：请问您今天要来点兔子吗 ？Wonderful Party! PSV》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/90c959177ff0237f78088b560039b3c4955fb734.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-15"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1b8411c7an",
+  "title": "大航海时代2 和 外传 闷头体验 SS版（土星） 感谢大神的汉化作品",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《大航海时代2 和 外传 闷头体验 SS版（土星） 感谢大神的汉化作品》的汉化发布或演示。视频作者为 有点躺平够了的老丁。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1b8411c7aN",
+      "title": "[光荣-大航海时代]大航海时代2 和 外传 闷头体验 SS版（土星） 感谢大神的汉化作品",
+      "author": "有点躺平够了的老丁",
+      "published": "2023-03-08",
+      "url": "https://www.bilibili.com/video/BV1b8411c7aN/",
+      "why": "公开标题可核对 SS 《大航海时代2 和 外传 闷头体验 SS版（土星） 感谢大神的汉化作品》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3cffd4da43907e35370a2d9879e5ad003d70960b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-03-08"
+}

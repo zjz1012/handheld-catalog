@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1tk42187sa",
+  "title": "Riviera ～约束之地 - 里维埃拉·特别版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《Riviera ～约束之地 - 里维埃拉·特别版》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1TK42187Sa",
+      "title": "PSP游戏《Riviera ～约束之地 - 里维埃拉·特别版》汉化版，GBA版的加强版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2024-02-27",
+      "url": "https://www.bilibili.com/video/BV1TK42187Sa/",
+      "why": "公开标题可核对 PSP 《Riviera ～约束之地 - 里维埃拉·特别版》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ed96d6c069593ddd9942fa10cb8177043eaa7fdd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2024-02-27"
+}

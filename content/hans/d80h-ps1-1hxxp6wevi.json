@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1hxxp6wevi",
+  "title": "水浒传天命之誓PS1汉化版。历时数月，终于完成度99%，2026年10月30日正式发",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《水浒传天命之誓PS1汉化版。历时数月，终于完成度99%，2026年10月30日正式发》的汉化发布或演示。视频作者为 江南烟雨飘摇。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1hxxP6wEVi",
+      "title": "水浒传天命之誓PS1汉化版。历时数月，终于完成度99%，2026年10月30日正式发布！",
+      "author": "江南烟雨飘摇",
+      "published": "2026-10-30",
+      "url": "https://www.bilibili.com/video/BV1hxxP6wEVi/",
+      "why": "公开标题可核对 PS1 《水浒传天命之誓PS1汉化版。历时数月，终于完成度99%，2026年10月30日正式发》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/80cf9da574367a6a5a7b2794fa07dce00320937d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-30"
+}

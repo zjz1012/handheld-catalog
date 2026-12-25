@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-gb-1ua411a7qr",
+  "title": "孤岛冒险者2 脱出！！双子岛！",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《孤岛冒险者2 脱出！！双子岛！》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ua411A7Qr",
+      "title": "GB游戏《孤岛冒险者2 脱出！！双子岛！》2019年汉化版v0.2",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2020-10-25",
+      "url": "https://www.bilibili.com/video/BV1ua411A7Qr/",
+      "why": "公开标题可核对 GB 《孤岛冒险者2 脱出！！双子岛！》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f2d983b28ae8e8ff2d3ca23dcd16ddc6cef3c55d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2020-10-25"
+}

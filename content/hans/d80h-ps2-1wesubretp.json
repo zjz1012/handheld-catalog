@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1wesubretp",
+  "title": "PS2游戏「三国志10」汉化发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《PS2游戏「三国志10」汉化发布》的汉化发布或演示。视频作者为 中国宋庄。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1WeSuBREtp",
+      "title": "PS2游戏「三国志10」汉化发布",
+      "author": "中国宋庄",
+      "published": "2025-11-28",
+      "url": "https://www.bilibili.com/video/BV1WeSuBREtp/",
+      "why": "公开标题可核对 PS2 《PS2游戏「三国志10」汉化发布》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/479950db0bacf5ae9d6b4b122c6f7fe1238fc870.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-11-28"
+}

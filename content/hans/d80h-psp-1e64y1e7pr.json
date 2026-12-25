@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1e64y1e7pr",
+  "title": "秋叶原之旅加强版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《秋叶原之旅加强版》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1E64y1e7Pr",
+      "title": "2018年PSP汉化游戏《秋叶原之旅加强版》V2",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-08-22",
+      "url": "https://www.bilibili.com/video/BV1E64y1e7Pr/",
+      "why": "公开标题可核对 PSP 《秋叶原之旅加强版》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0538c99c1a4a2e2db24f585e95e7f0b2fc12e871.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2021-08-22"
+}

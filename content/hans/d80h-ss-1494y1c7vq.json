@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ss-1494y1c7vq",
+  "title": "ss土星机战F汉化版超级系35话-米亚的决心",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SS 作品《ss土星机战F汉化版超级系35话-米亚的决心》的汉化发布或演示。视频作者为 Triso523。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1494y1C7vq",
+      "title": "ss土星机战F汉化版超级系35话-米亚的决心",
+      "author": "Triso523",
+      "published": "2023-08-03",
+      "url": "https://www.bilibili.com/video/BV1494y1C7vq/",
+      "why": "公开标题可核对 SS 《ss土星机战F汉化版超级系35话-米亚的决心》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/48233d2ddb9806484741c8b88a6c8ddb034cad14.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2023-08-03"
+}

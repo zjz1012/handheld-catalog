@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1nw4y1w7gp",
+  "title": "钟楼3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《钟楼3》的汉化发布或演示。视频作者为 宇哥萌萌大作战。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1nW4y1W7gp",
+      "title": "PS2《钟楼3》汉化版 正式发布",
+      "author": "宇哥萌萌大作战",
+      "published": "2022-11-19",
+      "url": "https://www.bilibili.com/video/BV1nW4y1W7gp/",
+      "why": "公开标题可核对 PS2 《钟楼3》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c389873b1d1e0cb90394e957b750478a5640f49b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-11-19"
+}

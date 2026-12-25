@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps1-1uheu6regw",
+  "title": "2026年最新汉化的PS游戏 女神异闻录2-罪 发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS1"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS1 作品《2026年最新汉化的PS游戏 女神异闻录2-罪 发布》的汉化发布或演示。视频作者为 全游360。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1uHEu6REGw",
+      "title": "【中文PS】2026年最新汉化的PS游戏 女神异闻录2-罪 发布",
+      "author": "全游360",
+      "published": "2026-06-08",
+      "url": "https://www.bilibili.com/video/BV1uHEu6REGw/",
+      "why": "公开标题可核对 PS1 《2026年最新汉化的PS游戏 女神异闻录2-罪 发布》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5e82d6a91a47494ae59b3904d7d584b876e4ee6a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-06-08"
+}

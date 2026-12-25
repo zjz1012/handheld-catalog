@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1chdxb1ecp",
+  "title": "PSP版魔装机神1（第一话）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP版魔装机神1（第一话）》的汉化发布或演示。视频作者为 heroring圈。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1CHDXB1Ecp",
+      "title": "[汉化测试]PSP版魔装机神1（第一话）",
+      "author": "heroring圈",
+      "published": "2026-04-12",
+      "url": "https://www.bilibili.com/video/BV1CHDXB1Ecp/",
+      "why": "公开标题可核对 PSP 《PSP版魔装机神1（第一话）》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a64abb82c4d131c6eeb1b182d84f9ccb58c4ec1f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-04-12"
+}

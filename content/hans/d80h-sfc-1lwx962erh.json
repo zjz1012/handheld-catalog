@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-sfc-1lwx962erh",
+  "title": "木强汉化组正式发布：SFC真SD战国传 大将军列传汉化测试版。本汉化由大木一个人独立",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《木强汉化组正式发布：SFC真SD战国传 大将军列传汉化测试版。本汉化由大木一个人独立》的汉化发布或演示。视频作者为 什么都不会的傻强。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1LWx962Erh",
+      "title": "木强汉化组正式发布：SFC真SD战国传 大将军列传汉化测试版。本汉化由大木一个人独立完成。喜欢的不要错过啦。",
+      "author": "什么都不会的傻强",
+      "published": "2026-11-04",
+      "url": "https://www.bilibili.com/video/BV1LWx962Erh/",
+      "why": "公开标题可核对 SFC 《木强汉化组正式发布：SFC真SD战国传 大将军列传汉化测试版。本汉化由大木一个人独立》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/92e8a83ebcf7a641a254a9c35b0c2e2be7e3dab4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-04"
+}

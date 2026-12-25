@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-14s4y1m7d5",
+  "title": "诡计对逻辑",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《诡计对逻辑》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV14S4y1m7D5",
+      "title": "PSP游戏《诡计对逻辑》2022年汉化更新添加过场动画字幕",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-04-02",
+      "url": "https://www.bilibili.com/video/BV14S4y1m7D5/",
+      "why": "公开标题可核对 PSP 《诡计对逻辑》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/70510ac047c6bb96e48ed0b9cf1541c9102de2ce.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-04-02"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-1ug4f6sexu",
+  "title": "半熟英雄对3D",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《半熟英雄对3D》的汉化发布或演示。视频作者为 hotcofe--泓水。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Ug4F6SExU",
+      "title": "个人汉化作品PS2游戏《半熟英雄对3D》测试版发布！",
+      "author": "hotcofe--泓水",
+      "published": "2026-11-02",
+      "url": "https://www.bilibili.com/video/BV1Ug4F6SExU/",
+      "why": "公开标题可核对 PS2 《半熟英雄对3D》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/baf839cdc0c8cc9625d6cbce18d9ef29c7409959.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-02"
+}

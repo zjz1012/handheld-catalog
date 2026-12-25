@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1oco8bpeqj",
+  "title": "PSP格式 百事超人1汉化版分享",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP格式 百事超人1汉化版分享》的汉化发布或演示。视频作者为 我迪迦在东北い。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1oco8BpEqJ",
+      "title": "PSP格式 百事超人1汉化版分享",
+      "author": "我迪迦在东北い",
+      "published": "2026-04-23",
+      "url": "https://www.bilibili.com/video/BV1oco8BpEqJ/",
+      "why": "公开标题可核对 PSP 《PSP格式 百事超人1汉化版分享》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cc57f9c0ec7776b1bda4a297dbc415526a9256ea.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-04-23"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1q9ykzjelt",
+  "title": "头文字D 公路传说",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《头文字D 公路传说》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1q9YKzjELT",
+      "title": "2025年PSP汉化游戏《头文字D 公路传说》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2025-09-06",
+      "url": "https://www.bilibili.com/video/BV1q9YKzjELT/",
+      "why": "公开标题可核对 PSP 《头文字D 公路传说》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/835b9e94d9296fda7a5ea436f49b9b283fc5b3c0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-09-06"
+}

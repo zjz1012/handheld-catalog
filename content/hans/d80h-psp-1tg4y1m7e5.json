@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1tg4y1m7e5",
+  "title": "水晶防卫",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《水晶防卫》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1TG4y1m7E5",
+      "title": "PSP游戏《水晶防卫》汉化版，掌上的最终幻想塔防",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2022-12-31",
+      "url": "https://www.bilibili.com/video/BV1TG4y1m7E5/",
+      "why": "公开标题可核对 PSP 《水晶防卫》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0d844a9c9fc55a6d81c02dc10b069c1e4ca5716c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2022-12-31"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1ez4y197as",
+  "title": "psp天外魔境第四默示录_汉化测试视频【游戏已发布】",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《psp天外魔境第四默示录_汉化测试视频【游戏已发布】》的汉化发布或演示。视频作者为 Mr_飞云。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ez4y197aS",
+      "title": "psp天外魔境第四默示录_汉化测试视频【游戏已发布】",
+      "author": "Mr_飞云",
+      "published": "2020-06-01",
+      "url": "https://www.bilibili.com/video/BV1ez4y197aS/",
+      "why": "公开标题可核对 PSP 《psp天外魔境第四默示录_汉化测试视频【游戏已发布】》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/18e7a24cb79063f632d0d1d1e1bcbef7c8202f6f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2020-06-01"
+}

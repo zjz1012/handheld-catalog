@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1aw411o7zx",
+  "title": "psp黑岩射手 游戏版 番外篇（内嵌中字，个人汉化）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《psp黑岩射手 游戏版 番外篇（内嵌中字，个人汉化）》的汉化发布或演示。视频作者为 初代梦梦。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1aW411o7ZX",
+      "title": "psp黑岩射手 游戏版 番外篇（内嵌中字，个人汉化）",
+      "author": "初代梦梦",
+      "published": "2018-09-02",
+      "url": "https://www.bilibili.com/video/BV1aW411o7ZX/",
+      "why": "公开标题可核对 PSP 《psp黑岩射手 游戏版 番外篇（内嵌中字，个人汉化）》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f1e4e72d589e7c843eb1ccb51c5cc6f8e66a9a37.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2018-09-02"
+}

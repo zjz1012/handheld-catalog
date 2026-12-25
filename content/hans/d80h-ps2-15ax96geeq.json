@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ps2-15ax96geeq",
+  "title": "PS2汉化发布 不思议游戏 朱雀异闻",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《PS2汉化发布 不思议游戏 朱雀异闻》的汉化发布或演示。视频作者为 肉汁拌饭qwq。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV15ax96GEEq",
+      "title": "PS2汉化发布 不思议游戏 朱雀异闻",
+      "author": "肉汁拌饭qwq",
+      "published": "2026-11-04",
+      "url": "https://www.bilibili.com/video/BV15ax96GEEq/",
+      "why": "公开标题可核对 PS2 《PS2汉化发布 不思议游戏 朱雀异闻》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1ca44ca63195a1eebc9223a31b655f58279861b2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-04"
+}

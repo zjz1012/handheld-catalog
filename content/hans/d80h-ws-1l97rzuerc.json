@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-ws-1l97rzuerc",
+  "title": "魔卡少女樱：小樱与不可思议的库洛牌",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《魔卡少女樱：小樱与不可思议的库洛牌》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1L97rzuERc",
+      "title": "2025年WS汉化游戏《魔卡少女樱：小樱与不可思议的库洛牌》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2025-06-01",
+      "url": "https://www.bilibili.com/video/BV1L97rzuERc/",
+      "why": "公开标题可核对 WS 《魔卡少女樱：小樱与不可思议的库洛牌》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b54f20f2b9d74df1860ea855ddfee78aa7d2d3b1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2025-06-01"
+}

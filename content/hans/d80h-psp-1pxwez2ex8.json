@@ -1,0 +1,34 @@
+{
+  "slug": "d80h-psp-1pxwez2ex8",
+  "title": "PSP 上吧！噗露喵们(出击！运动裤猫娘)汉化版&日版 Soreyuke! Buru",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《PSP 上吧！噗露喵们(出击！运动裤猫娘)汉化版&日版 Soreyuke! Buru》的汉化发布或演示。视频作者为 传说呀传说。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1pXwEz2Ex8",
+      "title": "PSP 上吧！噗露喵们(出击！运动裤猫娘)汉化版&日版 Soreyuke! BurunyanMan Portable (CHS Japan) Hack 测试",
+      "author": "传说呀传说",
+      "published": "2026-03-13",
+      "url": "https://www.bilibili.com/video/BV1pXwEz2Ex8/",
+      "why": "公开标题可核对 PSP 《PSP 上吧！噗露喵们(出击！运动裤猫娘)汉化版&日版 Soreyuke! Buru》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a5427891e82f0d00107c81651564383dcd0fc835.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-03-13"
+}
