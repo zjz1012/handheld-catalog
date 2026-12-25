@@ -266,9 +266,37 @@ const allPorts = readDir("content/ports").map((entry) => ({
 const hansGroups = readDir("content/groups").filter((group) => !group.slug.startsWith("author-"));
 const validGroupSlugs = new Set(hansGroups.map((g) => g.slug));
 
+const groupAutoRules = [
+  ["sggg-team", /sggg汉化组/i],
+  ["xinglong-team", /星龙八战士汉化组/i],
+  ["jingyue-team", /镜月铃音汉化组/i],
+  ["yuanli-team", /远离汉化组/i],
+  ["mce-team", /mce汉化组/i],
+  ["lianxie-team", /连携汉化组/i],
+  ["muqiang-team", /木强汉化组/i],
+  ["co-team", /\bco汉化组/i],
+  ["pb-team", /\bpb汉化组/i],
+  ["advance", /advance汉化组/i],
+  ["modlogue", /modlogue|猫多乐/i],
+  ["yishanhe", /翌山河汉化组/i],
+  ["star-team", /星组汉化/i],
+  ["tgb", /\btgb汉化/i],
+];
+
+function resolveHansGroupSlug(entry) {
+  if (entry.groupSlug && entry.groupSlug !== "public-release" && validGroupSlugs.has(entry.groupSlug)) {
+    return entry.groupSlug;
+  }
+  const txt = [entry.title, ...(entry.videos ?? []).map((v) => `${v.title ?? ""} ${v.author ?? ""}`)].join(" ");
+  for (const [slug, re] of groupAutoRules) {
+    if (validGroupSlugs.has(slug) && re.test(txt)) return slug;
+  }
+  return "public-release";
+}
+
 const allHansEntries = readDir("content/hans").map((entry) => ({
   ...entry,
-  groupSlug: validGroupSlugs.has(entry.groupSlug) ? entry.groupSlug : "public-release",
+  groupSlug: resolveHansGroupSlug(entry),
   status: normalizeHansStatus(entry),
   deviceSlugs: expandHansDeviceSlugs(entry),
 }));

@@ -85,7 +85,7 @@ export function ToyHomePage() {
         <HubCard href="/ports" title="移植区" count={`${counts.ports} 条`} text="PortMaster 与安卓原生移植" />
         <HubCard href="/hans" title="汉化组" count={`${counts.hansEntries} 条`} text={`${counts.hansGroups} 个组别与多平台汉化`} />
         <HubCard href="/devices" title="机型库" count={`${counts.devices} 台`} text="按系统与双屏对比选机" />
-        <HubCard href="/search" title="全站搜索" count={`${counts.videos} 视频`} text="按游戏名、机型或 UP 主检索" />
+        <HubCard href="/search" title="全站搜索" count={`${counts.ports + counts.hansEntries} 条`} text={`${counts.videos} 个 B 站实测视频可检索`} />
       </section>
 
       <section className="space-y-3">
@@ -158,10 +158,10 @@ function HubCard({
   text: string;
 }) {
   return (
-    <Link href={href} className="panel hub-card flex flex-col justify-between gap-1 px-4 py-3.5 hover:border-primary/40">
-      <div className="flex items-baseline justify-between gap-2">
-        <p className="font-semibold text-foreground">{title}</p>
-        <span className="text-xs font-medium text-primary">{count}</span>
+    <Link href={href} className="panel hub-card flex flex-col justify-between gap-1 px-3.5 py-3 hover:border-primary/40 sm:px-4 sm:py-3.5">
+      <div className="flex items-baseline justify-between gap-1.5">
+        <p className="whitespace-nowrap font-semibold text-foreground">{title}</p>
+        <span className="whitespace-nowrap text-xs font-medium text-primary">{count}</span>
       </div>
       <p className="line-clamp-1 text-xs text-muted-foreground">{text}</p>
     </Link>

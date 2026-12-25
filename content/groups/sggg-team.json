@@ -1,0 +1,7 @@
+{
+  "slug": "sggg-team",
+  "name": "SGGG汉化组",
+  "focus": "多平台复古主机与掌机游戏汉化发布",
+  "summary": "根据 B 站公开视频整理的「SGGG汉化组」相关汉化条目。只记录作品名、平台和视频出处，不提供补丁或游戏文件。",
+  "platforms": ["GBA", "NDS", "3DS", "PSP", "PS1", "SFC"]
+}
