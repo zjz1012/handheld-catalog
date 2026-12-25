@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-psp-1xmnp6zecf",
+  "title": "流行之神",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSP"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSP 作品《流行之神》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1xMnp6ZECf",
+      "title": "2026年PSP汉化游戏《流行之神》1代汉化版终于来了",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-10-22",
+      "url": "https://www.bilibili.com/video/BV1xMnp6ZECf/",
+      "why": "公开标题可核对 PSP 《流行之神》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d49919749944b1f25cbabed69397620d148e95ff.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-22"
+}

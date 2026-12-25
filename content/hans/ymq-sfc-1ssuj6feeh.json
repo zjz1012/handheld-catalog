@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-sfc-1ssuj6feeh",
+  "title": "幽游白书",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《幽游白书》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1SsuJ6FEeh",
+      "title": "2026年SFC汉化游戏《幽游白书》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-08-06",
+      "url": "https://www.bilibili.com/video/BV1SsuJ6FEeh/",
+      "why": "公开标题可核对 SFC 《幽游白书》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5964b4c9dd312db62346278f15a921a166f579ca.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-06"
+}

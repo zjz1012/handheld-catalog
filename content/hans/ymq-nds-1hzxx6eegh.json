@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-nds-1hzxx6eegh",
+  "title": "不可思议的游戏DS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《不可思议的游戏DS》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1hZxX6eEgh",
+      "title": "2026年NDS汉化游戏《不可思议的游戏DS》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-11-04",
+      "url": "https://www.bilibili.com/video/BV1hZxX6eEgh/",
+      "why": "公开标题可核对 NDS 《不可思议的游戏DS》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3b606e631df0c634450cbd97682c5ec6e0225e5f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-psv-1hrk86zem8",
+  "title": "五彩斑斓的世界 WORLD'S END -RE:BIRTH-",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PSV"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PSV 作品《五彩斑斓的世界 WORLD'S END -RE:BIRTH-》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1HRK86zEm8",
+      "title": "2026年PSVITA汉化游戏《五彩斑斓的世界 WORLD'S END -RE:BIRTH-》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-07-22",
+      "url": "https://www.bilibili.com/video/BV1HRK86zEm8/",
+      "why": "公开标题可核对 PSV 《五彩斑斓的世界 WORLD'S END -RE:BIRTH-》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3399b4707289ffbf29cc6f13aed77754c356c570.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-22"
+}

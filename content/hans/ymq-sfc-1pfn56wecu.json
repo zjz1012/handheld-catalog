@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-sfc-1pfn56wecu",
+  "title": "神秘的约柜",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《神秘的约柜》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1pFn56wECU",
+      "title": "2026年SFC汉化游戏《神秘的约柜》，ENIX出品的AVG+RPG",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-10-18",
+      "url": "https://www.bilibili.com/video/BV1pFn56wECU/",
+      "why": "公开标题可核对 SFC 《神秘的约柜》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/629cb7dfb5f50a4d6c1e696b09e32ec3203697f1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-18"
+}

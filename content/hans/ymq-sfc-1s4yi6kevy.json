@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-sfc-1s4yi6kevy",
+  "title": "伊迪亚之日",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《伊迪亚之日》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1S4Yi6KEvy",
+      "title": "2026年SFC汉化游戏《伊迪亚之日》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-09-13",
+      "url": "https://www.bilibili.com/video/BV1S4Yi6KEvy/",
+      "why": "公开标题可核对 SFC 《伊迪亚之日》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c2e64be3093be201814fc8ca89f79d59ac08f666.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-13"
+}

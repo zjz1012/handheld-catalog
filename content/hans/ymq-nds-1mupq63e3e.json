@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-nds-1mupq63e3e",
+  "title": "樱花笔记",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《樱花笔记》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1mupq63E3E",
+      "title": "NDS《樱花笔记》汉化版预览",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-10-13",
+      "url": "https://www.bilibili.com/video/BV1mupq63E3E/",
+      "why": "公开标题可核对 NDS 《樱花笔记》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/34fae46d5827627c86900ed260abc41c6b0ec903.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-10-13"
+}

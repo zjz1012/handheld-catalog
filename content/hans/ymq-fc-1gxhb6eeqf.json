@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-fc-1gxhb6eeqf",
+  "title": "百之世界物语",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "FC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 FC 作品《百之世界物语》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1GXhb6EEqf",
+      "title": "2026年FC汉化游戏《百之世界物语》AI汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-09-24",
+      "url": "https://www.bilibili.com/video/BV1GXhb6EEqf/",
+      "why": "公开标题可核对 FC 《百之世界物语》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2965440042ef0063d3291e3a5d872e42553e2faf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-24"
+}

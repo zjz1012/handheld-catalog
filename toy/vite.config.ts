@@ -35,8 +35,20 @@ export default defineConfig({
         codeSplitting: {
           groups: [
             {
+              name: "catalog-new-1",
+              test: /generated\/new-hans-1\.json$/,
+            },
+            {
+              name: "catalog-new-2",
+              test: /generated\/new-hans-2\.json$/,
+            },
+            {
+              name: "catalog-new-3",
+              test: /generated\/new-hans-3\.json$/,
+            },
+            {
               name: "catalog-new",
-              test: /generated\/new-(ports|hans)\.json$/,
+              test: /generated\/new-ports\.json$/,
             },
           ],
         },

@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-md-1zleg6jegh",
+  "title": "火枪英雄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "MD"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 MD 作品《火枪英雄》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ZLeG6JEGh",
+      "title": "MD游戏《火枪英雄》2026年全新汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-09-17",
+      "url": "https://www.bilibili.com/video/BV1ZLeG6JEGh/",
+      "why": "公开标题可核对 MD 《火枪英雄》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/07ed1ab6278b66dca130e6ce21363bd7470f9efc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-17"
+}

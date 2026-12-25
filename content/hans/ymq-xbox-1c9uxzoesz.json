@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-xbox-1c9uxzoesz",
+  "title": "圣诞夜惊魂 乌基的复仇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "XBOX"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 XBOX 作品《圣诞夜惊魂 乌基的复仇》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1c9UXzoESZ",
+      "title": "2026年XBOX汉化游戏《圣诞夜惊魂 乌基的复仇》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1c9UXzoESZ/",
+      "why": "公开标题可核对 XBOX 《圣诞夜惊魂 乌基的复仇》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2f5558ea2b6e90a42ef4873901fa08700dd47146.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-24"
+}

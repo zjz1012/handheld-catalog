@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-fc-1ukwe6feze",
+  "title": "炎之斗球儿弹平",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "FC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 FC 作品《炎之斗球儿弹平》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1UkWE6fEzE",
+      "title": "2026年FC汉化游戏《炎之斗球儿弹平》，用卡片来玩躲避球",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-11-08",
+      "url": "https://www.bilibili.com/video/BV1UkWE6fEzE/",
+      "why": "公开标题可核对 FC 《炎之斗球儿弹平》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/412a7ed8b605836b4770657c62149f48c2c24f72.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-11-08"
+}

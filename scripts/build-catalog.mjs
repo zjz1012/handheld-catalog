@@ -281,14 +281,22 @@ const newHansEntries = allHansEntries.filter((h) => newHansSlugs.has(h.slug));
 const devices = readDir("content/devices").map(normalizeDevice);
 const meta = JSON.parse(fs.readFileSync(path.join(root, "content/meta.json"), "utf8"));
 
+const chunkSize = Math.ceil(newHansEntries.length / 3);
+const newHans1 = newHansEntries.slice(0, chunkSize);
+const newHans2 = newHansEntries.slice(chunkSize, chunkSize * 2);
+const newHans3 = newHansEntries.slice(chunkSize * 2);
+
 writeJson("ports.json", ports);
 writeJson("new-ports.json", newPorts);
 writeJson("hans-entries.json", hansEntries);
 writeJson("new-hans.json", newHansEntries);
+writeJson("new-hans-1.json", newHans1);
+writeJson("new-hans-2.json", newHans2);
+writeJson("new-hans-3.json", newHans3);
 writeJson("hans-groups.json", hansGroups);
 writeJson("devices.json", devices);
 writeJson("meta.json", meta);
 
 console.log(
-  `catalog built: ${ports.length} ports (+${newPorts.length} new), ${hansEntries.length} hans (+${newHansEntries.length} new), ${hansGroups.length} groups, ${devices.length} devices`,
+  `catalog built: ${ports.length} ports (+${newPorts.length} new), ${hansEntries.length} hans (+${newHansEntries.length} new: ${newHans1.length}/${newHans2.length}/${newHans3.length}), ${hansGroups.length} groups, ${devices.length} devices`,
 );

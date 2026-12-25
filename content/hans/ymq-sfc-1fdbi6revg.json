@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-sfc-1fdbi6revg",
+  "title": "圣灵珠传说2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《圣灵珠传说2》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1fdbi6rEvG",
+      "title": "2026年SFC汉化游戏《圣灵珠传说2》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-08-17",
+      "url": "https://www.bilibili.com/video/BV1fdbi6rEvG/",
+      "why": "公开标题可核对 SFC 《圣灵珠传说2》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9f8ae2fe30766ca10dc41dfefde43bf9d8bd86f0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-17"
+}

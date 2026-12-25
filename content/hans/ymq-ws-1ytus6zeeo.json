@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-ws-1ytus6zeeo",
+  "title": "超级机器人大战Compact",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "WS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 WS 作品《超级机器人大战Compact》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1ytuS6zEeo",
+      "title": "2026年WSC汉化游戏《超级机器人大战Compact》字库优化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-08-12",
+      "url": "https://www.bilibili.com/video/BV1ytuS6zEeo/",
+      "why": "公开标题可核对 WS 《超级机器人大战Compact》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1a1d41ae791b6df7ac2a122431435eba9b7c4ab8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-12"
+}

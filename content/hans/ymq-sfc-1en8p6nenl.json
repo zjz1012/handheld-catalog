@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-sfc-1en8p6nenl",
+  "title": "弟切草",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "SFC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 SFC 作品《弟切草》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1EN8P6nEnL",
+      "title": "2026年SFC汉化游戏《弟切草》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-08-20",
+      "url": "https://www.bilibili.com/video/BV1EN8P6nEnL/",
+      "why": "公开标题可核对 SFC 《弟切草》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8f86b66113aafe23278896b74a1b678e61b815a7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-08-20"
+}

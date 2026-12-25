@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-gb-133ei63e7l",
+  "title": "屠龙者外传：沉睡的王冠",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GB"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GB 作品《屠龙者外传：沉睡的王冠》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV133ei63E7L",
+      "title": "2026年GB汉化游戏《屠龙者外传：沉睡的王冠》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-09-20",
+      "url": "https://www.bilibili.com/video/BV133ei63E7L/",
+      "why": "公开标题可核对 GB 《屠龙者外传：沉睡的王冠》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/46556427c365adb18a1a6b32dc03cb27f3989081.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-09-20"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "ymq-nds-1fwgp66eci",
+  "title": "神探伽利略DS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《神探伽利略DS》的汉化发布或演示。视频作者为 湮没骑士の镇魂歌。图鉴只整理汉化情况和视频出处。",
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1fwGP66ECi",
+      "title": "NDS游戏《神探伽利略DS》汉化版，东野圭吾小说改编电视剧的改编游戏",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-07-31",
+      "url": "https://www.bilibili.com/video/BV1fwGP66ECi/",
+      "why": "公开标题可核对 NDS 《神探伽利略DS》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/28be427c364dcc324b8440613fbef82b2226bf2b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-07-31"
+}
