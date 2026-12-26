@@ -60,12 +60,6 @@ export function ToyHomePage() {
         <div className="panel px-4 py-8 text-sm text-muted-foreground">首页头图还没有选题。</div>
       )}
 
-      <div className="flex justify-end">
-        <Link href="/picker" className="text-sm text-primary hover:text-foreground">
-          首页选题
-        </Link>
-      </div>
-
       <section className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <HubCard href="/ports" title="移植区" count={`${counts.ports} 条`} text="PortMaster 与安卓原生移植" />
         <HubCard href="/hans" title="汉化组" count={`${counts.hansEntries} 条`} text={`${counts.hansGroups} 个组别与多平台汉化`} />

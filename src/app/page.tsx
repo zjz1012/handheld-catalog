@@ -76,9 +76,6 @@ export default function HomePage() {
 
       <div className="flex flex-wrap items-center justify-between gap-3">
         <ToyActions />
-        <Link href="/picker" className="text-sm text-primary hover:text-foreground">
-          首页选题
-        </Link>
       </div>
 
       <section className="hidden gap-3 lg:grid lg:grid-cols-4">

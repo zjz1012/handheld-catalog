@@ -42,13 +42,7 @@ function moveItem<T>(list: T[], index: number, offset: number) {
   return copy;
 }
 
-export function HomePicker({
-  initialConfig,
-  persist = "server",
-}: {
-  initialConfig: HomeConfig;
-  persist?: "server" | "local";
-}) {
+export function HomePicker({ initialConfig }: { initialConfig: HomeConfig }) {
   const [config, setConfig] = useState(initialConfig);
   const [query, setQuery] = useState("");
   const [message, setMessage] = useState("");
@@ -120,18 +114,6 @@ export function HomePicker({
     setSaving(true);
     setMessage("");
     try {
-      if (persist === "local") {
-        window.localStorage.setItem("handheld-home-picks", JSON.stringify(config));
-        const blob = new Blob([`${JSON.stringify(config, null, 2)}\n`], { type: "application/json" });
-        const url = URL.createObjectURL(blob);
-        const link = document.createElement("a");
-        link.href = url;
-        link.download = "home.json";
-        link.click();
-        URL.revokeObjectURL(url);
-        setMessage("已记下这次选题，并导出 home.json。打包 Toy 前需要把这份文件放回 content/home.json。");
-        return;
-      }
       const response = await fetch("/api/home", {
         method: "POST",
         headers: { "content-type": "application/json" },
