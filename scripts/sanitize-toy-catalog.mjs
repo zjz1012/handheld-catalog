@@ -144,15 +144,53 @@ const groupNameMap = new Map(cleanGroups.map((g) => [g.slug, g.name]));
 const coverOfPort = (p) => p.coverUrl || p.videos?.[0]?.coverUrl || "";
 const coverOfHans = (h) => h.videos?.[0]?.coverUrl || "";
 
+const homePath = path.join(root, "content/home.json");
+const homeConfig = fs.existsSync(homePath) ? JSON.parse(fs.readFileSync(homePath, "utf8")) : { spotlight: [], ports: [], hans: [] };
+const portBySlug = new Map(allKeptPorts.map((entry) => [entry.slug, entry]));
+const hansBySlug = new Map(allKeptHans.map((entry) => [entry.slug, entry]));
+
+function featureFromRef(ref) {
+  if (!ref || (ref.kind !== "port" && ref.kind !== "hans") || typeof ref.slug !== "string") return null;
+  if (ref.kind === "port") {
+    const port = portBySlug.get(ref.slug);
+    if (!port) return null;
+    return {
+      href: `/ports/${port.slug}`,
+      title: port.title,
+      kicker: `移植区 · ${port.kind}`,
+      summary: port.summary,
+      status: port.status,
+      coverUrl: coverOfPort(port),
+    };
+  }
+  const entry = hansBySlug.get(ref.slug);
+  if (!entry) return null;
+  return {
+    href: `/hans/${entry.slug}`,
+    title: entry.title,
+    kicker: `汉化组 · ${groupNameMap.get(entry.groupSlug) || entry.kind}`,
+    summary: entry.summary,
+    status: entry.status,
+    coverUrl: coverOfHans(entry),
+  };
+}
+
+const spotlight = (Array.isArray(homeConfig.spotlight) ? homeConfig.spotlight : [])
+  .map(featureFromRef)
+  .filter(Boolean)
+  .slice(0, 3);
 const spotlightEntry = keptHans.find((h) => h.slug === "bananaos-zh-cn") || keptHans[0];
-const pickedPorts = [
-  ...keptPorts.filter((p) => p.kind === "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
-  ...keptPorts.filter((p) => p.kind !== "安卓原生移植" && p.videos?.length > 0 && coverOfPort(p)).slice(0, 4),
-];
-const pickedHans = keptHans.filter((h) => coverOfHans(h)).slice(0, 8);
+const pickedPorts = (Array.isArray(homeConfig.ports) ? homeConfig.ports : [])
+  .map((slug) => portBySlug.get(slug))
+  .filter(Boolean)
+  .slice(0, 8);
+const pickedHans = (Array.isArray(homeConfig.hans) ? homeConfig.hans : [])
+  .map((slug) => hansBySlug.get(slug))
+  .filter(Boolean)
+  .slice(0, 8);
 const dualPorts = keptPorts.filter((p) => p.dualScreenRelevant).slice(0, 8);
 const dualHans = keptHans.filter((h) => h.dualScreenRelevant).slice(0, 8);
-const recent = [...keptPorts, ...keptHans]
+const recent = [...allKeptPorts, ...allKeptHans]
   .sort((a, b) => (b.updated || "").localeCompare(a.updated || ""))
   .slice(0, 8)
   .map((item) => ({
@@ -197,7 +235,8 @@ writeJson("home-summary.json", {
     videos: videoSet.size,
   },
   genreCounts,
-  spotlightCover: spotlightEntry ? coverOfHans(spotlightEntry) : "",
+  spotlight,
+  spotlightCover: spotlight[0]?.coverUrl || (spotlightEntry ? coverOfHans(spotlightEntry) : ""),
   pickedPorts: pickedPorts.map((p) => ({
     slug: p.slug,
     title: p.title,

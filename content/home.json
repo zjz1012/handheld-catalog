@@ -1,0 +1,36 @@
+{
+  "spotlight": [
+    {
+      "kind": "hans",
+      "slug": "bananaos-zh-cn"
+    },
+    {
+      "kind": "port",
+      "slug": "hollowknight"
+    },
+    {
+      "kind": "port",
+      "slug": "3ds-dual-screen"
+    }
+  ],
+  "ports": [
+    "swp-3ds-171sjznexf",
+    "swp-3ds-1cdsvzneza",
+    "swp-portmasterlinux-1sksvzrept",
+    "swp-psv-1srsvzxeqf",
+    "mmp-pc-1ppsyzgegc",
+    "switch-mgs5-phantom-pain",
+    "3d-android",
+    "android-recompile-roundup"
+  ],
+  "hans": [
+    "swh-gbc-1kws5zoecu",
+    "swh-gbc-1znslzmecp",
+    "swh-nds-19qsjzlepb",
+    "swh-nds-1bpslzje3n",
+    "swh-nds-1p1svzxekj",
+    "swh-ps1-1hhsezye5t",
+    "swh-ps2-11ysvzwe2b",
+    "swh-ps2-1v5sezjet3"
+  ]
+}

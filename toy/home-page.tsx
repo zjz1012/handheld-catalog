@@ -5,38 +5,14 @@ import { StatusBadge } from "@/components/status-badge";
 import { ToyActions } from "@/components/toy-actions";
 import homeSummary from "./generated/home-summary.json";
 
-const featured = [
-  {
-    href: "/hans/bananaos-zh-cn",
-    title: "BananaOS 简体中文",
-    kicker: "汉化组 · 系统汉化",
-    summary:
-      "RG DS / RG DS Plus 双屏系统的简体中文维护版。公开视频记录了词条补全和后续中文特供更新。",
-    status: "更新维护" as const,
-  },
-  {
-    href: "/ports/hollowknight",
-    title: "空洞骑士",
-    kicker: "移植区 · PortMaster",
-    summary: "Linux 掌机原生移植。官方页写明需准备原版游戏，并给出 RG34XX-SP 帧率记录。",
-    status: "实测可玩" as const,
-  },
-  {
-    href: "/ports/3ds-dual-screen",
-    title: "3DS 双屏模拟",
-    kicker: "移植区 · 双屏适配",
-    summary: "双屏掌机上的 3DS 体验入口，覆盖 Thor、Pocket DS、Flip 1S DS 和 RG DS。",
-    status: "实测可玩" as const,
-  },
-];
-
 export function ToyHomePage() {
+  const { counts, genreCounts, spotlightCover, pickedPorts, recent, spotlight: featured } = homeSummary;
   const spotlight = featured[0];
   const queue = featured.slice(1);
-  const { counts, genreCounts, spotlightCover, pickedPorts, recent } = homeSummary;
 
   return (
     <div className="space-y-6 lg:space-y-8">
+      {spotlight ? (
       <section className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_280px]">
         <Link
           href={spotlight.href}
@@ -46,7 +22,7 @@ export function ToyHomePage() {
             className="capsule-art absolute inset-0"
             style={{ ["--capsule-from" as string]: "#24342d", ["--capsule-to" as string]: "#111815" }}
           />
-          <CoverImage src={spotlightCover || undefined} alt="" className="absolute inset-0 h-full w-full object-cover opacity-55" />
+          <CoverImage src={spotlight.coverUrl || spotlightCover || undefined} alt="" className="absolute inset-0 h-full w-full object-cover opacity-55" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-black/30 lg:bg-gradient-to-r lg:from-black/85 lg:via-black/55 lg:to-black/20" />
           <div className="relative flex h-full min-h-[188px] flex-col justify-end p-5 lg:min-h-[260px] lg:justify-between lg:p-7">
             <p className="text-xs font-medium tracking-wide text-primary">{spotlight.kicker}</p>
@@ -58,7 +34,7 @@ export function ToyHomePage() {
                 {spotlight.summary}
               </p>
               <div className="mt-4 flex flex-wrap items-center gap-3">
-                <StatusBadge status={spotlight.status} />
+                <StatusBadge status={spotlight.status as "实测可玩" | "官方收录" | "需调优" | "已发布" | "更新维护" | "测试中"} />
                 <span className="rounded-md bg-primary px-3 py-1.5 text-sm font-medium text-primary-foreground">
                   查看详情
                 </span>
@@ -80,6 +56,15 @@ export function ToyHomePage() {
           ))}
         </div>
       </section>
+      ) : (
+        <div className="panel px-4 py-8 text-sm text-muted-foreground">首页头图还没有选题。</div>
+      )}
+
+      <div className="flex justify-end">
+        <Link href="/picker" className="text-sm text-primary hover:text-foreground">
+          首页选题
+        </Link>
+      </div>
 
       <section className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <HubCard href="/ports" title="移植区" count={`${counts.ports} 条`} text="PortMaster 与安卓原生移植" />
