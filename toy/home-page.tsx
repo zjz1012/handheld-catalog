@@ -1,12 +1,38 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Capsule } from "@/components/capsule";
 import { CoverImage } from "@/components/cover-image";
 import { StatusBadge } from "@/components/status-badge";
 import { ToyActions } from "@/components/toy-actions";
+import { readAuthorBypass, useToyRuntime } from "@/components/toy-runtime";
+import { HOME_PICKS_EVENT, readLocalHomePreview, type HomePreview } from "@/lib/home-picks-storage";
 import homeSummary from "./generated/home-summary.json";
 
 export function ToyHomePage() {
-  const { counts, genreCounts, spotlightCover, pickedPorts, recent, spotlight: featured } = homeSummary;
+  const { counts, genreCounts, spotlightCover, recent } = homeSummary;
+  const { unlockSource } = useToyRuntime();
+  const [authorMode, setAuthorMode] = useState(false);
+  const [preview, setPreview] = useState<HomePreview | null>(null);
+
+  useEffect(() => {
+    const sync = () => {
+      const author = unlockSource === "author" || readAuthorBypass();
+      setAuthorMode(author);
+      setPreview(author ? readLocalHomePreview() : null);
+    };
+    sync();
+    window.addEventListener(HOME_PICKS_EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(HOME_PICKS_EVENT, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, [unlockSource]);
+
+  const featured = preview?.spotlight?.length ? preview.spotlight : homeSummary.spotlight;
+  const pickedPorts = preview?.pickedPorts?.length ? preview.pickedPorts : homeSummary.pickedPorts;
   const spotlight = featured[0];
   const queue = featured.slice(1);
 
@@ -59,6 +85,14 @@ export function ToyHomePage() {
       ) : (
         <div className="panel px-4 py-8 text-sm text-muted-foreground">首页头图还没有选题。</div>
       )}
+
+      {authorMode ? (
+        <div className="flex justify-end">
+          <Link href="/picker" className="text-sm text-primary hover:text-foreground">
+            首页选题
+          </Link>
+        </div>
+      ) : null}
 
       <section className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <HubCard href="/ports" title="移植区" count={`${counts.ports} 条`} text="PortMaster 与安卓原生移植" />

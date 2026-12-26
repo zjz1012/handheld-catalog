@@ -5,6 +5,7 @@ import { BrowseHans } from "@/components/browse-hans";
 import { BrowsePorts } from "@/components/browse-ports";
 import { SearchResults } from "@/components/search-results";
 import { getDevice, getHansEntry, getHansGroup, getPort, getVideo } from "@/data/catalog";
+import { ToyPickerPage } from "./picker-page";
 import { DeviceDetailView } from "@/views/device-detail";
 import { GroupDetailView } from "@/views/group-detail";
 import { HansDetailView } from "@/views/hans-detail";
@@ -13,6 +14,7 @@ import { PortDetailView } from "@/views/port-detail";
 import { VideoDetailView } from "@/views/video-detail";
 
 function detailTitleFor(pathname: string) {
+  if (pathname === "/picker") return "首页选题 · 掌机巷";
   if (pathname === "/games") return "按游戏类型逛 · 掌机巷";
   if (pathname === "/ports") return "移植区 · 掌机巷";
   if (pathname === "/hans") return "汉化组 · 掌机巷";
@@ -52,6 +54,7 @@ export default function CatalogRoutes({
     document.title = detailTitleFor(pathname);
   }, [pathname]);
 
+  if (pathname === "/picker") return <ToyPickerPage />;
   if (pathname === "/games") return <BrowseGames />;
   if (pathname === "/ports") return <BrowsePorts />;
   if (pathname === "/hans") return <BrowseHans />;
