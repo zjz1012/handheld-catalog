@@ -1,0 +1,39 @@
+{
+  "slug": "swh-switch-1y8slzrek1",
+  "title": "与你共度的七日间",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "进行中",
+  "systems": [
+    "Switch"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 Switch 作品《与你共度的七日间》的汉化发布或演示。视频作者为 KanadeKuro。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 Switch。",
+    "需要玩家自备原版游戏数据。",
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Y8SLzrEK1",
+      "title": "NS版与你共度的七日间测试汉化补丁V0.1",
+      "author": "KanadeKuro",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1Y8SLzrEK1/",
+      "why": "公开标题可核对 Switch《与你共度的七日间》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/38f63b01b0d6c96e578150a783aea7c386ccc291.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-26"
+}

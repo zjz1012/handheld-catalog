@@ -1,0 +1,39 @@
+{
+  "slug": "swh-ps2-11ysvzwe2b",
+  "title": "星球大战：西斯的复仇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《星球大战：西斯的复仇》的汉化发布或演示。视频作者为 折竹听风Official。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV11ySVzWE2b",
+      "title": "【PS2】《星球大战:西斯的复仇》汉化版发布",
+      "author": "折竹听风Official",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV11ySVzWE2b/",
+      "why": "公开标题可核对 PS2《星球大战：西斯的复仇》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d519216061c622cebfbc02c293f297e04fe6d4c1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-26"
+}

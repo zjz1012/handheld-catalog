@@ -1,0 +1,39 @@
+{
+  "slug": "swh-nds-19qsjzlepb",
+  "title": "绵羊村DS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《绵羊村DS》的汉化发布或演示。视频作者为 白猪天子。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV19QSjzLEpb",
+      "title": "NDS汉化-绵羊村DS",
+      "author": "白猪天子",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV19QSjzLEpb/",
+      "why": "公开标题可核对 NDS《绵羊村DS》的汉化发布或演示。",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5fe9e6dd096b404a99d2bb4b7824c0e690993f84.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-26"
+}

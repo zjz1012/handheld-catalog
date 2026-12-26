@@ -1,0 +1,39 @@
+{
+  "slug": "swh-gbc-1kws5zoecu",
+  "title": "勇者斗恶龙怪物篇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "GBC"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 GBC 作品《勇者斗恶龙怪物篇》的汉化发布或演示。视频作者为 bhe写作马。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 GBC。",
+    "需要玩家自备原版游戏数据。",
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1KWS5zoEcu",
+      "title": "《勇者斗恶龙怪物篇》GBC 汉化改造 4｜Plus 全面增强",
+      "author": "bhe写作马",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1KWS5zoEcu/",
+      "why": "公开标题可核对 GBC《勇者斗恶龙怪物篇》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/95ff2b34f66b30966bf75f883b47eb8fe0c88a5c.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-26"
+}

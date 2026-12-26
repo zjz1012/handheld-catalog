@@ -1,4 +1,25 @@
 {
-  "ports": [],
-  "hans": []
+  "ports": [
+    "swp-3ds-171sjznexf",
+    "swp-psv-1srsvzxeqf",
+    "swp-portmasterlinux-1sksvzrept",
+    "swp-3ds-1cdsvzneza"
+  ],
+  "hans": [
+    "swh-ps2-1v5sezjet3",
+    "swh-switch-1ags5zied6",
+    "swh-switch-1y8slzrek1",
+    "swh-psp-1bpsjzkenu",
+    "swh-nds-1bpslzje3n",
+    "swh-nds-19qsjzlepb",
+    "swh-nds-1p1svzxekj",
+    "swh-gbc-1znslzmecp",
+    "swh-gbc-1kws5zoecu",
+    "swh-psp-1rusvzdezl",
+    "swh-psp-1f6sjzxepj",
+    "swh-psp-1vus5ztelx",
+    "swh-ps2-11ysvzwe2b",
+    "swh-ps1-1hhsezye5t",
+    "swh-ss-1hqslz4ekn"
+  ]
 }

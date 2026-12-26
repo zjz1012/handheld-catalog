@@ -1,0 +1,39 @@
+{
+  "slug": "swh-ps2-1v5sezjet3",
+  "title": "Oni奥妮",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "PS2"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": false,
+  "summary": "B 站公开视频记录了 PS2 作品《Oni奥妮》的汉化发布或演示。视频作者为 ErikSElin。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 PS2。",
+    "需要玩家自备原版游戏数据。",
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1V5SEzJET3",
+      "title": "【PS2独家简体中文化】《Oni奥妮》正式版发布！——被时代遗忘的赛博朋克动作经典｜ErikSE",
+      "author": "ErikSElin",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1V5SEzJET3/",
+      "why": "公开标题可核对 PS2《Oni奥妮》的汉化发布或演示。",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/39d4503600cf6ee789d23a510f1bc41ae167c690.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-26"
+}

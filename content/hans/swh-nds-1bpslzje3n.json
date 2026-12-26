@@ -1,0 +1,39 @@
+{
+  "slug": "swh-nds-1bpslzje3n",
+  "title": "北斗神拳 传承者之道",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "systems": [
+    "NDS"
+  ],
+  "deviceSlugs": [],
+  "dualScreenRelevant": true,
+  "summary": "B 站公开视频记录了 NDS 作品《北斗神拳 传承者之道》的汉化发布或演示。视频作者为 朵朵出肉装。图鉴只整理汉化情况和视频出处。",
+  "requirements": [
+    "面向 NDS。",
+    "需要玩家自备原版游戏数据。",
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "notes": [
+    "本图鉴只整理公开视频和作品信息。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1BpSLzjE3N",
+      "title": "NDS｜北斗神拳传承者之道（汉化版）",
+      "author": "朵朵出肉装",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1BpSLzjE3N/",
+      "why": "公开标题可核对 NDS《北斗神拳 传承者之道》的汉化发布或演示。",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d2fbe300fb7d08c66d6b5bb5fdded73e523acc8a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "标题、作者和日期可核对作品名与汉化发布。"
+    }
+  ],
+  "updated": "2026-12-26"
+}
