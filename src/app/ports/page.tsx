@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { BrowsePorts } from "@/components/browse-ports";
 
 export const metadata = {
@@ -5,5 +6,9 @@ export const metadata = {
 };
 
 export default function PortsPage() {
-  return <BrowsePorts />;
+  return (
+    <Suspense fallback={<p className="text-sm text-muted-foreground">正在打开移植区…</p>}>
+      <BrowsePorts />
+    </Suspense>
+  );
 }

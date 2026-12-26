@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { HomePicker } from "@/components/home-picker";
 import { readHomeConfig } from "@/lib/home-file";
 
@@ -6,5 +7,13 @@ export const metadata = {
 };
 
 export default function PickerPage() {
-  return <HomePicker initialConfig={readHomeConfig()} />;
+  return (
+    <Suspense fallback={<p className="text-sm text-muted-foreground">正在打开首页选题…</p>}>
+      <PickerPageContent />
+    </Suspense>
+  );
+}
+
+async function PickerPageContent() {
+  return <HomePicker initialConfig={await readHomeConfig()} />;
 }

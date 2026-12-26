@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { BrowseHans } from "@/components/browse-hans";
 
 export const metadata = {
@@ -5,5 +6,9 @@ export const metadata = {
 };
 
 export default function HansPage() {
-  return <BrowseHans />;
+  return (
+    <Suspense fallback={<p className="text-sm text-muted-foreground">正在打开汉化组…</p>}>
+      <BrowseHans />
+    </Suspense>
+  );
 }

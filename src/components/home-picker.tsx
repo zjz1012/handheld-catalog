@@ -12,8 +12,6 @@ import {
   ports,
 } from "@/data/catalog";
 import { HOME_LIMITS, type HomeConfig, type HomeRef } from "@/data/home";
-import { clearLocalHomePicks } from "@/lib/home-picks-storage";
-import { saveCloudHomePicks, writeLocalHomePicks } from "@/lib/home-picks";
 
 type Hit = {
   kind: "port" | "hans";
@@ -44,15 +42,7 @@ function moveItem<T>(list: T[], index: number, offset: number) {
   return copy;
 }
 
-export function HomePicker({
-  initialConfig,
-  persist = "server",
-  bakedConfig,
-}: {
-  initialConfig: HomeConfig;
-  persist?: "server" | "toy";
-  bakedConfig?: HomeConfig;
-}) {
+export function HomePicker({ initialConfig }: { initialConfig: HomeConfig }) {
   const [config, setConfig] = useState(initialConfig);
   const [query, setQuery] = useState("");
   const [message, setMessage] = useState("");
@@ -124,19 +114,6 @@ export function HomePicker({
     setSaving(true);
     setMessage("");
     try {
-      if (persist === "toy") {
-        writeLocalHomePicks(config);
-        try {
-          const cloud = await Promise.race([
-            saveCloudHomePicks(config),
-            new Promise<boolean>((resolve) => window.setTimeout(() => resolve(false), 2500)),
-          ]);
-          setMessage(cloud ? "首页选题已保存。回到首页就能看到。选好后告诉我，我来核对。" : "首页选题已保存在这次预览里。回到首页就能看到。选好后告诉我，我来核对。");
-        } catch {
-          setMessage("首页选题已保存在这次预览里。云存储这次没写上，不影响你继续选。选好后告诉我，我来核对。");
-        }
-        return;
-      }
       const response = await fetch("/api/home", {
         method: "POST",
         headers: { "content-type": "application/json" },
@@ -147,28 +124,12 @@ export function HomePicker({
         setMessage(payload.error || "保存失败");
         return;
       }
-      setMessage("首页选题已保存。回到首页就能看到。");
+      setMessage("首页选题已保存。回到首页就能看到。选好后告诉我，我来核对。");
     } catch {
       setMessage("保存失败，请稍后重试。");
     } finally {
       setSaving(false);
     }
-  }
-
-  async function copyPicks() {
-    try {
-      await navigator.clipboard.writeText(`${JSON.stringify(config, null, 2)}\n`);
-      setMessage("选题结果已复制。发给我之后，我按条目核对。");
-    } catch {
-      setMessage("复制失败，请手动选中下面的选题结果。");
-    }
-  }
-
-  function restoreBaked() {
-    if (!bakedConfig) return;
-    clearLocalHomePicks();
-    setConfig(bakedConfig);
-    setMessage("已恢复成当前打包首页的选题。");
   }
 
   return (
@@ -177,8 +138,7 @@ export function HomePicker({
         <p className="kicker">首页选题</p>
         <h1 className="text-2xl font-semibold text-foreground">挑选放到首页的条目</h1>
         <p className="max-w-2xl text-sm leading-6 text-muted-foreground">
-          搜索移植或汉化条目，放到头图、移植区精选或汉化组动态。首页布局保持不变，这里只决定展示哪些条目。
-          {persist === "toy" ? " 这是作者选题，普通用户看不到。选好并保存后告诉我，我来核对。" : ""}
+          搜索移植或汉化条目，放到头图、移植区精选或汉化组动态。首页布局保持不变，这里只决定展示哪些条目。选好并保存后告诉我，我来核对。
         </p>
         <Link href="/" className="inline-block text-sm text-primary hover:text-foreground">
           返回首页
@@ -250,16 +210,6 @@ export function HomePicker({
         <Button type="button" onClick={save} disabled={saving || config.spotlight.length === 0}>
           {saving ? "正在保存…" : "保存首页选题"}
         </Button>
-        {persist === "toy" ? (
-          <Button type="button" variant="outline" onClick={copyPicks}>
-            复制选题结果
-          </Button>
-        ) : null}
-        {persist === "toy" && bakedConfig ? (
-          <Button type="button" variant="ghost" onClick={restoreBaked}>
-            恢复打包首页
-          </Button>
-        ) : null}
         {message ? <p className="text-sm text-muted-foreground">{message}</p> : null}
       </div>
     </div>

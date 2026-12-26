@@ -41,16 +41,7 @@ type ToyRuntimeValue = {
   cloudSynced: boolean;
 };
 
-export const AUTHOR_BYPASS_KEY = "handheld_catalog_author_bypass";
-
-export function readAuthorBypass() {
-  if (typeof window === "undefined") return false;
-  try {
-    return window.localStorage.getItem(AUTHOR_BYPASS_KEY) === "1";
-  } catch {
-    return false;
-  }
-}
+const AUTHOR_BYPASS_KEY = "handheld_catalog_author_bypass";
 const LOCAL_DEVICES_KEY = "handheld_catalog_my_devices";
 const LOCAL_FAVS_KEY = "handheld_catalog_favorites";
 const CLOUD_DEVICES_KEY = "my_devices";

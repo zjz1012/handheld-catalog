@@ -1,8 +1,8 @@
-import { writeFileSync } from "node:fs";
 import { NextResponse } from "next/server";
+import { requireIdentity } from "../../../../cursor/identity";
 import { getHansEntry, getPort } from "@/data/catalog";
 import { HOME_LIMITS, normalizeHomeConfig, type HomeConfig } from "@/data/home";
-import { homeFilePath, readHomeConfig } from "@/lib/home-file";
+import { readHomeConfig, writeHomeConfig } from "@/lib/home-file";
 
 function blockedCrossSite(request: Request) {
   const site = request.headers.get("sec-fetch-site");
@@ -30,12 +30,20 @@ function validateConfig(config: HomeConfig) {
 }
 
 export async function GET() {
-  return NextResponse.json(readHomeConfig());
+  return NextResponse.json(await readHomeConfig(), {
+    headers: { "cache-control": "private, no-store" },
+  });
 }
 
 export async function POST(request: Request) {
   if (blockedCrossSite(request)) {
     return NextResponse.json({ error: "只能从本站保存首页选题" }, { status: 403 });
+  }
+
+  const identity = await requireIdentity(request);
+  if (identity instanceof Response) return identity;
+  if (identity.kind !== "person") {
+    return NextResponse.json({ error: "只有登录后的本人可以保存首页选题" }, { status: 403 });
   }
 
   let body: unknown;
@@ -51,6 +59,6 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: errors[0], errors }, { status: 400 });
   }
 
-  writeFileSync(homeFilePath(), `${JSON.stringify(config, null, 2)}\n`);
+  await writeHomeConfig(config);
   return NextResponse.json({ ok: true, config });
 }

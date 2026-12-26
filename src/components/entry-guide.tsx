@@ -12,8 +12,8 @@ function extractArch(items: string[]) {
   return "";
 }
 
-function filterUniqueNotes(items: string[]) {
-  return items.filter((item) => item && !item.startsWith("公开架构：") && !BOILERPLATE_RE.test(item));
+function filterUniqueNotes(items: string[] | undefined) {
+  return (items ?? []).filter((item) => item && !item.startsWith("公开架构：") && !BOILERPLATE_RE.test(item));
 }
 
 function portHardwareTier(port: PortEntry) {

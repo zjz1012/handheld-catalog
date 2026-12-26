@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import { Capsule, CapsuleRow } from "@/components/capsule";
 import { CoverImage } from "@/components/cover-image";
@@ -17,7 +18,15 @@ import { resolveHome } from "@/data/home";
 import { readHomeConfig } from "@/lib/home-file";
 
 export default function HomePage() {
-  const home = resolveHome(readHomeConfig());
+  return (
+    <Suspense fallback={<p className="text-sm text-muted-foreground">正在打开首页…</p>}>
+      <HomePageContent />
+    </Suspense>
+  );
+}
+
+async function HomePageContent() {
+  const home = resolveHome(await readHomeConfig());
   const spotlight = home.spotlight[0];
   const queue = home.spotlight.slice(1);
   const dualPorts = ports.filter((port) => port.dualScreenRelevant).slice(0, 8);
@@ -76,6 +85,9 @@ export default function HomePage() {
 
       <div className="flex flex-wrap items-center justify-between gap-3">
         <ToyActions />
+        <Link href="/picker" className="text-sm text-primary hover:text-foreground">
+          首页选题
+        </Link>
       </div>
 
       <section className="hidden gap-3 lg:grid lg:grid-cols-4">

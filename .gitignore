@@ -40,6 +40,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# local picker database
+.pglite/
+
 # oil-ui process workspace
 .oil-ui/
 .cursor/skills/
