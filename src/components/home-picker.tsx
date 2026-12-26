@@ -75,38 +75,44 @@ export function HomePicker({
   }, [query]);
 
   function addSpotlight(hit: Hit) {
-    setConfig((current) => {
-      if (current.spotlight.some((item) => item.kind === hit.kind && item.slug === hit.slug)) return current;
-      const ref: HomeRef = { kind: hit.kind, slug: hit.slug };
-      const spotlight = current.spotlight.length >= HOME_LIMITS.spotlight
-        ? [...current.spotlight.slice(0, HOME_LIMITS.spotlight - 1), ref]
-        : [...current.spotlight, ref];
-      return { ...current, spotlight };
-    });
+    if (config.spotlight.some((item) => item.kind === hit.kind && item.slug === hit.slug)) {
+      setMessage(`头图里已经有：${hit.title}`);
+      return;
+    }
+    if (config.spotlight.length >= HOME_LIMITS.spotlight) {
+      setMessage("头图已经有 3 条，先拿掉一条再放。");
+      return;
+    }
+    const ref: HomeRef = { kind: hit.kind, slug: hit.slug };
+    setConfig((current) => ({ ...current, spotlight: [...current.spotlight, ref] }));
     setMessage(`已放到头图：${hit.title}`);
   }
 
   function addPort(hit: Hit) {
     if (hit.kind !== "port") return;
-    setConfig((current) => {
-      if (current.ports.includes(hit.slug)) return current;
-      const portsNext = current.ports.length >= HOME_LIMITS.ports
-        ? [...current.ports.slice(1), hit.slug]
-        : [...current.ports, hit.slug];
-      return { ...current, ports: portsNext };
-    });
+    if (config.ports.includes(hit.slug)) {
+      setMessage(`移植区精选里已经有：${hit.title}`);
+      return;
+    }
+    if (config.ports.length >= HOME_LIMITS.ports) {
+      setMessage("移植区精选已经有 8 条，先拿掉一条再加。");
+      return;
+    }
+    setConfig((current) => ({ ...current, ports: [...current.ports, hit.slug] }));
     setMessage(`已加入移植区精选：${hit.title}`);
   }
 
   function addHans(hit: Hit) {
     if (hit.kind !== "hans") return;
-    setConfig((current) => {
-      if (current.hans.includes(hit.slug)) return current;
-      const hansNext = current.hans.length >= HOME_LIMITS.hans
-        ? [...current.hans.slice(1), hit.slug]
-        : [...current.hans, hit.slug];
-      return { ...current, hans: hansNext };
-    });
+    if (config.hans.includes(hit.slug)) {
+      setMessage(`汉化组动态里已经有：${hit.title}`);
+      return;
+    }
+    if (config.hans.length >= HOME_LIMITS.hans) {
+      setMessage("汉化组动态已经有 8 条，先拿掉一条再加。");
+      return;
+    }
+    setConfig((current) => ({ ...current, hans: [...current.hans, hit.slug] }));
     setMessage(`已加入汉化组动态：${hit.title}`);
   }
 
@@ -218,7 +224,7 @@ export function HomePicker({
         onRemove={(index) => setConfig((current) => ({ ...current, hans: current.hans.filter((_, itemIndex) => itemIndex !== index) }))}
       />
 
-      <div className="flex flex-wrap items-center gap-3">
+      <div className="sticky bottom-20 z-10 flex flex-wrap items-center gap-3 rounded-lg border border-border bg-[var(--store-header)] px-3 py-3 lg:bottom-4">
         <Button type="button" onClick={save} disabled={saving || config.spotlight.length === 0}>
           {saving ? "正在保存…" : "保存首页选题"}
         </Button>
