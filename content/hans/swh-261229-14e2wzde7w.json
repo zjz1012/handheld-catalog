@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-14e2wzde7w",
+  "title": "GBA 金属机器人G-甲胄版 汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA 金属机器人G-甲胄版 汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14e2wzDE7W",
+      "title": "GBA 金属机器人G-甲胄版 汉化",
+      "author": "-幼儿园抢饭冠军-",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV14e2wzDE7W/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/45aa41a9b3bd8b9b15bfb652456bd542860747ff.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "-幼儿园抢饭冠军- · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

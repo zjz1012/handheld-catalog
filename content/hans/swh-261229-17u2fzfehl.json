@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-17u2fzfehl",
+  "title": "2026年12月汉化的FC游戏 独眼龙政宗中文版 发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的FC游戏 独眼龙政宗中文版 发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17u2FzFEhL",
+      "title": "【中文FC】2026年12月汉化的FC游戏 独眼龙政宗中文版 发布",
+      "author": "全游360",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV17u2FzFEhL/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9c4f672a0f04086c64bad79d2d1ca3df7a3d4558.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

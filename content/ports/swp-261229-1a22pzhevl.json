@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1a22pzhevl",
+  "title": "街头霸王 2'冠军版 HD",
+  "originalTitle": "街头霸王 2'冠军版 HD",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了《街头霸王 2'冠军版 HD》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1A22PzHEVL",
+      "title": "《街头霸王 2'冠军版 HD》汉语发音高清版，92 街霸冠军版高清化，以全新样貌再次相见！Win11完美运行！",
+      "author": "默默的春华秋实",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1A22PzHEVL/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dc8113596078f66e8223e93e850a1d9861e762a9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "默默的春华秋实 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

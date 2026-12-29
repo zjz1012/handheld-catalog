@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1sj2tzqejc",
+  "title": "热血物语HD-2D重制版",
+  "originalTitle": "热血物语HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "K说数码游戏推荐",
+  "summary": "B 站公开视频记录了《热血物语HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Sj2TzqEJC",
+      "title": "安卓《热血物语HD-2D重制版》游戏介绍：FC 经典横版动作RPG游戏的HD-2D风格民间重制版",
+      "author": "K说数码游戏推荐",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Sj2TzqEJC/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d463e9ec276da4f0e2bcfa0a19d91d8691b64b91.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "K说数码游戏推荐 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

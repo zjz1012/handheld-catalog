@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1po1fzuek9",
+  "title": "Switch 移植游戏 奴役：奥德赛西行",
+  "originalTitle": "Switch 移植游戏 奴役：奥德赛西行",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "摩的司机老李",
+  "summary": "B 站公开视频记录了《Switch 移植游戏 奴役：奥德赛西行》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Po1fzuEK9",
+      "title": "Switch 移植游戏 奴役：奥德赛西行",
+      "author": "摩的司机老李",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Po1fzuEK9/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a66eb9b50c76148e5c380b15506d1bdc1d1ee5b5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "摩的司机老李 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

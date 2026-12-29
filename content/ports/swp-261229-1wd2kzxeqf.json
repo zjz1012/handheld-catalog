@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1wd2kzxeqf",
+  "title": "实况足球2013",
+  "originalTitle": "实况足球2013",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "小何爱实况",
+  "summary": "B 站公开视频记录了《实况足球2013》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wD2KzxEQf",
+      "title": "switch最新移植游戏《实况足球2013》不超频非常流畅！为了玩这个游戏研究了一下午sphaira制作前端软件，一起分享给大家！",
+      "author": "小何爱实况",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1wD2KzxEQf/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2aa4eecf2bd418ef9933497d8660b4043d409d29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小何爱实况 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

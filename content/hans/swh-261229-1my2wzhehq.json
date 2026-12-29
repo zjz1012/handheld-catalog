@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1my2wzhehq",
+  "title": "塞尔达-加美隆之杖",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《塞尔达-加美隆之杖》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1MY2wzHEHq",
+      "title": "2026年汉化游戏CDI《塞尔达-加美隆之杖》重编译版，著名的黑历史三部曲",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1MY2wzHEHq/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/30fb5f3eb77ea93a7df47a8d62a3a3630bce32ab.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

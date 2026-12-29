@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1uh1zzvezj",
+  "title": "心之可可隆",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《心之可可隆》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1UH1ZzVEZj",
+      "title": "NDS汉化《心之可可隆》 测试版发布 co汉化组",
+      "author": "成堆狗糧在此",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1UH1ZzVEZj/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/585f47a5d82e6264c3721c711b0ed2077802a971.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "成堆狗糧在此 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

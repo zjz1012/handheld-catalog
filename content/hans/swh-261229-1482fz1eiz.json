@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1482fz1eiz",
+  "title": "暴走山地自行车汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《暴走山地自行车汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1482Fz1Eiz",
+      "title": "ARMSX2模拟器运行PS2游戏《暴走山地自行车汉化版》",
+      "author": "美美の奈や",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1482Fz1Eiz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1943386859e57aa87e7ec336becba5324bed44e6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "美美の奈や · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1m62kzaexm",
+  "title": "BLEACH 三度幻影第九章剧情:松梨穿上义骸逛现世",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《BLEACH 三度幻影第九章剧情:松梨穿上义骸逛现世》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1M62KzAExm",
+      "title": "【汉化】BLEACH 三度幻影第九章剧情:松梨穿上义骸逛现世",
+      "author": "A_Adam_Lee",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1M62KzAExm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/88353c41b6882dd5a381613ce985a2ee3c30734f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "A_Adam_Lee · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

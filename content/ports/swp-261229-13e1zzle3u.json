@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261229-13e1zzle3u",
+  "title": "Switch Lite玩PC移植版：吞食天地2重制版，童年回忆，",
+  "originalTitle": "Switch Lite玩PC移植版：吞食天地2重制版，童年回忆，",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "任天堂索尼老玩家来了",
+  "summary": "B 站公开视频记录了《Switch Lite玩PC移植版：吞食天地2重制版，童年回忆，》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13E1ZzLE3u",
+      "title": "Switch Lite玩PC移植版：吞食天地2重制版，童年回忆，用黑白电视机玩游戏时候，那个叫有耐心，城里村子个个角落全部调查一次，游戏还原汁原味，经典点",
+      "author": "任天堂索尼老玩家来了",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV13E1ZzLE3u/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5169cbb94067e8f900255920bdf18af14aca79fa.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "任天堂索尼老玩家来了 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

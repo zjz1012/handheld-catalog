@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ra2tz4eq8",
+  "title": "GBA汉化 米奇与米妮魔法大冒险2测试版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《GBA汉化 米奇与米妮魔法大冒险2测试版发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ra2Tz4Eq8",
+      "title": "GBA汉化 米奇与米妮魔法大冒险2测试版发布",
+      "author": "白猪天子",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1ra2Tz4Eq8/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a886efc2b34537bcadf629c0d9e6b64d07f5b92c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

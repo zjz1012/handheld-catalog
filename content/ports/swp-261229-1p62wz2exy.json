@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1p62wz2exy",
+  "title": "switch火焰之纹章苍炎之轨迹完美移植，美版汉化中文版，不超频",
+  "originalTitle": "switch火焰之纹章苍炎之轨迹完美移植，美版汉化中文版，不超频",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Yan小花童鞋",
+  "summary": "B 站公开视频记录了《switch火焰之纹章苍炎之轨迹完美移植，美版汉化中文版，不超频》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1P62wz2EXy",
+      "title": "【NS移植转译】switch火焰之纹章苍炎之轨迹完美移植，美版汉化中文版，不超频",
+      "author": "Yan小花童鞋",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1P62wz2EXy/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9694dc53b8b20e55fd50f6a7be491f5488b18939.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Yan小花童鞋 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

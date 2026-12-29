@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ue2pzbe5j",
+  "title": "亚瑟和他的迷你王国2 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《亚瑟和他的迷你王国2 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ue2PzbE5j",
+      "title": "亚瑟和他的迷你王国2 CO汉化组 汉化版实测｜草叶底下藏着王国，橡果气球冲天",
+      "author": "NDS测试员",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1ue2PzbE5j/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2a87bc8dc774f27ee93ae9b9892e3b482b4d1149.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

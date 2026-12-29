@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1wr1fzzeru",
+  "title": "2026年12月汉化的PS游戏 正义之纹章2-白色浪潮小队 发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的PS游戏 正义之纹章2-白色浪潮小队 发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1WR1fzzERu",
+      "title": "【中文PS】2026年12月汉化的PS游戏 正义之纹章2-白色浪潮小队 发布 玩之前先看十分钟电影",
+      "author": "全游360",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1WR1fzzERu/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d61f86bef935a704a50a7ad18713d9d941be8d29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1rd2fzoemj",
+  "title": "魂之挽歌",
+  "originalTitle": "魂之挽歌",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Striker的爱犬",
+  "summary": "B 站公开视频记录了《魂之挽歌》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Rd2FzoEMJ",
+      "title": "【PSV/移植】魂之挽歌[奥雅之光剧情]",
+      "author": "Striker的爱犬",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Rd2FzoEMJ/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a5ccd11c266d55e18b5ed2ba584b444bbbc94abf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Striker的爱犬 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

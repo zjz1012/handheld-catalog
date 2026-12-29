@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1j32fzzeea",
+  "title": "2026年12月汉化的SFC游戏 巫术1-2-3-利尔加敏传奇中",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的SFC游戏 巫术1-2-3-利尔加敏传奇中》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1j32FzZEea",
+      "title": "【中文SFC】2026年12月汉化的SFC游戏 巫术1-2-3-利尔加敏传奇中文版 发布",
+      "author": "全游360",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1j32FzZEea/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/069eacaada23ce1a7a8abbcdd3acfb78b82acc04.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

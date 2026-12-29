@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261229-1gs2wzoe24",
+  "title": "圣斗士星矢斗士之魂PC原生移植安卓版（支持手柄）",
+  "originalTitle": "圣斗士星矢斗士之魂PC原生移植安卓版（支持手柄）",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "战五渣罗特",
+  "summary": "B 站公开视频记录了《圣斗士星矢斗士之魂PC原生移植安卓版（支持手柄）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gs2wzoE24",
+      "title": "圣斗士星矢斗士之魂PC原生移植安卓版（支持手柄）",
+      "author": "战五渣罗特",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1gs2wzoE24/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/08f0a64c3c4987d08d29f636bd1d67df7105e38a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "战五渣罗特 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

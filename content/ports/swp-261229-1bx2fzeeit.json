@@ -1,0 +1,37 @@
+{
+  "slug": "swp-261229-1bx2fzeeit",
+  "title": "NDS的双屏叙事＋PC版的高清画面与日语配音！非官方3DS移植项",
+  "originalTitle": "NDS的双屏叙事＋PC版的高清画面与日语配音！非官方3DS移植项",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "参宿四の約束",
+  "summary": "B 站公开视频记录了《NDS的双屏叙事＋PC版的高清画面与日语配音！非官方3DS移植项》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS",
+    "NDS",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1bx2FzEEit",
+      "title": "【极限脱出999 For 3DS】NDS的双屏叙事＋PC版的高清画面与日语配音！非官方3DS移植项目模拟器演示",
+      "author": "参宿四の約束",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1bx2FzEEit/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/eadcf69e3ade652d0187e4550733d1bb1c69914b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "参宿四の約束 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

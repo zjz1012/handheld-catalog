@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1bb2fzjetg",
+  "title": "塞尔达传说：王国之泪",
+  "originalTitle": "塞尔达传说：王国之泪",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "忧郁小小",
+  "summary": "B 站公开视频记录了《塞尔达传说：王国之泪》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bb2FzjETg",
+      "title": "安卓移植】红米K80 Pro实测《塞尔达传说：王国之泪》省电模式下，原生30帧和插帧60帧的功耗表现",
+      "author": "忧郁小小",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1bb2FzjETg/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b16325e5a6507775641b077e134441819919946d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "忧郁小小 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

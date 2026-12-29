@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1fu2wzgefz",
+  "title": "赛伯利亚之谜",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《赛伯利亚之谜》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1fU2wzgEfZ",
+      "title": "switch游戏《赛伯利亚之谜》完全汉化版发布",
+      "author": "木下萌子",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1fU2wzgEfZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3d2e0754ed3d0fe6775417c28156a0fcea65fbf7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "木下萌子 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

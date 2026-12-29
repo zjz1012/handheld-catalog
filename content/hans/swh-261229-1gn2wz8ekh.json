@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1gn2wz8ekh",
+  "title": "加急更新GBA2026年史诗巨作：头文字 D-TouV7防闪修复",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《加急更新GBA2026年史诗巨作：头文字 D-TouV7防闪修复》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Gn2wz8EkH",
+      "title": "加急更新GBA2026年史诗巨作：头文字 D-TouV7防闪修复汉化版。居然胜利赢了一盘。果然是好游戏。",
+      "author": "什么都不会的傻强",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Gn2wz8EkH/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a8105875f1fdd2fbe9cb8cc7f7b5b778be336938.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "什么都不会的傻强 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

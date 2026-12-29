@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1pz1fzqedj",
+  "title": "2026年12月汉化的SFC游戏 富豪街2-玫瑰色霓虹灯中文版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的SFC游戏 富豪街2-玫瑰色霓虹灯中文版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pZ1fzqEDJ",
+      "title": "【中文SFC】2026年12月汉化的SFC游戏 富豪街2-玫瑰色霓虹灯中文版 发布",
+      "author": "全游360",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1pZ1fzqEDJ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/155979e8bbc0b042460dbb1b6165d59a410d25d7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

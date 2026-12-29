@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1mv2pzzets",
+  "title": "应求发布！适配steam版和gog版的简体中文汉化补丁（基于原繁",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《应求发布！适配steam版和gog版的简体中文汉化补丁（基于原繁》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Mv2PzZEts",
+      "title": "【地下城守护者2】应求发布！适配steam版和gog版的简体中文汉化补丁（基于原繁体中文制作）",
+      "author": "棋_墨",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Mv2PzZEts/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e10463a59fe667553a635851797e2401af461667.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "棋_墨 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

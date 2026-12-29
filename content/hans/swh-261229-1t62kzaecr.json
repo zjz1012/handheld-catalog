@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1t62kzaecr",
+  "title": "PS2 NBA街头篮球V3汉化（AI翻译）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS2 NBA街头篮球V3汉化（AI翻译）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1t62KzAECR",
+      "title": "PS2 NBA街头篮球V3汉化（AI翻译）",
+      "author": "閑夜",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1t62KzAECR/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/94a097f74770617a1c60455927f5a1cdb0fd16a0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "閑夜 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

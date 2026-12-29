@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ky2wzhef3",
+  "title": "PS1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1KY2wzHEf3",
+      "title": "PS1汉化发布    点击解密类的经典之作  黑暗之蛊汉化免BIOS版",
+      "author": "紫川破猫666",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1KY2wzHEf3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/715b63b2dd3a0ed4590f877dbd01ac2c5da5f734.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "紫川破猫666 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

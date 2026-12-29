@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1yw2pzkejz",
+  "title": "雷曼",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《雷曼》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YW2PzKEJZ",
+      "title": "PS1《雷曼》（Rayman）简体中文化正式版发布！",
+      "author": "ErikSElin",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1YW2PzKEJZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c63e6250e4387c9bfd20de33eb2a2e0e397b67d7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ErikSElin · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

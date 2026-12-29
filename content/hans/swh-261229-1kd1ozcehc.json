@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1kd1ozcehc",
+  "title": "天下人",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《天下人》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kd1ozcEHC",
+      "title": "【PS2繁體中文漢化正式版首發】《天下人》——被時光埋沒的戰國即時戰略佳作｜ErikSE",
+      "author": "ErikSElin",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1kd1ozcEHC/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f072d29ceb7341c53438747d133a24c436a6cec8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ErikSElin · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

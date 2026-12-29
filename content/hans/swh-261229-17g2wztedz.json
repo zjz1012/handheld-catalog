@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-17g2wztedz",
+  "title": "SS游戏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《SS游戏》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17g2wzTEdZ",
+      "title": "SS游戏汉化发布    土星版三国志孔明传汉化版",
+      "author": "紫川破猫666",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV17g2wzTEdZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/414f8c5f5ec90b8f67c178db44f86c402ce8efc9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "紫川破猫666 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

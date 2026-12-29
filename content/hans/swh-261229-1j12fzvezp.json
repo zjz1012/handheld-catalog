@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1j12fzvezp",
+  "title": "巫师的抉择（Wizard's Choice）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《巫师的抉择（Wizard's Choice）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1J12FzvEzP",
+      "title": "苹果iOS文字游戏《 巫师的抉择（Wizard's Choice）》汉化版发布",
+      "author": "醉美不过烟雨天",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1J12FzvEzP/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c5e49a354648def8bc959336249a9eaffe921096.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "醉美不过烟雨天 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

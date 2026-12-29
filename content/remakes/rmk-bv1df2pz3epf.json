@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1df2pz3epf",
+  "title": "魂斗罗力量",
+  "originalTitle": "魂斗罗力量",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "MGameBox",
+  "summary": "B 站公开视频记录了《魂斗罗力量》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1df2Pz3Epf",
+      "title": "我把 FC《魂斗罗力量》做成了 HD-2D 宽屏联机版｜第一关实机",
+      "author": "MGameBox",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1df2Pz3Epf/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c3f0c4d3b5ba82883c137b7251c88c499fbbac2b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "MGameBox · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

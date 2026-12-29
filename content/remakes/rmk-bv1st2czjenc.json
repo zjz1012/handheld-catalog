@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1st2czjenc",
+  "title": "魔导士的阴谋",
+  "originalTitle": "魔导士的阴谋",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "罗伊sd",
+  "summary": "B 站公开视频记录了《魔导士的阴谋》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ST2czJENC",
+      "title": "我重制了FC上的经典格斗战棋《魔导士的阴谋》HD2D",
+      "author": "罗伊sd",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1ST2czJENC/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6b7a1bbd488002ae32537319219de366e7b4533a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "罗伊sd · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

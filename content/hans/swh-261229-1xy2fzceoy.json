@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1xy2fzceoy",
+  "title": "女神异闻录2：罪（PS1汉化版）-地图探索6",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《女神异闻录2：罪（PS1汉化版）-地图探索6》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xY2FzCEoy",
+      "title": "【小椋】女神异闻录2：罪（PS1汉化版）-地图探索6",
+      "author": "AIMONO_Shin",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1xY2FzCEoy/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/829cc81326f67e9b47670ac4feb35aa63c721946.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "AIMONO_Shin · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

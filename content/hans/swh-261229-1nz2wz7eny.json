@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1nz2wz7eny",
+  "title": "忍者刑警",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《忍者刑警》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Nz2wz7ENY",
+      "title": "【GBA汉化发布】硬核动作《忍者刑警》中文版V1.0",
+      "author": "cslrxyz",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Nz2wz7ENY/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4ac8c55e765ce890220895c8f5f01b0969b5d3a8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "cslrxyz · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

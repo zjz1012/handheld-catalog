@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1h12czwecg",
+  "title": "最后生还者1重制版 Switch 移植版 繁体中文试玩",
+  "originalTitle": "最后生还者1重制版 Switch 移植版 繁体中文试玩",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "阿剑001",
+  "summary": "B 站公开视频记录了《最后生还者1重制版 Switch 移植版 繁体中文试玩》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1h12czWECG",
+      "title": "最后生还者1重制版 Switch 移植版 繁体中文试玩｜已更新到 0.1.2",
+      "author": "阿剑001",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1h12czWECG/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/082acd05fdb9a74c19a620f415666b6ca360bf4d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "阿剑001 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

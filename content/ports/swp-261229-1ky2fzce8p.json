@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261229-1ky2fzce8p",
+  "title": "我把十几年前3DS上的初音未来游戏移植到了PC上",
+  "originalTitle": "我把十几年前3DS上的初音未来游戏移植到了PC上",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "xiSage",
+  "summary": "B 站公开视频记录了《我把十几年前3DS上的初音未来游戏移植到了PC上》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1KY2FzCE8p",
+      "title": "我把十几年前3DS上的初音未来游戏移植到了PC上",
+      "author": "xiSage",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1KY2FzCE8p/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/43888b26cbba9c2576621f4e10172e5b3154b494.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "xiSage · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

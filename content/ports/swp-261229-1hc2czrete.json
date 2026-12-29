@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1hc2czrete",
+  "title": "3DS逆转裁判VS雷顿教授 移植H700",
+  "originalTitle": "3DS逆转裁判VS雷顿教授 移植H700",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "山顶冻人THE",
+  "summary": "B 站公开视频记录了《3DS逆转裁判VS雷顿教授 移植H700》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1hC2czRETE",
+      "title": "3DS逆转裁判VS雷顿教授 移植H700",
+      "author": "山顶冻人THE",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1hC2czRETE/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bb83b257202952a151f845555e948fcb23231acb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "山顶冻人THE · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

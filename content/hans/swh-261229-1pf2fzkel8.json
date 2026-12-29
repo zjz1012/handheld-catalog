@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1pf2fzkel8",
+  "title": "芭比时装秀：魅眼有型 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《芭比时装秀：魅眼有型 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pF2FzKEL8",
+      "title": "芭比时装秀：魅眼有型 CO汉化组 汉化版实测｜自己设计裙子，亲手导一场秀",
+      "author": "NDS测试员",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1pF2FzKEL8/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e83cb1a2168c7a2ce967ab1635f91d609947a7b8.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

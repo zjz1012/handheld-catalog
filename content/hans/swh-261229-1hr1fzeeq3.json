@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1hr1fzeeq3",
+  "title": "2026年12月汉化的SFC游戏 龙战士中文版 发布 非常经典的",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的SFC游戏 龙战士中文版 发布 非常经典的》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hr1fzEEQ3",
+      "title": "【中文SFC】2026年12月汉化的SFC游戏 龙战士中文版 发布 非常经典的RPG游戏",
+      "author": "全游360",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1hr1fzEEQ3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/87e4e41db9bb8a83d53c54e3b51fdd723f6869a5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

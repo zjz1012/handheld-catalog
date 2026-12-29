@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-18h1zzveti",
+  "title": "汉化补丁",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《汉化补丁》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18H1ZzVETi",
+      "title": "【袋鼠闯天关2】汉化补丁，正式发布！",
+      "author": "棋_墨",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV18H1ZzVETi/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/45d42aae42881ff20be5bcc9394b4905326d5d2a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "棋_墨 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

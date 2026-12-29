@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1yx2tzhebf",
+  "title": "目标！！钓鱼大师DS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《目标！！钓鱼大师DS》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1yx2TzhEbF",
+      "title": "NDS游戏《目标！！钓鱼大师DS》汉化公测版发布",
+      "author": "我的门牙哟",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1yx2TzhEbF/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/74c04b59b780c9dff3f8ca2f60321e091baa7753.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我的门牙哟 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

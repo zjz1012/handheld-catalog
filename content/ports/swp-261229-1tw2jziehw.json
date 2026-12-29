@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1tw2jziehw",
+  "title": "合金装备食蛇者3D 安卓移植版",
+  "originalTitle": "合金装备食蛇者3D 安卓移植版",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "流沙34_",
+  "summary": "B 站公开视频记录了《合金装备食蛇者3D 安卓移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Tw2JziEhw",
+      "title": "合金装备食蛇者3D 安卓移植版",
+      "author": "流沙34_",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Tw2JziEhw/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/035051a1f74e8500b3862785c12c229dff90303e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "流沙34_ · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

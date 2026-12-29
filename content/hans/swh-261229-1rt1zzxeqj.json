@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1rt1zzxeqj",
+  "title": "GBA改版、2026新汉化、1–9世代、Z-A超级进化、开放世界",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA改版、2026新汉化、1–9世代、Z-A超级进化、开放世界》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RT1ZzXEQj",
+      "title": "GBA改版、2026新汉化、1–9世代、Z-A超级进化、开放世界、58项设置 带成就系统，内置调试功能",
+      "author": "在下暗夜翼z",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1RT1ZzXEQj/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/609f18aed7c436243431f197f8f3c5e4ad946463.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "在下暗夜翼z · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

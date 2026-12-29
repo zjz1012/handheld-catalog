@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vg1zzdex8",
+  "title": "吞食天地HD-2D重制版",
+  "originalTitle": "吞食天地HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "夜途猫Jie",
+  "summary": "B 站公开视频记录了《吞食天地HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vg1ZzDEX8",
+      "title": "吞食天地HD-2D重制版",
+      "author": "夜途猫Jie",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1vg1ZzDEX8/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/712b3cf2f9c0e81c020dc40a988957b8aabf697d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "夜途猫Jie · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

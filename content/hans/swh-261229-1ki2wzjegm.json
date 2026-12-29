@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ki2wzjegm",
+  "title": "林克-邪恶之颜",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《林克-邪恶之颜》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ki2wzJEGm",
+      "title": "2026年汉化游戏CDI《林克-邪恶之颜》重编译版，塞尔达系列著名的黑历史三部曲",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Ki2wzJEGm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/541ed52d68d266c9095b8370afbeace52c86f1e6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

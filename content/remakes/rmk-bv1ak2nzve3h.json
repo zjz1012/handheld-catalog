@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ak2nzve3h",
+  "title": "FC重装机兵完全重制版，沙漠之舟",
+  "originalTitle": "FC重装机兵完全重制版，沙漠之舟",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "硅基造梦师",
+  "summary": "B 站公开视频记录了《FC重装机兵完全重制版，沙漠之舟》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aK2NzvE3h",
+      "title": "FC重装机兵完全重制版，沙漠之舟",
+      "author": "硅基造梦师",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1aK2NzvE3h/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a613497db3ff71f9415c217d0db1b98633b52109.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "硅基造梦师 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

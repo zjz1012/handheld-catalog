@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ky2fzcebx",
+  "title": "GBU新繁中汉化版试玩-吉翁档UC第2丢人MS-0088",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBU新繁中汉化版试玩-吉翁档UC第2丢人MS-0088》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1KY2FzCEbx",
+      "title": "GBU新繁中汉化版试玩-吉翁档UC第2丢人MS-0088",
+      "author": "黑夜守望者P",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1KY2FzCEbx/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2535684da0245ba79c4faaf62eb48f2059f12a05.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "黑夜守望者P · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

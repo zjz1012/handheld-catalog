@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1hr1fzeeww",
+  "title": "战神nds版中文汉化 存档可保存",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《战神nds版中文汉化 存档可保存》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1hr1fzEEWw",
+      "title": "战神nds版中文汉化 存档可保存",
+      "author": "菲尸绷子",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1hr1fzEEWw/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/189f48ff8dffca8b9b2feb9805b66956bfaf4b3d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "菲尸绷子 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1gh2wzfeve",
+  "title": "PS1游戏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1游戏》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GH2wzfEVe",
+      "title": "PS1游戏汉化发布   我在清朝当总管第一天破案之紫禁城汉化版，超冷门的游戏",
+      "author": "紫川破猫666",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1GH2wzfEVe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1b2bed2a4b47bc77ca9b95973b925259b882578a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "紫川破猫666 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

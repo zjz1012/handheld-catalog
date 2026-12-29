@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1po1fzuelb",
+  "title": "汉化发布丨异教危机Kabus 22【资源在简介】",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《汉化发布丨异教危机Kabus 22【资源在简介】》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Po1fzuELB",
+      "title": "汉化发布丨异教危机Kabus 22【资源在简介】",
+      "author": "怀旧藏经阁",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Po1fzuELB/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dca8df6a2ab22fbb5d8ffaee07900d50f2e69fd4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "怀旧藏经阁 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

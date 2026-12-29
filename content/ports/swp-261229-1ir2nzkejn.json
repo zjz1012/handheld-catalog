@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1ir2nzkejn",
+  "title": "Switch移植版ROBLOX转发",
+  "originalTitle": "Switch移植版ROBLOX转发",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "一个没有人看的UP主",
+  "summary": "B 站公开视频记录了《Switch移植版ROBLOX转发》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ir2NzkEJn",
+      "title": "Switch移植版ROBLOX转发",
+      "author": "一个没有人看的UP主",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1ir2NzkEJn/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a5543d87bb37d72a651e5a9a04ce9bef1741f6c8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一个没有人看的UP主 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

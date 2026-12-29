@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ys2nzwe95",
+  "title": "怪兽之门2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《怪兽之门2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ys2NzWE95",
+      "title": "GBA《怪兽之门2》汉化版演示",
+      "author": "-天秤座幻想-",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1ys2NzWE95/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/012b045286d253b4ee624f90e15b0bec57abbb61.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "-天秤座幻想- · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1zpsuznezm",
+  "title": "老玩家的GBA火纹补完计划：100款魔改全汉化，全部汉化不用折腾",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《老玩家的GBA火纹补完计划：100款魔改全汉化，全部汉化不用折腾》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zPSuzNEZM",
+      "title": "老玩家的GBA火纹补完计划：100款魔改全汉化，全部汉化不用折腾，直接重温童年快乐！",
+      "author": "惊蛰xy",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1zPSuzNEZM/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6e48def3299c7a83959f2c783f348bbe14be5483.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "惊蛰xy · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

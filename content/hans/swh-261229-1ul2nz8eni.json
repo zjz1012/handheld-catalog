@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ul2nz8eni",
+  "title": "火星异种 ～红色星球的激战～",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《火星异种 ～红色星球的激战～》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1UL2Nz8Eni",
+      "title": "[3DS汉化]《火星异种 ～红色星球的激战～》正式汉化版 发布!!!",
+      "author": "巨蟹罗拉",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1UL2Nz8Eni/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9e637e580ae342bcb299ddec4ebcc7606c4c32b5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "巨蟹罗拉 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

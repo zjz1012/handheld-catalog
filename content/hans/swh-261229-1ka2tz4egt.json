@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ka2tz4egt",
+  "title": "GBA汉化 宇宙海贼胖藏测试版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《GBA汉化 宇宙海贼胖藏测试版发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ka2Tz4EGt",
+      "title": "GBA汉化 宇宙海贼胖藏测试版发布",
+      "author": "白猪天子",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1ka2Tz4EGt/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ab5347a1e8c4971b8dc6ef1459d4d2e6c015a65e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1et2fzheuf",
+  "title": "PSP GT赛车生涯模式 增加Bspec和二手车，哈吉米燃尽了",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP GT赛车生涯模式 增加Bspec和二手车，哈吉米燃尽了》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ET2FzhEuf",
+      "title": "『游戏汉化』PSP GT赛车生涯模式 增加Bspec和二手车，哈吉米燃尽了",
+      "author": "武士道官方迫害真昼",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1ET2FzhEuf/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d5205a065e287da4cdea64a0280f7fd7633ec357.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "武士道官方迫害真昼 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261229-1vs2ezyelt",
+  "title": "海贼无双4手机移植内置老金版分享",
+  "originalTitle": "海贼无双4手机移植内置老金版分享",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "精绝移植游戏佬",
+  "summary": "B 站公开视频记录了《海贼无双4手机移植内置老金版分享》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1VS2EzyELt",
+      "title": "海贼无双4手机移植内置老金版分享 #海贼无双4#割草游戏#switch游戏 #steam游戏",
+      "author": "精绝移植游戏佬",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1VS2EzyELt/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a470995fc5b1a225c31009d02b7bfd57f0f784a8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "精绝移植游戏佬 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

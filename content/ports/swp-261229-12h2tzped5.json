@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-12h2tzped5",
+  "title": "战国basara4 皇",
+  "originalTitle": "战国basara4 皇",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "放飞之心",
+  "summary": "B 站公开视频记录了《战国basara4 皇》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12H2TzPEd5",
+      "title": "安卓原生移植《战国basara4 皇》汉化版来了，基于PS4版，非常爽的割草游戏～",
+      "author": "放飞之心",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV12H2TzPEd5/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fce44e2db7dec3de5dc0aae17acd1764dec8bf87.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "放飞之心 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

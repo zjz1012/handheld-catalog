@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1nz1ozfepb",
+  "title": "分享2026年PS1新汉化游戏：正义之文章2 感谢汉化作者",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《分享2026年PS1新汉化游戏：正义之文章2 感谢汉化作者》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nZ1ozfEPb",
+      "title": "分享2026年PS1新汉化游戏：正义之文章2 感谢汉化作者。",
+      "author": "什么都不会的傻强",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1nZ1ozfEPb/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8650619dc999a020c7f523fc3a06769c5f4b3423.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "什么都不会的傻强 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

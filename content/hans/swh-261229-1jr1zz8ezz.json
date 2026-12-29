@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1jr1zz8ezz",
+  "title": "金色琴弦3AS天音学园",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《金色琴弦3AS天音学园》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Jr1Zz8EZZ",
+      "title": "PSP《金色琴弦3AS天音学园》汉化预览",
+      "author": "白希洛的冒险笔记",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Jr1Zz8EZZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c42d0d3218b507f17f0843b477ef1e32aac24322.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白希洛的冒险笔记 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

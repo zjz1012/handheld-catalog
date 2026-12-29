@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1te2wzdebn",
+  "title": "PSP 霹雳小组 自由目标 反恐战术游戏 汉化中文",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP 霹雳小组 自由目标 反恐战术游戏 汉化中文》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Te2wzDEBN",
+      "title": "PSP  霹雳小组 自由目标  反恐战术游戏  汉化中文",
+      "author": "汪平520",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Te2wzDEBN/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d55561be1b005ed9dbe35dfd5dc226ac48aea962.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "汪平520 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1fa2nzrett",
+  "title": "三角洲特种部队：黑鹰坠落",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《三角洲特种部队：黑鹰坠落》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FA2nzRETT",
+      "title": "ARMSX2模拟器运行PS2游戏《三角洲特种部队：黑鹰坠落》质量不错但没有汉化的游戏",
+      "author": "美美の奈や",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1FA2nzRETT/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d78d19608bac394e493bf3adbb067d4f0554dfd6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "美美の奈や · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

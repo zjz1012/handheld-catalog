@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261229-1hw2cz9ecw",
+  "title": "海贼王燃烧之血PC原生移植安卓版（全人物手柄支持）",
+  "originalTitle": "海贼王燃烧之血PC原生移植安卓版（全人物手柄支持）",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "战五渣罗特",
+  "summary": "B 站公开视频记录了《海贼王燃烧之血PC原生移植安卓版（全人物手柄支持）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hw2cz9Ecw",
+      "title": "海贼王燃烧之血PC原生移植安卓版（全人物手柄支持）",
+      "author": "战五渣罗特",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1hw2cz9Ecw/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/43df965e62b846b1727cce390763e28357ba7c9b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "战五渣罗特 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

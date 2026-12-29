@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1ty2wzherx",
+  "title": "2026年12月汉化的PS2游戏 死或生2-核心版中文版 发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的PS2游戏 死或生2-核心版中文版 发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tY2wzHERx",
+      "title": "【中文PS2】2026年12月汉化的PS2游戏 死或生2-核心版中文版 发布 最早期的美女格斗游戏",
+      "author": "全游360",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1tY2wzHERx/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/0663a14d059cc06c94bc51fab353600ddfb37d2f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

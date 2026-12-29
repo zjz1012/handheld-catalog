@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1oc2tzmeq3",
+  "title": "steam唯一媲美魔兽世界神作，堪比暗黑破坏神，switch至今",
+  "originalTitle": "steam唯一媲美魔兽世界神作，堪比暗黑破坏神，switch至今",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "推荐哥掌机数码",
+  "summary": "B 站公开视频记录了《steam唯一媲美魔兽世界神作，堪比暗黑破坏神，switch至今》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oc2TzmEq3",
+      "title": "steam唯一媲美魔兽世界神作，堪比暗黑破坏神，switch至今移植不到",
+      "author": "推荐哥掌机数码",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1oc2TzmEq3/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/71151c25b78c4aacd1a91b7a543bde523d804fed.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "推荐哥掌机数码 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

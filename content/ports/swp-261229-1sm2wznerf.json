@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1sm2wznerf",
+  "title": "无主之地2",
+  "originalTitle": "无主之地2",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "游戏大主包",
+  "summary": "B 站公开视频记录了《无主之地2》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Sm2WznErF",
+      "title": "《无主之地2》安卓原生移植 非模拟器手机本地运行深度解析",
+      "author": "游戏大主包",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Sm2WznErF/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8ea15bc159118f056873369cc0e1a9177d8b0d4f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游戏大主包 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-12d1fzget5",
+  "title": "GBA 金属机器人大战AX：蓝蜂版（徽章战士 AX：蓝蜂版） 汉",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA 金属机器人大战AX：蓝蜂版（徽章战士 AX：蓝蜂版） 汉》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12D1fzGET5",
+      "title": "GBA 金属机器人大战AX：蓝蜂版（徽章战士 AX：蓝蜂版） 汉化",
+      "author": "-幼儿园抢饭冠军-",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV12D1fzGET5/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b1d4d7a399f1f8c2f485e4d33add6649e3ac82c1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "-幼儿园抢饭冠军- · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

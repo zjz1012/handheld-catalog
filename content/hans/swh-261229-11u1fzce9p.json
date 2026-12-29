@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-11u1fzce9p",
+  "title": "GBA 金属机器人大战2：甲胄版（徽章战士 2：甲胄版）汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA 金属机器人大战2：甲胄版（徽章战士 2：甲胄版）汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11U1fzCE9P",
+      "title": "GBA 金属机器人大战2：甲胄版（徽章战士 2：甲胄版）汉化",
+      "author": "-幼儿园抢饭冠军-",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV11U1fzCE9P/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ab01a9034049fcd9909e91f92b7999fef9dd76ed.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "-幼儿园抢饭冠军- · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

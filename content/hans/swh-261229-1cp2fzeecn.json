@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261229-1cp2fzeecn",
+  "title": "PS2龙珠电光火石4/3/2/巴西镜像Beta5 安卓移植启动器",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS2龙珠电光火石4/3/2/巴西镜像Beta5 安卓移植启动器》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1cP2FzeEcn",
+      "title": "【汉化】PS2龙珠电光火石4/3/2/巴西镜像Beta5 安卓移植启动器 最新汉化版！支持240光流帧，最高5V5团战+电零血条切换！",
+      "author": "Word麻鸭这人好帅",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1cP2FzeEcn/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/933afc34baee339faefdc9bcea5f3da5ceebbafc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Word麻鸭这人好帅 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

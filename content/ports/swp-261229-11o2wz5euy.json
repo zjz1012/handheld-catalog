@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-11o2wz5euy",
+  "title": "女神异闻录5皇家版 安卓原生移植 非模拟器支持中文 手机端可玩",
+  "originalTitle": "女神异闻录5皇家版 安卓原生移植 非模拟器支持中文 手机端可玩",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "纪元1800PC端全DLC整合包",
+  "summary": "B 站公开视频记录了《女神异闻录5皇家版 安卓原生移植 非模拟器支持中文 手机端可玩》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11o2Wz5EUY",
+      "title": "女神异闻录5皇家版 安卓原生移植 非模拟器支持中文 手机端可玩 画质清晰帧率稳定 小白轻松上手",
+      "author": "纪元1800PC端全DLC整合包",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV11o2Wz5EUY/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d4613bd4dc9129b2969c5eeb1a7667c7381b8347.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "纪元1800PC端全DLC整合包 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1gi1fzxe8p",
+  "title": "PS1游戏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1游戏》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Gi1fzXE8P",
+      "title": "PS1游戏汉化发布 彩京飞机类游戏太阳表决汉化免BIOS版发布",
+      "author": "紫川破猫666",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Gi1fzXE8P/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a59b4f1d6192c98a545cae66d4fcb337c950b7fd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "紫川破猫666 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

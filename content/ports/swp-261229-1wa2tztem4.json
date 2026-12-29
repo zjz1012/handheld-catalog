@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261229-1wa2tztem4",
+  "title": "剑星",
+  "originalTitle": "剑星",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "光明之子2011",
+  "summary": "B 站公开视频记录了《剑星》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wa2TztEM4",
+      "title": "Mac《剑星》NS2原生移植苹果电脑游戏试玩，勉强稳定60帧！",
+      "author": "光明之子2011",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1wa2TztEM4/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/01241f7929af911db15c59dd0a661208a01a3438.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "光明之子2011 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

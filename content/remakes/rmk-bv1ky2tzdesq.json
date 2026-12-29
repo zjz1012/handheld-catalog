@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ky2tzdesq",
+  "title": "吞食天地 hd2d 重制版",
+  "originalTitle": "吞食天地 hd2d 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "来一打金包子",
+  "summary": "B 站公开视频记录了《吞食天地 hd2d 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kY2TzdESq",
+      "title": "吞食天地 hd2d 重制版",
+      "author": "来一打金包子",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1kY2TzdESq/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3088a0b80eeab16574254d2dd055f59d3d1e9594.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "来一打金包子 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1fu2wz3eke",
+  "title": "我心目中最强FPS游戏！汉化重译 加入诸多原创mod 重新体验经",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《我心目中最强FPS游戏！汉化重译 加入诸多原创mod 重新体验经》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FU2wz3EKe",
+      "title": "【汉化发布】我心目中最强FPS游戏！汉化重译 加入诸多原创mod 重新体验经典 极度恐慌简体中文汉化",
+      "author": "是阿困呀",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1FU2wz3EKe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7908629d8bae61d2172244ba133a90cce754fc48.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "是阿困呀 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

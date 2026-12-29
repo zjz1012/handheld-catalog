@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261229-1zi2tz9ezz",
+  "title": "NDS汉化 波斯王子之被遗忘的沙测试版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《NDS汉化 波斯王子之被遗忘的沙测试版发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1zi2Tz9EZZ",
+      "title": "NDS汉化 波斯王子之被遗忘的沙测试版发布",
+      "author": "白猪天子",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1zi2Tz9EZZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a76ad561171c366e90b5eb43039c8638f31eca75.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}
