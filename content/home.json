@@ -14,27 +14,27 @@
     }
   ],
   "ports": [
+    "rgds-openpal4",
     "swp-261229-1h12czwecg",
     "swp-261228-1pk2lz7eni",
     "swp-3ds-171sjznexf",
     "switch-autorun-fs14",
-    "mmp-pc-17su2zkerj",
-    "clannad"
+    "mmp-pc-17su2zkerj"
   ],
   "hans": [
+    "swh-261230-1xt2kz3e9t",
+    "swh-261230-1on2uzxe94",
     "swh-261229-1kd1ozcehc",
     "swh-261228-1ja25z6ekd",
     "swh-261228-1z92lz5epz",
-    "swh-261228-1jzslzpefb",
-    "bananaos-zh-cn",
-    "3ds-8-2"
+    "swh-261228-1jzslzpefb"
   ],
   "remakes": [
+    "rmk-bv1x12mzqezd",
+    "rmk-bv1hz2mzre5w",
     "rmk-bv1ak2nzve3h",
     "rmk-bv1df2pz3epf",
     "rmk-bv1r72wzaexi",
-    "rmk-bv1pf2gz5evj",
-    "rmk-bv1yg2ez3exm",
-    "rmk-bv1jqsjzde1j"
+    "rmk-bv1pf2gz5evj"
   ]
 }

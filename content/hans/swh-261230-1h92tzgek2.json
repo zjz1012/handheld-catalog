@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1h92tzgek2",
+  "title": "GBA 超级玛丽奥64 汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA 超级玛丽奥64 汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1h92TzGEk2",
+      "title": "GBA 超级玛丽奥64 汉化版",
+      "author": "没有昵称0001",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1h92TzGEk2/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e0e051863178720ae0ab9bf661e734d40c7bd468.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "没有昵称0001 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

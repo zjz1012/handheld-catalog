@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1x62gzuemj",
+  "title": "2026年12月汉化的FC游戏 大盗伍佑卫门外传-消失的黄金烟斗",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的FC游戏 大盗伍佑卫门外传-消失的黄金烟斗》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1X62gzUEMJ",
+      "title": "【中文FC】2026年12月汉化的FC游戏 大盗伍佑卫门外传-消失的黄金烟斗中文版 发布",
+      "author": "全游360",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1X62gzUEMJ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/733a10ee4c15e9e3aebac8b92fed2d603a860d50.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

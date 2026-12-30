@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1sp2uz3ecr",
+  "title": "模拟人生2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《模拟人生2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Sp2uz3EcR",
+      "title": "PSP《模拟人生2》中文版/汉化版 试玩",
+      "author": "RPGMaker素材",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Sp2uz3EcR/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f65ca4bae51fe8bc7a9bd8f029a1016b641c528f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "RPGMaker素材 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

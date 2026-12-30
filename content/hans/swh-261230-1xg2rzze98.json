@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1xg2rzze98",
+  "title": "NS柠檬2.2.0",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《NS柠檬2.2.0》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Xg2rzzE98",
+      "title": "NS柠檬2.2.0汉化版发布 具体更新内容请看视频介绍获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Xg2rzzE98/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2bddbc4078a2be8406841b7aebe49f42ea8c9d53.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-18o2zz8ed3",
+  "title": "2026年SFC战斗原始人3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年SFC战斗原始人3》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18o2zz8ED3",
+      "title": "【汉化发布】2026年SFC战斗原始人3汉化版发布",
+      "author": "减肥的大白_",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV18o2zz8ED3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2d13b48720ae7f47d999b2246cdf6f2786482cd7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "减肥的大白_ · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-1742gzte9q",
+  "title": "switch移植游戏死馆1",
+  "originalTitle": "switch移植游戏死馆1",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "爱慕肆理沙",
+  "summary": "B 站公开视频记录了《switch移植游戏死馆1》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1742gztE9q",
+      "title": "switch移植游戏死馆1",
+      "author": "爱慕肆理沙",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1742gztE9q/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bb8830f61039113c4c5ca53f4993e92d6e786e5c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱慕肆理沙 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1eg2bzrere",
+  "title": "全汉化版本发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《全汉化版本发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1EG2BzrERe",
+      "title": "【黑塔利亚本家游戏/学园黑塔利亚portable】全汉化版本发布",
+      "author": "骏河问",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1EG2BzrERe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d4d66c95b61adfee68551afd7abde18c3e3f9258.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "骏河问 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

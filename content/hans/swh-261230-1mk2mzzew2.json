@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1mk2mzzew2",
+  "title": "天外魔境 ZIRIA",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《天外魔境 ZIRIA》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Mk2MzzEW2",
+      "title": "【白甲工坊汉化】Xbox 360《天外魔境 ZIRIA》日版｜日语原声·简体中文发布",
+      "author": "逆华君",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Mk2MzzEW2/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9f39192fdeeecf3d9c610d50113715da05696dfd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "逆华君 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

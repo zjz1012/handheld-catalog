@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1ru1zzheqp",
+  "title": "芭比马术冒险：骑术夏令营 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《芭比马术冒险：骑术夏令营 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ru1ZzHEqp",
+      "title": "芭比马术冒险：骑术夏令营 CO汉化组 汉化版实测｜一周从不会骑马骑到白银骑手，海滩野骑抓萤火虫",
+      "author": "NDS测试员",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Ru1ZzHEqp/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f495028040c6f273232620e004b0f7ab4cfd8c27.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

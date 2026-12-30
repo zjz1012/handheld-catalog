@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1dn2uzxedx",
+  "title": "我的巴黎时装店 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《我的巴黎时装店 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1dN2uzXEdX",
+      "title": "我的巴黎时装店 CO汉化组 汉化版实测｜亲手设计裙子，摆进巴黎橱窗",
+      "author": "NDS测试员",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1dN2uzXEdX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f12726acf5445daa9005893f26ed54981dcdb444.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

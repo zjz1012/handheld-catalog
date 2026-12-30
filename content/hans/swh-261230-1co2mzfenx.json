@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1co2mzfenx",
+  "title": "鲁邦三世献给鲁邦死献给钱形爱",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《鲁邦三世献给鲁邦死献给钱形爱》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1co2MzFENX",
+      "title": "ps2《鲁邦三世献给鲁邦死献给钱形爱》汉化版-第一集：高速公路追龙记",
+      "author": "LG889",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1co2MzFENX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ee3a5d5c0fb8dc51e50a2c70083b59ff8d0dd4b6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "LG889 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1xp2mzverr",
+  "title": "二进制领域 PS3 日版汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《二进制领域 PS3 日版汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xP2MzvErr",
+      "title": "【汉化发布】二进制领域 PS3 日版汉化",
+      "author": "aliyata",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1xP2MzvErr/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/aaeaaa00563307e8d9509e42fcefde819de4fc88.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "aliyata · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

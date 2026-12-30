@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1sg2mzhepx",
+  "title": "波子汽水",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《波子汽水》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sg2MzhEPX",
+      "title": "PS2游戏《波子汽水》汉化发布",
+      "author": "片思い日記帳",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1sg2MzhEPX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1f658e734a104901fc828a81e3f28132ddfd604a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "片思い日記帳 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

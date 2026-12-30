@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1zn2mz9eyl",
+  "title": "PSP 红星 当年没能火起来 汉化中文",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP 红星 当年没能火起来 汉化中文》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zn2Mz9EYL",
+      "title": "PSP  红星  当年没能火起来  汉化中文",
+      "author": "汪平520",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1zn2Mz9EYL/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/36da33eed8721b92587268334b10972a5930cecf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "汪平520 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

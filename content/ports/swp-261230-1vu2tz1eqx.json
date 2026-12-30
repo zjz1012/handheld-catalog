@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-1vu2tz1eqx",
+  "title": "Switch 移植！经典剧情大作登陆掌机，探索废弃城市，在危险与",
+  "originalTitle": "Switch 移植！经典剧情大作登陆掌机，探索废弃城市，在危险与",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "屿风游戏分享",
+  "summary": "B 站公开视频记录了《Switch 移植！经典剧情大作登陆掌机，探索废弃城市，在危险与》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vU2Tz1Eqx",
+      "title": "Switch【最后生还者】 移植！经典剧情大作登陆掌机，探索废弃城市，在危险与羁绊中寻找最后的希望！游戏内容优化体验更流畅，亲测解压即玩。",
+      "author": "屿风游戏分享",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1vU2Tz1Eqx/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/fdfea18049407160706df20727886fe171ccc9fb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "屿风游戏分享 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

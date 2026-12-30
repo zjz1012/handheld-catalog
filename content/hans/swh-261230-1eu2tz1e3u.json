@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1eu2tz1e3u",
+  "title": "时隔14年！机动战士高达AGE双版本终于有中文了！宇宙驱动＆宇宙",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《时隔14年！机动战士高达AGE双版本终于有中文了！宇宙驱动＆宇宙》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eU2Tz1E3U",
+      "title": "【PSP汉化】时隔14年！机动战士高达AGE双版本终于有中文了！宇宙驱动＆宇宙加速",
+      "author": "小小的希望zz",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1eU2Tz1E3U/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d7a9563bde5338264fb231f8cd0a2bec07965796.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小小的希望zz · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vt2kz3eia",
+  "title": "吞食天地2HD2D手机重制版",
+  "originalTitle": "吞食天地2HD2D手机重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "二爷057",
+  "summary": "B 站公开视频记录了《吞食天地2HD2D手机重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Vt2Kz3EiA",
+      "title": "吞食天地2HD2D手机重制版",
+      "author": "二爷057",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Vt2Kz3EiA/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d5eb55e6e82ee1852d4e83222df9f120e5ed2e91.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "二爷057 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

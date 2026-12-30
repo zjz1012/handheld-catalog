@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1my2mzme6y",
+  "title": "打击者1945 II",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《打击者1945 II》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1My2MzME6Y",
+      "title": "彩京PS1《打击者1945 II》汉化版发布",
+      "author": "你该看书了",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1My2MzME6Y/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/78cc12f4cf15d6243951d38ec5a9b1d667ed4013.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "你该看书了 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

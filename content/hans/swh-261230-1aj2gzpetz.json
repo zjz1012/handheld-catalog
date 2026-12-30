@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1aj2gzpetz",
+  "title": "2026年10月汉化的GBA游戏 伊登战机3D中文版 发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年10月汉化的GBA游戏 伊登战机3D中文版 发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1AJ2gzPETZ",
+      "title": "【中文GBA】2026年10月汉化的GBA游戏 伊登战机3D中文版 发布",
+      "author": "全游360",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1AJ2gzPETZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5c761969b3ea8e68741a2345047b7bfc0781fd3e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

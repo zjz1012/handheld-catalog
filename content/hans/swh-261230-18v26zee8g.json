@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-18v26zee8g",
+  "title": "初代xbox模拟器KohakuX 1.3.0.2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《初代xbox模拟器KohakuX 1.3.0.2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18v26zeE8g",
+      "title": "初代xbox模拟器KohakuX 1.3.0.2汉化版发布获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV18v26zeE8g/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2e04f7475702b2c4f00f0960dc0cad89c17cceab.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

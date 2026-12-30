@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1fd2pzmeyi",
+  "title": "六旗主题乐园 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《六旗主题乐园 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FD2PzmEYi",
+      "title": "六旗主题乐园 CO汉化组 汉化版实测｜40个嘉年华小游戏，一整个乐园塞进口袋",
+      "author": "NDS测试员",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1FD2PzmEYi/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/84a72b45e5ca41a268aa31932884d471ee718a9c.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

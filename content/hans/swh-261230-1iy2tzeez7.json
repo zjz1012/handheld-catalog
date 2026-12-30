@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1iy2tzeez7",
+  "title": "3ds汉化-波波罗克洛伊斯牧场物语",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《3ds汉化-波波罗克洛伊斯牧场物语》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1iy2TzEEZ7",
+      "title": "3ds汉化-波波罗克洛伊斯牧场物语",
+      "author": "玩vr乒乓的汤姆",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1iy2TzEEZ7/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/467ba7ab9dc0c85c1c1be5165cf78ab6559beb18.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玩vr乒乓的汤姆 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-1qp2kzyee5",
+  "title": "宝可梦传说：Z-A",
+  "originalTitle": "宝可梦传说：Z-A",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "大秘宝猎人",
+  "summary": "B 站公开视频记录了《宝可梦传说：Z-A》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1qp2KzyEE5",
+      "title": "安卓移植《宝可梦传说：Z-A》即时战斗的捉宠养成游戏",
+      "author": "大秘宝猎人",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1qp2KzyEE5/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ff6bcdec311355ee3de4ffe3ede29b8bfde8079d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大秘宝猎人 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

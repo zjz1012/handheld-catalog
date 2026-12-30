@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-12x2gz6ewj",
+  "title": "爆丸战士 球会召唤怪兽的不止宝可梦 CO汉化组",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《爆丸战士 球会召唤怪兽的不止宝可梦 CO汉化组》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV12X2gz6EWj",
+      "title": "【NDS汉化发布】爆丸战士 球会召唤怪兽的不止宝可梦 CO汉化组",
+      "author": "灰之格雷君",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV12X2gz6EWj/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/83c6173773cb553ed80594e542dcf7494b82240e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "灰之格雷君 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

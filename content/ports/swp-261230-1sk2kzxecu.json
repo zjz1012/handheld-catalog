@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-1sk2kzxecu",
+  "title": "Switch 移植游戏 极限竞速：地平线2 支持中文",
+  "originalTitle": "Switch 移植游戏 极限竞速：地平线2 支持中文",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "摩的司机老李",
+  "summary": "B 站公开视频记录了《Switch 移植游戏 极限竞速：地平线2 支持中文》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sK2KzxECU",
+      "title": "Switch 移植游戏  极限竞速：地平线2 支持中文",
+      "author": "摩的司机老李",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1sK2KzxECU/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dbe8180cf98136c0e01867f7a3e0cd50a61f2574.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "摩的司机老李 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

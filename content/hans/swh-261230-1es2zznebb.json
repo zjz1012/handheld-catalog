@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1es2zznebb",
+  "title": "火影究极英雄2/木叶英雄2 整合ISO汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《火影究极英雄2/木叶英雄2 整合ISO汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eS2zzNEbb",
+      "title": "【PS2汉化】火影究极英雄2/木叶英雄2 整合ISO汉化 【模拟器】",
+      "author": "这砖真烫手啊",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1eS2zzNEbb/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dcb801e19b74effb0eb787a293b8597a74661d71.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "这砖真烫手啊 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

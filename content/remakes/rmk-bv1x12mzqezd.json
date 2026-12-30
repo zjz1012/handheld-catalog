@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1x12mzqezd",
+  "title": "热血足球HD-2D移植PC版1.0发布",
+  "originalTitle": "热血足球HD-2D移植PC版1.0发布",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "半人半灵的庭师_Yu",
+  "summary": "B 站公开视频记录了《热血足球HD-2D移植PC版1.0发布》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1x12MzqEZD",
+      "title": "热血足球HD-2D移植PC版1.0发布",
+      "author": "半人半灵的庭师_Yu",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1x12MzqEZD/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/195a650f82aff45858282f80758ec4c63d7c2e3b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "半人半灵的庭师_Yu · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

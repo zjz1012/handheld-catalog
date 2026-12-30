@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261230-1r72mzdeby",
+  "title": "偶像大师ofa ps3独占",
+  "originalTitle": "偶像大师ofa ps3独占",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "伊里野加奈",
+  "summary": "B 站公开视频记录了《偶像大师ofa ps3独占》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1r72MzdEbY",
+      "title": "[switch移植]偶像大师ofa ps3独占",
+      "author": "伊里野加奈",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1r72MzdEbY/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1ba0c2f41ec92160290c0e3e3a0f7ef9b7f90af3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "伊里野加奈 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

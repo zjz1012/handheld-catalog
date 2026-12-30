@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1el2bzzeps",
+  "title": "玉桂狗：就在这里哦",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《玉桂狗：就在这里哦》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1EL2BzzEpS",
+      "title": "【GBA汉化发布】《玉桂狗：就在这里哦》| 治愈系绘本拼图游戏",
+      "author": "清蒸小师傅",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1EL2BzzEpS/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cb3362b28a9d5e94d32fffc3437a6abcd5c4c998.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "清蒸小师傅 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

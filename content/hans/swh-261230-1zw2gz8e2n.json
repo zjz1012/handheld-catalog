@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1zw2gz8e2n",
+  "title": "宝可梦超级绿宝石",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《宝可梦超级绿宝石》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zW2gz8E2n",
+      "title": "GBA改《宝可梦超级绿宝石》汉化攻略不断更新中……",
+      "author": "苏蕊莺莯",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1zW2gz8E2n/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4ba094186b745112dcd703b2236f2ce248cdbf8a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "苏蕊莺莯 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

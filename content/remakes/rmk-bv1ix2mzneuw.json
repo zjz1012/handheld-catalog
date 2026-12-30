@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ix2mzneuw",
+  "title": "一个人加AI做HD-2D异世界RPG：九大地貌重制、自主世界引擎",
+  "originalTitle": "一个人加AI做HD-2D异世界RPG：九大地貌重制、自主世界引擎",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "疯禅癫火",
+  "summary": "B 站公开视频记录了《一个人加AI做HD-2D异世界RPG：九大地貌重制、自主世界引擎》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ix2MznEuw",
+      "title": "一个人加AI做HD-2D异世界RPG：九大地貌重制、自主世界引擎断粮实测【创世纪 EP02】",
+      "author": "疯禅癫火",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1ix2MznEuw/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/12f1dc07ffce9c8ed62ea7a871178c1a00260132.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疯禅癫火 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

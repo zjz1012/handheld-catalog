@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1iw4m167ns",
+  "title": "ps2斯特拉众神汉化帮测，最后一章内容相当多",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《ps2斯特拉众神汉化帮测，最后一章内容相当多》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1iw4m167Ns",
+      "title": "ps2斯特拉众神汉化帮测，最后一章内容相当多",
+      "author": "大猪蹄兴",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1iw4m167Ns/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2c217ed7633352924e7629283d84592916153e9d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大猪蹄兴 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

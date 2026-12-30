@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1j42mzseqw",
+  "title": "罗布奥特曼",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《罗布奥特曼》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1j42MzSEqW",
+      "title": "NS冷门独占体感游戏《罗布奥特曼》完整汉化发布",
+      "author": "幽灵丨绅士",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1j42MzSEqW/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/59e3dfcbf53c2395f2805b08623e1a4349a583c2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "幽灵丨绅士 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

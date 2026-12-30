@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1wr2fzmekp",
+  "title": "龙与地下城：密斯特拉英雄战记",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《龙与地下城：密斯特拉英雄战记》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wr2FzMEKP",
+      "title": "PS3游戏《龙与地下城：密斯特拉英雄战记》汉化版发布",
+      "author": "青梅荔枝汽水",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1wr2FzMEKP/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/76819bffd3ef8ba1f997e4ea7dbee85bc0b39e79.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "青梅荔枝汽水 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

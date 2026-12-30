@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1xv2uz7est",
+  "title": "宠物鸡小店 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《宠物鸡小店 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XV2uz7EsT",
+      "title": "宠物鸡小店 CO汉化组 汉化版实测｜刚开店，就要亲手给客人刷牙",
+      "author": "NDS测试员",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1XV2uz7EsT/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a69fc319bf6bddf20f27f36047f56917abbc3dca.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1nr2gzuelx",
+  "title": "2026年12月汉化的PCE游戏 逃脱师藤兵卫-来自斩首馆中文版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的PCE游戏 逃脱师藤兵卫-来自斩首馆中文版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NR2gzuELX",
+      "title": "【中文PCE】2026年12月汉化的PCE游戏 逃脱师藤兵卫-来自斩首馆中文版 发布",
+      "author": "全游360",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1NR2gzuELX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/14f241f8f9e353be0760d1c38549f0038fb00a7e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

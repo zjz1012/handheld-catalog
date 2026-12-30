@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1p52mzzejd",
+  "title": "三只眼 圣魔降临传",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《三只眼 圣魔降临传》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1p52MzZEjD",
+      "title": "【回归小礼·SFC汉化发布】《三只眼 圣魔降临传》 汉化收藏版发布",
+      "author": "艾罗斯尼欧",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1p52MzZEjD/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7fdc30e1c963673ce1885b2f495454da803ffc44.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "艾罗斯尼欧 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

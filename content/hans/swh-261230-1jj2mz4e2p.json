@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1jj2mz4e2p",
+  "title": "PS2 星球大战前传3 西斯的复仇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS2 星球大战前传3 西斯的复仇》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Jj2Mz4E2p",
+      "title": "【汉化游戏推荐】PS2 星球大战前传3 西斯的复仇 汉化发布中！电影类叙事游戏",
+      "author": "雪之舞神",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Jj2Mz4E2p/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/753f3bb8c19b12d0542261169504d09ad32e263f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "雪之舞神 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

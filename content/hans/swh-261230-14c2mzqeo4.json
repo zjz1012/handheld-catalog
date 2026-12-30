@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-14c2mzqeo4",
+  "title": "阿尔瓦的觉醒/Alwa's Awakening汉化补丁",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《阿尔瓦的觉醒/Alwa's Awakening汉化补丁》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14c2MzqEo4",
+      "title": "【汉化发布】阿尔瓦的觉醒/Alwa's Awakening汉化补丁",
+      "author": "呵呵你呵呵我_",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV14c2MzqEo4/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3260da2789397981ce19a7903846367a7d0059da.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "呵呵你呵呵我_ · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

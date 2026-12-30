@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-1vi2gzhe4e",
+  "title": "极限竞速地平线1，switch 移植版全dlc",
+  "originalTitle": "极限竞速地平线1，switch 移植版全dlc",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "不会弹吉他的轩",
+  "summary": "B 站公开视频记录了《极限竞速地平线1，switch 移植版全dlc》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Vi2gzHE4e",
+      "title": "极限竞速地平线1，switch 移植版全dlc，优化版",
+      "author": "不会弹吉他的轩",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Vi2gzHE4e/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/942b22f99ec6c7de7d9015ef09f7d5f258c3db0a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "不会弹吉他的轩 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

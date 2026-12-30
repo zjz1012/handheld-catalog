@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1xu2mzvefo",
+  "title": "PSV Storm Lover 2nd 汉化补丁发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSV Storm Lover 2nd 汉化补丁发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xU2MzvEfo",
+      "title": "PSV Storm Lover 2nd 汉化补丁发布",
+      "author": "窗边的点点",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1xU2MzvEfo/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1ffe2606b6255b002c699601be40de3d7a400c9c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "窗边的点点 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1va2mzjevf",
+  "title": "DC满分神作，刀魂汉化版（AI）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《DC满分神作，刀魂汉化版（AI）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Va2MzjEvF",
+      "title": "DC满分神作，刀魂汉化版（AI）震撼发布！！！！",
+      "author": "俗人ave",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Va2MzjEvF/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9f3b173ea6fe7cd5576e4d273e620d1bd8689252.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "俗人ave · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

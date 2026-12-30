@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1ad2uzuebe",
+  "title": "分享2026年PS2新汉化游戏：星球大战-西斯的复仇 感谢汉化作",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《分享2026年PS2新汉化游戏：星球大战-西斯的复仇 感谢汉化作》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ad2uzUEbe",
+      "title": "分享2026年PS2新汉化游戏：星球大战-西斯的复仇 感谢汉化作者。",
+      "author": "什么都不会的傻强",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1ad2uzUEbe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c6a59a99ae5c470432bb49363f8dd1bd477695ba.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "什么都不会的傻强 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

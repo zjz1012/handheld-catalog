@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-1j52bzgeak",
+  "title": "Switch2折腾23.0.1系统kaiHEN玩移植版，战神3中",
+  "originalTitle": "Switch2折腾23.0.1系统kaiHEN玩移植版，战神3中",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "任天堂索尼老玩家来了",
+  "summary": "B 站公开视频记录了《Switch2折腾23.0.1系统kaiHEN玩移植版，战神3中》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1J52BzgEAK",
+      "title": "Switch2折腾23.0.1系统kaiHEN玩移植版，战神3中文版，该来的还是来了，游戏分辨率1080p还60帧，比switch1代好多了",
+      "author": "任天堂索尼老玩家来了",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1J52BzgEAK/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0af7de2c9ecb73b46f9414b2e81b51fbdf8ebcc0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "任天堂索尼老玩家来了 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-11x2rzbekz",
+  "title": "CapyPS5 0.4.1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《CapyPS5 0.4.1》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11x2rzbEkz",
+      "title": "CapyPS5 0.4.1汉化版发布 具体更新内容请看视频介绍获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV11x2rzbEkz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f757d99943e00bcae9c4fe9c908c75d36acd757e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

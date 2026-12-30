@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wg2mzheg8",
+  "title": "沙曼罗蛇HD2D重制版支持双人同屏在线联机",
+  "originalTitle": "沙曼罗蛇HD2D重制版支持双人同屏在线联机",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "LlIIPUIilL",
+  "summary": "B 站公开视频记录了《沙曼罗蛇HD2D重制版支持双人同屏在线联机》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Wg2MzhEg8",
+      "title": "沙曼罗蛇HD2D重制版支持双人同屏在线联机！",
+      "author": "LlIIPUIilL",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Wg2MzhEg8/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/83a9c505167fd31f9aabee08053a18d024314ae3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "LlIIPUIilL · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

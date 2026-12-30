@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1kz2gztesa",
+  "title": "变节行动",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《变节行动》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kZ2gzTEsA",
+      "title": "XBOX360游戏《变节行动》 TU+DLC 汉化版发布",
+      "author": "来你过来一下",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1kZ2gzTEsA/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/20a18be2d48da113966ce122e4290ab8543f108f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "来你过来一下 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

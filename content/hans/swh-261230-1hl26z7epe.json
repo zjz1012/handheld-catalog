@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1hl26z7epe",
+  "title": "之前说的二代，再鸽一段时间再发三代",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《之前说的二代，再鸽一段时间再发三代》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1HL26z7EPe",
+      "title": "【GBA CT特种部队2重返战壕汉化本体分享】之前说的二代，再鸽一段时间再发三代。【doge】",
+      "author": "被尔鸽力饿死",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1HL26z7EPe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f7f78c042368b131dae064318fdee0e96ce03237.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "被尔鸽力饿死 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

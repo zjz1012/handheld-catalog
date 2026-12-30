@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1ma2mzkegp",
+  "title": "哈姆太郎：与仓鼠一起生活吧 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《哈姆太郎：与仓鼠一起生活吧 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mA2MzKEGP",
+      "title": "哈姆太郎：与仓鼠一起生活吧 CO汉化组 汉化版实测｜表弟托付的仓鼠，你来养",
+      "author": "NDS测试员",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1mA2MzKEGP/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7c88c37dd5e7ee070bc4590f72ab62c154836781.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-1ar2gzueqv",
+  "title": "开源仙剑奇侠传四，安卓双屏适配版发布！纯粹的上屏体验，极致的下屏",
+  "originalTitle": "开源仙剑奇侠传四，安卓双屏适配版发布！纯粹的上屏体验，极致的下屏",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "掌机宇宙",
+  "summary": "B 站公开视频记录了《开源仙剑奇侠传四，安卓双屏适配版发布！纯粹的上屏体验，极致的下屏》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1AR2gzuEQV",
+      "title": "开源仙剑奇侠传四，安卓双屏适配版发布！纯粹的上屏体验，极致的下屏操作！",
+      "author": "掌机宇宙",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1AR2gzuEQV/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a3ebc4d236634347a99d9f293af675a38f44dba6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "掌机宇宙 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

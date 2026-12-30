@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-17e2kz7eky",
+  "title": "switch移植mugen拳皇2011特别版简化中文无限必杀",
+  "originalTitle": "switch移植mugen拳皇2011特别版简化中文无限必杀",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Mr小阿七",
+  "summary": "B 站公开视频记录了《switch移植mugen拳皇2011特别版简化中文无限必杀》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17E2Kz7EKY",
+      "title": "switch移植mugen拳皇2011特别版简化中文无限必杀",
+      "author": "Mr小阿七",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV17E2Kz7EKY/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1f1b3367f48952fbee7669ee907997a231599ee3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Mr小阿七 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

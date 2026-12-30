@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1g12gzlecw",
+  "title": "nds围棋游戏 银星围棋DS中级篇 比初级篇全面进化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《nds围棋游戏 银星围棋DS中级篇 比初级篇全面进化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1g12gzLEcw",
+      "title": "【汉化发布】nds围棋游戏 银星围棋DS中级篇 比初级篇全面进化！",
+      "author": "裂石响惊弦",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1g12gzLEcw/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/928289bced8a77459653974cd82cf35d85e34148.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "裂石响惊弦 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

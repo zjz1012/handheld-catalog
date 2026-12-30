@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1tf26zteyg",
+  "title": "幽限御界堂侦探社 第1章与第2章",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《幽限御界堂侦探社 第1章与第2章》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tF26ztEyg",
+      "title": "【NS汉化发布】《幽限御界堂侦探社 第1章与第2章》汉化收藏版发布",
+      "author": "艾罗斯尼欧",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1tF26ztEyg/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/97f2093b490a18b3de26ed5526cc12ae0b73cab6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "艾罗斯尼欧 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

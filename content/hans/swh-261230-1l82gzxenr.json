@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1l82gzxenr",
+  "title": "五条悟赢了领域对决，宿傩却召出了魔虚罗！换你来打能赢吗",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《五条悟赢了领域对决，宿傩却召出了魔虚罗！换你来打能赢吗》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1L82gzxEnR",
+      "title": "【电子斗蛐蛐】五条悟赢了领域对决，宿傩却召出了魔虚罗！换你来打能赢吗？",
+      "author": "逆华君",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1L82gzxEnR/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/48f75c92843faef28bc929d303b9992087466075.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "逆华君 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

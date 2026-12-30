@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1en2mz9e8k",
+  "title": "PS2游戏召唤之夜黎明之翼",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS2游戏召唤之夜黎明之翼》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1En2Mz9E8k",
+      "title": "PS2游戏召唤之夜黎明之翼 汉化版发布",
+      "author": "瑞典老铲",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1En2Mz9E8k/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e76024aefd61a571516272ebaec51b90ae030280.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "瑞典老铲 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

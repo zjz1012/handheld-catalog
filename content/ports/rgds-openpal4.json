@@ -1,0 +1,45 @@
+{
+  "slug": "rgds-openpal4",
+  "title": "仙剑奇侠传四 RGDS 双屏移植版",
+  "originalTitle": "OpenPAL4-RGDS",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Jimowo",
+  "summary": "基于开源引擎 OpenPAL4 的《仙剑奇侠传四》RG DS 双屏移植版，支持上屏游玩、下屏查看实时地图，需自备正版游戏数据。",
+  "requirements": [
+    "面向 Anbernic RG DS / RG DS Plus 双屏开源掌机适配，支持上下双屏联动。",
+    "需自备原版正版游戏数据文件。"
+  ],
+  "knownIssues": [
+    "具体运行帧率与版本迭代进展请以 B 站原视频及作者开源项目动态为准。"
+  ],
+  "deviceSlugs": [
+    "rg-ds"
+  ],
+  "systems": [
+    "Linux 开源掌机"
+  ],
+  "dualScreenRelevant": true,
+  "genres": [
+    "RPG 角色扮演"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1TU2gzVEp6",
+      "title": "《仙剑奇侠传四》RGDS 双屏移植版",
+      "author": "Jimowo",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1TU2gzVEp6/",
+      "why": "基于 OpenPAL4 的 RG DS 双屏移植版展示（上屏游戏 + 下屏地图）",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7ca5fb51da3b0353a31969ebe452f0fec322e368.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Jimowo · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-30"
+}

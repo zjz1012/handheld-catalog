@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1d92zzaex7",
+  "title": "心象残色 Psychroma",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《心象残色 Psychroma》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1D92zzaEX7",
+      "title": "【汉化发布】《心象残色 Psychroma》AI中文补丁演示",
+      "author": "小星的游戏时光",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1D92zzaEX7/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8023c93273fdaf11e44e81cac4b108bbaf320438.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小星的游戏时光 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

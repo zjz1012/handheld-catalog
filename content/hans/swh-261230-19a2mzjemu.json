@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-19a2mzjemu",
+  "title": "NDS丨我的宠物商店（汉化版）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS丨我的宠物商店（汉化版）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV19a2MzjEmU",
+      "title": "NDS丨我的宠物商店（汉化版）",
+      "author": "朵朵出肉装",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV19a2MzjEmU/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/02abea227ec165bcd33a099e4b872cc398c68829.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "朵朵出肉装 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261230-1on2uzxe94",
+  "title": "GBA 龙战士 2 完全汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA龙战士2完全》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oN2uzXE94",
+      "title": "GBA龙战士2完全汉化版发布",
+      "author": "大猫踢",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1oN2uzXE94/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3af9a59ed1436f2b11694d972b8381a0e502253d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大猫踢 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

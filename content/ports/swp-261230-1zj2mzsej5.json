@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261230-1zj2mzsej5",
+  "title": "什么？女神异闻录3也要移植psv",
+  "originalTitle": "什么？女神异闻录3也要移植psv",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "唐玩数码",
+  "summary": "B 站公开视频记录了《什么？女神异闻录3也要移植psv》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zJ2MzsEj5",
+      "title": "什么？女神异闻录3也要移植psv！！！",
+      "author": "唐玩数码",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1zJ2MzsEj5/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e006191130d161f1816eeb5f47b760f33b9557b4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "唐玩数码 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}
