@@ -6,7 +6,7 @@
     },
     {
       "kind": "remake",
-      "slug": "rmk-bv1a225zcewy"
+      "slug": "rmk-bv1wk21zneaz"
     },
     {
       "kind": "hans",
@@ -14,27 +14,27 @@
     }
   ],
   "ports": [
+    "swp-261231-1va2uztevq",
+    "swp-261231-1s72dzdehs",
+    "swp-261231-1ub2szpenk",
+    "swp-261231-1df2uz8ex4",
     "rgds-openpal4",
-    "swp-261229-1h12czwecg",
-    "swp-261228-1pk2lz7eni",
-    "swp-3ds-171sjznexf",
-    "switch-autorun-fs14",
-    "mmp-pc-17su2zkerj"
+    "swp-261229-1h12czwecg"
   ],
   "hans": [
+    "swh-261231-15z2szyecm",
+    "swh-261231-13g2dzcewu",
+    "swh-261231-1ejudz5evg",
     "swh-261230-1xt2kz3e9t",
     "swh-261230-1on2uzxe94",
-    "swh-261229-1kd1ozcehc",
-    "swh-261228-1ja25z6ekd",
-    "swh-261228-1z92lz5epz",
-    "swh-261228-1jzslzpefb"
+    "swh-261229-1kd1ozcehc"
   ],
   "remakes": [
+    "rmk-bv1nd2kzwemg",
+    "rmk-bv1io2mzaejs",
+    "rmk-bv1zc2czre88",
     "rmk-bv1x12mzqezd",
-    "rmk-bv1hz2mzre5w",
     "rmk-bv1ak2nzve3h",
-    "rmk-bv1df2pz3epf",
-    "rmk-bv1r72wzaexi",
-    "rmk-bv1pf2gz5evj"
+    "rmk-bv1df2pz3epf"
   ]
 }
