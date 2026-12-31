@@ -1,0 +1,37 @@
+{
+  "slug": "ds-hans-1fcuczge9m",
+  "title": "赛博朋克酒保行动 VA-11 Hall-A 双屏伴侣适配",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《赛博朋克酒保行动 VA-11 Hall-A 双屏伴侣适配》的双屏汉化与掌机适配演示，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1FcUczGE9m",
+      "title": "VA-11 Hall-A  eden duo模拟器双屏伴侣4：3适应分享 赛博朋克酒保行动 rp duo lite plus",
+      "author": "ayanami绫波唯",
+      "published": "2026-12-14",
+      "url": "https://www.bilibili.com/video/BV1FcUczGE9m/",
+      "why": "双屏汉化与适配实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fd0e5a0c2cee61da35a599ee507d62f4d64b5880.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ayanami绫波唯 · 2026-12-14"
+    }
+  ],
+  "updated": "2026-12-14"
+}

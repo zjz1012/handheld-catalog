@@ -1,0 +1,37 @@
+{
+  "slug": "ds-hans-17zkezse3p",
+  "title": "宝可梦：剑盾 3DS 双屏改版适配",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《宝可梦：剑盾 3DS 双屏改版适配》的双屏汉化与掌机适配演示，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV17ZkezSE3P",
+      "title": "这才是宝可梦该有的样子！当《宝可梦：剑盾》重回3DS双屏，爷青回！【B站AI创造公开赛】",
+      "author": "Blood_roc",
+      "published": "2026-12-02",
+      "url": "https://www.bilibili.com/video/BV17ZkezSE3P/",
+      "why": "双屏汉化与适配实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d77110d7b51699ae18f43d9c3c78fa3dfb639a7b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Blood_roc · 2026-12-02"
+    }
+  ],
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "rmk-bv18huvzreta",
+  "title": "金庸群侠传 双屏掌机重置版",
+  "originalTitle": "金庸群侠传 双屏掌机重置版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "墨澜cxlwill",
+  "summary": "B 站公开视频记录了《金庸群侠传 双屏掌机重置版》的双屏掌机重制版发布与实机演示，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds"
+  ],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV18HUvzREtA",
+      "title": "《金庸群侠传》双屏掌机重置版 正式完整版发布！",
+      "author": "墨澜cxlwill",
+      "published": "2026-12-18",
+      "url": "https://www.bilibili.com/video/BV18HUvzREtA/",
+      "why": "双屏掌机重制版发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/abfaa40ca28dca1f3c5e0efe2d1a0490ccd76239.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "墨澜cxlwill · 2026-12-18"
+    }
+  ],
+  "updated": "2026-12-18"
+}

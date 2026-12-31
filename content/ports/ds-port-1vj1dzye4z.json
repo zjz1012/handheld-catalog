@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1vj1dzye4z",
+  "title": "王国之泪 Peanuts Native 双屏联动实测",
+  "originalTitle": "王国之泪 Peanuts Native 双屏联动实测",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "非梦nanjing",
+  "summary": "B 站公开视频记录了《王国之泪 Peanuts Native 双屏联动实测》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1vj1DzYE4Z",
+      "title": "掌机双屏玩《王国之泪》！Peanuts Native v0.1.9 搭配Turnip萝卜驱动实测 双屏联动",
+      "author": "非梦nanjing",
+      "published": "2026-11-30",
+      "url": "https://www.bilibili.com/video/BV1vj1DzYE4Z/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b4cbf5089e4c12e38bc08619e8c7d08f240dc0c3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "非梦nanjing · 2026-11-30"
+    }
+  ],
+  "updated": "2026-11-30"
+}

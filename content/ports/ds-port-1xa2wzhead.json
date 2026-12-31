@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1xa2wzhead",
+  "title": "ARMSX2 3.1 PS2 双屏掌机适配",
+  "originalTitle": "ARMSX2 3.1 PS2 双屏掌机适配",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "麦克人",
+  "summary": "B 站公开视频记录了《ARMSX2 3.1 PS2 双屏掌机适配》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "PS2"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1XA2WzHEAd",
+      "title": "PS2模拟器适配双屏掌机！ARMSX2最新3.1版：双屏游戏新体验",
+      "author": "麦克人",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1XA2WzHEAd/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e025977c45511940075e48daf38f9bc4713140f3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "麦克人 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

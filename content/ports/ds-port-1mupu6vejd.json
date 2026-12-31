@@ -1,0 +1,38 @@
+{
+  "slug": "ds-port-1mupu6vejd",
+  "title": "星露谷物语 双屏掌机移植版",
+  "originalTitle": "星露谷物语 双屏掌机移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Blood_roc",
+  "summary": "B 站公开视频记录了《星露谷物语 双屏掌机移植版》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "rg-ds"
+  ],
+  "systems": [
+    "Android",
+    "Linux"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1mUpU6VEJD",
+      "title": "眩晕瘫坐！怒烧8亿Token用GPT6移植的双屏版星露谷物语正式发布！",
+      "author": "Blood_roc",
+      "published": "2026-10-15",
+      "url": "https://www.bilibili.com/video/BV1mUpU6VEJD/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7fdc76f780094ca2912e05320074b7baacbb84a2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Blood_roc · 2026-10-15"
+    }
+  ],
+  "updated": "2026-10-15"
+}

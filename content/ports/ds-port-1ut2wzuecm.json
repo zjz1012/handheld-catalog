@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1ut2wzuecm",
+  "title": "饥荒 双屏掌机移植版",
+  "originalTitle": "饥荒 双屏掌机移植版",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "愈鼎",
+  "summary": "B 站公开视频记录了《饥荒 双屏掌机移植版》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1uT2WzUECM",
+      "title": "《饥荒》双屏掌机实测｜上屏跑图，下屏看地图、查配方、试料理",
+      "author": "愈鼎",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1uT2WzUECM/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a00ecc9c9e07998a20c52dc6579e7673c86e3606.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "愈鼎 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

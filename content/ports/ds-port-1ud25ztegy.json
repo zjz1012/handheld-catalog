@@ -1,0 +1,39 @@
+{
+  "slug": "ds-port-1ud25ztegy",
+  "title": "虚拟人生 3 安卓双屏移植版",
+  "originalTitle": "虚拟人生 3 安卓双屏移植版",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Listen零叁",
+  "summary": "B 站公开视频记录了《虚拟人生 3 安卓双屏移植版》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1uD25ztEgY",
+      "title": "虚拟人生3双屏移植版",
+      "author": "Listen零叁",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1uD25ztEgY/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/21e2a1825456ae33d6bf5ef389df30d325920925.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Listen零叁 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

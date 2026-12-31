@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-18quszhej4",
+  "title": "RP DUO 异度之刃 3 / 创世小玩家双屏插件",
+  "originalTitle": "RP DUO 异度之刃 3 / 创世小玩家双屏插件",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "爱折腾的老鱼",
+  "summary": "B 站公开视频记录了《RP DUO 异度之刃 3 / 创世小玩家双屏插件》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV18QUSzhEj4",
+      "title": "重磅自制下屏插件！RP DUO NS双屏模拟器（七）测试游戏为异度之刃3，勇者斗恶龙创世小玩家1+2",
+      "author": "爱折腾的老鱼",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV18QUSzhEj4/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dc03db518fcd2c0deccdd7ebbf2169c99bbb9e79.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱折腾的老鱼 · 2026-12-23"
+    }
+  ],
+  "updated": "2026-12-23"
+}

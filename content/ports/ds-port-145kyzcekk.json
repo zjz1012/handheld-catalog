@@ -1,0 +1,38 @@
+{
+  "slug": "ds-port-145kyzcekk",
+  "title": "战神 1+2 RG DS Plus 双屏适配版",
+  "originalTitle": "战神 1+2 RG DS Plus 双屏适配版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "极客Kevin",
+  "summary": "B 站公开视频记录了《战神 1+2 RG DS Plus 双屏适配版》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "rg-ds"
+  ],
+  "systems": [
+    "Linux",
+    "PS2"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV145kYzcEkk",
+      "title": "双屏版《战神1+2》什么体验？｜RG DS Plus个人适配",
+      "author": "极客Kevin",
+      "published": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV145kYzcEkk/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/cb46181bcf8062522d3d99fcb8a865357ef17394.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "极客Kevin · 2026-12-05"
+    }
+  ],
+  "updated": "2026-12-05"
+}

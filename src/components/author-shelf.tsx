@@ -60,6 +60,10 @@ const OTHER_TOYS: OtherToyItem[] = [
 ];
 
 const FEATURED_BVIDS = [
+  "BV1k7S7ztEsL",
+  "BV1LaUpz8Ez5",
+  "BV1U5kYzcEuG",
+  "BV1TjCTzoERS",
   "BV1fr3E6jErQ",
   "BV19HNM6ZE25",
   "BV1GWnU6CEJ7",

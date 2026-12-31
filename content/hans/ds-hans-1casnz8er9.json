@@ -1,0 +1,37 @@
+{
+  "slug": "ds-hans-1casnz8er9",
+  "title": "最终幻想共鸣 双屏汉化版（RP Duo）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《最终幻想共鸣 双屏汉化版（RP Duo）》的双屏汉化与掌机适配演示，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1CaSNz8Er9",
+      "title": "[汉化发布]双屏版最终幻想共鸣支持RP Duo全系",
+      "author": "D777sc",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1CaSNz8Er9/",
+      "why": "双屏汉化与适配实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/161fee64c9d5d3322d7d4f7ad83aec89f5c6c321.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "D777sc · 2026-12-23"
+    }
+  ],
+  "updated": "2026-12-23"
+}

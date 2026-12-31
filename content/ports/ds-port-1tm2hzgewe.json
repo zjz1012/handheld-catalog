@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1tm2hzgewe",
+  "title": "哈迪斯 DUO 双屏掌机版",
+  "originalTitle": "哈迪斯 DUO 双屏掌机版",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "愈鼎",
+  "summary": "B 站公开视频记录了《哈迪斯 DUO 双屏掌机版》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1tM2HzgEWE",
+      "title": "《哈迪斯 DUO》双屏掌机实机演示",
+      "author": "愈鼎",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1tM2HzgEWE/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/420cf0e5ddcc0c92100248db71fff02122962f33.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "愈鼎 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

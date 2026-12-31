@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1lu1vz4eu7",
+  "title": "塞尔达传说 旷野之息/王国之泪 3DS 双屏改版",
+  "originalTitle": "塞尔达传说 旷野之息/王国之泪 3DS 双屏改版",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Blood_roc",
+  "summary": "B 站公开视频记录了《塞尔达传说 旷野之息/王国之泪 3DS 双屏改版》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1LU1vz4Eu7",
+      "title": "把Switch版《荒野之息》《王国之泪》硬改成了3DS双屏！【B站AI创造公开赛】",
+      "author": "Blood_roc",
+      "published": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1LU1vz4Eu7/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f99735e0a6dfef5c1792a504e22c435253cdc4d3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Blood_roc · 2026-12-01"
+    }
+  ],
+  "updated": "2026-12-01"
+}

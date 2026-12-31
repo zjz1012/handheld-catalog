@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1uvctzje1y",
+  "title": "风花雪月 / 银河战士恐惧 / 织梦岛 双屏实测",
+  "originalTitle": "风花雪月 / 银河战士恐惧 / 织梦岛 双屏实测",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "爱折腾的老鱼",
+  "summary": "B 站公开视频记录了《风花雪月 / 银河战士恐惧 / 织梦岛 双屏实测》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1UVCtzJE1Y",
+      "title": "RP DUO测试Eden duo NS双屏模拟器（五）测试游戏为风花雪月结合，银河战士恐惧，最终幻想共鸣和塞尔达织梦岛。",
+      "author": "爱折腾的老鱼",
+      "published": "2026-12-11",
+      "url": "https://www.bilibili.com/video/BV1UVCtzJE1Y/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f71a5e931d4e698580b4caf3a0643d8bae103be6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱折腾的老鱼 · 2026-12-11"
+    }
+  ],
+  "updated": "2026-12-11"
+}

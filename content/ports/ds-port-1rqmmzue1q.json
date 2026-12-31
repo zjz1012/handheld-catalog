@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1rqmmzue1q",
+  "title": "宝可梦 珍珠/剑盾/救助队 DX Eden Duo 双屏实测",
+  "originalTitle": "宝可梦 珍珠/剑盾/救助队 DX Eden Duo 双屏实测",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "爱折腾的老鱼",
+  "summary": "B 站公开视频记录了《宝可梦 珍珠/剑盾/救助队 DX Eden Duo 双屏实测》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1rqmmzuE1q",
+      "title": "RP DUO测试Eden duo NS双屏模拟器（六）测试游戏为宝可梦珍珠、剑盾、ZA、救助队DX。",
+      "author": "爱折腾的老鱼",
+      "published": "2026-12-16",
+      "url": "https://www.bilibili.com/video/BV1rqmmzuE1q/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a5b6ca5bfa80d7e7398bb70ac3dc09a1435d5162.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱折腾的老鱼 · 2026-12-16"
+    }
+  ],
+  "updated": "2026-12-16"
+}

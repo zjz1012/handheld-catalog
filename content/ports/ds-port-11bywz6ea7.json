@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-11bywz6ea7",
+  "title": "GBA 经典双屏魔改实机演示",
+  "originalTitle": "GBA 经典双屏魔改实机演示",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "RetroGameCorps",
+  "summary": "B 站公开视频记录了《GBA 经典双屏魔改实机演示》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "GBA"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV11ByWz6Ea7",
+      "title": "魔改GBA双屏游戏！？ ！ Dual-Screen GBA is Now a Thing",
+      "author": "RetroGameCorps",
+      "published": "2026-11-20",
+      "url": "https://www.bilibili.com/video/BV11ByWz6Ea7/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8cfc77014815a67b58d7d36854debebb277712ac.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "RetroGameCorps · 2026-11-20"
+    }
+  ],
+  "updated": "2026-11-20"
+}

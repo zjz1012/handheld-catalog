@@ -1,5 +1,5 @@
 {
-  "note": "重点关注的掌机移植、汉化、重制 UP 主，用于每日巡检防漏（标题未含移植/重制关键词时也能捕获）",
+  "note": "重点关注的掌机移植、汉化、重制及双屏生态 UP 主，用于每日巡检防漏（标题未含移植/重制关键词时也能捕获）",
   "ups": [
     { "name": "大光圈先森", "defaultBucket": "port" },
     { "name": "牧云foo", "defaultBucket": "port" },
@@ -8,6 +8,14 @@
     { "name": "湮没骑士の镇魂歌", "defaultBucket": "hans" },
     { "name": "逆华君", "defaultBucket": "hans" },
     { "name": "ErikSElin", "defaultBucket": "hans" },
-    { "name": "SPACE0", "defaultBucket": "hans" }
+    { "name": "SPACE0", "defaultBucket": "hans" },
+    { "name": "愈鼎", "defaultBucket": "port" },
+    { "name": "Blood_roc", "defaultBucket": "port" },
+    { "name": "爱折腾的老鱼", "defaultBucket": "port" },
+    { "name": "1MHz掌机社", "defaultBucket": "port" },
+    { "name": "D777sc", "defaultBucket": "hans" },
+    { "name": "墨澜cxlwill", "defaultBucket": "remake" },
+    { "name": "BaruaBee", "defaultBucket": "port" },
+    { "name": "极客Kevin", "defaultBucket": "port" }
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "slug": "ds-port-1ndet6merm",
+  "title": "小丑牌 RG DS Plus 双屏触控移植版",
+  "originalTitle": "小丑牌 RG DS Plus 双屏触控移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Blood_roc",
+  "summary": "B 站公开视频记录了《小丑牌 RG DS Plus 双屏触控移植版》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "rg-ds"
+  ],
+  "systems": [
+    "Linux"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1ndet6MERm",
+      "title": "震惊瘫坐！我用GPT6移植了双屏可触摸版《小丑牌》给RGDSplus",
+      "author": "Blood_roc",
+      "published": "2026-09-19",
+      "url": "https://www.bilibili.com/video/BV1ndet6MERm/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/94414f1d97ab6d373aac5d3c36066caba43fbd20.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Blood_roc · 2026-09-19"
+    }
+  ],
+  "updated": "2026-09-19"
+}

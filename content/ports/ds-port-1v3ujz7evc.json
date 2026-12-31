@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1v3ujz7evc",
+  "title": "以撒的结合 双屏联动助手",
+  "originalTitle": "以撒的结合 双屏联动助手",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "愈鼎",
+  "summary": "B 站公开视频记录了《以撒的结合 双屏联动助手》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1V3UJz7EVC",
+      "title": "【以撒的结合】我把以撒做成了双屏联动！实时道具识别、隐藏房定位，这下终于不用查攻略了！",
+      "author": "愈鼎",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1V3UJz7EVC/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e0051d1647f7ea5db77a335c3b08404bc256c262.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "愈鼎 · 2026-12-19"
+    }
+  ],
+  "updated": "2026-12-19"
+}

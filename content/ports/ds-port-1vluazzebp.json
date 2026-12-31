@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1vluazzebp",
+  "title": "以撒的结合 3DS 风格双屏版（AYN Thor）",
+  "originalTitle": "以撒的结合 3DS 风格双屏版（AYN Thor）",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "看直播找女友",
+  "summary": "B 站公开视频记录了《以撒的结合 3DS 风格双屏版（AYN Thor）》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1vLUAzzEBP",
+      "title": "把以撒做成老3DS双屏！下屏地图+图鉴+点地图传送【AYN Thor】",
+      "author": "看直播找女友",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1vLUAzzEBP/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/201124656723a01543ff4802cb510fa1f607a48e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "看直播找女友 · 2026-12-15"
+    }
+  ],
+  "updated": "2026-12-15"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1qgujz1enz",
+  "title": "星露谷物语 中文下屏助手 V1.1.1",
+  "originalTitle": "星露谷物语 中文下屏助手 V1.1.1",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "愈鼎",
+  "summary": "B 站公开视频记录了《星露谷物语 中文下屏助手 V1.1.1》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1QGUJz1EnZ",
+      "title": "星露谷中文下屏助手又又又更新了-V1.1.1版本",
+      "author": "愈鼎",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1QGUJz1EnZ/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8d354836dc58b6171cf77612835e9d9da86f0ed9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "愈鼎 · 2026-12-19"
+    }
+  ],
+  "updated": "2026-12-19"
+}

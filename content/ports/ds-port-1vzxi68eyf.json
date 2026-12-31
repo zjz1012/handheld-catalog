@@ -1,0 +1,40 @@
+{
+  "slug": "ds-port-1vzxi68eyf",
+  "title": "Poke Daisy GBA 宝可梦双屏模拟器",
+  "originalTitle": "Poke Daisy GBA 宝可梦双屏模拟器",
+  "kind": "双屏模拟适配",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "HI问风",
+  "summary": "B 站公开视频记录了《Poke Daisy GBA 宝可梦双屏模拟器》的双屏掌机适配与实机体验，支持上下双屏联动，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds",
+    "retroid-pocket-5"
+  ],
+  "systems": [
+    "Android",
+    "GBA"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1VZxi68EYF",
+      "title": "GBA游戏双屏玩？poke daisy宝可梦专属模拟器太爽了！",
+      "author": "HI问风",
+      "published": "2026-10-30",
+      "url": "https://www.bilibili.com/video/BV1VZxi68EYF/",
+      "why": "双屏掌机移植与下屏联动实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a135aeb03e60867e1834b106d34059c84cf657ce.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "HI问风 · 2026-10-30"
+    }
+  ],
+  "updated": "2026-10-30"
+}

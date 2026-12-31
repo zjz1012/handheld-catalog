@@ -147,7 +147,31 @@
     "swp-261230-1sk2kzxecu",
     "swp-261230-1du25zfeba",
     "swp-261230-1zj2mzsej5",
-    "swp-261230-1ar2gzueqv"
+    "swp-261230-1ar2gzueqv",
+    "ds-port-1ut2wzuecm",
+    "ds-port-1tm2hzgewe",
+    "ds-port-1xa2wzhead",
+    "ds-port-1e625zneul",
+    "ds-port-1ud25ztegy",
+    "ds-port-1rhsjzyezz",
+    "ds-port-1cjsbzzekk",
+    "ds-port-18quszhej4",
+    "ds-port-17iscz3era",
+    "ds-port-1v3ujz7evc",
+    "ds-port-1qgujz1enz",
+    "ds-port-1nsujz9esf",
+    "ds-port-1bbukzhegp",
+    "ds-port-1vluazzebp",
+    "ds-port-145kyzcekk",
+    "ds-port-1lu1vz4eu7",
+    "ds-port-1vj1dzye4z",
+    "ds-port-1vzxi68eyf",
+    "ds-port-1mupu6vejd",
+    "ds-port-1ndet6merm",
+    "ds-port-1pzsmzgebm",
+    "ds-port-1rqmmzue1q",
+    "ds-port-1uvctzje1y",
+    "ds-port-11bywz6ea7"
   ],
   "hans": [
     "swh-261228-1vv2hzqebg",
@@ -541,7 +565,11 @@
     "swh-261230-1zw2gz8e2n",
     "swh-261230-1h92tzgek2",
     "swh-261230-1jj2mzsehg",
-    "swh-261230-1l82gzxenr"
+    "swh-261230-1l82gzxenr",
+    "ds-hans-1casnz8er9",
+    "ds-hans-1ersnzweew",
+    "ds-hans-1fcuczge9m",
+    "ds-hans-17zkezse3p"
   ],
   "remakes": [
     "rmk-bv1zt2hzxeig",
@@ -617,6 +645,7 @@
     "rmk-bv19t2tzcebo",
     "rmk-bv1am2pzsev5",
     "rmk-bv1yx2nzxe7p",
-    "rmk-bv1mk1fzgemb"
+    "rmk-bv1mk1fzgemb",
+    "rmk-bv18huvzreta"
   ]
 }

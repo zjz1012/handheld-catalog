@@ -1,0 +1,37 @@
+{
+  "slug": "ds-hans-1ersnzweew",
+  "title": "女神异闻录 5R 双屏汉化版（RP Duo）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《女神异闻录 5R 双屏汉化版（RP Duo）》的双屏汉化与掌机适配演示，图鉴仅整理作品信息与原视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [
+    "ayn-thor",
+    "ayaneo-pocket-ds"
+  ],
+  "systems": [
+    "Android",
+    "Switch"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1ErSNzWEeW",
+      "title": "[汉化发布]双屏版P5R女神异闻录支持RP Duo全系",
+      "author": "D777sc",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1ErSNzWEeW/",
+      "why": "双屏汉化与适配实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/70dbfba6e2f6640caa7be4d384df2e08f3814b0d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "D777sc · 2026-12-22"
+    }
+  ],
+  "updated": "2026-12-22"
+}
