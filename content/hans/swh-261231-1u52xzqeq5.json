@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261231-1u52xzqeq5",
+  "title": "火焰纹章：黑魔王与光明少女，游戏测评+3DS版本",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《火焰纹章：黑魔王与光明少女，游戏测评+3DS版本》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS",
+    "GBA"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1U52xzQEq5",
+      "title": "【GBA汉化】火焰纹章：黑魔王与光明少女，游戏测评+3DS版本",
+      "author": "围炉Go官方",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1U52xzQEq5/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a9f68452f7eca4ef0943bd08e8bcc55a8700402c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "围炉Go官方 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

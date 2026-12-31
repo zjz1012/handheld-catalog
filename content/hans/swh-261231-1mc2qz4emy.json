@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1mc2qz4emy",
+  "title": "PS1游戏汉化 BoysBe 2/新恋爱白书 2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1游戏汉化 BoysBe 2/新恋爱白书 2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Mc2Qz4EMy",
+      "title": "PS1游戏汉化  BoysBe 2/新恋爱白书 2  中文",
+      "author": "我看见海浪的声音",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Mc2Qz4EMy/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/fc4afa86c9cfc5342c698d54e01a05da04133698.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我看见海浪的声音 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

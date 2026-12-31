@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1jx2kzeehz",
+  "title": "太空频道5 特别版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《太空频道5 特别版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jx2kzEEHz",
+      "title": "ps2 《太空频道5 特别版》汉化版测试流程",
+      "author": "单细胞猫星人",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1jx2kzEEHz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bc9bda0d7ec69e661c857196c4121f96687f1d2f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "单细胞猫星人 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1mx2cztedm",
+  "title": "BoxForever（4.0.0）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《BoxForever（4.0.0）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mx2CzTEdm",
+      "title": "BoxForever（4.0.0）汉化版发布具体更新内容请看视频介绍获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1mx2CzTEdm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d27b4591682efa730d5e569e8aa1d277d044c3f2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

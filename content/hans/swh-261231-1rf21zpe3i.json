@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1rf21zpe3i",
+  "title": "游戏王卡片力量6",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《游戏王卡片力量6》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Rf21zpE3i",
+      "title": "游戏王卡片力量6｜【PSP实机 60帧】新手第一包 72 张精选，实机抽出欧贝利斯克之巨神兵！全汉化找不到一个日文",
+      "author": "lem0nster",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Rf21zpE3i/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/822f7cedf43edec642ebf7ef57bd52467a2e800a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "lem0nster · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1892uzwern",
+  "title": "DS温泉悬疑系列 自由作家橘真希",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《DS温泉悬疑系列 自由作家橘真希》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1892UzWERn",
+      "title": "【汉化预览】NDS《DS温泉悬疑系列 自由作家橘真希》",
+      "author": "八月瞳-",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1892UzWERn/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ceaf4c05b3a395d1d8125dc9daf7480d331fd090.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "八月瞳- · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

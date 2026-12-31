@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261231-1bz2szzevs",
+  "title": "闪乱神乐EV少女的选择",
+  "originalTitle": "闪乱神乐EV少女的选择",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "传说中的小肥羊咩",
+  "summary": "B 站公开视频记录了《闪乱神乐EV少女的选择》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BZ2SzzEVS",
+      "title": "switch1畅玩psv移植版《闪乱神乐EV少女的选择》绅士无双",
+      "author": "传说中的小肥羊咩",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1BZ2SzzEVS/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/421c378df87bfd7721b9dc6affba085d1863f3b9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "传说中的小肥羊咩 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

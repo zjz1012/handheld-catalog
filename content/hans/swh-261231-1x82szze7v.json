@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1x82szze7v",
+  "title": "数码宝贝物语",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《数码宝贝物语》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1X82SzZE7v",
+      "title": "【公测招募】NDS《数码宝贝物语》简体中文版",
+      "author": "千岚之夏",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1X82SzZE7v/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/987c1f8da11755db831233b73f4b4d72a8bd8773.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "千岚之夏 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1yw22znemi",
+  "title": "吞食天地2",
+  "originalTitle": "吞食天地2",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "酷酷的大力-",
+  "summary": "B 站公开视频记录了《吞食天地2》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Yw22znEMi",
+      "title": "安卓原生《吞食天地2》HD-2D重制版！重温童年经典怀旧游戏！",
+      "author": "酷酷的大力-",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Yw22znEMi/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9f51a4008a991b4d0024894f612fca630ed6a467.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "酷酷的大力- · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

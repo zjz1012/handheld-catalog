@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-12722zgeai",
+  "title": "3ds汉化-徽章战士9",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《3ds汉化-徽章战士9》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV12722zgEAi",
+      "title": "3ds汉化-徽章战士9",
+      "author": "玩vr乒乓的汤姆",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV12722zgEAi/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/601cc5c577b933a1e5b36b309008c1e8c1deb16d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玩vr乒乓的汤姆 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

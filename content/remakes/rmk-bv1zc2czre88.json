@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1zc2czre88",
+  "title": "v0.30 安卓汉化版来了！经典 JRPG 以全新 HD-2D",
+  "originalTitle": "v0.30 安卓汉化版来了！经典 JRPG 以全新 HD-2D",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "爱游小阿婆主",
+  "summary": "B 站公开视频记录了《v0.30 安卓汉化版来了！经典 JRPG 以全新 HD-2D》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zC2CzRE88",
+      "title": "【超时空之轮 HD-2D 重制版】v0.30 安卓汉化版来了！经典 JRPG 以全新 HD-2D 画面回归，探索与回合制战斗全面焕新，手机端也能重温时空冒险！",
+      "author": "爱游小阿婆主",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1zC2CzRE88/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/796e9acc5f8b10868253322cc032c794c6861075.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱游小阿婆主 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

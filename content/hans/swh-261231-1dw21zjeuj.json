@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1dw21zjeuj",
+  "title": "凯蒂猫与魔法围裙 节奏烹饪",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《凯蒂猫与魔法围裙 节奏烹饪》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1DW21zjEuJ",
+      "title": "【3ds AI汉化】凯蒂猫与魔法围裙 节奏烹饪",
+      "author": "Dana_Jill",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1DW21zjEuJ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/45fa9560f5b1b1fa6a57b46cfaf7ad246d058208.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Dana_Jill · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

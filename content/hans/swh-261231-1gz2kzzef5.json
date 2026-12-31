@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1gz2kzzef5",
+  "title": "CO汉化组 3DS 忍3D简体中文版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《CO汉化组 3DS 忍3D简体中文版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1gz2kzzEF5",
+      "title": "CO汉化组 3DS 忍3D简体中文版",
+      "author": "une21",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1gz2kzzEF5/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/655c4fee8f0a51f6c8690e5ee2fcee8bf39965f3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "une21 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

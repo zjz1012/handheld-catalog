@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1fy2fzkete",
+  "title": "静籁永恒 献给诞生之星的祈祷诗 DX",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《静籁永恒 献给诞生之星的祈祷诗 DX》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Fy2FzKETE",
+      "title": "PC《静籁永恒 献给诞生之星的祈祷诗 DX》日版汉化测试发布",
+      "author": "白光向日葵",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Fy2FzKETE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/988c116a2685b4a6ecdea535f90a13e41bf29f63.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白光向日葵 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

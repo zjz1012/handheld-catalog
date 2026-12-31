@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-16o1oz8epu",
+  "title": "妖怪手表1",
+  "originalTitle": "妖怪手表1",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "青涩的果实w",
+  "summary": "B 站公开视频记录了《妖怪手表1》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16o1oz8Epu",
+      "title": "【PC移植】妖怪手表1",
+      "author": "青涩的果实w",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV16o1oz8Epu/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a32359045b33bc984cbf43f28fc731ad99723a11.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "青涩的果实w · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

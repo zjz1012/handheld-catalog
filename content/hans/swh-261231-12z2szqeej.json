@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-12z2szqeej",
+  "title": "克里夫·巴克的耶利哥 PS3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《克里夫·巴克的耶利哥 PS3》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12z2SzQEej",
+      "title": "【汉化发布】克里夫·巴克的耶利哥 PS3 汉化",
+      "author": "aliyata",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV12z2SzQEej/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/31584ce7d8c4bae41b85d50f1387f54e4df7e8b0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "aliyata · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

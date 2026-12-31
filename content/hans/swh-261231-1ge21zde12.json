@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ge21zde12",
+  "title": "辐射3 年度版 Xbox 360 美版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《辐射3 年度版 Xbox 360 美版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GE21zDE12",
+      "title": "【汉化发布】辐射3 年度版 Xbox 360 美版汉化",
+      "author": "aliyata",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1GE21zDE12/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/baee304f9f4be0aec4a5d305c55987a554734d61.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "aliyata · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

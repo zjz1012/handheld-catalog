@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1cf2kzdezm",
+  "title": "转发Switch移植版 蜘蛛侠暗影之网 英文版",
+  "originalTitle": "转发Switch移植版 蜘蛛侠暗影之网 英文版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "一个没有人看的UP主",
+  "summary": "B 站公开视频记录了《转发Switch移植版 蜘蛛侠暗影之网 英文版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1cf2kzdEzM",
+      "title": "转发Switch移植版 蜘蛛侠暗影之网 英文版",
+      "author": "一个没有人看的UP主",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1cf2kzdEzM/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f7492976e48b74af9964cc5136deb2f37223d8ee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一个没有人看的UP主 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

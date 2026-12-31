@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1wi2czhecm",
+  "title": "GBA头文字D汉化版更新",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《GBA头文字D汉化版更新》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Wi2CzhEcm",
+      "title": "[GBA汉化]GBA头文字D汉化版更新",
+      "author": "暗黑大祥脚",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Wi2CzhEcm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/59e8669d45a406b77f00dfde3e8432419c81b4a7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "暗黑大祥脚 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

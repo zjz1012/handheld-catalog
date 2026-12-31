@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1zp2gzcepg",
+  "title": "土星游戏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《土星游戏》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zp2gzcEpg",
+      "title": "土星游戏汉化发布    SS土星炸弹人汉化版",
+      "author": "紫川破猫666",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1zp2gzcEpg/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/29243637cf1f0533c5101cecdd4bc2777f4650e9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "紫川破猫666 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

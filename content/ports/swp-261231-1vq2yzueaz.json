@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1vq2yzueaz",
+  "title": "合金装备栾蛇移植小V??(开发中）Metal Gear Soli",
+  "originalTitle": "合金装备栾蛇移植小V??(开发中）Metal Gear Soli",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "Maccc99",
+  "summary": "B 站公开视频记录了《合金装备栾蛇移植小V??(开发中）Metal Gear Soli》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Vq2yzUEaZ",
+      "title": "合金装备栾蛇移植小V??(开发中）Metal Gear Solid-The Twin Snakes",
+      "author": "Maccc99",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Vq2yzUEaZ/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/112c0480415ade64b3f6361151ed159ae735b81d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Maccc99 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

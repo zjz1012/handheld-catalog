@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261231-17ekszxexb",
+  "title": "PS1转PSP格式 心跳方块对战 汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1转PSP格式 心跳方块对战 汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP",
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17EkszxExb",
+      "title": "PS1转PSP格式 心跳方块对战 汉化版",
+      "author": "我迪迦在东北い",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV17EkszxExb/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c80fd27d2837526a2b8dfc65a2192ae239d72d81.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我迪迦在东北い · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

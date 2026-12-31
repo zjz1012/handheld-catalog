@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1wy2mzrent",
+  "title": "GreatTimeTrio-三重残暴好时光",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GreatTimeTrio-三重残暴好时光》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Wy2mzrEnT",
+      "title": "GreatTimeTrio-三重残暴好时光汉化版发布",
+      "author": "是猹不是查",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Wy2mzrEnT/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/eb260412dce955cdf6c0cc3bc18d52756a86cd75.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "是猹不是查 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

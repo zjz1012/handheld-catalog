@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261231-1yg2dzhexx",
+  "title": "极度恐慌1",
+  "originalTitle": "极度恐慌1",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "小帆216",
+  "summary": "B 站公开视频记录了《极度恐慌1》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Yg2DzhExx",
+      "title": "Switch移植Xbox《极度恐慌1》汉化版",
+      "author": "小帆216",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Yg2DzhExx/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/90404ba47ce25ace877242df79c04d76207bf3e1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小帆216 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

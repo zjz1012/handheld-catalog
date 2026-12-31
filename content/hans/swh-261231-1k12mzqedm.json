@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1k12mzqedm",
+  "title": "宠物狗 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《宠物狗 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1K12MzqEDm",
+      "title": "宠物狗 CO汉化组 汉化版实测｜对着麦克风喊名字，它真会听",
+      "author": "NDS测试员",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1K12MzqEDm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c35534f7fb974387640889f77fc79e52a6200848.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

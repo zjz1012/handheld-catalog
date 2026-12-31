@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1uw2uzreay",
+  "title": "福特赛车3",
+  "originalTitle": "福特赛车3",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Araki_天",
+  "summary": "B 站公开视频记录了《福特赛车3》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uW2uzrEaY",
+      "title": "《福特赛车3》Switch原生移植版发布！原生60帧+16:9真宽屏+完全汉化+双存档切换",
+      "author": "Araki_天",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1uW2uzrEaY/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8c1506f2dc282a1a7de4f64848d785102a6fc37c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Araki_天 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

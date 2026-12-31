@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ejudz5evg",
+  "title": "双屏版卡比探索与发现 支持RP DUO全系",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《双屏版卡比探索与发现 支持RP DUO全系》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1EjUDz5EvG",
+      "title": "[汉化发布]双屏版卡比探索与发现 支持RP DUO全系",
+      "author": "D777sc",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1EjUDz5EvG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/73313a5f3803612dccff6a9251e3c64600cd29a1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "D777sc · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

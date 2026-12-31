@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1io2mzaejs",
+  "title": "吞食天地Ⅱ·诸葛孔明传",
+  "originalTitle": "吞食天地Ⅱ·诸葛孔明传",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "林克斯的奇妙冒险",
+  "summary": "B 站公开视频记录了《吞食天地Ⅱ·诸葛孔明传》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1io2mzaEJs",
+      "title": "《吞食天地Ⅱ·诸葛孔明传》HD-2D 1.1.2 更新！三档难度，曹操、司马懿也能招降了",
+      "author": "林克斯的奇妙冒险",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1io2mzaEJs/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1c265b84e7f0b08996de6a6f6349ad0394542d52.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "林克斯的奇妙冒险 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

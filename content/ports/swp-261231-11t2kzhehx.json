@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-11t2kzhehx",
+  "title": "部分场景自制双屏UI展示",
+  "originalTitle": "部分场景自制双屏UI展示",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "梅川库子PantsJK",
+  "summary": "B 站公开视频记录了《部分场景自制双屏UI展示》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV11T2kzhEhX",
+      "title": "【3DS移植PVZ】部分场景自制双屏UI展示",
+      "author": "梅川库子PantsJK",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV11T2kzhEhX/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5651566164eb3ba2fa5408a4d7a2740dc5ca3304.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "梅川库子PantsJK · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

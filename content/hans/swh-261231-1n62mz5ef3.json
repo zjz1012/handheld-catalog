@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1n62mz5ef3",
+  "title": "PSP 冬宫异闻 天御柱命",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《PSP 冬宫异闻 天御柱命》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1N62mz5EF3",
+      "title": "【汉化游戏分享】PSP 冬宫异闻 天御柱命 汉化发布中！公开测试",
+      "author": "雪之舞神",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1N62mz5EF3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7dd0da2ea5dc790e0de29a6541eb28f52141945f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "雪之舞神 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

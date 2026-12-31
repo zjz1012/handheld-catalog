@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1na2sz7ekv",
+  "title": "安卓海豚模拟器 v2612",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《安卓海豚模拟器 v2612》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NA2Sz7EKv",
+      "title": "安卓海豚模拟器 v2612 汉化版发布",
+      "author": "dreamboyn81",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1NA2Sz7EKv/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9c00eb21415888a3a4bc6424ae5235c0744ab5bf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "dreamboyn81 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

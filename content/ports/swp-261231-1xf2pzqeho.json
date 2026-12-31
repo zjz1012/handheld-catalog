@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1xf2pzqeho",
+  "title": "神秘海域 德雷克合集",
+  "originalTitle": "神秘海域 德雷克合集",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "青涩的果实w",
+  "summary": "B 站公开视频记录了《神秘海域 德雷克合集》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xF2PzQEho",
+      "title": "【PC移植】神秘海域 德雷克合集|豪华中文|V0.3.17+全DLC-支持手柄",
+      "author": "青涩的果实w",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1xF2PzQEho/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/418e49956bf3fbac24270a6a49aff8d58f35ab71.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "青涩的果实w · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

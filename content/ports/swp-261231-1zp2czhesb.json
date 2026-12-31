@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1zp2czhesb",
+  "title": "仙剑奇侠传 98柔情版 · 逍遥侠客行",
+  "originalTitle": "仙剑奇侠传 98柔情版 · 逍遥侠客行",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了《仙剑奇侠传 98柔情版 · 逍遥侠客行》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZP2CzHEsb",
+      "title": "《仙剑奇侠传 98柔情版 · 逍遥侠客行》MOD版，参考新仙剑系统，装备状态全面重做！Win11完美运行！",
+      "author": "默默的春华秋实",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1ZP2CzHEsb/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a7edffa55379024df9c44632fbe75877d3b755f5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "默默的春华秋实 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

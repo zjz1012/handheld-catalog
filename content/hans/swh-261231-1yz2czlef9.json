@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1yz2czlef9",
+  "title": "GBA游戏 怪兽之门",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA游戏 怪兽之门》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YZ2CzLEF9",
+      "title": "GBA游戏 怪兽之门 汉化版发布",
+      "author": "白猪天子",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1YZ2CzLEF9/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e6023934beeef83d52df5d35ec3c022343f30bd0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

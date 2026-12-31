@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1zs21zbeyb",
+  "title": "鲁邦三世献给鲁邦死献给钱形爱",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《鲁邦三世献给鲁邦死献给钱形爱》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZS21zbEyB",
+      "title": "ps2《鲁邦三世献给鲁邦死献给钱形爱》汉化版-第六集：古老的服装",
+      "author": "LG889",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1ZS21zbEyB/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c1aae0e46bc24ccb089470f46c06c3baccae5e2b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "LG889 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

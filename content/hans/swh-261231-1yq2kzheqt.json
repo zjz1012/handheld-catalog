@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1yq2kzheqt",
+  "title": "钢铁雄心4-1 黑冰16.0.4 深度汉化2.0-RC7 发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《钢铁雄心4-1 黑冰16.0.4 深度汉化2.0-RC7 发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yQ2kzhEQT",
+      "title": "【汉化】钢铁雄心4-1 黑冰16.0.4 深度汉化2.0-RC7 发布",
+      "author": "想做游戏的魁米乐",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1yQ2kzhEQT/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/964e35d9cf24fe95f53320b415594816444acf19.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "想做游戏的魁米乐 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

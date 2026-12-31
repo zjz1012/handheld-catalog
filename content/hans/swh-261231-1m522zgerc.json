@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1m522zgerc",
+  "title": "FC 魔界岛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《FC 魔界岛》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1m522zGErC",
+      "title": "FC 魔界岛 汉化发布 v195A",
+      "author": "季小麦",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1m522zGErC/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/965604cc16a6cb5ced60111e7db093fa8e677432.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "季小麦 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

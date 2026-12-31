@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1gm2uztejc",
+  "title": "宝可梦不可思议迷宫：极大之门与无限迷宫",
+  "originalTitle": "宝可梦不可思议迷宫：极大之门与无限迷宫",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "沉默的羔羊H",
+  "summary": "B 站公开视频记录了《宝可梦不可思议迷宫：极大之门与无限迷宫》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Gm2UztEJc",
+      "title": "【3DS汉化】宝可梦不可思议迷宫：极大之门与无限迷宫｜日版汉化移植＋中文拼音输入",
+      "author": "沉默的羔羊H",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Gm2UztEJc/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ddc53cdfbefec8867d649e9de723421209bbea3a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "沉默的羔羊H · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

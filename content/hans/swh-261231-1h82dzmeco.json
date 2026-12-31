@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1h82dzmeco",
+  "title": "战国无双 猛将传 定制汉化测试",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《战国无双 猛将传 定制汉化测试》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1H82DzmECo",
+      "title": "[ps2 游戏汉化]战国无双 猛将传 定制汉化测试！",
+      "author": "86年复古游戏厅",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1H82DzmECo/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8d130143e5185aad197640dc9723d6e0f60f5c5f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "86年复古游戏厅 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

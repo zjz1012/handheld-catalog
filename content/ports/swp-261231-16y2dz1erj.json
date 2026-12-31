@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-16y2dz1erj",
+  "title": "switch移植怒之铁拳重置版v5.2中文汉化隐藏人物全开",
+  "originalTitle": "switch移植怒之铁拳重置版v5.2中文汉化隐藏人物全开",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Mr小阿七",
+  "summary": "B 站公开视频记录了《switch移植怒之铁拳重置版v5.2中文汉化隐藏人物全开》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16Y2Dz1ERj",
+      "title": "switch移植怒之铁拳重置版v5.2中文汉化隐藏人物全开",
+      "author": "Mr小阿七",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV16Y2Dz1ERj/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/98064732699bf63d4b42fff7b0852ebf95ddfb85.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Mr小阿七 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

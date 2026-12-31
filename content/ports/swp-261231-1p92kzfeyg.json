@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1p92kzfeyg",
+  "title": "switch移植-刀剑封魔录试玩",
+  "originalTitle": "switch移植-刀剑封魔录试玩",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "汤姆裤衩撕",
+  "summary": "B 站公开视频记录了《switch移植-刀剑封魔录试玩》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1P92kzFEYg",
+      "title": "【游戏考古队】switch移植-刀剑封魔录试玩",
+      "author": "汤姆裤衩撕",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1P92kzFEYg/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4cb90cc9c91c069f32f46c9b2773f0c6116a5935.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "汤姆裤衩撕 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1qn21zeeyp",
+  "title": "同人神作GBA版宝可梦卡牌！汉化B站可以直接玩了",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《同人神作GBA版宝可梦卡牌！汉化B站可以直接玩了》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Qn21zEEYP",
+      "title": "【镜镜的PTCG】同人神作GBA版宝可梦卡牌！汉化B站可以直接玩了！",
+      "author": "晓镜子channel",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Qn21zEEYP/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/540f2a4525b1673f31e6ef359f674c1434e3d550.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "晓镜子channel · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

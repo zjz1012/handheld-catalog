@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1qd21zzeyt",
+  "title": "劳拉与光明守护者",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《劳拉与光明守护者》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1qD21zZEyT",
+      "title": "XBOX360游戏《劳拉与光明守护者》 TU+DLC 汉化版发布",
+      "author": "来你过来一下",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1qD21zZEyT/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/edbe20441204fe590902302c42f3fdcdcee4680c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "来你过来一下 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

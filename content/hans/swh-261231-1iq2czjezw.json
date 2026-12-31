@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1iq2czjezw",
+  "title": "决战2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《决战2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1iQ2CzJEZw",
+      "title": "PS2《决战2》繁体中文正式版发布！当刘备与曹操为了貂蝉争风吃醋祸乱天下时，你想怎么办？｜ErikSE",
+      "author": "ErikSElin",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1iQ2CzJEZw/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1038c2dc9f8fdff1d878713bc2058fb8edf892b0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ErikSElin · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

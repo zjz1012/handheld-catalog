@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1gq26zaepa",
+  "title": "co汉化组——水浒传天命之誓",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《co汉化组——水浒传天命之誓》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gq26zAEpa",
+      "title": "co汉化组——水浒传天命之誓汉化发布",
+      "author": "赵北安1976",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1gq26zAEpa/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/65f4d8f060872f78f1dfebb0b5347245bc8b31d8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "赵北安1976 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

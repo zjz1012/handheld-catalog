@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1kd2kzwekj",
+  "title": "peanuts-native-builder",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《peanuts-native-builder》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1KD2kzwEkJ",
+      "title": "peanuts-native-builder汉化版发布，在PC上快速编译完后传到掌机上游玩",
+      "author": "摸鱼王Pisce",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1KD2kzwEkJ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f967b4a021451ac0fa1ae80096ffaf0bca422f01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "摸鱼王Pisce · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

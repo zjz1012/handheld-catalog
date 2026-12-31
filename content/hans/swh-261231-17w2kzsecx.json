@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-17w2kzsecx",
+  "title": "感谢汉化psp世界传说光明神话3卡诺诺太可爱了",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《感谢汉化psp世界传说光明神话3卡诺诺太可爱了》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17W2kzSECX",
+      "title": "感谢汉化psp世界传说光明神话3卡诺诺太可爱了！",
+      "author": "安琪儿anglebaby",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV17W2kzSECX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5e04924920e564ccc0587f5a6f4a4ddd2e30de05.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "安琪儿anglebaby · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

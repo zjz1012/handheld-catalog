@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1rb2uz6eu7",
+  "title": "提前剧透一下！因为接下来两天我要“离线”充个电，所以已经提前定好",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《提前剧透一下！因为接下来两天我要“离线”充个电，所以已经提前定好》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rb2Uz6EU7",
+      "title": "提前剧透一下！因为接下来两天我要“离线”充个电，所以已经提前定好了闹钟——新内容将在元旦晚8点准时上线，记得来蹲守哦！",
+      "author": "ErikSElin",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1rb2Uz6EU7/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6fbea76846f3e14470bdf5facb485fcc8ee0e91b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ErikSElin · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1jn2wz6e8d",
+  "title": "别瞧不起老游戏，这些PS2汉化神作，品质真的不输现在3A",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《别瞧不起老游戏，这些PS2汉化神作，品质真的不输现在3A》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JN2wz6E8d",
+      "title": "别瞧不起老游戏，这些PS2汉化神作，品质真的不输现在3A！",
+      "author": "惊蛰xy",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1JN2wz6E8d/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3e088e76dc4ef5aaa4d1aa1b54b131d21e5ec343.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "惊蛰xy · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

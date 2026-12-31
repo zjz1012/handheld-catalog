@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1av2czwee7",
+  "title": "最后生还者",
+  "originalTitle": "最后生还者",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "e摸鱼",
+  "summary": "B 站公开视频记录了《最后生还者》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Av2CzwEe7",
+      "title": "《最后生还者》中文0.12移植NS|60fps布丁|丝滑！",
+      "author": "e摸鱼",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Av2CzwEe7/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c7a12892f6291bf9ec14d09ba9b65fdbd570f4a9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "e摸鱼 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

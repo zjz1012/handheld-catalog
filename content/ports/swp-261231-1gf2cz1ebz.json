@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1gf2cz1ebz",
+  "title": "PSV 宝可梦叶绿3D版个人移植版发布",
+  "originalTitle": "PSV 宝可梦叶绿3D版个人移植版发布",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "游械师",
+  "summary": "B 站公开视频记录了《PSV 宝可梦叶绿3D版个人移植版发布》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Gf2Cz1EBZ",
+      "title": "PSV 宝可梦叶绿3D版个人移植版发布",
+      "author": "游械师",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Gf2Cz1EBZ/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9ccb11c3b71115f1d7f8eff614bc28100a104d5e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游械师 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

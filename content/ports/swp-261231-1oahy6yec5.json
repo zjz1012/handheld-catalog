@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1oahy6yec5",
+  "title": "震惊瘫坐！你绝对没有玩过的星露谷！我用GPT6 Astra移植了",
+  "originalTitle": "震惊瘫坐！你绝对没有玩过的星露谷！我用GPT6 Astra移植了",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Blood_roc",
+  "summary": "B 站公开视频记录了《震惊瘫坐！你绝对没有玩过的星露谷！我用GPT6 Astra移植了》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1oaHy6yEC5",
+      "title": "震惊瘫坐！你绝对没有玩过的星露谷！我用GPT6 Astra移植了双屏版本的星露谷物语！AI还是贵的好使，用着不烧心",
+      "author": "Blood_roc",
+      "published": "2026-10-07",
+      "url": "https://www.bilibili.com/video/BV1oaHy6yEC5/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/84bada6ba0720257f96c3d591bd049752eec2526.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Blood_roc · 2026-10-07"
+    }
+  ],
+  "updated": "2026-10-07"
+}

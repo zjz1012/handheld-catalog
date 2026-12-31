@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1w42dzseuq",
+  "title": "重磅更新！重装机兵R回归，大字1.0完全汉化测试版（R129）发",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《重磅更新！重装机兵R回归，大字1.0完全汉化测试版（R129）发》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1W42DzSEUq",
+      "title": "重磅更新！重装机兵R回归，大字1.0完全汉化测试版（R129）发布！",
+      "author": "凉拌闹钟",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1W42DzSEUq/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/afe7c74689fe44f3da30f31c364e3c7cac997d98.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "凉拌闹钟 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

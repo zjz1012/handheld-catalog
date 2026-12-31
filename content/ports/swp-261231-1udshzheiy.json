@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1udshzheiy",
+  "title": "适配中雕的双屏星露谷（带美化版）",
+  "originalTitle": "适配中雕的双屏星露谷（带美化版）",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "神官再次去圆规座写字",
+  "summary": "B 站公开视频记录了《适配中雕的双屏星露谷（带美化版）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1UDSHzHEiy",
+      "title": "适配中雕的双屏星露谷（带美化版）",
+      "author": "神官再次去圆规座写字",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1UDSHzHEiy/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9170d4eb8e648c2bf7a9669977ddb314ad63b3dd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "神官再次去圆规座写字 · 2026-12-23"
+    }
+  ],
+  "updated": "2026-12-23"
+}

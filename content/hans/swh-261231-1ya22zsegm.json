@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ya22zsegm",
+  "title": "妖精的尾巴激斗魔导士决战 格斗游戏比手速和眼力",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《妖精的尾巴激斗魔导士决战 格斗游戏比手速和眼力》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1YA22zSEgM",
+      "title": "【NDS汉化发布】妖精的尾巴激斗魔导士决战 格斗游戏比手速和眼力",
+      "author": "灰之格雷君",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1YA22zSEgM/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/137d530e397f4a01f0022372690e43ec12e80a18.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "灰之格雷君 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

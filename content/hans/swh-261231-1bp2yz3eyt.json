@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1bp2yz3eyt",
+  "title": "PS1游戏 远古浪漫·黑暗之力 PS1游戏 里见之谜",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1游戏 远古浪漫·黑暗之力 PS1游戏 里见之谜》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bP2yz3Eyt",
+      "title": "PS1游戏 远古浪漫·黑暗之力  PS1游戏 里见之谜 汉化发布",
+      "author": "吾知明",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1bP2yz3Eyt/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ca898b21b5a9623649e6841f6f3cfbd8f6f77e1b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "吾知明 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

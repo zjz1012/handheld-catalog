@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1vp2ezle2e",
+  "title": "尘封多年的经典终有",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《尘封多年的经典终有》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vP2EzLE2E",
+      "title": "【汉化发布】尘封多年的经典终有中文｜恐龙猎人 3：湮灭之影 复刻版 简体中文汉化",
+      "author": "是阿困呀",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1vP2EzLE2E/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d1450959dc4a2f5ebf559bc624d686c6386f7d63.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "是阿困呀 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

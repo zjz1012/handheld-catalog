@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-12v2mz2e3r",
+  "title": "天地无用！登校无用",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《天地无用！登校无用》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12v2mz2E3R",
+      "title": "PS1汉化游戏《天地无用！登校无用！》简体中文1.0正式版发布",
+      "author": "兰平009",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV12v2mz2E3R/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fff5143cf28ecd9631b46eb1962122fb76bc511d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "兰平009 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

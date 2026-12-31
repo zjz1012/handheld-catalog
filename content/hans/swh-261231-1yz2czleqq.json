@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1yz2czleqq",
+  "title": "餐厅大亨 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《餐厅大亨 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YZ2CzLEqQ",
+      "title": "餐厅大亨 CO汉化组 汉化版实测｜在巴黎开一家餐厅",
+      "author": "NDS测试员",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1YZ2CzLEqQ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/42c687fd1da2176c88a46114a384b1c2dda304eb.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

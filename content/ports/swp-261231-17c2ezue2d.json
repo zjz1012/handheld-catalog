@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-17c2ezue2d",
+  "title": "寂静岭2",
+  "originalTitle": "寂静岭2",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "湮没骑士の镇魂歌",
+  "summary": "B 站公开视频记录了《寂静岭2》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV17C2EzUE2D",
+      "title": "2026年3DS移植游戏《寂静岭2》汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV17C2EzUE2D/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d517230101f071f0edf8954685de160db6ab4b34.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

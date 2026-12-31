@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1do2tzge75",
+  "title": "Switch移植马里奥必玩系列！这五款都有魅力",
+  "originalTitle": "Switch移植马里奥必玩系列！这五款都有魅力",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "耀眼阳光N1",
+  "summary": "B 站公开视频记录了《Switch移植马里奥必玩系列！这五款都有魅力》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Do2TzgE75",
+      "title": "Switch移植马里奥必玩系列！这五款都有魅力#超级马里奥 #超级马里奥奥德赛 #任天堂switch #switch移植游戏",
+      "author": "耀眼阳光N1",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Do2TzgE75/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fbc59a0b9543bac7914223ce6342af13663d2a91.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "耀眼阳光N1 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

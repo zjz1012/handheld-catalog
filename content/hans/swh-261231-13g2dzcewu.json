@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-13g2dzcewu",
+  "title": "co汉化组 3DS 海贼王大海贼斗技场 测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《co汉化组 3DS 海贼王大海贼斗技场 测试版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV13G2DzcEwu",
+      "title": "co汉化组 3DS 海贼王大海贼斗技场 测试版",
+      "author": "风语无心",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV13G2DzcEwu/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b62ad4245a266c4612510a3637bf72c95414a008.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "风语无心 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

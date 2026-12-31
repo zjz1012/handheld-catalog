@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1kz2szxebh",
+  "title": "大逃亡2：黑色星期一",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《大逃亡2：黑色星期一》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Kz2SzXEbh",
+      "title": "ps2《大逃亡2：黑色星期一》简体中文汉化1.0发布",
+      "author": "bluez1230",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Kz2SzXEbh/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/fffb1fe08a46416b4c20c8839923b6e7956b7c09.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "bluez1230 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

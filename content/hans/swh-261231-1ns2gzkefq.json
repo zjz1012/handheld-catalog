@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ns2gzkefq",
+  "title": "ふぁいなりすと(finalist)汉化(AI)",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《ふぁいなりすと(finalist)汉化(AI)》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NS2gzkEfQ",
+      "title": "[PS2]ふぁいなりすと(finalist)汉化(AI)",
+      "author": "日向夏咲咲",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1NS2gzkEfQ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8aeea57e47298dc8ca0ea6253f6dd0328d1c0bab.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "日向夏咲咲 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

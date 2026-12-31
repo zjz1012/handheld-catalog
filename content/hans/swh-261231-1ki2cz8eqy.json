@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ki2cz8eqy",
+  "title": "克里夫·巴克的耶利哥 Xbox 360",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《克里夫·巴克的耶利哥 Xbox 360》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ki2Cz8EqY",
+      "title": "【汉化发布】克里夫·巴克的耶利哥 Xbox 360 汉化",
+      "author": "aliyata",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1ki2Cz8EqY/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/0542205d29fa27bba3d696e8c7ca7ad0791b14dd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "aliyata · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

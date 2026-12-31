@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1up2czgeic",
+  "title": "勇者斗恶龙4 ps汉化测试版发布，更新至1.04版本，调整了个别",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《勇者斗恶龙4 ps汉化测试版发布，更新至1.04版本，调整了个别》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1up2CzgEiC",
+      "title": "勇者斗恶龙4 ps汉化测试版发布，更新至1.04版本，调整了个别地名翻译，冒险之书字体调整",
+      "author": "fengcheng",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1up2CzgEiC/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ac52706a34412c8ba62b84ff5ff5bfeab53c98af.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "fengcheng · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

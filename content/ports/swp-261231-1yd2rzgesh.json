@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261231-1yd2rzgesh",
+  "title": "拳皇98终极之战 安卓 / Windows 原生移植：多端联机、",
+  "originalTitle": "拳皇98终极之战 安卓 / Windows 原生移植：多端联机、",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "SamwiseTheBrave",
+  "summary": "B 站公开视频记录了《拳皇98终极之战 安卓 / Windows 原生移植：多端联机、》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YD2rzGESh",
+      "title": "拳皇98终极之战 安卓 / Windows 原生移植：多端联机、真宽屏、宽松出招、快捷连招（非模拟器）",
+      "author": "SamwiseTheBrave",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1YD2rzGESh/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8d6396706790acea6ea846e451381b952231d698.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "SamwiseTheBrave · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

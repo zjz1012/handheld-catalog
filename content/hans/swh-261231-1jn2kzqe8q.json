@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1jn2kzqe8q",
+  "title": "NDS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Jn2kzQE8q",
+      "title": "NDS｜小熊贝贝（汉化版）",
+      "author": "朵朵出肉装",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Jn2kzQE8q/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7f37da4a8150ed15271e38b5a24e4ce6954e6cf5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "朵朵出肉装 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

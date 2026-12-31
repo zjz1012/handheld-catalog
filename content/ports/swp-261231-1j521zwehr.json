@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1j521zwehr",
+  "title": "Switch 移植游戏 NBA街头篮球3",
+  "originalTitle": "Switch 移植游戏 NBA街头篮球3",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "摩的司机老李",
+  "summary": "B 站公开视频记录了《Switch 移植游戏 NBA街头篮球3》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1j521zWEhr",
+      "title": "Switch  移植游戏  NBA街头篮球3",
+      "author": "摩的司机老李",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1j521zWEhr/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9431c13f70cc307f5f05392c02c0890c6372ea8c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "摩的司机老李 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1a621zieyz",
+  "title": "心动危机—胆小如鼠也要表白清楚",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《心动危机—胆小如鼠也要表白清楚》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1A621ziEYZ",
+      "title": "【尻㞍汉化组】《心动危机—胆小如鼠也要表白清楚》汉化发布",
+      "author": "㞍㞍酱",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1A621ziEYZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1b75cd1df56ee6e39c1d5bf2314a57a05665a65c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "㞍㞍酱 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

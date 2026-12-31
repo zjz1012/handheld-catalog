@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1nm2mzkeyw",
+  "title": "超能力战警",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《超能力战警》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Nm2MzKEYW",
+      "title": "ps2版《超能力战警》完整汉化版v2.0发布",
+      "author": "bluez1230",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1Nm2MzKEYW/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0d61b9594a36d12c7caa0901dd7186f854d2848b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "bluez1230 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

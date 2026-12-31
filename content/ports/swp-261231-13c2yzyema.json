@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-13c2yzyema",
+  "title": "3ds移植仙剑3移动时会一顿一顿的",
+  "originalTitle": "3ds移植仙剑3移动时会一顿一顿的",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "-陈某-_-",
+  "summary": "B 站公开视频记录了《3ds移植仙剑3移动时会一顿一顿的》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV13C2yzyEMa",
+      "title": "3ds移植仙剑3移动时会一顿一顿的",
+      "author": "-陈某-_-",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV13C2yzyEMa/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/18ac84d50a3e6deb70ad8caa78316356f26d85a9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "-陈某-_- · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

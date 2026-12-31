@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261231-1m42czie7j",
+  "title": "PS1转PSP生化危机：枪下游魂简体中文汉化版+内置图文攻略",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1转PSP生化危机：枪下游魂简体中文汉化版+内置图文攻略》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP",
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1m42CziE7j",
+      "title": "PS1转PSP生化危机：枪下游魂简体中文汉化版+内置图文攻略",
+      "author": "三枪猫",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1m42CziE7j/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c49e205f07858469900ad2c5eefb5b6081acf827.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "三枪猫 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

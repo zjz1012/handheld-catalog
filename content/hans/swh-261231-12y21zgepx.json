@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-12y21zgepx",
+  "title": "ACNX简体中文汉化完成",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《ACNX简体中文汉化完成》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12Y21zgEPx",
+      "title": "【ps2装甲核心：连结】 ACNX简体中文汉化完成！",
+      "author": "AC研究二群-攻略组",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV12Y21zgEPx/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bec9eeca2f2438ec41e843cc9a8a373ea905672b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "AC研究二群-攻略组 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

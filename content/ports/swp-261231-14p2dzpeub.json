@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-14p2dzpeub",
+  "title": "缺氧",
+  "originalTitle": "缺氧",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "小风游戏库",
+  "summary": "B 站公开视频记录了《缺氧》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14p2DzpEUb",
+      "title": "《缺氧》被大佬移植到手机还是全DLC，流畅到像原生 | 游戏试玩！",
+      "author": "小风游戏库",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV14p2DzpEUb/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b9822b5009716f01661a2637499ead7d19a4025a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小风游戏库 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

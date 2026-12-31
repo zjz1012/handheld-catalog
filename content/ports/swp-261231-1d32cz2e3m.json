@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1d32cz2e3m",
+  "title": "怪物猎人崛起 曙光",
+  "originalTitle": "怪物猎人崛起 曙光",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "分享快乐的小狐仙",
+  "summary": "B 站公开视频记录了《怪物猎人崛起 曙光》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1d32Cz2E3M",
+      "title": "《怪物猎人崛起 曙光》安卓移植版来了！！全DLC，原生画质，吊打之前的一切版本！修复读不了DLC的错误！！",
+      "author": "分享快乐的小狐仙",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1d32Cz2E3M/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d070da0cddc524320b53146ce83f05b1c1c505ee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "分享快乐的小狐仙 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1xe21zsea8",
+  "title": "GBA游戏 幻星神正义战士",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA游戏 幻星神正义战士》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XE21zSEa8",
+      "title": "GBA游戏 幻星神正义战士 汉化版发布",
+      "author": "白猪天子",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1XE21zSEa8/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/686b22f6b181981c8bf19f75115d616298c29ae5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

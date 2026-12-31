@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wk21zneaz",
+  "title": "偷跑?!梦幻模拟战 HD2D 正式版发布",
+  "originalTitle": "偷跑?!梦幻模拟战 HD2D 正式版发布",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "0x布洛芬",
+  "summary": "B 站公开视频记录了《偷跑?!梦幻模拟战 HD2D 正式版发布》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wk21zNEaZ",
+      "title": "偷跑?!梦幻模拟战 HD2D 正式版发布！",
+      "author": "0x布洛芬",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1wk21zNEaZ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fc82c392efb8dfe8fbefbd8d2a9103b2d5a86f53.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "0x布洛芬 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

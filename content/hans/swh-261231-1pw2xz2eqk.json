@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1pw2xz2eqk",
+  "title": "送行犬",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《送行犬》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PW2xz2EqK",
+      "title": "【NS汉化发布】饭岛多纪哉作品 《送行犬》简体中文汉化收藏版发布",
+      "author": "艾罗斯尼欧",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1PW2xz2EqK/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/75c2968cfa90bca25f08b9b4926b8827182f4b1d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "艾罗斯尼欧 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1tu22z1edh",
+  "title": "假面骑士超巅峰英雄switch移植版",
+  "originalTitle": "假面骑士超巅峰英雄switch移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "海拉鲁流氓link",
+  "summary": "B 站公开视频记录了《假面骑士超巅峰英雄switch移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tu22z1EDh",
+      "title": "假面骑士超巅峰英雄switch移植版",
+      "author": "海拉鲁流氓link",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1tu22z1EDh/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/004ae0b013212fe17a7f3d19a4a915531377d002.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "海拉鲁流氓link · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

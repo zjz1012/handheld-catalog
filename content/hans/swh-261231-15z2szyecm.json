@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-15z2szyecm",
+  "title": "牧场物语：欢欣雀跃的动物进行曲",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《牧场物语：欢欣雀跃的动物进行曲》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15Z2szYECm",
+      "title": "汉化发布《牧场物语：欢欣雀跃的动物进行曲》wii（附下载 家在矿石镇汉化组）",
+      "author": "霏英",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV15Z2szYECm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/71ddd8b684b3c703019c2a5a4c4762f51a250994.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "霏英 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

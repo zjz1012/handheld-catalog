@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1fy2xzbe3a",
+  "title": "使命召唤：决胜时刻 日版简中",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《使命召唤：决胜时刻 日版简中》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1fY2xzBE3a",
+      "title": "【PS2汉化】使命召唤：决胜时刻 日版简中汉化 【模拟器】",
+      "author": "这砖真烫手啊",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1fY2xzBE3a/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/68604e0dc19baee13bd8d3075b85177e989d439c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "这砖真烫手啊 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

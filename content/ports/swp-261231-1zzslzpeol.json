@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1zzslzpeol",
+  "title": "冬季火炉旁玩p5r双屏天下第一，游戏资源和模拟器见上期",
+  "originalTitle": "冬季火炉旁玩p5r双屏天下第一，游戏资源和模拟器见上期",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "白杨树的神奇小屋",
+  "summary": "B 站公开视频记录了《冬季火炉旁玩p5r双屏天下第一，游戏资源和模拟器见上期》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1zZSLzpEoL",
+      "title": "冬季火炉旁玩p5r双屏天下第一，游戏资源和模拟器见上期",
+      "author": "白杨树的神奇小屋",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1zZSLzpEoL/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1bc7ce5af327a68cb781f1a701f3a77a5f448646.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白杨树的神奇小屋 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

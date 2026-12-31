@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-12b2czne5t",
+  "title": "高达00高达尖兵",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《高达00高达尖兵》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12b2CzNE5t",
+      "title": "【汉化测试】高达00高达尖兵",
+      "author": "是渲酱啊",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV12b2CzNE5t/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7ce502ec6e6ee86f7cbf7f16bf4283d3aefdfe56.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "是渲酱啊 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

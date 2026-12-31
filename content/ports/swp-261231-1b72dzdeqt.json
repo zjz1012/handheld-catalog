@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1b72dzdeqt",
+  "title": "毕业资源，最全汉化和移植资源，持续更新~",
+  "originalTitle": "毕业资源，最全汉化和移植资源，持续更新~",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "zero鏡",
+  "summary": "B 站公开视频记录了《毕业资源，最全汉化和移植资源，持续更新~》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1b72DzdEQt",
+      "title": "【PSV游戏库分享】毕业资源，最全汉化和移植资源，持续更新~",
+      "author": "zero鏡",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1b72DzdEQt/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9524fe8535e0fa48ceada006cce81d731d3399dd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "zero鏡 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

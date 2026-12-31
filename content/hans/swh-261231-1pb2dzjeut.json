@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1pb2dzjeut",
+  "title": "第二次超级机器人大战GBA",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《第二次超级机器人大战GBA》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Pb2DzJEUT",
+      "title": "2026年GBA汉化游戏《第二次超级机器人大战GBA》扩展版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Pb2DzJEUT/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1b81f81de64a345e97886a099251fad79b537cc7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

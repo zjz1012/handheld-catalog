@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1kr2jzfe37",
+  "title": "女朋友一把捏碎了我的游戏机们……等等，底下那台是真的啊",
+  "originalTitle": "女朋友一把捏碎了我的游戏机们……等等，底下那台是真的啊",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Blood_roc",
+  "summary": "B 站公开视频记录了《女朋友一把捏碎了我的游戏机们……等等，底下那台是真的啊》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kR2JzFE37",
+      "title": "女朋友一把捏碎了我的游戏机们……等等，底下那台是真的啊！",
+      "author": "Blood_roc",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1kR2JzFE37/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e342d4883e33eb8478c1d57c5dda5557b7a0eef9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Blood_roc · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

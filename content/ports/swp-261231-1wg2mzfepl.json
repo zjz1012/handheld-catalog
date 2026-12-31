@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1wg2mzfepl",
+  "title": "重磅双屏测试！RP DUO 畅玩（九）塞尔达传说王国之泪，哈迪斯",
+  "originalTitle": "重磅双屏测试！RP DUO 畅玩（九）塞尔达传说王国之泪，哈迪斯",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "爱折腾的老鱼",
+  "summary": "B 站公开视频记录了《重磅双屏测试！RP DUO 畅玩（九）塞尔达传说王国之泪，哈迪斯》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1WG2MzFEPL",
+      "title": "重磅双屏测试！RP DUO 畅玩（九）塞尔达传说王国之泪，哈迪斯2，女神异闻录5皇家版，八方旅人0！",
+      "author": "爱折腾的老鱼",
+      "published": "2026-12-29",
+      "url": "https://www.bilibili.com/video/BV1WG2MzFEPL/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2941271c5508fadd70fe26a0142ce548a903ec21.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱折腾的老鱼 · 2026-12-29"
+    }
+  ],
+  "updated": "2026-12-29"
+}

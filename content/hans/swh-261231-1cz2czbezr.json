@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1cz2czbezr",
+  "title": "街头霸王 II：世界勇士",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《街头霸王 II：世界勇士》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1cz2CzbEzr",
+      "title": "【白甲工坊汉化正式版】CPS-1 街机《街头霸王 II：世界勇士》简体中文正式发布！",
+      "author": "逆华君",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1cz2CzbEzr/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/89bb332275605d22efbe20a35eaf93357d67df52.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "逆华君 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

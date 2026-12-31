@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261231-1yj2yzaesi",
+  "title": "3DS游戏不用一款款移植了，Fusion3DS一键重编译上PC",
+  "originalTitle": "3DS游戏不用一款款移植了，Fusion3DS一键重编译上PC",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "赛博传媒环球服务组",
+  "summary": "B 站公开视频记录了《3DS游戏不用一款款移植了，Fusion3DS一键重编译上PC》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS",
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1yj2yzAESi",
+      "title": "3DS游戏不用一款款移植了，Fusion3DS一键重编译上PC",
+      "author": "赛博传媒环球服务组",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1yj2yzAESi/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1ce9852e453f82a72a0d09596243781f69c57199.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "赛博传媒环球服务组 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

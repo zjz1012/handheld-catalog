@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1s72dzdehs",
+  "title": "赛博朋克酒保行动 已登录3DS",
+  "originalTitle": "赛博朋克酒保行动 已登录3DS",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "牧云foo",
+  "summary": "B 站公开视频记录了《赛博朋克酒保行动 已登录3DS》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1S72DzdEHs",
+      "title": "赛博朋克酒保行动 已登录3DS",
+      "author": "牧云foo",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1S72DzdEHs/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c862739033bf647121cdc8ae7eca54ecf31af90a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "牧云foo · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

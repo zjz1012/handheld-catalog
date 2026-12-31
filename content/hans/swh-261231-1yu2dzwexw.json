@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1yu2dzwexw",
+  "title": "三国志5官方安卓汉化测试版cn34",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《三国志5官方安卓汉化测试版cn34》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Yu2DzwExW",
+      "title": "【发布】三国志5官方安卓汉化测试版cn34",
+      "author": "Dirk童",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Yu2DzwExW/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/aa90bc24a8d3c3d3bff436e87d29f48937e9ba09.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Dirk童 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

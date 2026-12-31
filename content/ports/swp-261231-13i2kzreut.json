@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-13i2kzreut",
+  "title": "PSV 泰拉瑞亚1.4.6.2 移植版",
+  "originalTitle": "PSV 泰拉瑞亚1.4.6.2 移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "sjzh画",
+  "summary": "B 站公开视频记录了《PSV 泰拉瑞亚1.4.6.2 移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13i2kzrEUt",
+      "title": "PSV 泰拉瑞亚1.4.6.2 移植版",
+      "author": "sjzh画",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV13i2kzrEUt/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b09b0a86397542d95dbb7c9411e290bae08425eb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "sjzh画 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

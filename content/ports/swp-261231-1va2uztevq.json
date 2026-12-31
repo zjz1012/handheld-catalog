@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1va2uztevq",
+  "title": "辐射2",
+  "originalTitle": "辐射2",
+  "kind": "PortMaster 移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "woden3702",
+  "summary": "B 站公开视频记录了《辐射2》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PortMaster"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vA2UztEVq",
+      "title": "说好的五步计划一步干完俩！《辐射2》开源掌机版 v1.4.0 史诗大更：1998重锈复古UI重塑 + 157项声呐任务引导，下一步移植《辐射1》！",
+      "author": "woden3702",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1vA2UztEVq/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/89d68552f4abf1c9c7fdd9cc040056b81a0e3660.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "woden3702 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

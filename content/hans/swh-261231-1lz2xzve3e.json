@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1lz2xzve3e",
+  "title": "xbox360模拟器360 Bones（1.2）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《xbox360模拟器360 Bones（1.2）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Lz2xzvE3E",
+      "title": "xbox360模拟器360 Bones（1.2）汉化版发布具体更新内容请看视频介绍获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Lz2xzvE3E/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cce0878ef0b9344292b063ad2f43d21767afc381.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

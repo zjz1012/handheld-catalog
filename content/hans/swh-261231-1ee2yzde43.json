@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ee2yzde43",
+  "title": "psp游戏 烈焰同盟",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《psp游戏 烈焰同盟》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ee2yzDE43",
+      "title": "psp游戏 烈焰同盟 汉化版发布",
+      "author": "刮痧超人008",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1ee2yzDE43/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/dce4f18a0b0cdea5d9ef8ef990967ed8110fe969.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "刮痧超人008 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

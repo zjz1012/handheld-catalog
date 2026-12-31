@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ni2dzcegh",
+  "title": "PS1游戏汉化 心跳回忆2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1游戏汉化 心跳回忆2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ni2DzCEGh",
+      "title": "PS1游戏汉化  心跳回忆2  中文",
+      "author": "我看见海浪的声音",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1ni2DzCEGh/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2f95cb065d2c28cdbd5d99d6eae7c1574a0ac047.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我看见海浪的声音 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

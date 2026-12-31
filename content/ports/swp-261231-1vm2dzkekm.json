@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1vm2dzkekm",
+  "title": "星之卡比：镜之大迷宫3ds移植版",
+  "originalTitle": "星之卡比：镜之大迷宫3ds移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "里想奈Resona",
+  "summary": "B 站公开视频记录了《星之卡比：镜之大迷宫3ds移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1vm2DzKEkM",
+      "title": "【3DS汉化】星之卡比：镜之大迷宫3ds移植版",
+      "author": "里想奈Resona",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1vm2DzKEkM/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/05dcf2a807e7d1cbfa176267d9c5b22991335425.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "里想奈Resona · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

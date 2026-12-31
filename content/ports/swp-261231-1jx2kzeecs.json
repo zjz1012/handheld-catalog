@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261231-1jx2kzeecs",
+  "title": "超级马里奥64 GBA",
+  "originalTitle": "超级马里奥64 GBA",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "默默的春华秋实",
+  "summary": "B 站公开视频记录了《超级马里奥64 GBA》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jx2kzEECs",
+      "title": "GBA《超级马里奥64 GBA》游戏模拟器整合包，能运行是奇迹，画面是暴击，玩下去是勇气！Win11完美运行！",
+      "author": "默默的春华秋实",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1jx2kzEECs/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6ade3e1244cd63d7e52deab8ef5dc5c851515880.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "默默的春华秋实 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

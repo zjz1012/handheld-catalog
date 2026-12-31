@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ky2rz9eu5",
+  "title": "CDI原版 马里奥宾馆 林克邪恶之颜 塞尔达伽美隆之杖 塞尔达大",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《CDI原版 马里奥宾馆 林克邪恶之颜 塞尔达伽美隆之杖 塞尔达大》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kY2rz9Eu5",
+      "title": "CDI原版 马里奥宾馆 林克邪恶之颜 塞尔达伽美隆之杖 塞尔达大冒险 汉化发布",
+      "author": "吾知明",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1kY2rz9Eu5/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a75378ec4ce4d7a46d885de8cb31b00774289282.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "吾知明 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

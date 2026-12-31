@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1mp2qzselb",
+  "title": "PSP机动战士高达AGE领域加速+宇宙驱动 双版本简体中文汉化测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《PSP机动战士高达AGE领域加速+宇宙驱动 双版本简体中文汉化测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mP2QzsELb",
+      "title": "PSP机动战士高达AGE领域加速+宇宙驱动 双版本简体中文汉化测试发布",
+      "author": "ACG-29",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1mP2QzsELb/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e4ca6a002b1dab6ca3c5af12f2b4da67d2b42a11.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ACG-29 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

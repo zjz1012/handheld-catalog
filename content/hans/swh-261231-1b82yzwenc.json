@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1b82yzwenc",
+  "title": "BLEACH 三度幻影第十章剧情:松梨归队护廷十三队",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《BLEACH 三度幻影第十章剧情:松梨归队护廷十三队》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1B82yzWEnc",
+      "title": "【汉化】BLEACH 三度幻影第十章剧情:松梨归队护廷十三队",
+      "author": "A_Adam_Lee",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1B82yzWEnc/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5f9cf8a7b78b96d3fce4eee59a3c2622ab089a3f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "A_Adam_Lee · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

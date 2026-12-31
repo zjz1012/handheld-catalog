@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ee2yzdeyw",
+  "title": "大逃亡",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《大逃亡》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ee2yzDEYw",
+      "title": "ps 2冷门游戏《大逃亡》汉化版发布",
+      "author": "bluez1230",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1ee2yzDEYw/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/236e513c27173de628fd2b0b43cced47e256c280.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "bluez1230 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

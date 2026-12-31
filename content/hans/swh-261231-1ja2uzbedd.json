@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1ja2uzbedd",
+  "title": "NDS汉化 热斗！实况甲子园 中文测试",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《NDS汉化 热斗！实况甲子园 中文测试》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Ja2UzBEDD",
+      "title": "NDS汉化  热斗！实况甲子园   中文测试",
+      "author": "我看见海浪的声音",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Ja2UzBEDD/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/60721664d322c22f435dec3eba03bdf4a46de9b0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我看见海浪的声音 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261231-1sn2cz6e8m",
+  "title": "迷你忍者新版本汉化补丁发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《迷你忍者新版本汉化补丁发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Sn2Cz6E8m",
+      "title": "迷你忍者新版本汉化补丁发布",
+      "author": "我要开个必杀",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Sn2Cz6E8m/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f1878b56cae24ef5c968ee1bde9b67ce5f895f4a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我要开个必杀 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

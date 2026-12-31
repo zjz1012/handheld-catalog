@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261231-1cv2czcewb",
+  "title": "PS1转PSP格式 玛尔王国的人偶公主1 汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1转PSP格式 玛尔王国的人偶公主1 汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP",
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Cv2CzcEWb",
+      "title": "PS1转PSP格式 玛尔王国的人偶公主1 汉化版",
+      "author": "我迪迦在东北い",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Cv2CzcEWb/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/eae97c36b9432070741f39aa685e35ab4bd06b4b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我迪迦在东北い · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}
