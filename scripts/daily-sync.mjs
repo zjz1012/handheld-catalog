@@ -58,6 +58,9 @@ const REMAKE_KWS = [
 const NOISE_RE =
   /(仍未汉化|未汉化|搞笑日常|交流日常|沙雕|直播回放|开箱|教程|设置指南|转译器|模拟器发布|求资源|求助|盘点|排行|十款|新闻|爆料|资讯|预告片|宣传片|搬运|实况第\d+|流程攻略|通关|速通|全流程|结局|解说|杂谈|评测|对比|怎么选|史低|促销|喜加一|免费领取|AI重制|AI创作|概念片|假预告|Sans战|FNAF|玩具熊|基岩版|模组|皮肤MOD|学习版|直装|NSP\s*直装|单\s*APK|免费资源分享|资源分享|每日游戏分享|每日进度|骗局|全覆盖|2819款|松岛枫|野球拳|COSPLAY|恶搞喜剧|咒术回战|超自然|直播实况|开发日志|移植到一代运行|Switch二代独占|横评|转载|预告)/i;
 
+const AUTHOR_EXCLUDE = new Set(["知喵~"]);
+const DUOPLAY_BILI_URL = "https://raw.githubusercontent.com/Senmo996/DuoPlay/main/data/bilibili.json";
+
 const RISK_RE =
   /(血腥|腐尸|杀人|凶杀|自杀|虐杀|尸体|死神|死亡|杀死|杀戮|杀手|暗杀|屠杀|罪恶都市|GTA|侠盗猎车|黑帮|毒枭|毒品|赌博|麻将|色情|成人|18禁|调教|裸|脱衣|性|希特勒|纳粹|Nazi|日本|台湾|香港|政治|革命|战争|恐怖|惊悚|恶魔|地狱|僵尸|丧尸|鬼|诅咒|破解|盗版|网盘|免费分享|资源包|修改器|金手指|外挂|NSP直装|打包版|私信|进击的巨人|动物森友会|卧槽|牛逼|他妈|傻逼)/i;
 
@@ -128,10 +131,11 @@ function cleanTitle(raw) {
         .replace(/『[^』]*』/g, " ")
         .replace(/#\S+/g, " ")
         .replace(/[｜|].*$/g, "")
-        .replace(/(正式发布|震撼发布|免费发布|试玩发布|汉化版发布|汉化发布|中文版来了|实机演示|实机试玩|优化版|效果演示).*$/g, "")
+        .replace(/(正式发布|震撼发布|免费发布|试玩发布|完全汉化版|汉化版发布|汉化发布|中文版来了|实机演示|实机试玩|优化版|效果演示).*$/g, "")
         .replace(/\s+/g, " ")
         .trim();
   t = t.replace(/^[，。！!？?\-—:：\s]+|[，。！!？?\-—:：\s]+$/g, "").trim();
+  t = t.replace(/(完全|汉化|中文|移植)$/, (m) => (t.length > 5 ? "" : m)).trim();
   if (t.length > 32) t = t.slice(0, 32).trim();
   return t || raw.slice(0, 28).trim();
 }
@@ -180,7 +184,7 @@ async function scanBucket(kws, bucket, existing, seen, state) {
         const title = decodeHtml(item.title);
         const author = item.author || "";
         const pic = item.pic?.startsWith("//") ? `https:${item.pic}` : item.pic || "";
-        if (!pic || title.length < 4) continue;
+        if (!pic || title.length < 4 || AUTHOR_EXCLUDE.has(author.trim())) continue;
         if (NOISE_RE.test(title) || RISK_RE.test(title) || RISK_RE.test(author)) continue;
         if (bucket === "port" && !/(移植|重编译|反编译|PortMaster|Ports|裸眼3D)/i.test(title)) continue;
         if (bucket === "hans" && !/(汉化|中文|配音)/i.test(title)) continue;
@@ -210,6 +214,7 @@ async function scanWatchUps(existing, seen, state) {
   const cfg = JSON.parse(fs.readFileSync(watchUpsPath, "utf8"));
   const found = [];
   for (const up of cfg.ups || []) {
+    if (AUTHOR_EXCLUDE.has(up.name)) continue;
     const list = await fetchPage(up.name, 1, state);
     if (!list) continue;
     for (const item of list) {
@@ -233,6 +238,7 @@ async function scanWatchUps(existing, seen, state) {
         play: Number(item.play || 0),
         pubdate: new Date(ts * 1000).toISOString().slice(0, 10),
         pic,
+        dualScreenHint: /双屏|下屏|3DS|NDS|RG\s*DS|RP\s*DUO|Thor|Duo/i.test(title),
       });
     }
     await new Promise((r) => setTimeout(r, 160));
@@ -240,7 +246,58 @@ async function scanWatchUps(existing, seen, state) {
   return found;
 }
 
-console.log(`🔍 开始每日增量扫库（窗口: 最近 ${HOURS} 小时 / >= ${cutoffDate}，每词最多 ${MAX_PAGES} 页）...`);
+async function scanDuoPlayLeads(existing, seen) {
+  const found = [];
+  let list = [];
+  try {
+    const res = await fetch(DUOPLAY_BILI_URL, { headers: { "User-Agent": UA } });
+    if (!res.ok) return found;
+    list = await res.json();
+    if (!Array.isArray(list)) return found;
+  } catch {
+    console.log("⚠️ DuoPlay 线索源暂时不可达，已跳过（不影响 B 站主扫库）");
+    return found;
+  }
+
+  for (const lead of list) {
+    const bvid = lead?.bv;
+    if (!bvid || existing.has(bvid) || seen.has(bvid)) continue;
+    if (AUTHOR_EXCLUDE.has((lead.author || "").trim())) continue;
+    if (lead.category === "使用教程") continue;
+    try {
+      const r = await fetch(`https://api.bilibili.com/x/web-interface/view?bvid=${bvid}`, {
+        headers: { "User-Agent": UA, Referer: "https://www.bilibili.com/" },
+      });
+      const j = await r.json();
+      const d = j?.data;
+      if (!d || !d.bvid || !d.pic) continue;
+      const author = (d.owner?.name || lead.author || "").trim();
+      if (AUTHOR_EXCLUDE.has(author)) continue;
+      const title = (d.title || lead.title || "").trim();
+      if (!title || NOISE_RE.test(title) || RISK_RE.test(title) || RISK_RE.test(author)) continue;
+      let bucket = "port";
+      if (/重制|重置/i.test(title) && !/移植/.test(title)) bucket = "remake";
+      else if (lead.category === "汉化适配" || (/汉化/i.test(title) && !/移植/.test(title))) bucket = "hans";
+      seen.add(bvid);
+      found.push({
+        bucket,
+        bvid: d.bvid,
+        title,
+        author,
+        play: Number(d.stat?.view || 0),
+        pubdate: d.pubdate ? new Date(d.pubdate * 1000).toISOString().slice(0, 10) : cutoffDate,
+        pic: d.pic.replace(/^http:\/\//, "https://"),
+        dualScreenHint: true,
+      });
+      await new Promise((res) => setTimeout(res, 120));
+    } catch {
+      // skip single failure
+    }
+  }
+  return found;
+}
+
+console.log(`🔍 开始三路混合增量扫库（窗口: 最近 ${HOURS} 小时 / >= ${cutoffDate}，每词最多 ${MAX_PAGES} 页）...`);
 
 const existing = loadExistingBvids();
 const seen = new Set();
@@ -257,8 +314,10 @@ const pHits = await scanBucket(PORT_KWS, "port", existing, seen, state);
 const hHits = await scanBucket(HANS_KWS, "hans", existing, seen, state);
 const rHits = await scanBucket(REMAKE_KWS, "remake", existing, seen, state);
 const uHits = await scanWatchUps(existing, seen, state);
+const dHits = await scanDuoPlayLeads(existing, seen);
 
-const allNew = [...pHits, ...hHits, ...rHits, ...uHits];
+const kwTotal = pHits.length + hHits.length + rHits.length;
+const allNew = [...pHits, ...hHits, ...rHits, ...uHits, ...dHits];
 const dateTag = new Date().toISOString().slice(2, 10).replace(/-/g, "");
 
 const batch = fs.existsSync(newBatchPath)
@@ -292,7 +351,7 @@ for (const item of allNew) {
       knownIssues: [],
       deviceSlugs: [],
       systems,
-      dualScreenRelevant: systems.includes("3DS") || systems.includes("NDS"),
+      dualScreenRelevant: Boolean(item.dualScreenHint) || systems.includes("3DS") || systems.includes("NDS") || /双屏|RG\s*DS|RP\s*DUO|Thor/i.test(item.title),
       videos: [{ bvid: item.bvid, title: item.title, author: item.author, published: item.pubdate, url: `https://www.bilibili.com/video/${item.bvid}/`, why: "掌机移植实测与更新记录", coverUrl: item.pic }],
       sources: [{ label: "B站公开视频", detail: `${item.author} · ${item.pubdate}` }],
       updated: item.pubdate,
@@ -315,7 +374,7 @@ for (const item of allNew) {
       notes: [],
       deviceSlugs: [],
       systems,
-      dualScreenRelevant: systems.includes("3DS") || systems.includes("NDS"),
+      dualScreenRelevant: Boolean(item.dualScreenHint) || systems.includes("3DS") || systems.includes("NDS") || /双屏|RG\s*DS|RP\s*DUO|Thor/i.test(item.title),
       videos: [{ bvid: item.bvid, title: item.title, author: item.author, published: item.pubdate, url: `https://www.bilibili.com/video/${item.bvid}/`, why: "汉化发布与实机演示", coverUrl: item.pic }],
       sources: [{ label: "B站公开视频", detail: `${item.author} · ${item.pubdate}` }],
       updated: item.pubdate,
@@ -346,7 +405,7 @@ for (const item of allNew) {
       notes: [],
       deviceSlugs: [],
       systems,
-      dualScreenRelevant: systems.includes("3DS") || systems.includes("NDS"),
+      dualScreenRelevant: Boolean(item.dualScreenHint) || systems.includes("3DS") || systems.includes("NDS") || /双屏|RG\s*DS|RP\s*DUO|Thor/i.test(item.title),
       videos: [{ bvid: item.bvid, title: item.title, author: item.author, published: item.pubdate, url: `https://www.bilibili.com/video/${item.bvid}/`, why: `${kind}实机演示与发布记录`, coverUrl: item.pic }],
       sources: [{ label: "B站公开视频", detail: `${item.author} · ${item.pubdate}` }],
       updated: item.pubdate,
@@ -358,7 +417,8 @@ for (const item of allNew) {
 }
 
 const totalAdded = added.ports.length + added.hans.length + added.remakes.length;
-console.log(`\n📊 扫库完成：新增 ${totalAdded} 条（移植 ${added.ports.length} / 汉化 ${added.hans.length} / 重制 ${added.remakes.length}）`);
+console.log(`\n📊 三路混合扫库完成：新增 ${totalAdded} 条（移植 ${added.ports.length} / 汉化 ${added.hans.length} / 重制 ${added.remakes.length}）`);
+console.log(`   来源分布：B站关键词 ${kwTotal} 条 | 重点UP专项 ${uHits.length} 条 | DuoPlay双屏线索 ${dHits.length} 条`);
 
 if (totalAdded > 0) {
   fs.writeFileSync(newBatchPath, `${JSON.stringify(batch, null, 2)}\n`);
