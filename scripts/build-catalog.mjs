@@ -174,6 +174,11 @@ function expandPortDeviceSlugs(entry) {
     return [...raw];
   }
 
+  // BananaOS ports target the listed devices, not the entire Linux handheld family.
+  if (entry.kind === "开源引擎移植" && raw.size > 0 && /\bBananaOS\b/i.test(systemsText)) {
+    return [...raw];
+  }
+
   // 5. Open-source engine / recompilation ports: distinguish PC vs Android vs Linux
   const isPcPort = /steam deck|rog ally|steamos|windows|pc/i.test(`${systemsText} ${titleText}`);
   const isAndroidPort = /android|安卓/i.test(systemsText) && !/linux/i.test(systemsText);

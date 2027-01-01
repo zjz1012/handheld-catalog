@@ -3,22 +3,24 @@
   "title": "仙剑奇侠传四 RGDS 双屏移植版",
   "originalTitle": "OpenPAL4-RGDS",
   "kind": "开源引擎移植",
-  "status": "实测可玩",
+  "status": "可玩",
   "fileNeed": "需自备正版文件",
   "porter": "Jimowo",
-  "summary": "基于开源引擎 OpenPAL4 的《仙剑奇侠传四》RG DS 双屏移植版，支持上屏游玩、下屏查看实时地图，需自备正版游戏数据。",
+  "summary": "基于 OpenPAL4 的非官方移植。探索时上屏显示游戏画面，下屏显示地图和七键助手。轻触地图可切换区域全图和近景图，点按快捷键可打开装备、技能、任务等菜单。",
   "requirements": [
-    "面向 Anbernic RG DS / RG DS Plus 双屏开源掌机适配，支持上下双屏联动。",
-    "需自备原版正版游戏数据文件。"
+    "实测机型为 RG DS 标准版，运行 BananaOS 0.8.1（ARM64），内核须为 7.2.7-banana。",
+    "需自备正版《仙剑奇侠传四》PC 版的完整 gamedata 目录，并准备 OpenPAL4 高清界面包 1.0.0。"
   ],
   "knownIssues": [
-    "具体运行帧率与版本迭代进展请以 B 站原视频及作者开源项目动态为准。"
+    "对话、剧情、战斗和菜单期间，下屏助手会暂停响应，回到探索后恢复。",
+    "按 R3 可将上屏画面镜像到下屏并启用虚拟鼠标，再按一次返回七键助手。",
+    "作者仅在 RG DS 标准版上实测，RG DS Plus 和其他内核版本的兼容性尚未确认。"
   ],
   "deviceSlugs": [
     "rg-ds"
   ],
   "systems": [
-    "Linux 开源掌机"
+    "BananaOS 0.8.1"
   ],
   "dualScreenRelevant": true,
   "genres": [
@@ -39,7 +41,12 @@
     {
       "label": "B站公开视频",
       "detail": "Jimowo · 2026-12-29"
+    },
+    {
+      "label": "OpenPAL4-RGDS 项目说明",
+      "detail": "jimowo/OpenPAL4-RGDS 的 README 记录了实测系统、双屏操作和游戏数据要求。",
+      "url": "https://github.com/jimowo/OpenPAL4-RGDS"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2027-01-01"
 }
