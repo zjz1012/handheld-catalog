@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv12t2azte5k",
+  "title": "SD快打HD-2D无双觉醒版",
+  "originalTitle": "SD快打HD-2D无双觉醒版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "K说数码游戏推荐",
+  "summary": "B 站公开视频记录了《SD快打HD-2D无双觉醒版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12t2azTE5K",
+      "title": "安卓《SD快打HD-2D无双觉醒版》游戏介绍：新增角色青岚、无双觉醒系统与BOSS混战模式的FC经典SD快打旋风横版动作游戏的HD-2D同人重制游戏",
+      "author": "K说数码游戏推荐",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV12t2azTE5K/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d1f0d8937824765b1c89bb18f7c57cba94edaf3f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "K说数码游戏推荐 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

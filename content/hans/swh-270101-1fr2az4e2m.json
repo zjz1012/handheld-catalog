@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1fr2az4e2m",
+  "title": "NDS白金光汉化演示",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS白金光汉化演示》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1fr2az4E2M",
+      "title": "NDS白金光汉化演示",
+      "author": "宠物王国-埃索斯",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1fr2az4E2M/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f763447b30dfe7076d35f838a3351f2ec2488bfe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "宠物王国-埃索斯 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

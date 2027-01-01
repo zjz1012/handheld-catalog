@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1712azreyd",
+  "title": "PS2《机动战士高达SEED DESTINY 联合vs扎夫特II",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS2《机动战士高达SEED DESTINY 联合vs扎夫特II》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1712azREyd",
+      "title": "【SFの隆盛君】PS2《机动战士高达SEED DESTINY 联合vs扎夫特II:P.L.U.S.》（汉化版） 过场CG/插画/角色图鉴集",
+      "author": "SFの隆盛君",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1712azREyd/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6ab2aedc96b573251de672952af8e6e11a01f34f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "SFの隆盛君 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

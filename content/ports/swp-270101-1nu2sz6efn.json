@@ -1,0 +1,36 @@
+{
+  "slug": "swp-270101-1nu2sz6efn",
+  "title": "怪物猎人GU",
+  "originalTitle": "怪物猎人GU",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "杰瑞大湿兄",
+  "summary": "B 站公开视频记录了《怪物猎人GU》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nU2sz6EFN",
+      "title": "PSV移植NS版本MHGU《怪物猎人GU》进展情况",
+      "author": "杰瑞大湿兄",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1nU2sz6EFN/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5a62cfb284202abce2fecd78e12f650dbcc715f2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "杰瑞大湿兄 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1pz2ezbexz",
+  "title": "IsLand Days/日在海岛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《IsLand Days/日在海岛》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Pz2ezBExz",
+      "title": "【汉化发布】3DS《IsLand Days/日在海岛》AI汉化发布",
+      "author": "芙兰几木露",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1Pz2ezBExz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a05b78583ac9b9a731ce6d28efcfefd226df54bb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "芙兰几木露 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

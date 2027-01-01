@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1792szke8f",
+  "title": "吞食孔明传 Switch 移植测试版 累计更新演示视频（v0.1",
+  "originalTitle": "吞食孔明传 Switch 移植测试版 累计更新演示视频（v0.1",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "硬币多我也烦恼",
+  "summary": "B 站公开视频记录了《吞食孔明传 Switch 移植测试版 累计更新演示视频（v0.1》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1792szKE8F",
+      "title": "吞食孔明传 Switch 移植测试版 累计更新演示视频（v0.1.8）",
+      "author": "硬币多我也烦恼",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1792szKE8F/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/af1059346375ba7397e6ef1399b19e4964a60c3c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "硬币多我也烦恼 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

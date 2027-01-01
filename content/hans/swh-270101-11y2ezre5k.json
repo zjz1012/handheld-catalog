@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-11y2ezre5k",
+  "title": "龙之力量1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《龙之力量1》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11Y2ezrE5K",
+      "title": "PS2《龙之力量1》完美汉化版发布，祝 老玩家们元旦快乐！",
+      "author": "游公子",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV11Y2ezrE5K/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5b338f4d6d87fffb5aeb2825be549274368ba8ec.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游公子 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

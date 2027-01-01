@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1x22xzfeeq",
+  "title": "PS3 乐高霍比特人",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS3 乐高霍比特人》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1X22xzfEeq",
+      "title": "PS3 乐高霍比特人 汉化发布",
+      "author": "mr76",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1X22xzfEeq/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/00e1bab420bea18571a5e6da89db0b063813da45.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "mr76 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

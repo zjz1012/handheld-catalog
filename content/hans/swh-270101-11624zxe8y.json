@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-11624zxe8y",
+  "title": "变形金刚2：卷土重来",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《变形金刚2：卷土重来》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11624zXE8y",
+      "title": "【PS3汉化】《变形金刚2：卷土重来》（2009年6月23日--汉化2026年12月19日）",
+      "author": "小哈的怀旧游戏",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV11624zXE8y/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6fffaf913e309f35587dea5308b7d2ec9c88691b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小哈的怀旧游戏 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

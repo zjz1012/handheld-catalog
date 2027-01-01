@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1vc2dzqe1w",
+  "title": "NDS游戏 AI汉化 圣痛日版简体",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS游戏 AI汉化 圣痛日版简体》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1vc2DzqE1W",
+      "title": "NDS游戏 AI汉化 圣痛日版简体中文",
+      "author": "天使种子",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1vc2DzqE1W/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/23f9783852d1cdec4b8814396c27c90863117e25.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "天使种子 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

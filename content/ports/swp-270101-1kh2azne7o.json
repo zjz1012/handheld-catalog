@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1kh2azne7o",
+  "title": "Switch2 kaiHEN玩1080p 移植版（战神3）杀哈迪",
+  "originalTitle": "Switch2 kaiHEN玩1080p 移植版（战神3）杀哈迪",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "任天堂索尼老玩家来了",
+  "summary": "B 站公开视频记录了《Switch2 kaiHEN玩1080p 移植版（战神3）杀哈迪》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Kh2azNE7o",
+      "title": "Switch2 kaiHEN玩1080p 移植版（战神3）杀哈迪斯了",
+      "author": "任天堂索尼老玩家来了",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1Kh2azNE7o/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/061b1653ae9460f296bde33021106c3fd01c0efe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "任天堂索尼老玩家来了 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

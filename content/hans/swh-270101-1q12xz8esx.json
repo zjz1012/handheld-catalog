@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1q12xz8esx",
+  "title": "火焰纹章 叛乱传奇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《火焰纹章 叛乱传奇》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Q12xz8ESx",
+      "title": "【汉化发布】火焰纹章 叛乱传奇 汉化发布",
+      "author": "不义愚者不笑",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1Q12xz8ESx/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f6b2ea90abd89bb3368552b3b0244a09d06afccc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "不义愚者不笑 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

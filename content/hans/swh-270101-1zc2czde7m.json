@@ -1,0 +1,34 @@
+{
+  "slug": "swh-270101-1zc2czde7m",
+  "title": "PS1转PSP格式 彩京 打击者1945 II 汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1转PSP格式 彩京 打击者1945 II 汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP",
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zC2CzdE7m",
+      "title": "PS1转PSP格式 彩京 打击者1945 II 汉化版",
+      "author": "我迪迦在东北い",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1zC2CzdE7m/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ba62c3492944b2ec84d5f51e56086f4a26dafc91.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我迪迦在东北い · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1xd2hzaeag",
+  "title": "3DS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《3DS》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1xD2hzaEag",
+      "title": "3DS汉化发布【RPG制作大师Fes】在3ds上创作属于你的RPG故事吧～",
+      "author": "欧米伽先生",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1xD2hzaEag/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/aa72996fb2a6b14af81d7a54a35da2440563105e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "欧米伽先生 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

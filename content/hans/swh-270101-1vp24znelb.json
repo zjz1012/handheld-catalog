@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1vp24znelb",
+  "title": "太平洋空战英雄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《太平洋空战英雄》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vp24zNELb",
+      "title": "【PS2汉化发布】每个男人都有一个空军梦：《太平洋空战英雄》中文版",
+      "author": "cslrxyz",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1vp24zNELb/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/279a32e5f2f02dcddadd9eb7f7c705ccf2dc7055.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "cslrxyz · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

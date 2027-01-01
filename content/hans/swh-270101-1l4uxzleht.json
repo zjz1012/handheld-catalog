@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1l4uxzleht",
+  "title": "新光神话",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《新光神话》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1L4UXzLEht",
+      "title": "3DS游戏《新光神话》2026年普通话配音补丁",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1L4UXzLEht/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/70d35f5f55e7e058d51741f10e4f1e4154a6082a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

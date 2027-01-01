@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1qb2szbevd",
+  "title": "SD快打旋风，HD2D重制版，安卓+PC双端",
+  "originalTitle": "SD快打旋风，HD2D重制版，安卓+PC双端",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "INK移植游戏",
+  "summary": "B 站公开视频记录了《SD快打旋风，HD2D重制版，安卓+PC双端》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Qb2SzbEvd",
+      "title": "SD快打旋风，HD2D重制版，安卓+PC双端！ #快打旋风 #童年回忆游戏 #pc游戏 #单机游戏 #怀旧游戏经典游戏",
+      "author": "INK移植游戏",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1Qb2SzbEvd/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8fb9486f75395d6aac40eb7806a5528960d2d4eb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "INK移植游戏 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

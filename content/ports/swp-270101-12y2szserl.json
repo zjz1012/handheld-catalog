@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-12y2szserl",
+  "title": "完整移植到3DS！马力欧奥德赛自制版实机流畅得像飞",
+  "originalTitle": "完整移植到3DS！马力欧奥德赛自制版实机流畅得像飞",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "声译看世界",
+  "summary": "B 站公开视频记录了《完整移植到3DS！马力欧奥德赛自制版实机流畅得像飞》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV12Y2szSErL",
+      "title": "[双语]完整移植到3DS！马力欧奥德赛自制版实机流畅得像飞",
+      "author": "声译看世界",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV12Y2szSErL/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2324fcc904de068a32efe1e020f3865990fd6350.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "声译看世界 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

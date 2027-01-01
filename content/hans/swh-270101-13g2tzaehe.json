@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-13g2tzaehe",
+  "title": "义气：荣誉之战",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《义气：荣誉之战》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13g2tzAEhe",
+      "title": "【2026跨年大礼】PS2《义气：荣誉之战》v2.0 整合方块键攻击＋《X档案：反抗或服从》v7.0 最终完美汉化补丁发布！",
+      "author": "Michael景宁的游戏频道",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV13g2tzAEhe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/45224aa7059e3b0424220a58cc67de804926e2d2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Michael景宁的游戏频道 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

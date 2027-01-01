@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1rg24zve4h",
+  "title": "蝙蝠侠动画系列",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《蝙蝠侠动画系列》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rg24zVE4h",
+      "title": "GB《蝙蝠侠动画系列》汉化发布",
+      "author": "哈士奇狸克",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1rg24zVE4h/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fd72b4e98b1fbdd64a119bf08a16c0a359496816.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "哈士奇狸克 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

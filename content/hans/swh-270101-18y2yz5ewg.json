@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-18y2yz5ewg",
+  "title": "不可思议的海之娜蒂亚",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《不可思议的海之娜蒂亚》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18y2Yz5EWG",
+      "title": "FC游戏《不可思议的海之娜蒂亚》《海底两万里》《蓝宝石之谜》汉化试玩",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV18y2Yz5EWG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7845a01032a4efa7b549f66a06877a71718caa23.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

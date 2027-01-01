@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1dmstz5edo",
+  "title": "天使之翼VS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《天使之翼VS》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1dMStz5EDo",
+      "title": "2026年GB汉化游戏《天使之翼VS》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1dMStz5EDo/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4390928ecd1334c2d0b299fa2e86ce956cfc43a7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

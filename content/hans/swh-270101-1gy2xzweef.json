@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1gy2xzweef",
+  "title": "WII 牧场物语：欢欣雀跃的动物进行曲",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《WII 牧场物语：欢欣雀跃的动物进行曲》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Gy2xzwEeF",
+      "title": "【汉化游戏推荐】WII 牧场物语：欢欣雀跃的动物进行曲 汉化发布中！已更新1.0版（BY:家在矿石镇汉化组）",
+      "author": "雪之舞神",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Gy2xzwEeF/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b51e955dadee9f20263e7b7e38ba11da31b12c7f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "雪之舞神 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

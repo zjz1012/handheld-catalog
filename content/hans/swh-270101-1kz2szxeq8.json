@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1kz2szxeq8",
+  "title": "疯狂兔子大混战",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《疯狂兔子大混战》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Kz2SzXEQ8",
+      "title": "【3ds AI汉化】疯狂兔子大混战",
+      "author": "Dana_Jill",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Kz2SzXEQ8/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6b3d9d1bbdce81036dd19ed6f9f3113774e85fe2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Dana_Jill · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

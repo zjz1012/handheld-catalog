@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1tz2xzpez5",
+  "title": "超凡蜘蛛侠2",
+  "originalTitle": "超凡蜘蛛侠2",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "油焖虾球",
+  "summary": "B 站公开视频记录了《超凡蜘蛛侠2》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TZ2xzpEZ5",
+      "title": "Switch移植《超凡蜘蛛侠2》全DLC汉化-1.1优化版 60插帧画面优化等",
+      "author": "油焖虾球",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1TZ2xzpEZ5/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ba4f7ab7a8724389ad66865251980b3725b88682.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "油焖虾球 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

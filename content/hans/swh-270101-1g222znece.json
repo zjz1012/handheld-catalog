@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1g222znece",
+  "title": "生化危机爆发更新发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《生化危机爆发更新发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1G222znEcE",
+      "title": "【汉化更新】生化危机爆发更新发布",
+      "author": "OMEGA_草薙",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1G222znEcE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6e11e35db8b4aeaeb176963bb3d26a52c25be407.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "OMEGA_草薙 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

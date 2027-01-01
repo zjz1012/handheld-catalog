@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1ddstz1eud",
+  "title": "哆啦A梦2动物行星传说",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《哆啦A梦2动物行星传说》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1dDStz1EuD",
+      "title": "2026年GB汉化游戏《哆啦A梦2动物行星传说》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1dDStz1EuD/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/52746d6f14de39647d6fe27e8fcd713c4a080e0f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

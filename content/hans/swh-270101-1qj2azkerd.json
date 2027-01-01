@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1qj2azkerd",
+  "title": "黄金太阳失落的时代",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《黄金太阳失落的时代》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QJ2azkErd",
+      "title": "《黄金太阳失落的时代》增补汉化版发布",
+      "author": "罗伊sd",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1QJ2azkErd/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ecc5b1c31e5a1aa56b6a95f0d9600bec77eabbc1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "罗伊sd · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

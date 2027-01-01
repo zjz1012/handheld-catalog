@@ -1,0 +1,36 @@
+{
+  "slug": "swp-270101-1yt2tznesw",
+  "title": "我已起飞！！！😡😤 PC移植 爆炸升级",
+  "originalTitle": "我已起飞！！！😡😤 PC移植 爆炸升级",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "木木小法师DX",
+  "summary": "B 站公开视频记录了《我已起飞！！！😡😤 PC移植 爆炸升级》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YT2tzNEsW",
+      "title": "我已起飞！！！😡😤 【PS3 山脊赛车7】 PC移植 爆炸升级！",
+      "author": "木木小法师DX",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1YT2tzNEsW/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8cd1047466e48244a99649188b7f38080f4b5060.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "木木小法师DX · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

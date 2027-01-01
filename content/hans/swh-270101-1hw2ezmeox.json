@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1hw2ezmeox",
+  "title": "茶茶丸之大冒险",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《茶茶丸之大冒险》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hW2ezmEoX",
+      "title": "FC《茶茶丸之大冒险》简繁汉化发布｜忍者茶茶丸君二代",
+      "author": "曲谱0",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1hW2ezmEoX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dd05b19a58b2665af18b51fc048594d1e4db4ac1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "曲谱0 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

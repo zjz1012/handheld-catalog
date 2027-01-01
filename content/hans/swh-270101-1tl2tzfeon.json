@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1tl2tzfeon",
+  "title": "洛克人X3 光剑计划 5.0",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《洛克人X3 光剑计划 5.0》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tL2tzfEon",
+      "title": "【SFC汉化】三十年遗憾彻底圆梦！《洛克人X3 光剑计划 5.0》简体中文R026+MSU-1全功能实机演示（8招光剑技/11项修Bug/32位动画与CD原声）",
+      "author": "SPACE0",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1tL2tzfEon/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fa90639705d9bec00501f3685bac5097cc2d771a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "SPACE0 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

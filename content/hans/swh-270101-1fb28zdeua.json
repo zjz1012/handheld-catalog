@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1fb28zdeua",
+  "title": "玉桂狗弹珠 转转甜点乐园 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《玉桂狗弹珠 转转甜点乐园 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1fB28zDEuA",
+      "title": "玉桂狗弹珠 转转甜点乐园 CO汉化组 汉化版实测｜玉桂狗自己就是弹珠，翅膀挡板吹气救球",
+      "author": "NDS测试员",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1fB28zDEuA/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1c179cad5b2be3562a93a2ff6786b4d3c4242b74.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

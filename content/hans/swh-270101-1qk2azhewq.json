@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1qk2azhewq",
+  "title": "里见八犬传 八珠之记",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《里见八犬传 八珠之记》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1qK2azHEWq",
+      "title": "PSP AI汉化《里见八犬传 八珠之记》",
+      "author": "黑莓cute",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1qK2azHEWq/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5a66d8f81e91758d2f7aa47d4ddc5d806ce4dbbf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "黑莓cute · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

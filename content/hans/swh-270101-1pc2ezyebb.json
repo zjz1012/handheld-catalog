@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1pc2ezyebb",
+  "title": "3DS汉化 金色琴弦3 全语言版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《3DS汉化 金色琴弦3 全语言版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1pc2ezYEbb",
+      "title": "3DS汉化 金色琴弦3 全语言版　完全汉化版",
+      "author": "迷雾ppp",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1pc2ezYEbb/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f65a5254b1676f8e0314371198d70009a344d531.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "迷雾ppp · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

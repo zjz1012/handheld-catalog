@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1y12xzhemx",
+  "title": "洛克人X5合集版高清字体汉化+觉醒杰洛mod更新 测试发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《洛克人X5合集版高清字体汉化+觉醒杰洛mod更新 测试发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Y12xzhEMx",
+      "title": "洛克人X5合集版高清字体汉化+觉醒杰洛mod更新 测试发布",
+      "author": "变形斗士阿姆罗",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Y12xzhEMx/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/55dcd03d8af98c99edf35780a35a87c0877d9971.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "变形斗士阿姆罗 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

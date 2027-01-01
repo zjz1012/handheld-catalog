@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1z324zkejy",
+  "title": "AKB48+Me",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《AKB48+Me》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1z324zkEjy",
+      "title": "【机翻汉化发布】《AKB48+Me》3DSai汉化版（安卓模拟器）",
+      "author": "某某ck",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1z324zkEjy/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ca9b71d03963e2d52c6a21ca6abc13f45568ec75.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "某某ck · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1se2azaexp",
+  "title": "花生模拟器0.23汉化版，整合游戏适配包和老鱼汉化排版30款下屏",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《花生模拟器0.23汉化版，整合游戏适配包和老鱼汉化排版30款下屏》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1se2azAEXP",
+      "title": "花生模拟器0.23汉化版，整合游戏适配包和老鱼汉化排版30款下屏插件！",
+      "author": "爱折腾的老鱼",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1se2azAEXP/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/659cc5d364882432c8472251d84fddf7cc99479b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱折腾的老鱼 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

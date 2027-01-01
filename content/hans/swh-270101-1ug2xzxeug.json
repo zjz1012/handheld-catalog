@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1ug2xzxeug",
+  "title": "大金刚 94",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《大金刚 94》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ug2xzxEUg",
+      "title": "【GB汉化】《大金刚 94》简体中文测试版 v1.2.4 发布！101关殿堂级动作解谜神作",
+      "author": "Deloo",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1ug2xzxEUg/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/eac5632b74acc28ed620c58da4349a3aa0a19b26.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Deloo · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

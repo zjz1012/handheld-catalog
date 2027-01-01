@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1oj24zuevk",
+  "title": "阴阴森森的同人游戏 三角符文：漩涡",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《阴阴森森的同人游戏 三角符文：漩涡》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oj24zuEvK",
+      "title": "阴阴森森的同人游戏 三角符文：漩涡 汉化发布！【汉化|三角符文：漩涡】（震撼首发）",
+      "author": "WasneetPotato",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1oj24zuEvK/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/78357ec36fc52142344a2dd2f2f4447c0ba6b91f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "WasneetPotato · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

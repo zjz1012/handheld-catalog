@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1uw2ezmebc",
+  "title": "psp游戏 斯巴达300勇士：光辉进军",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《psp游戏 斯巴达300勇士：光辉进军》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uW2ezmEBc",
+      "title": "psp游戏 斯巴达300勇士：光辉进军 汉化版发布",
+      "author": "刮痧超人008",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1uW2ezmEBc/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ef3d7fd4656334b177431ca0afe9521036e05c4e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "刮痧超人008 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

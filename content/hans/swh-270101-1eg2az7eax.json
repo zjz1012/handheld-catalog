@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1eg2az7eax",
+  "title": "洛克人关卡制作大赛3 - 汉化版 现已发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《洛克人关卡制作大赛3 - 汉化版 现已发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eG2az7Eax",
+      "title": "【汉化】洛克人关卡制作大赛3 - 汉化版 现已发布",
+      "author": "漂浮的白云",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1eG2az7Eax/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6998af8a30660509a357360c93dc4c1b64569730.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "漂浮的白云 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

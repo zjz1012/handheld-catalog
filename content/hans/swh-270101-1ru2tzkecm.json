@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1ru2tzkecm",
+  "title": "丽人保镖",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《丽人保镖》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RU2tzKEcm",
+      "title": "GBA《丽人保镖》中文版/汉化版 试玩",
+      "author": "RPGMaker素材",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1RU2tzKEcm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5a76d2dea3f2027ff842dd344069cace12b8fdcf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "RPGMaker素材 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

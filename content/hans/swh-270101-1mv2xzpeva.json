@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1mv2xzpeva",
+  "title": "汪达尔之心2天上之门",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《汪达尔之心2天上之门》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1MV2xzpEVA",
+      "title": "《汪达尔之心2天上之门》汉化发布",
+      "author": "暗云Leon",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1MV2xzpEVA/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6a2ffa2140622da6aa42326281fc31fc32e22cf2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "暗云Leon · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

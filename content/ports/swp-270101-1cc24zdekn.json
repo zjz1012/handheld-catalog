@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1cc24zdekn",
+  "title": "吞食天地2·诸葛孔明传",
+  "originalTitle": "吞食天地2·诸葛孔明传",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "语安月月鸟",
+  "summary": "B 站公开视频记录了《吞食天地2·诸葛孔明传》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1CC24zDEkN",
+      "title": "童年经典再进化！《吞食天地2·诸葛孔明传》New 3DS HD-2D移植增强版正式亮相！",
+      "author": "语安月月鸟",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1CC24zDEkN/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fc9deba363240bda426d055d62726dcf05c0fc8b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "语安月月鸟 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

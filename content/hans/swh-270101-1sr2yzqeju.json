@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1sr2yzqeju",
+  "title": "三国志5 安卓汉化测试版cn76",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《三国志5 安卓汉化测试版cn76》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sR2YzqEJU",
+      "title": "【发布】三国志5 安卓汉化测试版cn76",
+      "author": "Dirk童",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1sR2YzqEJU/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6dd469fc818529a25baa978ab012335e8a8be89e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Dirk童 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

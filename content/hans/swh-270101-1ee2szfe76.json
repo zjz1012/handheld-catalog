@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1ee2szfe76",
+  "title": "NDS游戏 秘境探险队",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS游戏 秘境探险队》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1eE2szFE76",
+      "title": "NDS游戏 秘境探险队 汉化版发布",
+      "author": "白猪天子",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1eE2szFE76/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/190702123d5c4903d5dd962db366d70e8821bf5f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

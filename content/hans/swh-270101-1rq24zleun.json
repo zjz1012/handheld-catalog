@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1rq24zleun",
+  "title": "家庭教师HitmanRebornDS火焰震动超燃烧未来 CO汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《家庭教师HitmanRebornDS火焰震动超燃烧未来 CO汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1rQ24zLEun",
+      "title": "【NDS汉化发布】家庭教师HitmanRebornDS火焰震动超燃烧未来 CO汉化组",
+      "author": "灰之格雷君",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1rQ24zLEun/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/568753a2bfffdfd4bd5403d7f7d6954d4536d8aa.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "灰之格雷君 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

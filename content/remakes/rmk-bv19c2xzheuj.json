@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv19c2xzheuj",
+  "title": "热血物语",
+  "originalTitle": "热血物语",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "超人的游戏空间",
+  "summary": "B 站公开视频记录了《热血物语》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19c2xzhEUJ",
+      "title": "锐评！热血系列重焕新生！《热血物语》HD2D重制版，老子的青春回来了！",
+      "author": "超人的游戏空间",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV19c2xzhEUJ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b3951bc432b9e5486ac82c60663681f0b7e40062.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "超人的游戏空间 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

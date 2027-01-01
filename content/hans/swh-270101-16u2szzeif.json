@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-16u2szzeif",
+  "title": "汉化发布!终焉余息:夜盲症ULB:Nyctalopia汉",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《汉化发布!终焉余息:夜盲症ULB:Nyctalopia汉》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16U2szzEif",
+      "title": "汉化发布!终焉余息:夜盲症ULB:Nyctalopia汉化版",
+      "author": "酥灿敲可爱",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV16U2szzEif/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ec54db0bfe092ad13c09fc387cbc09bd20fc7556.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "酥灿敲可爱 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

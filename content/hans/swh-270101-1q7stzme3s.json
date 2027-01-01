@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1q7stzme3s",
+  "title": "香缇/桑塔",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《香缇/桑塔》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Q7StzME3S",
+      "title": "2026年GBC汉化游戏《香缇/桑塔》，最初的半精灵少女",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Q7StzME3S/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/aa4505a2b839978c09c2aee314b41d4697fc07db.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

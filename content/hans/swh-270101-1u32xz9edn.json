@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1u32xz9edn",
+  "title": "NDS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1u32xz9Edn",
+      "title": "NDS｜选美模特大赛（汉化版）",
+      "author": "朵朵出肉装",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1u32xz9Edn/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/67259ee49ea4cfffc3a5d9779a1ccfb4447d83b0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "朵朵出肉装 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

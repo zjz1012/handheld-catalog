@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1nk2azoeee",
+  "title": "超级机器人大战UX",
+  "originalTitle": "超级机器人大战UX",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "媛神NS游戏站",
+  "summary": "B 站公开视频记录了《超级机器人大战UX》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nk2azoEEE",
+      "title": "Switch《超级机器人大战UX》移植版运行测试 作者：异次元怪盗",
+      "author": "媛神NS游戏站",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1nk2azoEEE/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6d41c8ebf7c9b64b9a6eed6e53846758e1543ac0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "媛神NS游戏站 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1fi2tzle8v",
+  "title": "高达战斗在线",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《高达战斗在线》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Fi2tzLE8V",
+      "title": "【DC】《高达战斗在线》简体中文汉化发布",
+      "author": "咸鱼のBq菜",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1Fi2tzLE8V/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5e3d783af22fbad1fe1cabcd71325ed768259b2c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "咸鱼のBq菜 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1kv2hzoekl",
+  "title": "史上第二烂的移植生化，PSV版生化危机启示录2吐槽+游戏演示",
+  "originalTitle": "史上第二烂的移植生化，PSV版生化危机启示录2吐槽+游戏演示",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "古兰佐",
+  "summary": "B 站公开视频记录了《史上第二烂的移植生化，PSV版生化危机启示录2吐槽+游戏演示》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kV2hzoEkL",
+      "title": "【古兰佐游戏】史上第二烂的移植生化，PSV版生化危机启示录2吐槽+游戏演示",
+      "author": "古兰佐",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1kV2hzoEkL/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/eba59dacff294697962c682ddd7895bfe8de1369.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "古兰佐 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1bm2yzgepa",
+  "title": "神作七日密室移植NS",
+  "originalTitle": "神作七日密室移植NS",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "爱慕肆理沙",
+  "summary": "B 站公开视频记录了《神作七日密室移植NS》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bm2YzGEpA",
+      "title": "神作七日密室移植NS",
+      "author": "爱慕肆理沙",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1bm2YzGEpA/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6f5a26a0e9570f46e21dbe5793e3872bc2c86578.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱慕肆理沙 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

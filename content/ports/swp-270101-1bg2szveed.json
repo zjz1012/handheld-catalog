@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1bg2szveed",
+  "title": "刺客信条1 switch移植版",
+  "originalTitle": "刺客信条1 switch移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "海拉鲁流氓link",
+  "summary": "B 站公开视频记录了《刺客信条1 switch移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Bg2szvEed",
+      "title": "刺客信条1 switch移植版",
+      "author": "海拉鲁流氓link",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Bg2szvEed/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b1dc6e4cba9ba69ed777e3da69a564073c7e2dac.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "海拉鲁流氓link · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

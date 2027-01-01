@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1nk2ezveqt",
+  "title": "我们没有翅膀 for vita（现已发布）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《我们没有翅膀 for vita（现已发布）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nk2ezvEqt",
+      "title": "『民间汉化』我们没有翅膀 for vita（现已发布）",
+      "author": "Zarathusitra",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1nk2ezvEqt/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/903a387a127ad18b0fec7a630d00574a88c66946.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Zarathusitra · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

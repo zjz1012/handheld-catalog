@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-13u2xzber3",
+  "title": "上屏看玩法，下屏挑游戏",
+  "originalTitle": "上屏看玩法，下屏挑游戏",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "愈鼎",
+  "summary": "B 站公开视频记录了《上屏看玩法，下屏挑游戏》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV13U2xzbER3",
+      "title": "上屏看玩法，下屏挑游戏｜80 秒看懂 DGame 双屏掌机商城",
+      "author": "愈鼎",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV13U2xzbER3/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6e8f6bb6c5fe53968b24f988aac8350b02d884e6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "愈鼎 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

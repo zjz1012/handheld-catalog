@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-12z24zwes8",
+  "title": "CO汉化组 逆转裁判事典 简体",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《CO汉化组 逆转裁判事典 简体》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12z24zWEs8",
+      "title": "CO汉化组 逆转裁判事典 简体中文",
+      "author": "une21",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV12z24zWEs8/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/145a1d9bc2b65661a49289dce9833245743e31f8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "une21 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

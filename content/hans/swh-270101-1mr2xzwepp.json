@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1mr2xzwepp",
+  "title": "凛冬之傲",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《凛冬之傲》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mR2xzWEPp",
+      "title": "汉化发布 |《凛冬之傲》黑暗冒险视觉小说 | Winter Hubris",
+      "author": "埋四水",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1mR2xzWEPp/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d7ffb93b0a32ec58e1fd1914c177d75c960c720d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "埋四水 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

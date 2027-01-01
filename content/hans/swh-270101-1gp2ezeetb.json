@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1gp2ezeetb",
+  "title": "ps1游戏 红色警戒",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《ps1游戏 红色警戒》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gp2ezEEtb",
+      "title": "ps1游戏 红色警戒 汉化版发布",
+      "author": "刮痧超人008",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1gp2ezEEtb/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bd5a6a38dca555ce17763d90102819aeb3be0ee7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "刮痧超人008 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

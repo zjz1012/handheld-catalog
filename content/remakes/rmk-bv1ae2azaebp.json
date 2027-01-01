@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ae2azaebp",
+  "title": "黄金太阳",
+  "originalTitle": "黄金太阳",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "MGameBox",
+  "summary": "B 站公开视频记录了《黄金太阳》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ae2azAEbP",
+      "title": "我把 GBA《黄金太阳》做成了 HD-2D 宽屏版｜太阳神殿探索与解谜实机（上）",
+      "author": "MGameBox",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1Ae2azAEbP/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c9c951f71243591f7ea7ef6ac70ce40f8e56ab91.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "MGameBox · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

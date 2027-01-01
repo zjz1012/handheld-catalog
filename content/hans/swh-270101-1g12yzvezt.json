@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1g12yzvezt",
+  "title": "三角符文 重塑 蒸汽斯潘顿",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《三角符文 重塑 蒸汽斯潘顿》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1g12yzVEzt",
+      "title": "[汉化发布]三角符文 重塑 蒸汽斯潘顿",
+      "author": "一个蔡稽",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1g12yzVEzt/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/66fa8d5d0d4e303c3ce0e2c6819f42f35e4cd6b4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一个蔡稽 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

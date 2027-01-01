@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1r92azeene",
+  "title": "元旦快乐！FC屠龙系列234+外传",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《元旦快乐！FC屠龙系列234+外传》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1R92azEENE",
+      "title": "元旦快乐！FC屠龙系列234+外传汉化发布",
+      "author": "-肉山大魔王-",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1R92azEENE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0045d723f5ff4eb948c7dd4d71508dbab4067e45.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "-肉山大魔王- · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

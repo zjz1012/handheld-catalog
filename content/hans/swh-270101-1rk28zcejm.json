@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1rk28zcejm",
+  "title": "1.3beta启动器与1.2.0布局调参器已发布，界面大改，帧率",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《1.3beta启动器与1.2.0布局调参器已发布，界面大改，帧率》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RK28zCEJm",
+      "title": "【SA手机移植汉化】1.3beta启动器与1.2.0布局调参器已发布，界面大改，帧率好像也提了？",
+      "author": "Liu_A",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1RK28zCEJm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cbb2b7f21ef90feb998e366709578eec56c0c577.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Liu_A · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

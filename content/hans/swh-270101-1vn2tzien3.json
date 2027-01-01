@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1vn2tzien3",
+  "title": "GBA游戏 妖怪道",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA游戏 妖怪道》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1VN2tziEN3",
+      "title": "GBA游戏 妖怪道 汉化版发布",
+      "author": "白猪天子",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1VN2tziEN3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5234198d623b2dfacc8da6e2706d32e1883a06bb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

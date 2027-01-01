@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1destzqel7",
+  "title": "喷神大冒险1+2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《喷神大冒险1+2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DEStzqEL7",
+      "title": "Nintendo Switch游戏《喷神大冒险1+2》汉化版",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1DEStzqEL7/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d6dd84c428e2a23389ce9c3d885d8aab81ce6247.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

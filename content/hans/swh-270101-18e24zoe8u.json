@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-18e24zoe8u",
+  "title": "神圣记2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《神圣记2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18e24zoE8u",
+      "title": "2026年SFC汉化游戏《神圣记2》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV18e24zoE8u/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/aa4db32596201d40e4fa4ccfbfc56f3fd0dc65c0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1r92szgeua",
+  "title": "命运石之门",
+  "originalTitle": "命运石之门",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "葉黎之夏",
+  "summary": "B 站公开视频记录了《命运石之门》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1r92SzGEuA",
+      "title": "【安卓原生移植】《命运石之门》四部曲 ARM64 静态重编译启动器实机展示（精英版/初代/0/重启）",
+      "author": "葉黎之夏",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1r92SzGEuA/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c4a14dfc182a0a52d9d96b9dd2483957b6d96313.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "葉黎之夏 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

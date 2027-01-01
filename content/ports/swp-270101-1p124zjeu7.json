@@ -1,0 +1,36 @@
+{
+  "slug": "swp-270101-1p124zjeu7",
+  "title": "JOJO的奇妙冒险群星之战PC原生移植安卓版（120帧）支持手柄",
+  "originalTitle": "JOJO的奇妙冒险群星之战PC原生移植安卓版（120帧）支持手柄",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "战五渣罗特",
+  "summary": "B 站公开视频记录了《JOJO的奇妙冒险群星之战PC原生移植安卓版（120帧）支持手柄》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1p124zJEU7",
+      "title": "JOJO的奇妙冒险群星之战PC原生移植安卓版（120帧）支持手柄",
+      "author": "战五渣罗特",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1p124zJEU7/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c9bce9bdb28c5e9f9fb41d00c5731e39ae265635.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "战五渣罗特 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1qx2szselb",
+  "title": "New LovePlus+ 手机移植版 1.0.7 更新",
+  "originalTitle": "New LovePlus+ 手机移植版 1.0.7 更新",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "yseternal",
+  "summary": "B 站公开视频记录了《New LovePlus+ 手机移植版 1.0.7 更新》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Qx2szsELB",
+      "title": "New LovePlus+ 手机移植版 1.0.7 更新",
+      "author": "yseternal",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Qx2szsELB/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2d7063330b27b8e52ed66154f2333a80923d3e08.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "yseternal · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1xc2bzbeu5",
+  "title": "元旦快乐",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《元旦快乐》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xC2bzbEu5",
+      "title": "元旦快乐",
+      "author": "逆华君",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1xC2bzbEu5/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e219a55fa699df3e9753f424c38cb3bb8d335da0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "逆华君 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

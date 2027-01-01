@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1ct24zleju",
+  "title": "君吻",
+  "originalTitle": "君吻",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "究极混合物",
+  "summary": "B 站公开视频记录了《君吻》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CT24zLEju",
+      "title": "[psp移植]圣诞之吻前作《君吻》psp移植",
+      "author": "究极混合物",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1CT24zLEju/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5d300f51278b22a8d10281f3ad8ef1c22562950f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "究极混合物 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

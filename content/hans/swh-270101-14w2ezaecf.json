@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-14w2ezaecf",
+  "title": "金鱼注意报",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《金鱼注意报》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14W2EzaECf",
+      "title": "2026年SFC汉化游戏《金鱼注意报》又称《娱乐金鱼眼》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV14W2EzaECf/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/10a0e8aa49f75b7810fd8ec5783e11bc80be9070.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

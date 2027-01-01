@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-14m2hzeeby",
+  "title": "PSP格斗：北斗神拳雷奥外传 天之霸王汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP格斗：北斗神拳雷奥外传 天之霸王汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14m2hzeEBY",
+      "title": "PSP格斗：北斗神拳雷奥外传 天之霸王汉化版",
+      "author": "侯京都",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV14m2hzeEBY/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/dbcb060b7d350a46cd28a59e1a8cbdfd7ec257f7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "侯京都 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

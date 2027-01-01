@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1uk2yzgewf",
+  "title": "龙之力量1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《龙之力量1》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1UK2YzgEwf",
+      "title": "PS2《龙之力量1》汉化版发布",
+      "author": "彤语彤心",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1UK2YzgEwf/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/855deb05fe84ae3ebdc318ab90200b8f68afef9a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "彤语彤心 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

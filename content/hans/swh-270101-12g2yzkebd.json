@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-12g2yzkebd",
+  "title": "叛乱传奇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《叛乱传奇》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12G2YzKEbd",
+      "title": "【安达隆传奇前传】叛乱传奇完全汉化发布！新年伊始！锁定2027最强改版，祝大家元旦快乐，羊年大吉！",
+      "author": "小丑の梦",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV12G2YzKEbd/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/0ec75c6948255c13724e437e753e477db40a5940.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小丑の梦 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

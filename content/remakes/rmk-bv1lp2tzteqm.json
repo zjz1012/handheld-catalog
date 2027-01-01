@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1lp2tzteqm",
+  "title": "飞流电玩",
+  "originalTitle": "飞流电玩",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "飞流电玩电脑游戏",
+  "summary": "B 站公开视频记录了《飞流电玩》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LP2tzTEqM",
+      "title": "PC电脑版解压即玩，完美流畅不卡顿，经典怀旧重制版游戏，高清画面头像更好看，HD2d重置，体验不一样的三国《飞流电玩》",
+      "author": "飞流电玩电脑游戏",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1LP2tzTEqM/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e752a44a2d64e178482e22fbe37444869f0b24c5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "飞流电玩电脑游戏 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

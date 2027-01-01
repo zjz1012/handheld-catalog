@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1ge2azvexc",
+  "title": "美少女梦工厂：异世界传说 简体中文汉化版 v1.6.5 发布展示",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《美少女梦工厂：异世界传说 简体中文汉化版 v1.6.5 发布展示》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gE2azVExC",
+      "title": "【SFC汉化】美少女梦工厂：异世界传说 简体中文汉化版 v1.6.5 发布展示",
+      "author": "Deloo",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1gE2azVExC/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ea7a685f18bc674758b360a391e8c478b1c42fc9.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Deloo · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

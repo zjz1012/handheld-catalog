@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1ge2azveju",
+  "title": "神探鼠杰克ns2移植版",
+  "originalTitle": "神探鼠杰克ns2移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "高达未来",
+  "summary": "B 站公开视频记录了《神探鼠杰克ns2移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GE2azVEJu",
+      "title": "【switch1代】神探鼠杰克ns2移植版",
+      "author": "高达未来",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1GE2azVEJu/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/37ca2c5139dc40a393039700d660bf073ace48e5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "高达未来 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

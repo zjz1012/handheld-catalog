@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1dr2tzweaf",
+  "title": "Swtich极度恐慌60帧高清汉化移植版",
+  "originalTitle": "Swtich极度恐慌60帧高清汉化移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "帝皇的禁军",
+  "summary": "B 站公开视频记录了《Swtich极度恐慌60帧高清汉化移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DR2tzwEAf",
+      "title": "Swtich极度恐慌60帧高清汉化移植版",
+      "author": "帝皇的禁军",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1DR2tzwEAf/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a6f14889c492bfb4e8c2c102a8fa0118f3954e06.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "帝皇的禁军 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

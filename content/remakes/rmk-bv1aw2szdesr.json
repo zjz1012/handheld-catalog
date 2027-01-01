@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1aw2szdesr",
+  "title": "SD快打旋风",
+  "originalTitle": "SD快打旋风",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "游戏罐头酱",
+  "summary": "B 站公开视频记录了《SD快打旋风》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aW2szdEsR",
+      "title": "安卓手游《SD快打旋风》HD2D重制版，FC经典回归，增加增加boss无双模式！",
+      "author": "游戏罐头酱",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1aW2szdEsR/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0f15e54f7b9c1cc42574cf148c041affb3ea8dac.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游戏罐头酱 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

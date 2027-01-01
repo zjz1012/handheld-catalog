@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1ua2sznewh",
+  "title": "蜘蛛侠敌友难辨",
+  "originalTitle": "蜘蛛侠敌友难辨",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "油焖虾球",
+  "summary": "B 站公开视频记录了《蜘蛛侠敌友难辨》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ua2sznEWh",
+      "title": "Switch移植《蜘蛛侠敌友难辨》60帧汉化多人同屏分享",
+      "author": "油焖虾球",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Ua2sznEWh/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ac8b417753b09bc0c8346e2a3948005d8aa731fc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "油焖虾球 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

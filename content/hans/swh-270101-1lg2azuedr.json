@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1lg2azuedr",
+  "title": "NDS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Lg2azUEdr",
+      "title": "NDS｜东京友好乐园2（汉化版）",
+      "author": "朵朵出肉装",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1Lg2azUEdr/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7a1f4de029a353091330fadda7b70f855c99f6c4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "朵朵出肉装 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

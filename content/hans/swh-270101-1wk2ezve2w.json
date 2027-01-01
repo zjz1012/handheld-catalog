@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1wk2ezve2w",
+  "title": "龙与地下城安卓版发布，菜单汉化，支持手柄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《龙与地下城安卓版发布，菜单汉化，支持手柄》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wk2ezvE2w",
+      "title": "龙与地下城安卓版发布，菜单汉化，支持手柄",
+      "author": "福猪猪2077",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1wk2ezvE2w/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7e84c53b0d7644de997b1b733ccd86bf0f013694.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "福猪猪2077 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

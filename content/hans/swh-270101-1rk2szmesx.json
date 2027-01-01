@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1rk2szmesx",
+  "title": "PSP AI围棋 汉化版！古早科技和风围棋",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP AI围棋 汉化版！古早科技和风围棋》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rK2szMESx",
+      "title": "【汉化发布】PSP AI围棋 汉化版！古早科技和风围棋！",
+      "author": "裂石响惊弦",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1rK2szMESx/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/08fb9333759ba796e4598e456c633ea404646774.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "裂石响惊弦 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

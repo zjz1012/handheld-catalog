@@ -1,0 +1,36 @@
+{
+  "slug": "swp-270101-1w224zuead",
+  "title": "PSV移植PC「辐射：新维加斯」中文版，愉快的捡垃圾",
+  "originalTitle": "PSV移植PC「辐射：新维加斯」中文版，愉快的捡垃圾",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "玩機社",
+  "summary": "B 站公开视频记录了《PSV移植PC「辐射：新维加斯」中文版，愉快的捡垃圾》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1W224zUEaD",
+      "title": "PSV移植PC「辐射：新维加斯」中文版，愉快的捡垃圾",
+      "author": "玩機社",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1W224zUEaD/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6951f2f8b73b4d3f45913f4aa6fae1f8747e66d0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玩機社 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

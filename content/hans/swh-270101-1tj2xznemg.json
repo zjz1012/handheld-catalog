@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1tj2xznemg",
+  "title": "SD高达 G世代 DS NDS 中文版 v2.3 更新日志：姓名",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《SD高达 G世代 DS NDS 中文版 v2.3 更新日志：姓名》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Tj2xznEMg",
+      "title": "SD高达 G世代 DS NDS 中文版 v2.3 更新日志：姓名大小字切换、跳过战斗动画、直接进第三路线、修正二十多项原版 bug",
+      "author": "naituidu",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1Tj2xznEMg/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e60f5aae0e4bec2dd3673ca800ca9826037052de.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "naituidu · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

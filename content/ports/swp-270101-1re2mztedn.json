@@ -1,0 +1,36 @@
+{
+  "slug": "swp-270101-1re2mztedn",
+  "title": "PSV游戏安卓移植版",
+  "originalTitle": "PSV游戏安卓移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Kazusa爱睡觉",
+  "summary": "B 站公开视频记录了《PSV游戏安卓移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RE2mztEdN",
+      "title": "【金色时光 Vivid Memories】PSV游戏安卓移植版实机演示",
+      "author": "Kazusa爱睡觉",
+      "published": "2026-12-30",
+      "url": "https://www.bilibili.com/video/BV1RE2mztEdN/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/74cd9b01173a1132db174b010b30e50dea85a07b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Kazusa爱睡觉 · 2026-12-30"
+    }
+  ],
+  "updated": "2026-12-30"
+}

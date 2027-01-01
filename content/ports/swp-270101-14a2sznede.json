@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-14a2sznede",
+  "title": "吞食天地HD 2D SWITCH移植版",
+  "originalTitle": "吞食天地HD 2D SWITCH移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "uxcuknsmikyb",
+  "summary": "B 站公开视频记录了《吞食天地HD 2D SWITCH移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14a2sznEDe",
+      "title": "吞食天地HD 2D SWITCH移植版",
+      "author": "uxcuknsmikyb",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV14a2sznEDe/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1a9e7543b6922bb6b0afdad0aacb16f7d16b8e49.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "uxcuknsmikyb · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

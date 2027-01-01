@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1wo2yzke7v",
+  "title": "天晴传：伏龙之章（现已发布）",
+  "originalTitle": "天晴传：伏龙之章（现已发布）",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Zarathusitra",
+  "summary": "B 站公开视频记录了《天晴传：伏龙之章（现已发布）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Wo2YzKE7v",
+      "title": "【民间移植】天晴传：伏龙之章（现已发布）",
+      "author": "Zarathusitra",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1Wo2YzKE7v/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/392c48d50f65b64b5a6a23ab2fddc87f816bfbd6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Zarathusitra · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

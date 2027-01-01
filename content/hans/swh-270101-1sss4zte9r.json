@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1sss4zte9r",
+  "title": "足球小将2 超级射手",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《足球小将2 超级射手》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sSS4ztE9r",
+      "title": "2026年FC汉化游戏《足球小将2 超级射手》",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1sSS4ztE9r/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fd82a8fabeb21c73ca2b3b44e933c706c54e3e08.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

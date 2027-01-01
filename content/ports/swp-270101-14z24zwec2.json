@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-14z24zwec2",
+  "title": "马里奥赛车wii 3ds移植版折腾流程和游玩演示",
+  "originalTitle": "马里奥赛车wii 3ds移植版折腾流程和游玩演示",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "qbdbb",
+  "summary": "B 站公开视频记录了《马里奥赛车wii 3ds移植版折腾流程和游玩演示》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV14z24zWEC2",
+      "title": "马里奥赛车wii 3ds移植版折腾流程和游玩演示",
+      "author": "qbdbb",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV14z24zWEC2/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/523b9f852bb499ccc922cf29d6c73c39cdf9a2e1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "qbdbb · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

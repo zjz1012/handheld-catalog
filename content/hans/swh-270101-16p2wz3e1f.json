@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-16p2wz3e1f",
+  "title": "索尼PS2汉化游戏大全！数百款汉化作品，一份合集玩遍PS2黄金年",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《索尼PS2汉化游戏大全！数百款汉化作品，一份合集玩遍PS2黄金年》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16P2wz3E1F",
+      "title": "索尼PS2汉化游戏大全！数百款汉化作品，一份合集玩遍PS2黄金年代，款款都是精品！",
+      "author": "惊蛰xy",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV16P2wz3E1F/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/81726cbf83439b9f658e8afc6e63a04a33223116.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "惊蛰xy · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1om2azpebg",
+  "title": "9代宝可梦+超进化 太晶化 极具团体战 - 升级背景画面、招式特",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《9代宝可梦+超进化 太晶化 极具团体战 - 升级背景画面、招式特》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1om2azpEBG",
+      "title": "9代宝可梦+超进化 太晶化 极具团体战 - 升级背景画面、招式特效、变身特效 宝可梦传说黑2 Nds的最新汉化之作",
+      "author": "在下暗夜翼z",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1om2azpEBG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e01ab8a1e8ea84b5e711af9e5d18fb35ef8b919e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "在下暗夜翼z · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

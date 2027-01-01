@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1s42sz9exj",
+  "title": "开源掌机玩恶霸鲁尼，Ports移植游戏，稀范NGP45HT",
+  "originalTitle": "开源掌机玩恶霸鲁尼，Ports移植游戏，稀范NGP45HT",
+  "kind": "PortMaster 移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "LoopZZ",
+  "summary": "B 站公开视频记录了《开源掌机玩恶霸鲁尼，Ports移植游戏，稀范NGP45HT》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PortMaster"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1S42sz9ExJ",
+      "title": "开源掌机玩恶霸鲁尼，Ports移植游戏，稀范NGP45HT",
+      "author": "LoopZZ",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1S42sz9ExJ/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bba02e6e0a85217227cf9a514343835cf8843aa6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "LoopZZ · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

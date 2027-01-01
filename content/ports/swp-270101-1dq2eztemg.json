@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1dq2eztemg",
+  "title": "仿主机版光标磁吸手感",
+  "originalTitle": "仿主机版光标磁吸手感",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "梅川库子PantsJK",
+  "summary": "B 站公开视频记录了《仿主机版光标磁吸手感》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1dQ2eztEmG",
+      "title": "【3DS移植PVZ】仿主机版光标磁吸手感",
+      "author": "梅川库子PantsJK",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1dQ2eztEmG/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/39ca32d5e87fb82d2f6482d702b081bfb9fc759a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "梅川库子PantsJK · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

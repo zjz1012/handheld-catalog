@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1m32xz9emt",
+  "title": "冒险！拼图之路",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《冒险！拼图之路》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1M32xz9EMt",
+      "title": "【GB汉化】《冒险！拼图之路》1990年经典五格骨牌益智 简体中文正式版发布",
+      "author": "Deloo",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1M32xz9EMt/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e6250d5a337b6eae5197f18cbd03b00117f3e101.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Deloo · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

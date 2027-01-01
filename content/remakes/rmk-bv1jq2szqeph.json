@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1jq2szqeph",
+  "title": "近期看到 B 站大家疯狂卷 HD-2D 游戏，发点不一样的，纯喜",
+  "originalTitle": "近期看到 B 站大家疯狂卷 HD-2D 游戏，发点不一样的，纯喜",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "法兰老猫",
+  "summary": "B 站公开视频记录了《近期看到 B 站大家疯狂卷 HD-2D 游戏，发点不一样的，纯喜》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JQ2szqEph",
+      "title": "近期看到 B 站大家疯狂卷 HD-2D 游戏，发点不一样的，纯喜欢复古游戏，好玩的游戏终究是认真打磨出来的，不能全依赖 AI 自动化生产，制作不易不喜请轻喷。",
+      "author": "法兰老猫",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1JQ2szqEph/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/36c99e7a2a84105f2e2d2a8e133db4e35fb77be2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "法兰老猫 · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}

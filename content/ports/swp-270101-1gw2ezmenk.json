@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1gw2ezmenk",
+  "title": "吞食天地",
+  "originalTitle": "吞食天地",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "大爱仙尊方傆",
+  "summary": "B 站公开视频记录了《吞食天地》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gW2ezmENk",
+      "title": "【Switch 1】《吞食天地》HD-2D 移植版v1.0.7来了！掌机大字、会心震动、存档备份",
+      "author": "大爱仙尊方傆",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1gW2ezmENk/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1268057276333e8fdb3d4953ccdb244ab9bb6eca.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大爱仙尊方傆 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

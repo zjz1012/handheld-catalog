@@ -1,0 +1,33 @@
+{
+  "slug": "swh-270101-1rm28zye6c",
+  "title": "JUMP终极明星大乱斗",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《JUMP终极明星大乱斗》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Rm28zyE6C",
+      "title": "NDS《JUMP终极明星大乱斗》 汉化正式版发布",
+      "author": "vinter0566",
+      "published": "2027-01-01",
+      "url": "https://www.bilibili.com/video/BV1Rm28zyE6C/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e4486a4a812002156e1a390ccf3a2be2d418465a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "vinter0566 · 2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
+}

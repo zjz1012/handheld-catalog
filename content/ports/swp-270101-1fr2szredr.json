@@ -1,0 +1,35 @@
+{
+  "slug": "swp-270101-1fr2szredr",
+  "title": "看门狗1",
+  "originalTitle": "看门狗1",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "青涩的果实w",
+  "summary": "B 站公开视频记录了《看门狗1》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1fR2SzrEDr",
+      "title": "【switch移植】看门狗1",
+      "author": "青涩的果实w",
+      "published": "2026-12-31",
+      "url": "https://www.bilibili.com/video/BV1fR2SzrEDr/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f3587f90f148c180506a6e86f383ee57407694f3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "青涩的果实w · 2026-12-31"
+    }
+  ],
+  "updated": "2026-12-31"
+}
