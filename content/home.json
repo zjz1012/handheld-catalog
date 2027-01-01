@@ -14,12 +14,12 @@
     }
   ],
   "ports": [
+    "swp-270101-12y2szserl",
+    "swp-270101-1qx2szselb",
     "swp-261231-1va2uztevq",
     "swp-261231-1s72dzdehs",
     "swp-261231-1ub2szpenk",
-    "swp-261231-1df2uz8ex4",
-    "rgds-openpal4",
-    "swp-261229-1h12czwecg"
+    "swp-261231-1df2uz8ex4"
   ],
   "hans": [
     "swh-261231-15z2szyecm",
@@ -30,11 +30,11 @@
     "swh-261229-1kd1ozcehc"
   ],
   "remakes": [
+    "rmk-bv1xc24zdew5",
     "rmk-bv1nd2kzwemg",
     "rmk-bv1io2mzaejs",
     "rmk-bv1zc2czre88",
     "rmk-bv1x12mzqezd",
-    "rmk-bv1ak2nzve3h",
-    "rmk-bv1df2pz3epf"
+    "rmk-bv1ak2nzve3h"
   ]
 }
